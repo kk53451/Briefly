@@ -1,0 +1,26 @@
+{
+  "overall_match": 98.3,
+  "design_size": [
+    375,
+    812
+  ],
+  "screenshot_size": [
+    375,
+    812
+  ],
+  "threshold": 30,
+  "heatmap": "docs\\revision\\briefly-kit-exact\\diffs\\calibration\\diff_heatmap.png",
+  "overlay": "docs\\revision\\briefly-kit-exact\\diffs\\calibration\\diff_overlay.png",
+  "regions": {
+    "top-left": 96.2,
+    "top-center": 96.5,
+    "top-right": 99.4,
+    "mid-left": 97.0,
+    "mid-center": 96.0,
+    "mid-right": 99.9,
+    "bot-left": 100.0,
+    "bot-center": 100.0,
+    "bot-right": 100.0
+  },
+  "report": "docs\\revision\\briefly-kit-exact\\diffs\\calibration\\capture-only.json"
+}

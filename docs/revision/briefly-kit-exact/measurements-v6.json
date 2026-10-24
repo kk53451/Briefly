@@ -1,0 +1,54 @@
+[
+  {
+    "screen": "home",
+    "theme": "light",
+    "nodeId": "8201:25542",
+    "overall": 94.8,
+    "regionMin": 88.9,
+    "regions": {
+      "top-left": 97.6,
+      "top-center": 97.7,
+      "top-right": 95.7,
+      "mid-left": 91.4,
+      "mid-center": 88.9,
+      "mid-right": 95.1,
+      "bot-left": 93.9,
+      "bot-center": 94.9,
+      "bot-right": 98.2
+    },
+    "nodeCount": 104,
+    "textCount": 28,
+    "geometryMaxDeltaPx": 0.01554,
+    "geometryMismatches": [],
+    "typographyMismatches": [],
+    "fontSubstitution": "SF Pro Text → Arial in status bar",
+    "captureEncoding": "JPEG from CUA; saved unchanged",
+    "passed": false
+  },
+  {
+    "screen": "player",
+    "theme": "light",
+    "nodeId": "8201:28985",
+    "overall": 95.6,
+    "regionMin": 89.3,
+    "regions": {
+      "top-left": 92.7,
+      "top-center": 89.3,
+      "top-right": 96.1,
+      "mid-left": 94.3,
+      "mid-center": 92.5,
+      "mid-right": 98.9,
+      "bot-left": 99.2,
+      "bot-center": 99.5,
+      "bot-right": 98.2
+    },
+    "nodeCount": 51,
+    "textCount": 9,
+    "geometryMaxDeltaPx": 0.01554,
+    "geometryMismatches": [],
+    "typographyMismatches": [],
+    "fontSubstitution": "SF Pro Text → Arial in status bar",
+    "captureEncoding": "JPEG from CUA; saved unchanged",
+    "passed": false
+  }
+]

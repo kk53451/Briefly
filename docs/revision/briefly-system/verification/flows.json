@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "steps": [
+    "home → read; candidate B SVG loads",
+    "reader font size 22px; body reflows and scrolls",
+    "sources 2 entries; Escape closes",
+    "save persisted and reflected in aria-pressed",
+    "seek 3:34 changes current issue and transcript",
+    "play/pause visual state",
+    "player → same issue read",
+    "search input filters and empty state",
+    "theme switch and saved issue retrieval",
+    "all 6 archived logo previews load; edition cover stays fixed"
+  ],
+  "errors": []
+}

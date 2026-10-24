@@ -1,0 +1,202 @@
+{
+  "passed": true,
+  "frames": [
+    {
+      "route": "home",
+      "theme": "light",
+      "expected": {
+        "x": 16,
+        "y": 48,
+        "width": 263,
+        "height": 44
+      },
+      "actual": {
+        "control": {
+          "x": 16,
+          "y": 48,
+          "width": 263,
+          "height": 44
+        },
+        "icon": {
+          "x": 87.96875,
+          "y": 60,
+          "width": 20,
+          "height": 20
+        },
+        "text": {
+          "x": 115.96875,
+          "y": 58,
+          "width": 91.046875,
+          "height": 24
+        },
+        "font": "16px",
+        "line": "24px",
+        "padding": "0px",
+        "radius": "24px"
+      },
+      "gap": 8,
+      "centerDelta": -0.0078125,
+      "surfaceMatch": 100,
+      "scope": "pill outer surface excludes text/icon; Korean label tested by geometry, not English pixels"
+    },
+    {
+      "route": "home",
+      "theme": "dark",
+      "expected": {
+        "x": 16,
+        "y": 48,
+        "width": 263,
+        "height": 44
+      },
+      "actual": {
+        "control": {
+          "x": 16,
+          "y": 48,
+          "width": 263,
+          "height": 44
+        },
+        "icon": {
+          "x": 87.96875,
+          "y": 60,
+          "width": 20,
+          "height": 20
+        },
+        "text": {
+          "x": 115.96875,
+          "y": 58,
+          "width": 91.046875,
+          "height": 24
+        },
+        "font": "16px",
+        "line": "24px",
+        "padding": "0px",
+        "radius": "24px"
+      },
+      "gap": 8,
+      "centerDelta": -0.0078125,
+      "surfaceMatch": 100,
+      "scope": "pill outer surface excludes text/icon; Korean label tested by geometry, not English pixels"
+    },
+    {
+      "route": "search",
+      "theme": "dark",
+      "expected": {
+        "x": 16,
+        "y": 48,
+        "width": 343,
+        "height": 44
+      },
+      "actual": {
+        "control": {
+          "x": 16,
+          "y": 48,
+          "width": 343,
+          "height": 44
+        },
+        "icon": {
+          "x": 127.96875,
+          "y": 60,
+          "width": 20,
+          "height": 20
+        },
+        "text": {
+          "x": 155.96875,
+          "y": 58,
+          "width": 91.046875,
+          "height": 24
+        },
+        "font": "16px",
+        "line": "24px",
+        "padding": "0px",
+        "radius": "24px"
+      },
+      "gap": 8,
+      "centerDelta": -0.0078125,
+      "surfaceMatch": 100,
+      "scope": "pill outer surface excludes text/icon; Korean label tested by geometry, not English pixels"
+    },
+    {
+      "route": "search",
+      "theme": "light",
+      "expected": {
+        "x": 16,
+        "y": 48,
+        "width": 343,
+        "height": 44
+      },
+      "actual": {
+        "control": {
+          "x": 16,
+          "y": 48,
+          "width": 343,
+          "height": 44
+        },
+        "icon": {
+          "x": 127.96875,
+          "y": 60,
+          "width": 20,
+          "height": 20
+        },
+        "text": {
+          "x": 155.96875,
+          "y": 58,
+          "width": 91.046875,
+          "height": 24
+        },
+        "font": "16px",
+        "line": "24px",
+        "padding": "0px",
+        "radius": "24px"
+      },
+      "gap": 8,
+      "centerDelta": -0.0078125,
+      "surfaceMatch": null,
+      "scope": "pill outer surface excludes text/icon; Korean label tested by geometry, not English pixels"
+    },
+    {
+      "route": "mini",
+      "theme": "dark",
+      "expected": {
+        "x": 16,
+        "y": 48,
+        "width": 303,
+        "height": 44
+      },
+      "actual": {
+        "control": {
+          "x": 16,
+          "y": 48,
+          "width": 303,
+          "height": 44
+        },
+        "icon": {
+          "x": 107.96875,
+          "y": 60,
+          "width": 20,
+          "height": 20
+        },
+        "text": {
+          "x": 135.96875,
+          "y": 58,
+          "width": 91.046875,
+          "height": 24
+        },
+        "font": "16px",
+        "line": "24px",
+        "padding": "0px",
+        "radius": "24px"
+      },
+      "gap": 8,
+      "centerDelta": -0.0078125,
+      "surfaceMatch": 100,
+      "scope": "pill outer surface excludes text/icon; Korean label tested by geometry, not English pixels"
+    }
+  ],
+  "interactions": [
+    "home/light: opens search",
+    "home/dark: opens search",
+    "dark: input/filter/clear/blur",
+    "light: input/filter/clear/blur",
+    "mini/dark: opens search"
+  ]
+}

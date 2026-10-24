@@ -1,0 +1,7 @@
+{
+  "designs/figma-data.json": "ad5b2d4a11ff8535b9f222cdfd3bdf4eb2cc9698f90472da2ec5b1a0bfade46f",
+  "app.js": "eff530ab96e376a538847f24cde5042fc015814fdde583bcb1b0ff14bf1e16d4",
+  "app.css": "c97c06c24dd0f6a044000251848cb561d20e2f70600c9e1b3780a94004208594",
+  "tools/screenshot.windows.ts": "aba1ce10ec18c7ea768a2bfa4a5a41045858de219114e36888f9a4f990075064",
+  "tools/verify.windows.ts": "2ffadbd1c22eb6064aae63ddf49622b222ed0c818a921d14745525ae62f6d88a"
+}

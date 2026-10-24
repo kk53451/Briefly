@@ -1,0 +1,77 @@
+{
+  "home": {
+    "id": "1440:46054",
+    "file": "icons/linear/essentional-ui/home-smile--1440-46054.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "search": {
+    "id": "1440:44188",
+    "file": "icons/linear/search/magnifer--1440-44188.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "settings": {
+    "id": "1440:50454",
+    "file": "icons/linear/settings-fine-tuning/settings-minimalistic--1440-50454.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "back": {
+    "id": "1440:33317",
+    "file": "icons/linear/arrows/alt-arrow-left--1440-33317.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "down": {
+    "id": "1440:33313",
+    "file": "icons/linear/arrows/alt-arrow-down--1440-33313.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "play": {
+    "id": "1440:35296",
+    "file": "icons/linear/video-audio-sound/play--1440-35296.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "pause": {
+    "id": "1440:35302",
+    "file": "icons/linear/video-audio-sound/pause--1440-35302.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "bookmark": {
+    "id": "1440:53204",
+    "file": "icons/linear/school/bookmark--1440-53204.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "headphones": {
+    "id": "1440:37874",
+    "file": "icons/linear/electronic-devices/headphones-round--1440-37874.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "document": {
+    "id": "1440:56594",
+    "file": "icons/linear/notes/document-text--1440-56594.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "close": {
+    "id": "1543:17",
+    "file": "icons/linear/messages-conversation/close--1543-17.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "check": {
+    "id": "1440:45973",
+    "file": "icons/linear/essentional-ui/check-circle--1440-45973.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "rewind": {
+    "id": "1440:35365",
+    "file": "icons/linear/video-audio-sound/rewind-10-seconds-back--1440-35365.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "forward": {
+    "id": "1440:35434",
+    "file": "icons/linear/video-audio-sound/rewind-10-seconds-forward--1440-35434.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  },
+  "list": {
+    "id": "1440:45214",
+    "file": "icons/linear/list/playlist-minimalistic-2--1440-45214.svg",
+    "modification": "solid stroke/fill → currentColor; geometry unchanged"
+  }
+}

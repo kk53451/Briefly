@@ -1,0 +1,8 @@
+
+Mimikyu Structural Verify — 9 text nodes, 8 matched, 1 mismatches, 1 unmatched
+
+  ❌ From Where There's a Will: Finding Shakespeare ("From Where There's a Wil")
+      lineHeight: expected 56.0 (figma 28.0) / actual 28.0
+  ⚠️  East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate market during the pandemic. Now higher interest rates, a bloated short-term rental market and the return to pre-Covid normalcy have brought the market back down to earth. East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate market during the pandemic. Now higher interest rates, a bloated short-term rental market and the return to pre-Covid normalcy have brought the market back down to earth. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "East of Los Angeles in Califor"
+
+  nodes: 8/9 passed · checks: 46/47 passed · overlaps: 0

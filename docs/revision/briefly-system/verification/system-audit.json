@@ -1,0 +1,140 @@
+{
+  "passed": true,
+  "frames": [
+    {
+      "screen": "home",
+      "theme": "light",
+      "checkedSourceBoxes": 61,
+      "maxDelta": 0.015537261962890625,
+      "marks": 4,
+      "buttons": 10
+    },
+    {
+      "screen": "home",
+      "theme": "dark",
+      "checkedSourceBoxes": 61,
+      "maxDelta": 0.015537261962890625,
+      "marks": 4,
+      "buttons": 10
+    },
+    {
+      "screen": "feed",
+      "theme": "light",
+      "checkedSourceBoxes": 36,
+      "maxDelta": 0.015537261962890625,
+      "marks": 1,
+      "buttons": 7
+    },
+    {
+      "screen": "feed",
+      "theme": "dark",
+      "checkedSourceBoxes": 36,
+      "maxDelta": 0.015537261962890625,
+      "marks": 1,
+      "buttons": 7
+    },
+    {
+      "screen": "read",
+      "theme": "light",
+      "checkedSourceBoxes": 25,
+      "maxDelta": 0.015537261962890625,
+      "marks": 1,
+      "buttons": 7
+    },
+    {
+      "screen": "read",
+      "theme": "dark",
+      "checkedSourceBoxes": 25,
+      "maxDelta": 0.015537261962890625,
+      "marks": 1,
+      "buttons": 7
+    },
+    {
+      "screen": "edition",
+      "theme": "light",
+      "checkedSourceBoxes": 69,
+      "maxDelta": 0.015537261962890625,
+      "marks": 4,
+      "buttons": 7
+    },
+    {
+      "screen": "edition",
+      "theme": "dark",
+      "checkedSourceBoxes": 69,
+      "maxDelta": 0.015537261962890625,
+      "marks": 4,
+      "buttons": 7
+    },
+    {
+      "screen": "player",
+      "theme": "light",
+      "checkedSourceBoxes": 39,
+      "maxDelta": 0.015537261962890625,
+      "marks": 0,
+      "buttons": 10
+    },
+    {
+      "screen": "player",
+      "theme": "dark",
+      "checkedSourceBoxes": 39,
+      "maxDelta": 0.015537261962890625,
+      "marks": 0,
+      "buttons": 10
+    },
+    {
+      "screen": "mini",
+      "theme": "light",
+      "checkedSourceBoxes": 68,
+      "maxDelta": 0.015537261962890625,
+      "marks": 3,
+      "buttons": 8
+    },
+    {
+      "screen": "mini",
+      "theme": "dark",
+      "checkedSourceBoxes": 71,
+      "maxDelta": 0.015537261962890625,
+      "marks": 3,
+      "buttons": 9
+    },
+    {
+      "screen": "search",
+      "theme": "light",
+      "checkedSourceBoxes": 36,
+      "maxDelta": 0.015537261962890625,
+      "marks": 1,
+      "buttons": 7
+    },
+    {
+      "screen": "search",
+      "theme": "dark",
+      "checkedSourceBoxes": 36,
+      "maxDelta": 0.015537261962890625,
+      "marks": 1,
+      "buttons": 7
+    },
+    {
+      "screen": "settings",
+      "theme": "light",
+      "checkedSourceBoxes": 64,
+      "maxDelta": 0.015537261962890625,
+      "marks": 1,
+      "buttons": 12
+    },
+    {
+      "screen": "settings",
+      "theme": "dark",
+      "checkedSourceBoxes": 64,
+      "maxDelta": 0.015537261962890625,
+      "marks": 1,
+      "buttons": 12
+    }
+  ],
+  "interactions": [
+    "reader back control",
+    "mini play/back/open light",
+    "mini play/back/open dark",
+    "edition play",
+    "theme selection follows actual theme"
+  ]
+}

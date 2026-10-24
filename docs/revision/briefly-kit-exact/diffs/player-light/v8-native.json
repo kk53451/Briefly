@@ -1,0 +1,27 @@
+{
+  "overall_match": 96.8,
+  "design_size": [
+    375,
+    812
+  ],
+  "screenshot_size": [
+    375,
+    812
+  ],
+  "threshold": 30,
+  "heatmap": "docs\\revision\\briefly-kit-exact\\diffs\\player-light\\v8_diff_heatmap.png",
+  "overlay": "docs\\revision\\briefly-kit-exact\\diffs\\player-light\\v8_diff_overlay.png",
+  "iteration": 8,
+  "regions": {
+    "top-left": 95.6,
+    "top-center": 91.4,
+    "top-right": 96.3,
+    "mid-left": 96.3,
+    "mid-center": 95.1,
+    "mid-right": 98.9,
+    "bot-left": 99.3,
+    "bot-center": 99.6,
+    "bot-right": 98.2
+  },
+  "report": "docs\\revision\\briefly-kit-exact\\diffs\\player-light\\v8-native.json"
+}

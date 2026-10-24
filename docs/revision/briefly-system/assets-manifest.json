@@ -1,0 +1,112 @@
+{
+  "version": "0.3",
+  "updatedAt": "2026-10-25",
+  "selectedLogo": "a",
+  "edition": {
+    "id": "024",
+    "date": "2026-10-24",
+    "title": "오늘을 다시 읽다",
+    "topics": [
+      "여행",
+      "음악",
+      "도시"
+    ],
+    "durationSeconds": 312,
+    "issueCount": 3
+  },
+  "current": [
+    {
+      "file": "brand/briefly-symbol.svg",
+      "bytes": 2420,
+      "sha256": "0f50a16d9d9d894c11e7c99b3ddd7803e2ec41bbfcffdc8d9e69b3a778e1ceb9"
+    },
+    {
+      "file": "brand/briefly-wordmark.svg",
+      "bytes": 13289,
+      "sha256": "9211d7b7cf5de241c5d662088eea38b12e3aab9faf434b972f6d9ed8c50fd560"
+    },
+    {
+      "file": "brand/briefly-lockup.svg",
+      "bytes": 15558,
+      "sha256": "836a2e4caba70d80fe5077e19a34b0ee14f5ca0e995c74e4ed43497c6066532b"
+    },
+    {
+      "file": "brand/briefly-app-icon.svg",
+      "bytes": 2530,
+      "sha256": "b4bef2c8d0e02bfefbca407bc00ddbdcac4706798dfa70864c6b96d2aefeaacd"
+    },
+    {
+      "file": "brand/briefly-cover.svg",
+      "bytes": 493862,
+      "sha256": "357015d8732fbd87de29c55b04ea080406838f2860acbed3c5e157322a3adde4"
+    },
+    {
+      "file": "brand/briefly-symbol-white.svg",
+      "bytes": 2442,
+      "sha256": "992792dd37e021845f5d9ea59c7b8fbb8d5341b1c173cdd917dcd0fbc061f2a2"
+    },
+    {
+      "file": "brand/briefly-wordmark-white.svg",
+      "bytes": 13311,
+      "sha256": "3127d5c5a705cf90b84b72121581e275eda5b90a52b70625540821cea990f5e2"
+    },
+    {
+      "file": "brand/briefly-lockup-white.svg",
+      "bytes": 15580,
+      "sha256": "fdfb4538ec0793e25f8b4d2a4efb936a90d943db3905048847698b764f7c6066"
+    },
+    {
+      "file": "covers/edition-024/cover.svg",
+      "bytes": 493862,
+      "sha256": "357015d8732fbd87de29c55b04ea080406838f2860acbed3c5e157322a3adde4"
+    },
+    {
+      "file": "covers/edition-024/cover.png",
+      "bytes": 907164,
+      "sha256": "bdd26301a0ae23262745e851072f3822c62008d39122dde962b4a65f49a0c780"
+    },
+    {
+      "file": "covers/edition-024/manifest.json",
+      "bytes": 815,
+      "sha256": "82182e1f5106a8099fa2e3fb7d58d165d7f501f5f9a0ed84b0dfdf4a68c03e94"
+    },
+    {
+      "file": "tokens.json",
+      "bytes": 10413,
+      "sha256": "42217fe5e3faef49f496abff018fa6c2460f11a5b2b54fe023ff36a9981be890"
+    },
+    {
+      "file": "tokens.css",
+      "bytes": 945,
+      "sha256": "0e8aa34665168f2de3d6503c14f6e40c9544dad177086cb80f73cedf3d153df1"
+    },
+    {
+      "file": "tokens.js",
+      "bytes": 6973,
+      "sha256": "166ea16063dff6d33665237a157f9186a0278edec6cb9438cbc0aa3319173bed"
+    }
+  ],
+  "references": {
+    "logo": "logos/a-{symbol,wordmark,lockup,app-icon}.svg",
+    "cover": "covers/edition-024/manifest.json",
+    "kit": "../../design/assets/news-podcast-ui-kit/manifest.json"
+  },
+  "archive": [
+    {
+      "path": "logos/a-cover.svg",
+      "role": "superseded monochrome cover"
+    },
+    {
+      "path": "logos/b-* through logos/f-*",
+      "role": "unselected identity explorations"
+    },
+    {
+      "path": "history/system-0.2-before-finalization/",
+      "role": "pre-finalization records"
+    },
+    {
+      "path": "previews/screen-audit-before/",
+      "role": "previous screen captures"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": [
+    "component dark theme / saved state / shared navigation",
+    "reference and before/current comparison switches",
+    "live material preview does not change gallery screen"
+  ],
+  "errors": []
+}

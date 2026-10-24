@@ -1,0 +1,15 @@
+
+Mimikyu Structural Verify — 22 text nodes, 22 matched, 5 mismatches, 0 unmatched
+
+  ❌ Title ("GENERAL")
+      color: expected #808080 / actual #ffffff
+  ❌ Label ("Light")
+      color: expected #808080 / actual #ffffff
+  ❌ Label ("Dark")
+      color: expected #808080 / actual #ffffff
+  ❌ Title ("SETTINGS")
+      color: expected #808080 / actual #ffffff
+  ❌ Tuesday, 28 February ("Tuesday, 28 February")
+      color: expected #808080 / actual #ffffff
+
+  nodes: 17/22 passed · checks: 127/132 passed · overlaps: 0

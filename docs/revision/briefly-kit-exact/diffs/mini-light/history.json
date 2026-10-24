@@ -1,0 +1,110 @@
+[
+  {
+    "iteration": 2,
+    "overall_match": 92.1,
+    "bg_match": null,
+    "heatmap": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v2_diff_heatmap.png",
+    "overlay": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v2_diff_overlay.png",
+    "regions": {
+      "top-left": 93.7,
+      "top-center": 96.7,
+      "top-right": 95.1,
+      "mid-left": 91.3,
+      "mid-center": 90.8,
+      "mid-right": 95.2,
+      "bot-left": 91.8,
+      "bot-center": 91.5,
+      "bot-right": 82.7
+    }
+  },
+  {
+    "iteration": 3,
+    "overall_match": 92.1,
+    "bg_match": null,
+    "heatmap": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v3_diff_heatmap.png",
+    "overlay": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v3_diff_overlay.png",
+    "regions": {
+      "top-left": 93.7,
+      "top-center": 96.7,
+      "top-right": 95.1,
+      "mid-left": 91.3,
+      "mid-center": 90.8,
+      "mid-right": 95.2,
+      "bot-left": 91.8,
+      "bot-center": 91.5,
+      "bot-right": 82.7
+    }
+  },
+  {
+    "iteration": 4,
+    "overall_match": 93.5,
+    "bg_match": null,
+    "heatmap": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v4_diff_heatmap.png",
+    "overlay": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v4_diff_overlay.png",
+    "regions": {
+      "top-left": 93.7,
+      "top-center": 96.7,
+      "top-right": 95.1,
+      "mid-left": 91.3,
+      "mid-center": 90.8,
+      "mid-right": 95.2,
+      "bot-left": 91.8,
+      "bot-center": 91.5,
+      "bot-right": 95.7
+    }
+  },
+  {
+    "iteration": 5,
+    "overall_match": 94.1,
+    "bg_match": null,
+    "heatmap": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v5_diff_heatmap.png",
+    "overlay": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v5_diff_overlay.png",
+    "regions": {
+      "top-left": 96.1,
+      "top-center": 96.7,
+      "top-right": 97.4,
+      "mid-left": 91.7,
+      "mid-center": 90.8,
+      "mid-right": 95.6,
+      "bot-left": 91.8,
+      "bot-center": 91.5,
+      "bot-right": 95.7
+    }
+  },
+  {
+    "iteration": 12,
+    "overall_match": 95.0,
+    "bg_match": null,
+    "heatmap": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v12_diff_heatmap.png",
+    "overlay": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v12_diff_overlay.png",
+    "regions": {
+      "top-left": 97.5,
+      "top-center": 98.0,
+      "top-right": 98.9,
+      "mid-left": 92.0,
+      "mid-center": 91.0,
+      "mid-right": 97.2,
+      "bot-left": 91.9,
+      "bot-center": 91.7,
+      "bot-right": 97.3
+    }
+  },
+  {
+    "iteration": 12,
+    "overall_match": 95.0,
+    "bg_match": null,
+    "heatmap": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v12_diff_heatmap.png",
+    "overlay": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\mini-light\\v12_diff_overlay.png",
+    "regions": {
+      "top-left": 97.5,
+      "top-center": 98.0,
+      "top-right": 98.9,
+      "mid-left": 92.0,
+      "mid-center": 91.0,
+      "mid-right": 97.2,
+      "bot-left": 91.9,
+      "bot-center": 91.7,
+      "bot-right": 97.3
+    }
+  }
+]

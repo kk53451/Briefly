@@ -1,0 +1,7 @@
+
+Mimikyu Structural Verify — 14 text nodes, 12 matched, 0 mismatches, 2 unmatched
+
+  ⚠️  East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate...The winds that caused deadly wildfires on the island earlier in the week, killing at least 55 people, were easing. But Maui was still in crisis mode. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "East of Los Angeles in Califor"
+  ⚠️  I worry that the word “vibes” is overused, but in what follows it is unavoidable: The band Khruangbin, a trio from Houston, has become so popular that there now exists an entire subgenre of music broadly known as “Khruangbin vibes.” If you have walked into a relatively hip coffee shop in a major or even minor city lately, you have probably encountered Khruangbin vibes. They’re marked by low-key, reverb-heavy, often guitar-forward instrumentals — music that’s groovy and pleasant, bewitchingly exotic yet comfortingly familiar, inoffensive and instantly graspable as existing within a particular sonic space. A vibe, as it were. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "I worry that the word “vibes” "
+
+  nodes: 14/14 passed · checks: 70/70 passed · overlaps: 0

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "home",
+    "label": "홈",
+    "light": "screens/light/8201-25542.png",
+    "dark": "screens/dark/8201-26057.png",
+    "sourceIds": {
+      "light": "8201:25542",
+      "dark": "8201:26057"
+    },
+    "keep": "사진 카드와 작은 기사 행",
+    "change": "언론사별 기사를 오늘 회차의 3개 이슈로 묶음"
+  },
+  {
+    "id": "feed",
+    "label": "이슈 피드",
+    "light": "screens/light/8203-6419.png",
+    "dark": "screens/dark/8201-27041.png",
+    "sourceIds": {
+      "light": "8203:6419",
+      "dark": "8201:27041"
+    },
+    "keep": "겹친 긴 카드, 중앙 제목, 사진, 읽기 버튼",
+    "change": "Following/For You 대신 회차 순서와 이슈 이동"
+  },
+  {
+    "id": "read",
+    "label": "이슈 읽기",
+    "light": "screens/light/8201-27868.png",
+    "dark": "screens/dark/8201-25514.png",
+    "sourceIds": {
+      "light": "8201:27868",
+      "dark": "8201:25514"
+    },
+    "keep": "중앙 세리프 제목, 본문, 전폭 이미지, 검은 툴바",
+    "change": "언론사 위치에 Briefly·회차 표시, 댓글 대신 출처"
+  },
+  {
+    "id": "edition",
+    "label": "회차 상세",
+    "light": "screens/light/8201-29335.png",
+    "dark": "screens/dark/8201-29605.png",
+    "sourceIds": {
+      "light": "8201:29335",
+      "dark": "8201:29605"
+    },
+    "keep": "중앙 정사각 커버, 검은 pill 행동, 에피소드 목록",
+    "change": "프로그램을 회차로, 에피소드를 이슈 구간으로 전환"
+  },
+  {
+    "id": "player",
+    "label": "전체 플레이어",
+    "light": "screens/light/8201-28985.png",
+    "dark": "screens/dark/8201-28848.png",
+    "sourceIds": {
+      "light": "8201:28985",
+      "dark": "8201:28848"
+    },
+    "keep": "작은 커버와 제목, 큰 대본, 진행선, 원형 제어",
+    "change": "흑백 회차 커버에 맞춘 중립 배경, 현재 구간 읽기"
+  },
+  {
+    "id": "mini",
+    "label": "미니 플레이어",
+    "light": "screens/light/8201-28587.png",
+    "dark": "screens/dark/8201-28928.png",
+    "sourceIds": {
+      "light": "8201:28587",
+      "dark": "8201:28928"
+    },
+    "keep": "작은 커버, 두 줄 제목, 10초 뒤로·일시정지",
+    "change": "서로 다른 원본 위치를 하단 탭 위로 통일"
+  },
+  {
+    "id": "search",
+    "label": "검색",
+    "light": null,
+    "dark": "screens/dark/8201-27736.png",
+    "sourceIds": {
+      "light": null,
+      "dark": "8201:27736"
+    },
+    "keep": "pill 검색창, 세로 목록, 얇은 구획선",
+    "change": "뉴스 키워드 대신 회차 안의 이슈 검색"
+  },
+  {
+    "id": "settings",
+    "label": "설정",
+    "light": "screens/light/8201-29925.png",
+    "dark": "screens/dark/8201-29502.png",
+    "sourceIds": {
+      "light": "8201:29925",
+      "dark": "8201:29502"
+    },
+    "keep": "회색 배경, 흰 그룹 행, Light/Dark/System 세그먼트",
+    "change": "로그인·언론사 구독 대신 읽기 크기·테마·저장"
+  }
+]

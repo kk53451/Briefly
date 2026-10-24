@@ -1,0 +1,19 @@
+
+Mimikyu Structural Verify — 22 text nodes, 21 matched, 7 mismatches, 1 unmatched
+
+  ❌ From Where There's a Will: Finding Shakespeare ("From Where There's a Wil")
+      lineHeight: expected 40.0 (figma 20.0) / actual 20.0
+  ❌ Title ("FOR YOU")
+      color: expected #808080 / actual #ffffff
+  ❌ Title ("CONTINUE LISTENING")
+      color: expected #808080 / actual #ffffff
+  ❌ You Might Also Like: McCartney: A Life in Lyrics ("The 1977 Women's Confere")
+      lineHeight: expected 48.0 (figma 24.0) / actual 24.0
+  ⚠️  In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The 70s were the decade of the"
+  ❌ Title ("NEW EPISODES")
+      color: expected #808080 / actual #ffffff
+  ❌ In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... ("In this guest post, Lior")
+      color: expected #808080 / actual #ffffff
+      lineHeight: expected 64.0 (figma 20.0) / actual 20.0
+
+  nodes: 16/22 passed · checks: 119/126 passed · overlaps: 0

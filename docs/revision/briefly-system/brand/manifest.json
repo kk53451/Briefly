@@ -1,0 +1,27 @@
+{
+  "version": "0.3",
+  "selected": "a",
+  "selectedAt": "2026-10-25",
+  "assets": {
+    "symbol": {
+      "file": "briefly-symbol.svg",
+      "source": "logos/a-symbol.svg"
+    },
+    "wordmark": {
+      "file": "briefly-wordmark.svg",
+      "source": "logos/a-wordmark.svg"
+    },
+    "lockup": {
+      "file": "briefly-lockup.svg",
+      "source": "logos/a-lockup.svg"
+    },
+    "app-icon": {
+      "file": "briefly-app-icon.svg",
+      "source": "logos/a-app-icon.svg"
+    },
+    "cover": {
+      "file": "briefly-cover.svg",
+      "source": "covers/edition-024/cover.svg"
+    }
+  }
+}
