@@ -1,0 +1,37 @@
+{
+  "startedAt": "2026-10-28T07:27:45.179Z",
+  "apkSha256": "ad85c83a72bca15f1d37844de05d10f017a93bd81146749db6e4660720d7f37e",
+  "sourceFingerprint": "5fc7143034ca962740565fad45f2f73b6e9f75250a9ac98af2e8bc9f83fdee00",
+  "theme": "dark; user preference preserved",
+  "data": "local sample fixtures; user preferences preserved",
+  "results": [
+    {
+      "screen": "onboarding-welcome",
+      "route": "/welcome",
+      "actual": "onboarding-welcome.png",
+      "capturedAt": "2026-10-28T07:27:51.864Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "21011e7d16d794583660a35f4d20216a2526f6524a8d52907792f49f7e5688a1",
+      "raw": true,
+      "notes": [
+        "Only the main Korean headline uses fontWeight 700; greeting, font size, line height, layout and Android safe area are unchanged.",
+        "Previous capture preserved at captures/onboarding-welcome.png.",
+        "Release APK ad85c83a72bca15f1d37844de05d10f017a93bd81146749db6e4660720d7f37e"
+      ]
+    }
+  ],
+  "failures": [],
+  "finishedAt": "2026-10-28T07:27:51.867Z"
+}

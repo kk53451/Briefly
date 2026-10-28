@@ -1,0 +1,27 @@
+{
+  "screen": "onboarding-welcome",
+  "route": "/welcome",
+  "actual": "onboarding-welcome.png",
+  "capturedAt": "2026-10-28T07:45:19.740Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "<NOTE_WIFI_IPV4>:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "0f7880cc53431f258cb10bb8858ff03691fa23ac61922cdae6fee43eb2062a0f",
+  "raw": true,
+  "notes": [
+    "Native release capture: top row left, bottom row right at 18dp/s with Reanimated; screenshot is one arbitrary animation phase.",
+    "Images retain memory-disk cache and move only after onDisplay; reduced motion remains static.",
+    "Bold headline, 120dp logo tiles, 16dp spacing, vertical positions, Android safe areas and all other screens are unchanged."
+  ],
+  "xmlError": ""
+}

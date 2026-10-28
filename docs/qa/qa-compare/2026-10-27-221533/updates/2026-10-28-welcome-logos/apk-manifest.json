@@ -1,0 +1,27 @@
+{
+  "builtAt": "2026-10-28T07:43:36.765Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\welcome-logos-20261028\\briefly-welcome-logos-release.apk",
+  "sha256": "eb8c888e2f8d9c67a670fe325645e00fdc9d22f37aba184b2b514115de455bc3",
+  "bytes": 53354454,
+  "previousApkSha256": "ad85c83a72bca15f1d37844de05d10f017a93bd81146749db6e4660720d7f37e",
+  "sourceFingerprint": "9db9271ff39335a25df7b8b0e572d1f26affc5b551c968d6d4d193fd7b37db86",
+  "changed": [
+    "src/app/welcome.tsx",
+    "src/ui/WelcomeLogos.tsx"
+  ],
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 48s",
+  "sourceCopyVerifiedAfterBuild": true,
+  "installed": {
+    "verifiedAt": "2026-10-28T07:43:43.181Z",
+    "packagePath": "/data/app/com.briefly.preview-9oP_r78ng-jfX36CVzhjlw==/base.apk",
+    "sha256": "eb8c888e2f8d9c67a670fe325645e00fdc9d22f37aba184b2b514115de455bc3",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "<NOTE_WIFI_IPV4>:5556",
+    "adbPort": 5038,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0"
+  }
+}

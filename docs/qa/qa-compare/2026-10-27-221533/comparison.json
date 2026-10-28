@@ -440,14 +440,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/onboarding-welcome.png",
+      "actual": "captures/2026-10-28-welcome-logos/onboarding-welcome.png",
       "route": "/welcome",
       "theme": "dark",
       "capture": {
         "screen": "onboarding-welcome",
         "route": "/welcome",
         "actual": "onboarding-welcome.png",
-        "capturedAt": "2026-10-27T13:17:09.284Z",
+        "capturedAt": "2026-10-28T07:45:19.740Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -461,25 +461,220 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "cb008de78ab604b4552015c42c3c9cd9c5c6a4d4e3cd696bc31015aa04364555",
+        "pngSha256": "0f7880cc53431f258cb10bb8858ff03691fa23ac61922cdae6fee43eb2062a0f",
         "raw": true,
         "notes": [
-          "Fresh native screenshot; sample content; current preferences preserved.",
-          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
-        ]
+          "Native release capture: top row left, bottom row right at 18dp/s with Reanimated; screenshot is one arbitrary animation phase.",
+          "Images retain memory-disk cache and move only after onDisplay; reduced motion remains static.",
+          "Bold headline, 120dp logo tiles, 16dp spacing, vertical positions, Android safe areas and all other screens are unchanged."
+        ],
+        "xmlError": ""
       },
       "mappingStatus": "대응",
       "qaResult": "주요 이상 없음",
       "findings": [],
       "intentionalDifferences": [
         "한국어 소개 문구와 명조 글꼴 적응, 기기 폭에 따른 타일 잘림 위치 차이.",
-        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이.",
+        "사용자 요청으로 온보딩 소개 본문 제목만 더 굵게 조정했다. 기존 Android 배치와 안전 영역을 유지한다.",
+        "사용자 요청으로 언론사 로고 두 줄에 반대 방향의 느린 무한 이동을 추가했다. Figma의 정지 상태와 로고 노출 위치가 달라도 결함으로 판단하지 않는다."
       ],
       "stateNotes": [
-        "환영 화면 최초 진입. 언론사 타일, 소개 문구, 시작 버튼이 모두 보인다.",
-        "시작 버튼 이후 온보딩 진행 동작은 이번 정지 화면 검사에 포함하지 않았다."
+        "다크 · 로컬 샘플 데이터 · 키보드 닫힘. 환영 화면의 언론사 로고·소개 제목·시작 버튼이 모두 보인다.",
+        "2026-10-28: Reanimated4.7.1로 위 줄은 왼쪽, 아래 줄은 오른쪽으로 18dp/s 등속 반복한다. 원본과 달라지는 로고의 가로 노출 위치는 애니메이션 위상 차이다.",
+        "기존 120dp 타일·16dp 간격·세로 위치·굵게 조정한 소개 제목·시작 버튼·Android 안전 영역은 유지했다. 이미지 표시 준비 후 움직이고, 포커스 이탈 시 취소하며 모션 줄이기에서는 정지한다.",
+        "Note9 28초 영상과 새 정지 캡처를 기록했다. 이전 두 캡처와 다른29개 화면은 보존했다. 정지 PNG는 임의의 모션 위상이며 영상으로 움직임을 확인한다.",
+        "이번 애니메이션 캡처의 UI XML은 확보되지 않았다. 원시 PNG의 인사말·제목·설명·버튼·Android 탐색 영역 비교로 정적 배치 유지를 확인했다."
       ],
-      "unverifiedReason": null
+      "unverifiedReason": null,
+      "previousCaptures": [
+        {
+          "actual": "captures/onboarding-welcome.png",
+          "capture": {
+            "screen": "onboarding-welcome",
+            "route": "/welcome",
+            "actual": "onboarding-welcome.png",
+            "capturedAt": "2026-10-27T13:17:09.284Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "<NOTE_WIFI_IPV4>:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "cb008de78ab604b4552015c42c3c9cd9c5c6a4d4e3cd696bc31015aa04364555",
+            "raw": true,
+            "notes": [
+              "Fresh native screenshot; sample content; current preferences preserved.",
+              "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+            ]
+          },
+          "build": {
+            "builtAt": "2026-10-27T12:33:24.257Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\navigation-latency-20261027\\final\\briefly-navigation-latency-release.apk",
+            "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+            "bytes": 53351866,
+            "sourceFingerprint": "8457fb7833d2b537f4df7c0b3ea66cf38676816e9bb32160a31d33b7a5889680",
+            "changed": [
+              "src/ui/ScreenSwap.tsx"
+            ],
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 40s",
+            "sourceCopyVerifiedAfterBuild": true,
+            "installed": {
+              "verifiedAt": "2026-10-27T12:33:31.659Z",
+              "packagePath": "/data/app/com.briefly.preview-i1lugD6N_CS7hEvv-mSBiQ==/base.apk",
+              "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "<NOTE_WIFI_IPV4>:5556",
+              "adbPort": 5038,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0"
+            }
+          },
+          "stateNotes": [
+            "환영 화면 최초 진입. 언론사 타일, 소개 문구, 시작 버튼이 모두 보인다.",
+            "시작 버튼 이후 온보딩 진행 동작은 이번 정지 화면 검사에 포함하지 않았다."
+          ]
+        },
+        {
+          "actual": "captures/2026-10-28-welcome-title/onboarding-welcome.png",
+          "capture": {
+            "screen": "onboarding-welcome",
+            "route": "/welcome",
+            "actual": "onboarding-welcome.png",
+            "capturedAt": "2026-10-28T07:27:51.864Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "<NOTE_WIFI_IPV4>:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "21011e7d16d794583660a35f4d20216a2526f6524a8d52907792f49f7e5688a1",
+            "raw": true,
+            "notes": [
+              "Only the main Korean headline uses fontWeight 700; greeting, font size, line height, layout and Android safe area are unchanged.",
+              "Previous capture preserved at captures/onboarding-welcome.png.",
+              "Release APK ad85c83a72bca15f1d37844de05d10f017a93bd81146749db6e4660720d7f37e"
+            ]
+          },
+          "build": {
+            "builtAt": "2026-10-28T07:27:10.802Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\welcome-title-20261028\\briefly-welcome-title-release.apk",
+            "sha256": "ad85c83a72bca15f1d37844de05d10f017a93bd81146749db6e4660720d7f37e",
+            "bytes": 53351902,
+            "sourceFingerprint": "5fc7143034ca962740565fad45f2f73b6e9f75250a9ac98af2e8bc9f83fdee00",
+            "changed": [
+              "src/app/welcome.tsx"
+            ],
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 1m 21s",
+            "sourceCopyVerifiedAfterBuild": true,
+            "installed": {
+              "verifiedAt": "2026-10-28T07:27:19.406Z",
+              "packagePath": "/data/app/com.briefly.preview-jiLy_im6PxaUaF02cW4UXA==/base.apk",
+              "sha256": "ad85c83a72bca15f1d37844de05d10f017a93bd81146749db6e4660720d7f37e",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "<NOTE_WIFI_IPV4>:5556",
+              "adbPort": 5038,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0"
+            }
+          },
+          "stateNotes": [
+            "환영 화면 최초 진입. 언론사 타일, 소개 문구, 시작 버튼이 모두 보인다.",
+            "시작 버튼 이후 온보딩 진행 동작은 이번 정지 화면 검사에 포함하지 않았다.",
+            "2026-10-28: 하단 한글 제목에만 fontWeight 700을 적용했다. 인사말·24dp 글자 크기·32dp 행간·줄바꿈·배치·Android 안전 영역은 유지했다.",
+            "UI XML의 인사말·제목·설명·버튼 bounds가 수정 전과 같다. 정지 캡처에서 제목 외 앱 영역과 Android 하단 탐색 바의 픽셀 차이는 0이다.",
+            "기존 captures/onboarding-welcome.png를 보존했다. 나머지 29개 화면은 2026-10-27 캡처를 유지하며 이번에 다시 촬영하거나 검증하지 않았다."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "releaseBuild": "BUILD SUCCESSFUL in 1m 21s",
+            "installedApkHashVerified": true,
+            "layoutEvidence": "captures/2026-10-28-welcome-title/layout-verification.json"
+          }
+        }
+      ],
+      "captureBuild": {
+        "builtAt": "2026-10-28T07:43:36.765Z",
+        "apk": "C:\\BrieflyReleaseEvidence\\welcome-logos-20261028\\briefly-welcome-logos-release.apk",
+        "sha256": "eb8c888e2f8d9c67a670fe325645e00fdc9d22f37aba184b2b514115de455bc3",
+        "bytes": 53354454,
+        "previousApkSha256": "ad85c83a72bca15f1d37844de05d10f017a93bd81146749db6e4660720d7f37e",
+        "sourceFingerprint": "9db9271ff39335a25df7b8b0e572d1f26affc5b551c968d6d4d193fd7b37db86",
+        "changed": [
+          "src/app/welcome.tsx",
+          "src/ui/WelcomeLogos.tsx"
+        ],
+        "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+        "buildResult": "BUILD SUCCESSFUL in 48s",
+        "sourceCopyVerifiedAfterBuild": true,
+        "installed": {
+          "verifiedAt": "2026-10-28T07:43:43.181Z",
+          "packagePath": "/data/app/com.briefly.preview-9oP_r78ng-jfX36CVzhjlw==/base.apk",
+          "sha256": "eb8c888e2f8d9c67a670fe325645e00fdc9d22f37aba184b2b514115de455bc3",
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0"
+        }
+      },
+      "validation": {
+        "lint": "passed",
+        "typecheck": "passed",
+        "webExport": "45 routes",
+        "browserScenarios": 4,
+        "releaseBuild": "BUILD SUCCESSFUL in 48s",
+        "installedApkHashVerified": true,
+        "nativeMotionEvidence": "captures/2026-10-28-welcome-logos/motion-verification.json",
+        "nativeVideo": "captures/2026-10-28-welcome-logos/note9-welcome-logos.mp4",
+        "nativeXml": "unavailable; static regions verified from raw PNGs"
+      },
+      "video": {
+        "recordedAt": "2026-10-28T07:44:36.512Z",
+        "finishedAt": "2026-10-28T07:45:05.428Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038
+        },
+        "apkSha256": "eb8c888e2f8d9c67a670fe325645e00fdc9d22f37aba184b2b514115de455bc3",
+        "route": "/welcome",
+        "localRaw": "C:/BrieflyReleaseEvidence/welcome-logos-20261028/note9-welcome-logos-raw.mp4",
+        "recordingSize": {
+          "width": 720,
+          "height": 1480
+        },
+        "durationLimitSeconds": 28,
+        "note": "Native screenrecord, resized proportionally by Android; visual motion evidence, not a performance benchmark.",
+        "actual": "captures/2026-10-28-welcome-logos/note9-welcome-logos.mp4",
+        "sha256": "08971b1bcddd9693dfe95d6be81863f28e1b8432f357e66f651ed4605b2a5e03",
+        "bytes": 2090532,
+        "encoding": "H.264, CRF24, faststart; 720x1480 native recording dimensions retained; raw video preserved on C:."
+      }
     },
     {
       "mode": "dark",
@@ -1822,6 +2017,28 @@
         "음원 미연결 안내 및 재생 기능은 정지 캡처로 통과 판정하지 않음"
       ],
       "unverifiedReason": null
+    }
+  ],
+  "updatedAt": "2026-10-28T07:49:35.840Z",
+  "updates": [
+    {
+      "updatedAt": "2026-10-28T07:30:09.611Z",
+      "screen": "onboarding-welcome",
+      "description": "한글 소개 제목만 굵게 조정하고 Note9 1개 상태 재촬영. 기존 30개 검토 결과와 이전 캡처 보존.",
+      "buildManifest": "updates/2026-10-28-welcome-title/apk-manifest.json",
+      "sourceManifest": "updates/2026-10-28-welcome-title/source-manifest.json",
+      "actual": "captures/2026-10-28-welcome-title/onboarding-welcome.png",
+      "previousActual": "captures/onboarding-welcome.png"
+    },
+    {
+      "updatedAt": "2026-10-28T07:49:35.840Z",
+      "screen": "onboarding-welcome",
+      "description": "언론사 로고 두 줄을 Reanimated로 반대 방향18dp/s 무한 이동. 기존 제목·배치 유지. Note9 정지 캡처와28초 영상 추가.",
+      "buildManifest": "updates/2026-10-28-welcome-logos/apk-manifest.json",
+      "sourceManifest": "updates/2026-10-28-welcome-logos/source-manifest.json",
+      "actual": "captures/2026-10-28-welcome-logos/onboarding-welcome.png",
+      "video": "captures/2026-10-28-welcome-logos/note9-welcome-logos.mp4",
+      "previousActual": "captures/2026-10-28-welcome-title/onboarding-welcome.png"
     }
   ]
 }

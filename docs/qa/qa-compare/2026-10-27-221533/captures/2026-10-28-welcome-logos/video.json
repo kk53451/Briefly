@@ -1,0 +1,23 @@
+{
+  "recordedAt": "2026-10-28T07:44:36.512Z",
+  "finishedAt": "2026-10-28T07:45:05.428Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "<NOTE_WIFI_IPV4>:5556",
+    "adbPort": 5038
+  },
+  "apkSha256": "eb8c888e2f8d9c67a670fe325645e00fdc9d22f37aba184b2b514115de455bc3",
+  "route": "/welcome",
+  "localRaw": "C:/BrieflyReleaseEvidence/welcome-logos-20261028/note9-welcome-logos-raw.mp4",
+  "recordingSize": {
+    "width": 720,
+    "height": 1480
+  },
+  "durationLimitSeconds": 28,
+  "note": "Native screenrecord, resized proportionally by Android; visual motion evidence, not a performance benchmark.",
+  "actual": "note9-welcome-logos.mp4",
+  "sha256": "08971b1bcddd9693dfe95d6be81863f28e1b8432f357e66f651ed4605b2a5e03",
+  "bytes": 2090532,
+  "encoding": "H.264, CRF24, faststart; 720x1480 native recording dimensions retained; raw video preserved on C:."
+}
