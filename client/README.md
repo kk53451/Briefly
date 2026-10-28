@@ -36,7 +36,7 @@ Windows에서 arm64 debug APK 빌드까지 확인했다. 빌드 명령과 결과
 
 ```powershell
 # 현재 로컬 .expo/note-device.json에도 저장되어 있다. IP 변경 시 갱신한다.
-$env:BRIEFLY_NOTE_ENDPOINT = '<NOTE_WIFI_IPV4>:5556'
+$env:BRIEFLY_NOTE_ENDPOINT = '192.168.219.101:5556'
 npm run device:note -- connect
 npm run start:note
 # 별도 터미널에서, APK를 빌드한 뒤:

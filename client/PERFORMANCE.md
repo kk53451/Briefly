@@ -11,7 +11,7 @@
 ## 기기와 조건
 
 - Galaxy Note9 `SM-N960N`, serial `280858a469217ece`, Android 10/API 29. 기존 설정 그대로 1080×2220, density 420, 60Hz.
-- Note Wi-Fi `<NOTE_WIFI_IPV4>:5556`, 전용 ADB 5038. 공유 ADB 5037/PID 17020, Metro 8781/PID 21636, 정적 웹 8780/PID 25716을 유지했다. S9+에는 설치·입력·실행·포트 변경을 하지 않았다.
+- Note Wi-Fi `192.168.219.101:5556`, 전용 ADB 5038. 공유 ADB 5037/PID 17020, Metro 8781/PID 21636, 정적 웹 8780/PID 25716을 유지했다. S9+에는 설치·입력·실행·포트 변경을 하지 않았다.
 - Expo 58.0.19 / RN 0.88.0 / Reanimated 4.7.1 / Worklets 0.13.0. arm64-v8a, Hermes, R8 minification 활성화.
 - 각 일시정지 배치는 준비·워밍업 후 탭 / 650ms 드래그 / 180ms 빠른 드래그를 각각 3왕복, 총 18전환 수행했다. 각 왕복 전 Briefly의 gfxinfo만 reset하고 정착 후 수집했다. 화면 녹화·UI dump는 측정 구간에 포함하지 않았다.
 - 기본·1차 수정 때 배터리 온도 29.7~29.9°C, Android Thermal Status 0. 기기의 전원 모드, 애니메이션 배율, 해상도는 변경하지 않았다.
@@ -64,7 +64,7 @@ $env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"
 $env:NODE_ENV = 'production'
 $env:ADB_SERVER_SOCKET = 'tcp:127.0.0.1:5038'
 $env:ANDROID_ADB_SERVER_PORT = '5038'
-$env:ANDROID_SERIAL = '<NOTE_WIFI_IPV4>:5556'
+$env:ANDROID_SERIAL = '192.168.219.101:5556'
 # C:/BrieflyRelease/android
 ./gradlew.bat :app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain
 ```

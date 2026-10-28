@@ -1,5 +1,5 @@
 import { GestureHandlerRootView } from "react-native-gesture-handler";
-import { useSyncExternalStore } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { useFonts } from "expo-font";
 import { Image } from "../ui/Image";
 import { StatusBar } from "expo-status-bar";
@@ -8,7 +8,8 @@ import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from "react-native-
 import { PreferencesProvider, usePreferences } from "../state/preferences";
 import { PlaybackProvider } from "../state/playback";
 import { Copy, Navigation } from "../ui/common";
-import { MotionProvider } from "../ui/motion";
+import { MotionProvider, useMotionPolicy } from "../ui/motion";
+import Animated, { FadeIn } from "react-native-reanimated";
 import { PlayerNavigator } from "../ui/PlayerNavigator";
 import { CommunityProvider } from "../state/community";
 import { usePathname, useGlobalSearchParams } from "expo-router";
@@ -20,6 +21,9 @@ const subscribeToHydration = () => () => {};
 function Shell() {
   const { colors, theme } = usePreferences();
   const pathname = usePathname();
+  const [entry, setEntry] = useState({ path: pathname, fromOnboarding: false });
+  if (entry.path !== pathname) setEntry({ path: pathname, fromOnboarding: pathname === "/" && ["/onboarding", "/sign-in"].includes(entry.path) });
+  const reduceMotion = useMotionPolicy();
   const { mini, id } = useGlobalSearchParams<{ mini?: string; id?: string }>();
   const insets = useSafeAreaInsets();
   const mounted = useSyncExternalStore(subscribeToHydration, () => true, () => false);
@@ -42,7 +46,7 @@ function Shell() {
         style={[styles.shell, { backgroundColor: backdrop ? "transparent" : colors.canvas }]}
       >
         <PlayerNavigator activityEnabled={false} />
-        {navigation && <Navigation />}
+        {navigation && <Animated.View entering={entry.fromOnboarding ? FadeIn.duration(600).reduceMotion(reduceMotion) : undefined}><Navigation /></Animated.View>}
         {miniVisible && <View style={{ paddingTop: 6, backgroundColor: "#000" }}><PodcastMiniPlayer /></View>}
         {!miniVisible && <SafeAreaView edges={["bottom"]} style={{ backgroundColor: "#000", ...(Platform.OS === "web" ? { height: 34 } : {}) }} />}
       </View>

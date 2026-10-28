@@ -122,7 +122,8 @@ export function ScreenTransition({ children, routeKey }: PropsWithChildren<{ rou
   useEffect(() => {
     const from = previous.current;
     previous.current = path;
-    if (path === from || reduceMotion === ReduceMotion.Always) {
+    // Completion flows own their image-ready home crossfade; do not add a tab slide.
+    if (path === from || (["/onboarding", "/sign-in"].includes(from) && path === "/") || reduceMotion === ReduceMotion.Always) {
       x.set(0); y.set(0);
       return;
     }

@@ -166,7 +166,7 @@ export function Navigation() {
     { label: "프로필", href: "/settings", icon: "settings" },
   ] as const;
   return (
-    <View style={styles.nav} role="navigation" accessibilityLabel="주요 메뉴">
+    <View style={[styles.nav, pathname === "/" && { paddingBottom: 16 }]} role="navigation" accessibilityLabel="주요 메뉴">
       {pathname !== "/feed" && <NavigationCap />}
       {items.map((item) => {
         const selected =

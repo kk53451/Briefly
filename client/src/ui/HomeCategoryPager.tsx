@@ -10,9 +10,10 @@ type PageState = { current: string; previous?: string; order: number; direction:
 // Keep the outgoing page until the incoming one reaches it. Repeated tab taps
 // finish this short transition, then go directly to the latest requested tab.
 // The shared header stays outside the pager; each page owns its reading scroll.
-export function HomeCategoryPager({ pageKey, order, renderPage }: {
+export function HomeCategoryPager({ pageKey, order, featuredLayout, renderPage }: {
   pageKey: string;
   order: number;
+  featuredLayout: boolean;
   renderPage: (key: string) => ReactNode;
 }) {
   const [page, setPage] = useState<PageState>({ current: pageKey, order, direction: 1, serial: 0 });
@@ -61,15 +62,16 @@ export function HomeCategoryPager({ pageKey, order, renderPage }: {
     onLayout={event => setWidth(event.nativeEvent.layout.width)}>
     {[page.previous, page.current].filter((key): key is string => key !== undefined).map(key => (
       <CategoryPage key={key} pageKey={key} current={key === page.current} moving={moving}
-        direction={page.direction} step={page.serial} width={width} progress={progress}>
+        direction={page.direction} step={page.serial} width={width} progress={progress} featuredLayout={key === "hot" && featuredLayout}>
         <ImageReady enabled={key === page.current && moving} onReady={ready}>{renderPage(key)}</ImageReady>
       </CategoryPage>
     ))}
   </View>;
 }
 
-function CategoryPage({ pageKey, current, moving, direction, step, width, progress, children }: {
+function CategoryPage({ pageKey, current, moving, direction, step, width, progress, featuredLayout, children }: {
   pageKey: string; current: boolean; moving: boolean; direction: number; step: number;
+  featuredLayout: boolean;
   width: number; progress: SharedValue<number>; children: ReactNode;
 }) {
   const hidden = !current || moving;
@@ -81,7 +83,7 @@ function CategoryPage({ pageKey, current, moving, direction, step, width, progre
     pointerEvents={hidden ? "none" : "auto"} aria-hidden={hidden}
     accessibilityElementsHidden={hidden} importantForAccessibility={hidden ? "no-hide-descendants" : "auto"}
     style={[StyleSheet.absoluteFill, animated]}>
-    <ScrollView testID={`home-category-scroll-${pageKey}`} contentContainerStyle={styles.content}
+    <ScrollView testID={`home-category-scroll-${pageKey}`} contentContainerStyle={[styles.content, featuredLayout && { paddingBottom: 8 }]}
       showsVerticalScrollIndicator={false}>
       {children}
     </ScrollView>
