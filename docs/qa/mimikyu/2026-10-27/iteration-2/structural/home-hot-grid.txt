@@ -1,0 +1,37 @@
+
+Mimikyu Structural Verify — 25 text nodes, 9 matched, 8 mismatches, 16 unmatched
+
+  ❌ COINDESK ("CNBC")
+      fontWeight: expected 500 / actual 400
+  ❌ 5:02 ("15:02")
+      fontWeight: expected 500 / actual 400
+  ⚠️  Joshua Tree Was California’s Hottest Housing Market — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Joshua Tree Was California’s H"
+  ❌ CNN ("CNN")
+      fontWeight: expected 500 / actual 400
+  ❌ 16:02 ("16:02")
+      fontWeight: expected 500 / actual 400
+  ⚠️  Downtown Los Angeles Places Another Big Bet on the Arts — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Downtown Los Angeles Places An"
+  ❌ BBC ("BBC")
+      fontWeight: expected 500 / actual 400
+  ❌ 16:36 ("16:36")
+      fontWeight: expected 500 / actual 400
+  ⚠️  What Happened When a German Car Factory Went All Electric — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "What Happened When a German Ca"
+  ❌ COINDESK ("The Wall Street Journal")
+      fontWeight: expected 500 / actual 400
+  ❌ 5:02 ("16:22")
+      fontWeight: expected 500 / actual 400
+  ⚠️  Joshua Tree Was California’s Hottest Housing Market — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Try these tips to get out of t"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Home"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Feed"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Podcast"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Profile"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Placeholder Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Explore"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Hot"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Recent"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "World"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Sport"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Science"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Health"
+
+  nodes: 17/25 passed · checks: 45/53 passed · overlaps: 0

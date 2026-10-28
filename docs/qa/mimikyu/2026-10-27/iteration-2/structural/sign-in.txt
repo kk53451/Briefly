@@ -1,0 +1,18 @@
+
+Mimikyu Structural Verify — 13 text nodes, 0 matched, 0 mismatches, 13 unmatched
+
+  ⚠️  Don't have an account? — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Don't have an account? "
+  ⚠️  Sign up — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Sign up"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Continue with Facebook"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Continue with Apple"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Continue with Google"
+  ⚠️  OR — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "OR"
+  ⚠️  Placeholder Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Email"
+  ⚠️  Placeholder Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Password"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Sign in"
+  ⚠️  Forgot password — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Forgot password"
+  ⚠️  Hi you! — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Hi you!"
+  ⚠️  Sign in to your News account. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Sign in to your News account."
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+
+  nodes: 13/13 passed · checks: 0/0 passed · overlaps: 0

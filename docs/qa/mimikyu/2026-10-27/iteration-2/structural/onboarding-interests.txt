@@ -1,0 +1,19 @@
+
+Mimikyu Structural Verify — 14 text nodes, 0 matched, 0 mismatches, 14 unmatched
+
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Business"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Entertainment"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Sport"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Science"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Health"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Cuisine"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Fashion"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Science"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Law"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Life"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Button"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Spend — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "What Interests You?"
+  ⚠️  Placeholder Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Search"
+
+  nodes: 14/14 passed · checks: 0/0 passed · overlaps: 0

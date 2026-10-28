@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Briefly · 다음은 넘기고, 이전은 위로 돌아오기</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#171717;color:#fafafa}*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:32px 20px 64px}h1{font-size:clamp(26px,5vw,40px);margin:12px 0 16px}h2{font-size:21px;margin-top:38px}p,li{line-height:1.7;color:#c6c6c6}a{color:#ddd;text-underline-offset:4px}small{color:#aaa}video{display:block;max-width:100%;width:360px;max-height:740px;margin:20px auto;background:#080808;border-radius:16px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid #363636;border-radius:14px}figcaption{padding:12px 0;line-height:1.5}details{margin-top:32px;border-top:1px solid #444;padding-top:20px}summary{cursor:pointer}code{overflow-wrap:anywhere}nav{display:flex;gap:20px;flex-wrap:wrap}@media(max-width:600px){.grid{grid-template-columns:1fr}figure{max-width:360px;margin:auto}body{padding:24px 16px}}
+</style>
+<style>.live{display:block;width:375px;max-width:100%;height:812px;border:0;margin:20px auto;background:#171717}.live-link{display:block;text-align:center;margin:12px 0}.motion-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:780px;margin:auto}@media(max-width:600px){.motion-grid{grid-template-columns:1fr}}</style>
+<nav><a href="../../mimikyu/2026-10-27/index.html">전체 화면 비교</a><a href="REPORT.md">검증 기록</a></nav>
+<main>
+<small>2026년 10월 27일 · RN / Expo · Note9 설치본</small>
+<h1>다음은 넘기고, 이전은 위로 돌아오기</h1>
+<p>다음으로 갈 때는 지금 카드를 넘깁니다. 이전으로 갈 때는 지금 카드가 중앙에 남고, 앞서 넘긴 카드가 그 위로 돌아와 덮습니다. 작은 카드 크기와 주변 여백은 그대로입니다.</p>
+<h2>양방향 실기기 영상</h2>
+<video controls playsinline preload="metadata" poster="card-return/native/card-01.png" aria-label="Note9에서 촬영한 다음 카드 넘김과 이전 카드의 상단 복귀 영상"><source src="card-return/native/feed-card-return-native.mp4" type="video/mp4">브라우저에서 영상을 재생할 수 없습니다. <a href="card-return/native/feed-card-return-native.mp4">원본 영상 열기</a></video>
+<p>실제 Note9에 설치한 RN·Expo 앱입니다. 다음 버튼 → 이전 버튼 → 다음 스와이프 → 이전 스와이프 순서로 확인할 수 있습니다.</p>
+<h2>직접 눌러보기</h2>
+<p>아래는 같은 Expo 코드의 웹 실행 화면입니다. 카드 아래 화살표를 누르거나 카드를 좌우로 끌 수 있습니다.</p>
+<iframe class="live" title="카드 동작 직접 확인" src="http://127.0.0.1:8780/feed?tab=for-you" loading="lazy"></iframe>
+<a class="live-link" href="http://127.0.0.1:8780/feed?tab=for-you" target="_blank" rel="noopener">실행 화면 크게 보기</a>
+<h2>다음과 이전, 카드가 움직이는 방식</h2>
+<div class="grid motion-grid">
+<figure><a href="card-return/native/next-mid.png"><img src="card-return/native/next-mid.png" alt="현재 비트코인 카드가 기울어져 왼쪽으로 나가고 다음 영국 카드가 나타나는 순간" width="1080" height="2220"></a><figcaption>다음 · 현재 카드를 넘김<br><small>현재 카드가 빠져나가며 다음 카드를 드러냅니다.</small></figcaption></figure>
+<figure><a href="card-return/native/previous-mid.png"><img src="card-return/native/previous-mid.png" alt="현재 영국 카드는 중앙에 남아 있고 이전 비트코인 카드가 그 위로 돌아오는 순간" width="1080" height="2220"></a><figcaption>이전 · 앞 카드를 위로 되가져옴<br><small>이전 카드가 덮으며 돌아오고 현재 카드는 뒤로 물러납니다.</small></figcaption></figure>
+</div>
+<p>두 사진은 위 실기기 영상에서 추출한 실제 프레임입니다. <a href="card-return/native/card-01.png">대기 상태 원본 캡처</a></p>
+<h2>동작 기준</h2>
+<ul><li>다음: 현재 카드가 기울어져 왼쪽으로 빠지고, 다음 카드가 중앙 자리를 채움.</li><li>이전: 현재 카드의 가로 위치는 유지. 이전 카드가 왼쪽에서 돌아와 위를 덮고 똑바로 정착.</li><li>버튼과 손가락 스와이프에 같은 방향별 모션 적용.</li><li>짧게 끌면 원래 상태로 복귀. 첫 장과 마지막 장에서는 더 넘어가지 않음.</li><li>대기 중에는 여백이 있는 카드 한 장. 화살표는 카드 아래에 유지.</li><li>전환 중 연속 입력과 기사 열기를 막음. 동작 줄이기 설정에서는 회전·들림·확대 생략.</li></ul>
+<details><summary>검증 자료와 기존 시안 비교</summary>
+<p>이전 카드의 복귀 경로와 겹침 순서, 현재 카드의 중앙 유지, 취소·방향 반전, 기존 다음 모션과 10장 순회를 확인했습니다.</p>
+<p><a href="card-return/native/interaction-audit.json">실기기 동작 기록</a> · <a href="card-return/native/apk-manifest.json">설치본 정보</a> · <a href="card-return/browser-results.json">브라우저 검사 결과</a> · <a href="card-return/web/motion.json">방향별 움직임 측정값</a></p>
+<p>고정 Figma 원본의 작은 카드 비율, 기울기, 그림자를 참고했습니다. 초기 중앙 배치와 아래쪽 화살표는 요청대로 유지했습니다. 정지 PNG 일치율을 실제 모션 점수로 표시하지 않습니다.</p>
+<p><a href="index-before-card-return.html">이전 버전 기록</a></p>
+</details>
+</main>
+</html>

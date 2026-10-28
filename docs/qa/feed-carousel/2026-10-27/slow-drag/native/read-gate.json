@@ -1,0 +1,11 @@
+{
+  "startedAt": "2026-10-27T03:59:30.835Z",
+  "checks": {
+    "read20dpCancelNoNavigation": true,
+    "read70dpNextNoArticleNavigation": true,
+    "read70dpPreviousNoArticleNavigation": true,
+    "normalReadTapOpensArticle": true
+  },
+  "restored": true,
+  "finishedAt": "2026-10-27T04:00:04.675Z"
+}

@@ -1,0 +1,51 @@
+﻿mode,node_id,screen,label_ko,source,file,sha256
+dark,8201:25514,article-detail,기사 상세,screens/dark/8201-25514.png,screens-named/dark/article-detail--dark--8201-25514.png,4d313aad30c9aefe0ea70d7f7d704949e0ed47e9f13dc12198b6fb895ee36bf1
+dark,8201:25665,article-related-stories,기사 하단·관련 기사,screens/dark/8201-25665.png,screens-named/dark/article-related-stories--dark--8201-25665.png,b96c4042b0af17ef4f2c69efe7a292ce5bfa1971bf23bdafd402184e877c1899
+dark,8201:25769,feed-for-you,추천 피드,screens/dark/8201-25769.png,screens-named/dark/feed-for-you--dark--8201-25769.png,969752fb47018ab667d6d413102d04e9d045733241fb0290274001ce80570e28
+dark,8201:25863,home-hot-grid,홈·인기 뉴스 그리드,screens/dark/8201-25863.png,screens-named/dark/home-hot-grid--dark--8201-25863.png,d3e2f49a1e8546bb377f8bb288267235b79278a69943b89595b6f7c3c4a7ca93
+dark,8201:26057,home-hot-featured,홈·인기 뉴스 대표 카드,screens/dark/8201-26057.png,screens-named/dark/home-hot-featured--dark--8201-26057.png,f7e6307da96d097c9f282b253d933fb1ad8263d3308b273d6a22d1e2cbd5f37e
+dark,8201:26237,home-recent-timeline,홈·최신 뉴스 타임라인,screens/dark/8201-26237.png,screens-named/dark/home-recent-timeline--dark--8201-26237.png,8663e74f1f1c3dc88827c5df0263cccd74e59e6f9c073fbd0b34196171d6ec88
+dark,8201:26303,onboarding-welcome,온보딩·시작,screens/dark/8201-26303.png,screens-named/dark/onboarding-welcome--dark--8201-26303.png,a3d222b811b04409295d3177379c0070c7f3e43575626c592ed03e2c6b892f8d
+dark,8201:26563,home-world,홈·세계 뉴스,screens/dark/8201-26563.png,screens-named/dark/home-world--dark--8201-26563.png,42e2e44cc1500714d6310a54a0b8c0919c4c3d86b593a6cfb81ab2e496cf8074
+dark,8201:26720,onboarding-interests,온보딩·관심 주제 선택,screens/dark/8201-26720.png,screens-named/dark/onboarding-interests--dark--8201-26720.png,cb50fd68c9bf2cdf9a8b63d3f244b081f80d11584bec087adb2c6b8bdec3bea6
+dark,8201:26905,onboarding-publishers,온보딩·언론사 팔로우,screens/dark/8201-26905.png,screens-named/dark/onboarding-publishers--dark--8201-26905.png,59dca71ae358fbfa15c13b4e58ab662d58ee5f2d21655baade13c419b4dde23c
+dark,8201:27041,feed-following,팔로잉 피드,screens/dark/8201-27041.png,screens-named/dark/feed-following--dark--8201-27041.png,98b810f4612a43b7b43dd81ef12e7557bfbf5f4f724667c3db76f69c85917436
+dark,8201:27137,onboarding-building-feed,온보딩·피드 생성 중,screens/dark/8201-27137.png,screens-named/dark/onboarding-building-feed--dark--8201-27137.png,243531fecce27da0862bf16adbf04818ae6c47c62ed312dc34721377d2c96fd9
+dark,8201:27200,reading-preferences-sheet,읽기 설정 바텀시트,screens/dark/8201-27200.png,screens-named/dark/reading-preferences-sheet--dark--8201-27200.png,7a51e39f1bee8348dc1da5adbd2e5e6dfc98361f82669b3dfa257fc763f74cc3
+dark,8201:27518,sign-in,로그인,screens/dark/8201-27518.png,screens-named/dark/sign-in--dark--8201-27518.png,ed9119bedd2ce564da6c046694c98ce8ef4851fc575d5386697cc3239e210f03
+dark,8201:27659,topics-edit,주제 순서·표시 편집,screens/dark/8201-27659.png,screens-named/dark/topics-edit--dark--8201-27659.png,bde63a00ebbec39f8b33fcff73f0eb5664421f4a1e9241b9752bbcd75a301ee0
+dark,8201:27736,search-trending,검색·인기 검색어,screens/dark/8201-27736.png,screens-named/dark/search-trending--dark--8201-27736.png,4fcb22ea4ff80a33e2cacc2f56beb14f7937cb8b2a2850818049d538485eb79d
+dark,8201:27806,home-sports,홈·스포츠,screens/dark/8201-27806.png,screens-named/dark/home-sports--dark--8201-27806.png,f9d4cf1db9f74aa68604cef0a13242022ee587731e958d1dbd8e1e277f424550
+dark,8201:27911,notifications-empty,알림·빈 상태,screens/dark/8201-27911.png,screens-named/dark/notifications-empty--dark--8201-27911.png,e6228ffb31a8407840d84c8bad257d72f947617a7021b875d81b6db7b0d7bc1d
+dark,8201:28160,notification-preferences,언론사별 알림 설정,screens/dark/8201-28160.png,screens-named/dark/notification-preferences--dark--8201-28160.png,1fe89cee371029063b195387eaed7f7cd4c405602d4d54a764e8841b9a4859ee
+dark,8201:28298,article-audio-player,기사 오디오 플레이어,screens/dark/8201-28298.png,screens-named/dark/article-audio-player--dark--8201-28298.png,f6ed43ad501b4f4bafd391d3001c3b0a20f5e0736e4619374273a44bedaf12ed
+dark,8201:28371,comments-reply-keyboard,댓글·답글 입력·키보드,screens/dark/8201-28371.png,screens-named/dark/comments-reply-keyboard--dark--8201-28371.png,9d6dccfbc05800400a53729e75bd625a533337853186d03c42a4f51d43c48da7
+dark,8201:28477,comments-thread,댓글·답글 목록,screens/dark/8201-28477.png,screens-named/dark/comments-thread--dark--8201-28477.png,f0a95eec02992c11e1560061479b505150f5edcc5e11f3a3b39da14404a26226
+dark,8201:28654,podcast-episodes,팟캐스트 에피소드 목록,screens/dark/8201-28654.png,screens-named/dark/podcast-episodes--dark--8201-28654.png,2ee825ca7d880358af77065110604c838fb2a79d2817f81ec5da261596b94a50
+dark,8201:28715,podcast-home,팟캐스트 홈,screens/dark/8201-28715.png,screens-named/dark/podcast-home--dark--8201-28715.png,e86ef153f524e5707ed1471920bb49a5516dfd4b77672682f187fdf338987320
+dark,8201:28848,podcast-player,팟캐스트 플레이어,screens/dark/8201-28848.png,screens-named/dark/podcast-player--dark--8201-28848.png,8dde7202855db9a7a0f4d03a36845fbfa29aa3c1abd436d63568563f5fb62a94
+dark,8201:28928,podcast-home-mini-player-bottom,팟캐스트 홈·하단 미니 플레이어,screens/dark/8201-28928.png,screens-named/dark/podcast-home-mini-player-bottom--dark--8201-28928.png,8bda021158e7c3400b24f669caf9b9b833a2ecc4ce408c56748b749215147470
+dark,8201:29141,playlist-player,재생목록·플레이어,screens/dark/8201-29141.png,screens-named/dark/playlist-player--dark--8201-29141.png,9628587f798c96181d4c76aed6a8b9e4222b838caef10c281526a0de8275e50f
+dark,8201:29207,podcast-discover,팟캐스트·새 프로그램 탐색,screens/dark/8201-29207.png,screens-named/dark/podcast-discover--dark--8201-29207.png,c15e50a56d851b7694a21f4c1b0fef7b22c08563071e9005b9f409455bedf201
+dark,8201:29502,profile-settings,프로필·설정,screens/dark/8201-29502.png,screens-named/dark/profile-settings--dark--8201-29502.png,188d2b8995a9eb546875d4cec8ca3444b1bb926445b7832422a7881dc778a2e3
+dark,8201:29605,podcast-show-detail,팟캐스트 프로그램 상세,screens/dark/8201-29605.png,screens-named/dark/podcast-show-detail--dark--8201-29605.png,ee25b712c3d47d23804e77291f9d3c0f667b6030d76a0592a4bd0fe86fb77293
+light,8201:25542,home-hot-featured,홈·인기 뉴스 대표 카드,screens/light/8201-25542.png,screens-named/light/home-hot-featured--light--8201-25542.png,4106a85c1c0771c44d6c46635e036548956b0f0ac8b5bd9691174f7342122aef
+light,8201:25825,home-world,홈·세계 뉴스,screens/light/8201-25825.png,screens-named/light/home-world--light--8201-25825.png,d4abb7a4017bb76603dc9751cd022f6e6836c29c4d8346cc4e274dc7b4fdee10
+light,8201:26521,onboarding-interests,온보딩·관심 주제 선택,screens/light/8201-26521.png,screens-named/light/onboarding-interests--light--8201-26521.png,d0fa9d14389ca5b4d9d05d2388ce6ec643ae2256564195892536d6958da25db1
+light,8201:26780,sign-in,로그인,screens/light/8201-26780.png,screens-named/light/sign-in--light--8201-26780.png,7bc682d9125d1f31c6ab8cd9c3d065b8b350793c1444925eda8e28f071293a5b
+light,8201:26834,onboarding-building-feed,온보딩·피드 생성 중,screens/light/8201-26834.png,screens-named/light/onboarding-building-feed--light--8201-26834.png,aa306f8431a781a82cc4e5b1991475ca92e8f829a21e9a1a32d1ba6c66cfe525
+light,8201:27076,home-hot-grid,홈·인기 뉴스 그리드,screens/light/8201-27076.png,screens-named/light/home-hot-grid--light--8201-27076.png,f9f7a0d4e1abdf4b2eda0d0704c4d5d7f87dd529306a69bcda4413af2800145b
+light,8201:27333,notifications-empty,알림·빈 상태,screens/light/8201-27333.png,screens-named/light/notifications-empty--light--8201-27333.png,6eb934bdf76cfe8c357def5509daa1de876c422625411e23b2cc640ad984d670
+light,8201:27460,topics-edit,주제 순서·표시 편집,screens/light/8201-27460.png,screens-named/light/topics-edit--light--8201-27460.png,b68d13bd5c4bca3ce2bc9d5952856e2aa861f927d9e48ce0466c4dca938fd2d4
+light,8201:27685,onboarding-welcome,온보딩·시작,screens/light/8201-27685.png,screens-named/light/onboarding-welcome--light--8201-27685.png,aeb5cadadba8ad00defdb5a2444e4a75f3d6c5345741616f3bbc1e28015d1c0b
+light,8201:27868,article-detail,기사 상세,screens/light/8201-27868.png,screens-named/light/article-detail--light--8201-27868.png,cc95065a916075bfaf25e5923df0357f49ee0e6109b68c2dcfb0e00d8f9e4d45
+light,8201:27923,article-related-stories,기사 하단·관련 기사,screens/light/8201-27923.png,screens-named/light/article-related-stories--light--8201-27923.png,503ece4943808769399698c3369c231d462d1752ba0adf0a8dd10adacd179188
+light,8201:28587,podcast-home-mini-player-top,팟캐스트 홈·상단 미니 플레이어,screens/light/8201-28587.png,screens-named/light/podcast-home-mini-player-top--light--8201-28587.png,fec29098cca049d0e84a76ad0e70ebbb1ab923f54e61a0ca71de16ff6da47b8c
+light,8201:28985,podcast-player,팟캐스트 플레이어,screens/light/8201-28985.png,screens-named/light/podcast-player--light--8201-28985.png,4c5c2a470fed0868dfc59960613877b4f4da641a73f6814929fab6f691c40765
+light,8201:29047,podcast-discover,팟캐스트·새 프로그램 탐색,screens/light/8201-29047.png,screens-named/light/podcast-discover--light--8201-29047.png,5e6a9e78ff7d1adcb7f5ac5b37216a796f62574ddf2d26ca21c782698f7a1bd0
+light,8201:29335,podcast-show-detail,팟캐스트 프로그램 상세,screens/light/8201-29335.png,screens-named/light/podcast-show-detail--light--8201-29335.png,d53a05207c29d70b2a717db6475bd7f6caabecdc2514aa0865ad526a8d6e83ff
+light,8201:29693,playlist-player,재생목록·플레이어,screens/light/8201-29693.png,screens-named/light/playlist-player--light--8201-29693.png,7775dc124679ea592ee9eb6ff3aca695a54823fcf1f80fda17df4816e809d2ec
+light,8201:29768,podcast-episodes,팟캐스트 에피소드 목록,screens/light/8201-29768.png,screens-named/light/podcast-episodes--light--8201-29768.png,3bb24cfd9e4f00ee0603267cebd1e25642b40fee03d05add9db292f4bd2d6959
+light,8201:29925,profile-settings,프로필·설정,screens/light/8201-29925.png,screens-named/light/profile-settings--light--8201-29925.png,8f67bd6ad068763ed7ce52d5cfd371c6ffe126a847507d6775d3681b3ee77b2e
+light,8203:6387,feed-for-you,추천 피드,screens/light/8203-6387.png,screens-named/light/feed-for-you--light--8203-6387.png,9c1675bfdf626217bb5d49b25d7b6a2cb49a7204a2eefb125e8d7dd698494a14
+light,8203:6419,feed-following,팔로잉 피드,screens/light/8203-6419.png,screens-named/light/feed-following--light--8203-6419.png,8eede26be09ad02885b89cf42cbd301a578156c80540e2ca0f34d52931521797

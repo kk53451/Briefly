@@ -1,0 +1,42 @@
+[
+  {
+    "label": "최신 뉴스",
+    "timeMs": 1011
+  },
+  {
+    "label": "인기 뉴스",
+    "timeMs": 2606
+  },
+  {
+    "label": "세계 뉴스",
+    "timeMs": 4152
+  },
+  {
+    "label": "인기 뉴스",
+    "timeMs": 5689
+  },
+  {
+    "label": "피드",
+    "timeMs": 7224
+  },
+  {
+    "label": "홈",
+    "timeMs": 8752
+  },
+  {
+    "label": "팟캐스트",
+    "timeMs": 10285
+  },
+  {
+    "label": "홈",
+    "timeMs": 11795
+  },
+  {
+    "label": "피드",
+    "timeMs": 13326
+  },
+  {
+    "label": "홈",
+    "timeMs": 14837
+  }
+]

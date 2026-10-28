@@ -1,0 +1,54 @@
+{
+  "capturedAt": "2026-10-27T00:04:37.289Z",
+  "platform": "Supplementary Expo React Native Web; native captures are separate",
+  "viewport": {
+    "width": 375,
+    "height": 812,
+    "dpr": 1
+  },
+  "errors": [],
+  "captures": [
+    {
+      "tab": "for-you",
+      "index": 1,
+      "file": "web/for-you-1.png",
+      "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+      "horizontalOverflow": false
+    },
+    {
+      "tab": "for-you",
+      "index": 5,
+      "file": "web/for-you-5.png",
+      "title": "중년부터 시작하는 치매 예방, 지금 무엇을 할 수 있을까",
+      "horizontalOverflow": false
+    },
+    {
+      "tab": "for-you",
+      "index": 10,
+      "file": "web/for-you-10.png",
+      "title": "일론 머스크, ‘테슬라 로보택시 8월 8일 공개’ 발표",
+      "horizontalOverflow": false
+    },
+    {
+      "tab": "following",
+      "index": 1,
+      "file": "web/following-1.png",
+      "title": "크루앙빈의 사운드는 어떻게 새로운 무드 음악이 되었을까",
+      "horizontalOverflow": false
+    },
+    {
+      "tab": "following",
+      "index": 5,
+      "file": "web/following-5.png",
+      "title": "비행기에서 가장 의견이 갈리는 말, ‘자리 바꿔 주실래요?’",
+      "horizontalOverflow": false
+    },
+    {
+      "tab": "following",
+      "index": 10,
+      "file": "web/following-10.png",
+      "title": "일론 머스크, ‘테슬라 로보택시 8월 8일 공개’ 발표",
+      "horizontalOverflow": false
+    }
+  ]
+}

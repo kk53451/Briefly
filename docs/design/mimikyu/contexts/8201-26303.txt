@@ -1,0 +1,117 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/b2a31989-ba7a-42e5-8d6e-0b1082be2435";
+const imgImage = `${assetPathPrefix}/20c77.png`;
+const imgImage1 = `${assetPathPrefix}/adb4e.png`;
+const imgImage2 = `${assetPathPrefix}/df1cd.png`;
+const imgImage3 = `${assetPathPrefix}/84c75.png`;
+const imgImage4 = `${assetPathPrefix}/1e818.png`;
+const imgImage5 = `${assetPathPrefix}/9a3c4.png`;
+const imgImage6 = `${assetPathPrefix}/94977.png`;
+const imgLinearArrowsArrowRight = `${assetPathPrefix}/48805.svg`;
+const imgBattery = `${assetPathPrefix}/b9656.svg`;
+const imgWifi = `${assetPathPrefix}/206a5.svg`;
+const imgCellularConnection = `${assetPathPrefix}/d87cc.svg`;
+
+export default function Frame() {
+  return (
+    <div className="bg-[var(--neutral\/background\/fill\/200,#171717)] overflow-clip relative rounded-[40px] size-full" data-node-id="8201:26303" data-name="Frame">
+      <div className="absolute bottom-0 h-[34px] left-0 w-[375px]" data-node-id="8201:26309" data-name="System / Footer">
+        <div className="absolute bg-[var(--neutral\/foreground\/fill\/100,white)] inset-[58.82%_32.27%_23.53%_32.27%] rounded-[3px]" data-node-id="I8201:26309;1303:17243" data-name="Rectangle" />
+      </div>
+      <div className="-translate-x-1/2 absolute bg-[var(--neutral\/background\/fill\/900,white)] border border-[rgba(255,255,255,0.2)] border-solid content-stretch flex gap-[8px] h-[56px] isolate items-center justify-center left-1/2 overflow-clip px-[var(--16px,16px)] py-[var(--14px,14px)] rounded-[var(--units\/4-point\/unit-160,16px)] top-[679px] w-[335px]" data-node-id="8201:26304" data-name="Property 1=56px, Property 2=Filled">
+        <p className="[word-break:break-word] font-['Plus_Jakarta_Sans:SemiBold'] font-semibold leading-[24px] relative shrink-0 text-[16px] text-[color:var(--neutral\/foreground\/fill\/900,#0f0f10)] text-center whitespace-nowrap z-[2]" data-node-id="I8201:26304;1336:18038">
+          Get Started
+        </p>
+        <div className="content-stretch flex items-center justify-center relative shrink-0 z-[1]" data-node-id="I8201:26304;1869:15278" data-name="Size=24px">
+          <div className="relative shrink-0 size-[24px]" data-node-id="I8201:26304;1869:15278;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearArrowsArrowRight} />
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 [word-break:break-word] absolute content-stretch flex flex-col gap-[12px] items-center leading-[0] left-1/2 text-center top-[499px]" data-node-id="8201:26305" data-name="Auto Layout Vertical">
+        <div className="flex flex-col font-['Playfair_Display:SemiBold'] font-semibold justify-center relative shrink-0 text-[24px] text-[color:var(--neutral\/foreground\/fill\/100,white)] w-[291px]" data-node-id="8201:26306">
+          <p className="leading-[normal]">The world of information is at your fingertips.</p>
+        </div>
+        <div className="font-['Plus_Jakarta_Sans:Regular'] font-normal relative shrink-0 text-[16px] text-[color:var(--neutral\/foreground\/alpha\/300,rgba(255,255,255,0.5))] whitespace-nowrap" data-node-id="8201:26307">
+          <p className="leading-[24px] mb-0">Hundreds of magazines and</p>
+          <p className="leading-[24px]">{`leading newspapers. `}</p>
+        </div>
+      </div>
+      <div className="absolute content-stretch flex flex-col gap-[32px] items-center left-0 top-[99px]" data-node-id="8201:26310" data-name="Auto Layout Vertical">
+        <div className="[word-break:break-word] flex flex-col font-['Playfair_Display:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[24px] text-[color:var(--neutral\/foreground\/fill\/100,white)] text-center whitespace-nowrap" data-node-id="8201:26311">
+          <p className="leading-[normal]">Good morning!</p>
+        </div>
+        <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0" data-node-id="8201:26312" data-name="Auto Layout Vertical">
+          <div className="content-stretch flex gap-[16px] items-center justify-center relative shrink-0 w-[375px]" data-node-id="8201:26313" data-name="Auto Layout Horizontal">
+            <div className="border border-[var(--neutral\/foreground\/alpha\/100,rgba(255,255,255,0.1))] border-solid relative shrink-0 size-[120px]" data-node-id="8201:26314" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage} />
+            </div>
+            <div className="border border-[var(--neutral\/foreground\/alpha\/100,rgba(255,255,255,0.1))] border-solid relative shrink-0 size-[120px]" data-node-id="8201:26315" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage1} />
+            </div>
+            <div className="border border-[var(--neutral\/foreground\/alpha\/100,rgba(255,255,255,0.1))] border-solid relative shrink-0 size-[120px]" data-node-id="8201:26316" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage2} />
+            </div>
+            <div className="border border-[var(--neutral\/foreground\/alpha\/100,rgba(255,255,255,0.1))] border-solid relative shrink-0 size-[120px]" data-node-id="8201:26317" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage3} />
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[16px] items-center justify-center relative shrink-0 w-[375px]" data-node-id="8201:26318" data-name="Auto Layout Horizontal">
+            <div className="border border-[var(--neutral\/foreground\/alpha\/100,rgba(255,255,255,0.1))] border-solid relative shrink-0 size-[120px]" data-node-id="8201:26319" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage4} />
+            </div>
+            <div className="border border-[var(--neutral\/foreground\/alpha\/100,rgba(255,255,255,0.1))] border-solid relative shrink-0 size-[120px]" data-node-id="8201:26320" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage5} />
+            </div>
+            <div className="border border-[var(--neutral\/foreground\/alpha\/100,rgba(255,255,255,0.1))] border-solid relative shrink-0 size-[120px]" data-node-id="8201:26321" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage6} />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute content-stretch flex flex-col items-start left-0 top-0 w-[375px]" data-node-id="8201:26308" data-name="Device=iPhone (Notch)">
+        <div className="h-[44px] relative shrink-0 w-full" data-node-id="I8201:26308;1582:3372" data-name="Frame">
+          <div className="absolute h-[22px] left-[26px] top-[15px] w-[54px]" data-node-id="I8201:26308;1582:3373" data-name="Time">
+            <p className="[word-break:break-word] absolute font-['SF_Pro_Text:Semibold'] leading-[22px] left-0 not-italic right-0 text-[17px] text-[color:var(--neutral\/foreground\/fill\/100,white)] text-center top-[calc(50%-11px)]" data-node-id="I8201:26308;1582:3374">
+              13:07
+            </p>
+          </div>
+          <div className="absolute h-[13px] right-[26.34px] top-[19.33px] w-[27.328px]" data-node-id="I8201:26308;1582:3375" data-name="Battery">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBattery} />
+          </div>
+          <div className="absolute h-[12px] right-[61px] top-[20px] w-[17px]" data-node-id="I8201:26308;1582:3379" data-name="Wifi">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWifi} />
+          </div>
+          <div className="absolute h-[12px] right-[85.4px] top-[20px] w-[19.2px]" data-node-id="I8201:26308;1582:3383" data-name="Cellular Connection">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCellularConnection} />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Font Style/Body/16px/Semibold: Font(family: "Plus Jakarta Sans", style: SemiBold, size: 16, weight: 600, lineHeight: 24, letterSpacing: 0), Glass Stroke: , Font Style/Body/16px/Regular: Font(family: "Plus Jakarta Sans", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Device=iPhone (Notch)
+**Node ID:** 1582:3371
+
+iOS notch
+
+## Status bar
+**Node ID:** 1582:3370
+
+Status bar
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

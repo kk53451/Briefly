@@ -1,0 +1,30 @@
+
+Mimikyu Structural Verify — 17 text nodes, 2 matched, 8 mismatches, 15 unmatched
+
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Spend — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Comments"
+  ⚠️  Jorge — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Jorge"
+  ⚠️  Los Angeles • 60 minutes ago — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Los Angeles • 60 minutes ago"
+  ⚠️  This is why I'm a big believer in urbanism. Building cities where we need cars as little as possible is the only solution; transportation is the leading cause of emissions in the US. If you haven't already, check out Strong Towns, Not Just Bikes, and the Congress for the New Urbanism. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "This is why I'm a big believer"
+  ⚠️  Like (3) — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Like (3)"
+  ⚠️  Comments (24) — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Comments (24)"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "2 replies"
+  ⚠️  Milke — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Milke"
+  ⚠️  Los Angeles • 43 minutes ago — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Los Angeles • 43 minutes ago"
+  ❌ @Erik ("@Erik")
+      x: expected 48.0 / actual 64.0
+      y: expected 467.0 / actual 701.0
+      color: expected #b2b2b2 / actual #ffffff
+      fontWeight: expected 500 / actual 400
+  ⚠️  Feel free to live in an apartment in an urban environment. I love my big suburban home(4200 sq ft) on a small lot. In the US we have freedom of choice even tho the powers that be are trying to steal that away. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Feel free to live in an apartm"
+  ⚠️  Jorge — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Jorge"
+  ⚠️  Los Angeles • 40 minutes ago — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Los Angeles • 40 minutes ago"
+  ❌ @Erik ("@Erik")
+      x: expected 64.0 / actual 48.0
+      y: expected 701.0 / actual 467.0
+      color: expected #b2b2b2 / actual #ffffff
+      fontWeight: expected 500 / actual 400
+  ⚠️  always been, thanks for this accurate, valuable information! — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "always been, thanks for this a"
+  ⚠️  Placeholder Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Write a comment.."
+
+  nodes: 15/17 passed · checks: 4/12 passed · overlaps: 0

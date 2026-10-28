@@ -1,0 +1,25 @@
+{
+  "builtAt": "2026-10-28T08:19:14.291Z",
+  "apk": "C:/BrieflyReleaseEvidence/interests-card-height-20261028/briefly-interests-card-height-release.apk",
+  "sha256": "1f674ed54dfecafe20c9224dbb3b2342416ce6929e0dbfac1208e88911f8c558",
+  "bytes": 53354470,
+  "previousApkSha256": "eb8c888e2f8d9c67a670fe325645e00fdc9d22f37aba184b2b514115de455bc3",
+  "sourceFingerprint": "cd8e4851fe4d7ab285f7e692350bdc2d3dade847b0d4cbd731a965ea5d33c3de",
+  "changed": [
+    "src/app/onboarding.tsx"
+  ],
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 54s",
+  "sourceCopyVerifiedAfterBuild": true,
+  "installed": {
+    "verifiedAt": "2026-10-28T08:19:38.075Z",
+    "packagePath": "/data/app/com.briefly.preview-VoTSf2qLv1Y_OEOzhUn6mA==/base.apk",
+    "sha256": "1f674ed54dfecafe20c9224dbb3b2342416ce6929e0dbfac1208e88911f8c558",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0"
+  }
+}

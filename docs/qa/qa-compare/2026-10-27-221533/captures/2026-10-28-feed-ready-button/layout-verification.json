@@ -1,0 +1,8 @@
+{
+  "verifiedAt": "2026-10-28T09:32:40.591Z",
+  "button": "[42,1947][1038,2073]",
+  "expectedPreviousContinueBounds": "[42,1947][1038,2073]",
+  "buttonMatchesPreviousContinue": true,
+  "noAutomaticNavigation": true,
+  "screenHeldUntilTap": true
+}

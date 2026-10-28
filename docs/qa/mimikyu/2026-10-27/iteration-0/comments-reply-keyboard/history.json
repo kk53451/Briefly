@@ -1,0 +1,38 @@
+[
+  {
+    "iteration": 0,
+    "overall_match": 74.6,
+    "bg_match": null,
+    "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-reply-keyboard\\v0_diff_heatmap.png",
+    "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-reply-keyboard\\v0_diff_overlay.png",
+    "regions": {
+      "top-left": 80.8,
+      "top-center": 86.5,
+      "top-right": 93.2,
+      "mid-left": 81.1,
+      "mid-center": 87.1,
+      "mid-right": 88.0,
+      "bot-left": 56.7,
+      "bot-center": 46.3,
+      "bot-right": 51.4
+    }
+  },
+  {
+    "iteration": 0,
+    "overall_match": 74.1,
+    "bg_match": null,
+    "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-reply-keyboard\\v0_diff_heatmap.png",
+    "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-reply-keyboard\\v0_diff_overlay.png",
+    "regions": {
+      "top-left": 79.8,
+      "top-center": 86.5,
+      "top-right": 92.2,
+      "mid-left": 81.1,
+      "mid-center": 87.1,
+      "mid-right": 88.0,
+      "bot-left": 55.6,
+      "bot-center": 46.3,
+      "bot-right": 50.3
+    }
+  }
+]

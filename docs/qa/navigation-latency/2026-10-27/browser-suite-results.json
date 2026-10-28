@@ -1,0 +1,1455 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\Github\\Briefly\\client\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "test/browser/home-category-slide.spec.ts",
+      "test/browser/motion.spec.ts",
+      "test/browser/player-integration.spec.ts",
+      "test/browser/feed.spec.ts",
+      "test/browser/podcasts.spec.ts"
+    ],
+    "configFile": "D:\\Github\\Briefly\\client\\playwright.config.ts",
+    "rootDir": "D:/Github/Briefly/client/test/browser",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Github/Briefly/client/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/Github/Briefly/client/test/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\Github\\Briefly\\client\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "D:\\Github\\Briefly\\client\\test\\browser",
+        "snapshotDir": "D:\\Github\\Briefly\\client\\test\\browser",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8780",
+          "viewport": {
+            "width": 375,
+            "height": 812
+          },
+          "colorScheme": "light",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "verification/browser-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": {
+      "command": "node tools/serve.cjs",
+      "url": "http://127.0.0.1:8780",
+      "reuseExistingServer": true
+    }
+  },
+  "suites": [
+    {
+      "title": "feed.spec.ts",
+      "file": "feed.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "feed starts with one centered upright surface and usable bottom arrows at 375x812",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 786,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:25.237Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-2ea8430742a6314c03e2",
+          "file": "feed.spec.ts",
+          "line": 53,
+          "column": 7
+        },
+        {
+          "title": "feed starts with one centered upright surface and usable bottom arrows at 320x640",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 764,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:26.134Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-77cfa58b9e64c53e6e2f",
+          "file": "feed.spec.ts",
+          "line": 53,
+          "column": 7
+        },
+        {
+          "title": "feed starts with one centered upright surface and usable bottom arrows at 414x896",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 734,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:26.913Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-719bfd261966603c611d",
+          "file": "feed.spec.ts",
+          "line": 53,
+          "column": 7
+        },
+        {
+          "title": "landscape keeps arrows separate while card content scrolls to its readable article",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 913,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:27.658Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-1ec974344d59d2e8a6db",
+          "file": "feed.spec.ts",
+          "line": 126,
+          "column": 5
+        },
+        {
+          "title": "dragging the front card sideways reveals a centered next card before release",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2558,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:28.580Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-6e0f071d3e6dad112915",
+          "file": "feed.spec.ts",
+          "line": 157,
+          "column": 5
+        },
+        {
+          "title": "previous arrow returns the old card from the left above a stationary current card",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2038,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:31.146Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-937037dc2a709d49e88d",
+          "file": "feed.spec.ts",
+          "line": 218,
+          "column": 5
+        },
+        {
+          "title": "right drag paints the returning article on top and a short reverse drag cancels",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3669,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:33.196Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-3e0f7390ca6f7eeb9552",
+          "file": "feed.spec.ts",
+          "line": 257,
+          "column": 5
+        },
+        {
+          "title": "changing drag direction through rest swaps the correct returning and next cards",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2587,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:36.875Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-496537758852dbf3cd42",
+          "file": "feed.spec.ts",
+          "line": 297,
+          "column": 5
+        },
+        {
+          "title": "feed arrows, swipe and keyboard share the bounded article selection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1996,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:39.469Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-b838bc7f8908c7936eb1",
+          "file": "feed.spec.ts",
+          "line": 324,
+          "column": 5
+        },
+        {
+          "title": "normal motion moves the outgoing card before selecting the next and ignores repeated input",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2514,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:41.475Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-3ac38cafdb41820866f7",
+          "file": "feed.spec.ts",
+          "line": 367,
+          "column": 5
+        },
+        {
+          "title": "keyboard cannot open the outgoing article while cards are sliding",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 955,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:44.000Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-37a20a0cb83b0b9b63d5",
+          "file": "feed.spec.ts",
+          "line": 406,
+          "column": 5
+        },
+        {
+          "title": "a short slow drag returns to the same card",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1277,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:44.966Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-6dae9e2367f8bd642538",
+          "file": "feed.spec.ts",
+          "line": 423,
+          "column": 5
+        },
+        {
+          "title": "reduced motion keeps cards upright during a horizontal drag",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1015,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:46.252Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-e35f787100900dac401a",
+          "file": "feed.spec.ts",
+          "line": 439,
+          "column": 5
+        },
+        {
+          "title": "releasing a vertical drag outside the viewport does not leave a hover-driven card gesture",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 842,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:47.277Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-cfabfaa852e599d41ff8",
+          "file": "feed.spec.ts",
+          "line": 476,
+          "column": 5
+        },
+        {
+          "title": "slow mouse next responds from the first 8px and works from every card region",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 21361,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:29:48.130Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-0e6395b2037236fce1cc",
+          "file": "feed.spec.ts",
+          "line": 497,
+          "column": 7
+        },
+        {
+          "title": "slow mouse previous responds from the first 8px and works from every card region",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 32051,
+                  "error": {
+                    "message": "Error: browserContext.close: ENOENT: no such file or directory, open 'D:\\Github\\Briefly\\client\\test-results\\.playwright-artifacts-0\\traces\\02288723d35f41b5ad69-1fb70c40c5e46a57348d-recording30.trace'",
+                    "stack": "Error: browserContext.close: ENOENT: no such file or directory, open 'D:\\Github\\Briefly\\client\\test-results\\.playwright-artifacts-0\\traces\\02288723d35f41b5ad69-1fb70c40c5e46a57348d-recording30.trace'"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserContext.close: ENOENT: no such file or directory, open 'D:\\Github\\Briefly\\client\\test-results\\.playwright-artifacts-0\\traces\\02288723d35f41b5ad69-1fb70c40c5e46a57348d-recording30.trace'"
+                    },
+                    {
+                      "message": "Error: ENOENT: no such file or directory, open 'D:\\Github\\Briefly\\client\\test-results\\.playwright-artifacts-0\\6a99a01d9ae269eebd893a80bd2c7631.zip'"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:30:09.501Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Github\\Briefly\\client\\test-results\\feed-slow-mouse-previous-r-245da-orks-from-every-card-region\\error-context.md"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-1fb70c40c5e46a57348d",
+          "file": "feed.spec.ts",
+          "line": 497,
+          "column": 7
+        },
+        {
+          "title": "slow touch next responds from the first 8px and works from every card region",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 22540,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:30:42.283Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-bfe9dcc6003de3b17f0e",
+          "file": "feed.spec.ts",
+          "line": 497,
+          "column": 7
+        },
+        {
+          "title": "slow touch previous responds from the first 8px and works from every card region",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 28743,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:04.935Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-ac38d6f2a344f9fc5039",
+          "file": "feed.spec.ts",
+          "line": 497,
+          "column": 7
+        },
+        {
+          "title": "world and search open the matching source article without extra sample headings",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1464,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:33.690Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-0a80b88ddd1c13d91222",
+          "file": "feed.spec.ts",
+          "line": 567,
+          "column": 5
+        },
+        {
+          "title": "mobile touch advances horizontally while vertical touch keeps the article",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1426,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:35.164Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "02288723d35f41b5ad69-fb596360dcc67f1f7e3a",
+          "file": "feed.spec.ts",
+          "line": 588,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "home-category-slide.spec.ts",
+      "file": "home-category-slide.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "category hot to recent slides opaque pages in order while the header stays fixed",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1214,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:36.611Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "hot-to-recent-frames",
+                      "contentType": "application/json",
+                      "body": "W3sib2xkWCI6MCwibmV3WCI6Mzc1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjowLCJuZXdYIjozNzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjAsIm5ld1giOjM3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTAuMDc1OTc5NTAxMDA4OTg3NDMsIm5ld1giOjM3NC45MjQwMTEyMzA0Njg3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTEuMTgwNzczOTczNDY0OTY1OCwibmV3WCI6MzczLjgxOTIxMzg2NzE4NzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi00LjgyOTkwNTk4Njc4NTg4OSwibmV3WCI6MzcwLjE3MDEwNDk4MDQ2ODc1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMTIuNjcyMTczNTAwMDYxMDM1LCJuZXdYIjozNjIuMzI3ODE5ODI0MjE4NzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0yNi4wNjA5NjgzOTkwNDc4NSwibmV3WCI6MzQ4LjkzOTAyNTg3ODkwNjI1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotNDYuNzM1MTM0MTI0NzU1ODYsIm5ld1giOjMyOC4yNjQ4NjIwNjA1NDY5LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotNzUuOTc5NDk5ODE2ODk0NTMsIm5ld1giOjI5OS4wMjA1MDc4MTI1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMTE1LjY5MTE2MjEwOTM3NSwibmV3WCI6MjU5LjMwODgzNzg5MDYyNSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTE2Ni45MjY5NTYxNzY3NTc4LCJuZXdYIjoyMDguMDczMDQzODIzMjQyMiwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTIyNS43OTg5NTAxOTUzMTI1LCJuZXdYIjoxNDkuMjAxMDQ5ODA0Njg3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTI3My4zNzM1MzUxNTYyNSwibmV3WCI6MTAxLjYyNjQ3MjQ3MzE0NDUzLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzA5LjU3ODY3NDMxNjQwNjI1LCJuZXdYIjo2NS40MjEzMTA0MjQ4MDQ2OSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTMzNS44MzUwNTI0OTAyMzQ0LCJuZXdYIjozOS4xNjQ5NDM2OTUwNjgzNiwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTM1NC4wMDM3MjMxNDQ1MzEyNSwibmV3WCI6MjAuOTk2MjgwNjcwMTY2MDE2LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzY1LjM5OTUwNTYxNTIzNDQsIm5ld1giOjkuNjAwNDgyOTQwNjczODI4LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzcxLjcwNDQ5ODI5MTAxNTYsIm5ld1giOjMuMjk1NDk5ODAxNjM1NzQyLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzc0LjM4MzkxMTEzMjgxMjUsIm5ld1giOjAuNjE2MDg3MDE5NDQzNTEyLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzc0Ljk4OTcxNTU3NjE3MTksIm5ld1giOjAuMDEwMjg4Mzk5NjQ0MTk2MDMzLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9XQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-5f352b59988ca2c6f32a",
+          "file": "home-category-slide.spec.ts",
+          "line": 34,
+          "column": 7
+        },
+        {
+          "title": "category recent to hot slides opaque pages in order while the header stays fixed",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1293,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:37.834Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "recent-to-hot-frames",
+                      "contentType": "application/json",
+                      "body": "W3sib2xkWCI6MCwibmV3WCI6LTM3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MCwibmV3WCI6LTM3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MCwibmV3WCI6LTM3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MC4wMTA4Mzk1MDA0NjQ0OTg5OTcsIm5ld1giOi0zNzQuOTg5MTY2MjU5NzY1Niwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MC42MzI4MTI1LCJuZXdYIjotMzc0LjM2NzE4NzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjMuMzQ2NDYwMzQyNDA3MjI2NiwibmV3WCI6LTM3MS42NTM1MzM5MzU1NDY5LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjo5LjcwNDI3MTMxNjUyODMyLCJuZXdYIjotMzY1LjI5NTcxNTMzMjAzMTI1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjoyMS4yNTg3MzE4NDIwNDEwMTYsIm5ld1giOi0zNTMuNzQxMjcxOTcyNjU2MjUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjM5LjQyOTU3MzA1OTA4MjAzLCJuZXdYIjotMzM1LjU3MDQzNDU3MDMxMjUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjY1Ljk4MDQ2ODc1LCJuZXdYIjotMzA5LjAxOTUzMTI1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjoxMDIuMTI1ODY5NzUwOTc2NTYsIm5ld1giOi0yNzIuODc0MTQ1NTA3ODEyNSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MTUwLjE2OTE4OTQ1MzEyNSwibmV3WCI6LTIyNC44MzA4MTA1NDY4NzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjIwOC43NjYxNTkwNTc2MTcyLCJuZXdYIjotMTY2LjIzMzg0MDk0MjM4MjgsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjI1OS44NTE1NjI1LCJuZXdYIjotMTE1LjE0ODQzNzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjI5OS40MzA0NTA0Mzk0NTMxLCJuZXdYIjotNzUuNTY5NTQxOTMxMTUyMzQsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjMyOC43MDkwMTQ4OTI1NzgxLCJuZXdYIjotNDYuMjkwOTc3NDc4MDI3MzQ0LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjozNDkuMjM5NzQ2MDkzNzUsIm5ld1giOi0yNS43NjAyNjcyNTc2OTA0Mywib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MzYyLjUxMzU4MDMyMjI2NTYsIm5ld1giOi0xMi40ODY0MjgyNjA4MDMyMjMsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjM3MC4yMzUyMjk0OTIxODc1LCJuZXdYIjotNC43NjQ3ODQzMzYwOTAwODgsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjM3My44NTcxNzc3MzQzNzUsIm5ld1giOi0xLjE0MjgyMzQ1NzcxNzg5NTUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjM3NC45MzE5NDU4MDA3ODEyNSwibmV3WCI6LTAuMDY4MDU3OTAyMTU3MzA2NjcsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX1d"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-f8df0f117335997c4fe9",
+          "file": "home-category-slide.spec.ts",
+          "line": 34,
+          "column": 7
+        },
+        {
+          "title": "category hot to world slides opaque pages in order while the header stays fixed",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1407,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:39.137Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "hot-to-world-frames",
+                      "contentType": "application/json",
+                      "body": "W3sib2xkWCI6MCwibmV3WCI6bnVsbCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOjAsIm5ld1giOjM3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MCwibmV3WCI6Mzc1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjowLCJuZXdYIjozNzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0wLjA4NjcxNjM5ODU5Njc2MzYxLCJuZXdYIjozNzQuOTEzMjY5MDQyOTY4NzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0xLjI1OTE3Njk2OTUyODE5ODIsIm5ld1giOjM3My43NDA4MTQyMDg5ODQ0LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotNS4wMjg4MjQ4MDYyMTMzNzksIm5ld1giOjM2OS45NzExNjA4ODg2NzE5LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMTIuOTg1ODI3NDQ1OTgzODg3LCJuZXdYIjozNjIuMDE0MTYwMTU2MjUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0yNi42NjkzNzA2NTEyNDUxMTcsIm5ld1giOjM0OC4zMzA2Mjc0NDE0MDYyNSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTQ3LjQ4MTY4NTYzODQyNzczNCwibmV3WCI6MzI3LjUxODMxMDU0Njg3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTc3LjIxODI2OTM0ODE0NDUzLCJuZXdYIjoyOTcuNzgxNzM4MjgxMjUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0xMTcuMzI5NTY2OTU1NTY2NCwibmV3WCI6MjU3LjY3MDQ0MDY3MzgyODEsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0xNjkuMDE3ODgzMzAwNzgxMjUsIm5ld1giOjIwNS45ODIxMTY2OTkyMTg3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTIyNy43MjI3MTcyODUxNTYyNSwibmV3WCI6MTQ3LjI3NzI4MjcxNDg0Mzc1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMjc0Ljg2MTkzODQ3NjU2MjUsIm5ld1giOjEwMC4xMzgwNjkxNTI4MzIwMywib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTMxMC42ODc1LCJuZXdYIjo2NC4zMTI1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzM2LjYyMTgyNjE3MTg3NSwibmV3WCI6MzguMzc4MTczODI4MTI1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzU0LjUyMjEyNTI0NDE0MDYsIm5ld1giOjIwLjQ3Nzg3ODU3MDU1NjY0LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzY1Ljc1Njk1ODAwNzgxMjUsIm5ld1giOjkuMjQzMDU1MzQzNjI3OTMsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0zNzEuODU0Mjc4NTY0NDUzMSwibmV3WCI6My4xNDU3MjgxMTEyNjcwOSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTM3NC40MjQ0Mzg0NzY1NjI1LCJuZXdYIjowLjU3NTU2ODM3Nzk3MTY0OTIsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0zNzQuOTkzMDQxOTkyMTg3NSwibmV3WCI6MC4wMDY5NDQzOTk3OTI3MDEwMDYsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX1d"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-d1df7f877136a1c47366",
+          "file": "home-category-slide.spec.ts",
+          "line": 34,
+          "column": 7
+        },
+        {
+          "title": "rapid category choices settle on the latest request with one interactive page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1512,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:40.554Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-00ea918961057dc6a3ca",
+          "file": "home-category-slide.spec.ts",
+          "line": 59,
+          "column": 5
+        },
+        {
+          "title": "reduced motion changes categories immediately without off-center frames",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1175,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:42.075Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "reduced-category-frames",
+                      "contentType": "application/json",
+                      "body": "W3sib2xkWCI6MCwibmV3WCI6bnVsbCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX1d"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-48b1cacf7127a7f4d546",
+          "file": "home-category-slide.spec.ts",
+          "line": 78,
+          "column": 5
+        },
+        {
+          "title": "category pages preserve vertical scrolling and their horizontal news strip",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1001,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:43.259Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-916e9bca3d83fab392dd",
+          "file": "home-category-slide.spec.ts",
+          "line": 87,
+          "column": 5
+        },
+        {
+          "title": "an active category slide settles safely after resize",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1589,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:44.271Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-725317ad4b2da98f7730",
+          "file": "home-category-slide.spec.ts",
+          "line": 110,
+          "column": 7
+        },
+        {
+          "title": "an active category slide settles safely after live reduced motion",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 732,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:45.870Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-4b579a398f2aa0ef8846",
+          "file": "home-category-slide.spec.ts",
+          "line": 110,
+          "column": 7
+        }
+      ]
+    },
+    {
+      "title": "motion.spec.ts",
+      "file": "motion.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "press feedback releases cleanly and route motion settles after rapid navigation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1681,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:46.616Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-8b0e7a81cc70e4eaa0b8",
+          "file": "motion.spec.ts",
+          "line": 3,
+          "column": 5
+        },
+        {
+          "title": "reduced motion changes live and disclosure remains operable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1225,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:48.304Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-e9bf6e99e10117ddf13b",
+          "file": "motion.spec.ts",
+          "line": 32,
+          "column": 5
+        },
+        {
+          "title": "motion never hides the article in JavaScript-free HTML",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 746,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:49.537Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-4da2539dfa9e06106822",
+          "file": "motion.spec.ts",
+          "line": 57,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "player-integration.spec.ts",
+      "file": "player-integration.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "one player retains reader state, cover identity, audio and browser history",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3657,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:50.297Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "06b71f3f37fd7185eb68-6854bab77adbd03d2eaa",
+          "file": "player-integration.spec.ts",
+          "line": 5,
+          "column": 5
+        },
+        {
+          "title": "direct player entry, reload, Escape fallback and chapter return keep routes consistent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3020,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:53.963Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "06b71f3f37fd7185eb68-fceee4a5a82512b6066c",
+          "file": "player-integration.spec.ts",
+          "line": 40,
+          "column": 5
+        },
+        {
+          "title": "global handle changes URL once, regrabs current position and cancels on route change",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3878,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:31:56.994Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "06b71f3f37fd7185eb68-e0979de11f7a0620c45d",
+          "file": "player-integration.spec.ts",
+          "line": 61,
+          "column": 5
+        },
+        {
+          "title": "compact reduced-motion player keeps controls and scrolling reachable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 940,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:32:00.883Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "06b71f3f37fd7185eb68-4687e7c37c242863cb5c",
+          "file": "player-integration.spec.ts",
+          "line": 102,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "podcasts.spec.ts",
+      "file": "podcasts.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "podcast discovery preserves program identity and reports unavailable audio",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1254,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:32:01.843Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2bcc2608b217f4f8529c-10d368b1aa4806c91a49",
+          "file": "podcasts.spec.ts",
+          "line": 5,
+          "column": 5
+        },
+        {
+          "title": "playlist handle reorders and removal persists without playing unrelated audio",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2258,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T12:32:03.106Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2bcc2608b217f4f8529c-b7b60d1709e694ce5c8c",
+          "file": "podcasts.spec.ts",
+          "line": 27,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-27T12:29:24.674Z",
+    "duration": 160992.336,
+    "expected": 36,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

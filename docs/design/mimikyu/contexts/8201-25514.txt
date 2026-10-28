@@ -1,0 +1,158 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/85bec32a-8481-4739-96f8-41dbeaded7d6";
+const imgImage = `${assetPathPrefix}/8b00d.png`;
+const imgImages = `${assetPathPrefix}/df1cd.png`;
+const imgFrame = `${assetPathPrefix}/ff690.svg`;
+const imgLinearArrowsArrowLeft = `${assetPathPrefix}/4db61.svg`;
+const imgLinearMessagesConversationChatLine = `${assetPathPrefix}/2d9f9.svg`;
+const imgLinearElectronicDevicesHeadphonesRound = `${assetPathPrefix}/4c4dd.svg`;
+const imgLinearSchoolBookmark = `${assetPathPrefix}/f5a07.svg`;
+const imgBattery = `${assetPathPrefix}/b9656.svg`;
+const imgWifi = `${assetPathPrefix}/206a5.svg`;
+const imgCellularConnection = `${assetPathPrefix}/d87cc.svg`;
+
+export default function Frame() {
+  return (
+    <div className="bg-[var(--neutral\/background\/fill\/200,#171717)] overflow-clip relative rounded-[40px] size-full" data-node-id="8201:25514" data-name="Frame">
+      <div className="absolute content-stretch flex flex-col items-start left-0 top-[104px]" data-node-id="8201:25515" data-name="Auto Layout Vertical">
+        <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-center justify-center px-[24px] py-[16px] relative shrink-0 text-center w-[375px]" data-node-id="8201:25516" data-name="Auto Layout Vertical">
+          <p className="font-['Plus_Jakarta_Sans:Regular'] font-normal leading-[20px] relative shrink-0 text-[14px] text-[color:var(--neutral\/foreground\/alpha\/300,rgba(255,255,255,0.5))] whitespace-nowrap" data-node-id="8201:25517">
+            Published Aug. 10, 2024
+          </p>
+          <div className="flex flex-col font-['Playfair_Display:SemiBold'] font-semibold justify-center leading-[0] min-w-full relative shrink-0 text-[24px] text-[color:var(--neutral\/foreground\/fill\/100,white)] w-[min-content]" data-node-id="8201:25518">
+            <p className="leading-[normal]">OpenAI announces GPT-4, claims it can beat 90% of humans on the SAT</p>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="8201:25519" data-name="Auto Layout Vertical">
+          <div className="content-stretch flex items-center px-[24px] py-[12px] relative shrink-0 w-[375px]" data-node-id="8201:25520" data-name="Auto Layout Horizontal">
+            <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Regular'] font-normal justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="8201:25521">
+              <p className="leading-[24px]">OpenAI announced the latest version of its primary large language model, GPT-4, on Tuesday, that it says exhibits “human-level performance” on many professional tests.</p>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="8201:25522" data-name="Auto Layout Vertical">
+            <div className="border border-[var(--neutral\/background\/alpha\/primary\/100,rgba(0,0,0,0.1))] border-solid h-[217px] relative shadow-[0px_10px_30px_0px_rgba(0,0,0,0.15)] shrink-0 w-[375px]" data-node-id="8201:25523" data-name="Image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage} />
+            </div>
+            <div className="content-stretch flex items-center px-[24px] py-[8px] relative shrink-0 w-[375px]" data-node-id="8201:25524" data-name="Auto Layout Horizontal">
+              <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans:Regular'] font-normal justify-center leading-[0] relative shrink-0 text-[12px] text-[color:var(--neutral\/foreground\/alpha\/300,rgba(255,255,255,0.5))] w-[311px]" data-node-id="8201:25525">
+                <p className="leading-[16px]">A line of cars heading away from Lahaina on Thursday, after wildfires burned across most of the town. Marco Garcia/Reuters</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex items-center px-[24px] py-[12px] relative shrink-0 w-[375px]" data-node-id="8201:25526" data-name="Auto Layout Horizontal">
+            <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:Regular'] font-normal justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="8201:25527">
+              <p className="leading-[24px] mb-0">ChatGPT-4 is “larger” than previous versions, which means it has been trained on more data and has more weights in its model file, making it more expensive to run as well.</p>
+              <p className="leading-[24px]">​</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bottom-0 content-stretch flex flex-col items-start left-1/2 w-[375px]" data-node-id="8201:25529" data-name="Tool Bar / Base">
+        <div className="h-[52px] relative shrink-0 w-[375px]" data-node-id="I8201:25529;6209:51306" data-name="Frame">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFrame} />
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/900,black)] content-stretch flex h-[56px] items-center justify-between pt-[12px] px-[16px] relative shrink-0 w-full" data-node-id="I8201:25529;6209:51310" data-name="Auto Layout Horizontal">
+          <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:25529;6209:51473" data-name="Element 1">
+            <div className="relative shrink-0 size-[24px]" data-node-id="I8201:25529;6209:51473;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearArrowsArrowLeft} />
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[20px] items-center relative shrink-0" data-node-id="I8201:25529;6209:51337">
+            <div className="bg-[var(--neutral\/background\/alpha\/primary\/200,rgba(255,255,255,0.2))] border border-[rgba(255,255,255,0.2)] border-solid content-stretch flex gap-[8px] items-center px-[var(--units\/4-point\/unit-120,12px)] py-[var(--units\/4-point\/unit-80,8px)] relative rounded-[34px] shrink-0" data-node-id="I8201:25529;6209:51933">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:25529;6209:51934" data-name="icons">
+                <div className="relative shrink-0 size-[20px]" data-node-id="I8201:25529;6209:51934;1370:18041" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearMessagesConversationChatLine} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--neutral\/foreground\/fill\/900,white)] whitespace-nowrap" data-node-id="I8201:25529;6209:51935">
+                <p className="leading-[20px]">125</p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:25529;6209:52037" data-name="Element 3">
+              <div className="relative shrink-0 size-[24px]" data-node-id="I8201:25529;6209:52037;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearElectronicDevicesHeadphonesRound} />
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-[24px]" data-node-id="I8201:25529;6289:12513" data-name="Right">
+              <div className="[word-break:break-word] flex flex-col font-['Slabo_13px:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[20px] text-[color:var(--neutral\/foreground\/fill\/900,white)] text-center whitespace-nowrap" data-node-id="I8201:25529;6289:12513;2100:4878">
+                <p className="leading-[normal]">Aa</p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:25529;6209:51589" data-name="Element 2">
+              <div className="relative shrink-0 size-[24px]" data-node-id="I8201:25529;6209:51589;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearSchoolBookmark} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/900,black)] h-[34px] relative shrink-0 w-full" data-node-id="I8201:25529;6209:51315" data-name="System / Footer">
+          <div className="absolute bg-[var(--neutral\/foreground\/fill\/900,white)] inset-[58.82%_32.27%_23.53%_32.27%] rounded-[3px]" data-node-id="I8201:25529;6209:51315;1303:17243" data-name="home indicator" />
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute backdrop-blur-[25px] content-stretch flex flex-col items-center left-1/2 overflow-clip pb-[var(--units\/4-point\/unit-80,8px)] pt-[var(--0px,0px)] px-[var(--0px,0px)] top-0 w-[375px]" data-node-id="8201:25528" data-name="Type=Default">
+        <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="I8201:25528;1871:13436" data-name="Device=iPhone (Notch)">
+          <div className="h-[44px] relative shrink-0 w-full" data-node-id="I8201:25528;1871:13436;1582:3372" data-name="Status Bar">
+            <div className="absolute h-[22px] left-[26px] top-[15px] w-[54px]" data-node-id="I8201:25528;1871:13436;1582:3373" data-name="Time">
+              <p className="[word-break:break-word] absolute font-['SF_Pro_Text:Semibold'] leading-[22px] left-0 not-italic right-0 text-[17px] text-[color:var(--neutral\/foreground\/fill\/100,white)] text-center top-[calc(50%-11px)]" data-node-id="I8201:25528;1871:13436;1582:3374">
+                13:07
+              </p>
+            </div>
+            <div className="absolute h-[13px] right-[26.34px] top-[19.33px] w-[27.328px]" data-node-id="I8201:25528;1871:13436;1582:3375" data-name="Battery">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBattery} />
+            </div>
+            <div className="absolute h-[12px] right-[61px] top-[20px] w-[17px]" data-node-id="I8201:25528;1871:13436;1582:3379" data-name="Wifi">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWifi} />
+            </div>
+            <div className="absolute h-[12px] right-[85.4px] top-[20px] w-[19.2px]" data-node-id="I8201:25528;1871:13436;1582:3383" data-name="Cellular Connection">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCellularConnection} />
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex h-[52px] items-center justify-between relative shrink-0 w-full" data-node-id="I8201:25528;1878:4577" data-name="Auto Snap=On">
+          <div className="content-stretch flex flex-col h-full items-start justify-center pl-[var(--units\/4-point\/unit-160,16px)] py-[8px] relative shrink-0 w-[40px]" data-node-id="I8201:25528;1878:4577;1878:4552" data-name="Left" />
+          <div className="content-stretch flex flex-[1_0_0] h-full items-center justify-center min-w-px relative" data-node-id="I8201:25528;1878:4577;1878:4554" data-name="Center">
+            <div className="content-stretch flex gap-[8px] h-full items-center justify-center relative shrink-0" data-node-id="I8201:25528;1878:4577;1878:4555" data-name="Center">
+              <div className="content-stretch flex items-center justify-center overflow-clip p-[10px] relative rounded-[12px] shrink-0" data-node-id="I8201:25528;1878:4577;1878:4555;1891:10152" data-name="Images">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[12px] size-full" src={imgImages} />
+                <div className="relative rounded-[12px] shrink-0 size-0" data-node-id="I8201:25528;1878:4577;1878:4555;1891:10152;1467:9757">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[12px] size-full" src={imgImages} />
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col items-center justify-center relative shrink-0" data-node-id="I8201:25528;1878:4577;1878:4555;1891:10151">
+                <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)] whitespace-nowrap" data-node-id="I8201:25528;1878:4577;1878:4555;1871:1641">
+                  <p className="leading-[24px]">CNN</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-full items-end justify-center pr-[var(--units\/4-point\/unit-160,16px)] py-[8px] relative shrink-0 w-[40px]" data-node-id="I8201:25528;1878:4577;1878:4556" data-name="Right" />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Font Style/Body/14px/Regular: Font(family: "Plus Jakarta Sans", style: Regular, size: 14, weight: 400, lineHeight: 20, letterSpacing: 0), Font Style/Body/16px/Regular: Font(family: "Plus Jakarta Sans", style: Regular, size: 16, weight: 400, lineHeight: 24, letterSpacing: 0), Font Style/Caption/12px/Regular: Font(family: "Plus Jakarta Sans", style: Regular, size: 12, weight: 400, lineHeight: 16, letterSpacing: 0), Font Style/Body/14px/Medium: Font(family: "Plus Jakarta Sans", style: Medium, size: 14, weight: 500, lineHeight: 20, letterSpacing: 0), Glass Stroke: , Font Style/Body/16px/Semibold: Font(family: "Plus Jakarta Sans", style: SemiBold, size: 16, weight: 600, lineHeight: 24, letterSpacing: 0), Blur Background/Blur 50: Effect(type: BACKGROUND_BLUR, radius: 50).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Device=iPhone (Notch)
+**Node ID:** 1582:3371
+
+iOS notch
+
+## Status bar
+**Node ID:** 1582:3370
+
+Status bar
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

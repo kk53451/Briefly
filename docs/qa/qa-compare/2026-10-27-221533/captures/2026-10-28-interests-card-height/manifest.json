@@ -1,0 +1,32 @@
+{
+  "apkSha256": "1f674ed54dfecafe20c9224dbb3b2342416ce6929e0dbfac1208e88911f8c558",
+  "sourceFingerprint": "cd8e4851fe4d7ab285f7e692350bdc2d3dade847b0d4cbd731a965ea5d33c3de",
+  "results": [
+    {
+      "screen": "onboarding-interests",
+      "route": "/onboarding?step=interests",
+      "actual": "onboarding-interests.png",
+      "capturedAt": "2026-10-28T08:19:44.097Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "fe63e25e7bdd31ad07b402358db2ebb68655d9af5335d4443e71ac09be05f3cb",
+      "raw": true,
+      "notes": [
+        "Only interests card height changed from 48dp to 54dp; width, gap, layout and Android safe area retained.",
+        "Current topic selections preserved; original capture remains at captures/onboarding-interests.png.",
+        "Installed release APK SHA256 1f674ed54dfecafe20c9224dbb3b2342416ce6929e0dbfac1208e88911f8c558"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/49284219-6451-44f3-8f23-fa9c06747657";
+const imgSize24Px = `${assetPathPrefix}/76255.png`;
+const imgSize24Px1 = `${assetPathPrefix}/79380.png`;
+const imgSize24Px2 = `${assetPathPrefix}/69333.png`;
+const imgSize24Px3 = `${assetPathPrefix}/42a82.png`;
+const imgSize24Px4 = `${assetPathPrefix}/82fd0.png`;
+const imgSize24Px5 = `${assetPathPrefix}/9c495.png`;
+const imgSize24Px6 = `${assetPathPrefix}/0e65b.png`;
+const imgSize24Px7 = `${assetPathPrefix}/acec4.png`;
+const imgSize24Px8 = `${assetPathPrefix}/50acc.png`;
+const imgStateEnabledCheckOn = `${assetPathPrefix}/4f4a7.svg`;
+const imgBattery = `${assetPathPrefix}/b9656.svg`;
+const imgWifi = `${assetPathPrefix}/206a5.svg`;
+const imgCellularConnection = `${assetPathPrefix}/d87cc.svg`;
+const imgLinearArrowsArrowLeft = `${assetPathPrefix}/79224.svg`;
+const imgLinearSearchMagnifer = `${assetPathPrefix}/a08bc.svg`;
+
+export default function Frame() {
+  return (
+    <div className="bg-[var(--neutral\/background\/fill\/200,#171717)] overflow-clip relative rounded-[40px] size-full" data-node-id="8201:26720" data-name="Frame">
+      <div className="absolute content-stretch flex flex-col gap-[8px] items-start left-0 p-[16px] top-[250px]" data-node-id="8201:26721" data-name="Auto Layout Vertical">
+        <div className="bg-[var(--neutral\/background\/fill\/300,#262626)] content-stretch flex gap-[8px] items-center overflow-clip p-[12px] relative rounded-[var(--units\/4-point\/unit-120,12px)] shrink-0 w-[343px]" data-node-id="8201:26722" data-name="Property 1=Default">
+          <div className="content-stretch flex items-center justify-center overflow-clip p-[12px] relative shrink-0" data-node-id="I8201:26722;1857:3094" data-name="Size=24px">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSize24Px} />
+            <div className="bg-black opacity-0 relative shrink-0 size-0" data-node-id="I8201:26722;1857:3094;1467:9771" />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:26722;1856:13265" data-name="Auto Layout Vertical">
+            <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:26722;1856:13272" data-name="Labels">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="I8201:26722;1856:13275">
+                <p className="leading-[24px]">Business</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex items-center relative shrink-0" data-node-id="I8201:26722;1857:3136" data-name="State=Enabled, Check=On">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:26722;1857:3136;1856:12023" data-name="Element 1">
+              <div className="relative shrink-0 size-[24px]" data-node-id="I8201:26722;1857:3136;1856:12023;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgStateEnabledCheckOn} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/300,#262626)] content-stretch flex gap-[8px] items-center overflow-clip p-[12px] relative rounded-[var(--units\/4-point\/unit-120,12px)] shrink-0 w-[343px]" data-node-id="8201:26723" data-name="Property 1=Default">
+          <div className="content-stretch flex items-center justify-center overflow-clip p-[12px] relative shrink-0" data-node-id="I8201:26723;1857:3094" data-name="Size=24px">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSize24Px1} />
+            <div className="bg-black opacity-0 relative shrink-0 size-0" data-node-id="I8201:26723;1857:3094;1467:9771" />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:26723;1856:13265" data-name="Auto Layout Vertical">
+            <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:26723;1856:13272" data-name="Labels">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="I8201:26723;1856:13275">
+                <p className="leading-[24px]">Entertainment</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex items-center relative shrink-0" data-node-id="I8201:26723;1857:3136" data-name="State=Enabled, Check=On">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:26723;1857:3136;1856:12023" data-name="Element 1">
+              <div className="relative shrink-0 size-[24px]" data-node-id="I8201:26723;1857:3136;1856:12023;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgStateEnabledCheckOn} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/300,#262626)] content-stretch flex gap-[8px] items-center overflow-clip p-[12px] relative rounded-[var(--units\/4-point\/unit-120,12px)] shrink-0 w-[343px]" data-node-id="8201:26724" data-name="Property 1=Default">
+          <div className="content-stretch flex items-center justify-center overflow-clip p-[12px] relative shrink-0" data-node-id="I8201:26724;1857:3094" data-name="Size=24px">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSize24Px2} />
+            <div className="bg-black opacity-0 relative shrink-0 size-0" data-node-id="I8201:26724;1857:3094;1467:9771" />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:26724;1856:13265" data-name="Auto Layout Vertical">
+            <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:26724;1856:13272" data-name="Labels">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="I8201:26724;1856:13275">
+                <p className="leading-[24px]">Sport</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex items-center relative shrink-0" data-node-id="I8201:26724;1857:3136" data-name="State=Enabled, Check=On">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:26724;1857:3136;1856:12023" data-name="Element 1">
+              <div className="relative shrink-0 size-[24px]" data-node-id="I8201:26724;1857:3136;1856:12023;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgStateEnabledCheckOn} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/300,#262626)] content-stretch flex gap-[8px] items-center overflow-clip p-[12px] relative rounded-[var(--units\/4-point\/unit-120,12px)] shrink-0 w-[343px]" data-node-id="8201:26725" data-name="Property 1=Default">
+          <div className="content-stretch flex items-center justify-center overflow-clip p-[12px] relative shrink-0" data-node-id="I8201:26725;1857:3094" data-name="Size=24px">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSize24Px3} />
+            <div className="bg-black opacity-0 relative shrink-0 size-0" data-node-id="I8201:26725;1857:3094;1467:9771" />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:26725;1856:13265" data-name="Auto Layout Vertical">
+            <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:26725;1856:13272" data-name="Labels">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="I8201:26725;1856:13275">
+                <p className="leading-[24px]">Science</p>
+              </div>
+            </div>
+          </div>
+          <div className="overflow-clip relative shrink-0 size-[24px]" data-node-id="I8201:26725;1857:3136" data-name="State=Enabled, Check=Off">
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute border-[1.5px] border-[var(--neutral\/foreground\/alpha\/100,rgba(255,255,255,0.1))] border-solid left-1/2 rounded-[var(--corner\/corner-80,8px)] size-[24px] top-1/2" data-node-id="I8201:26725;1857:3136;1405:15750" />
+          </div>
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/300,#262626)] content-stretch flex gap-[8px] items-center overflow-clip p-[12px] relative rounded-[var(--units\/4-point\/unit-120,12px)] shrink-0 w-[343px]" data-node-id="8201:26726" data-name="Property 1=Default">
+          <div className="content-stretch flex items-center justify-center overflow-clip p-[12px] relative shrink-0" data-node-id="I8201:26726;1857:3094" data-name="Size=24px">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSize24Px4} />
+            <div className="bg-black opacity-0 relative shrink-0 size-0" data-node-id="I8201:26726;1857:3094;1467:9771" />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:26726;1856:13265" data-name="Auto Layout Vertical">
+            <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:26726;1856:13272" data-name="Labels">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="I8201:26726;1856:13275">
+                <p className="leading-[24px]">Health</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex items-center relative shrink-0" data-node-id="I8201:26726;1857:3136" data-name="State=Enabled, Check=On">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:26726;1857:3136;1856:12023" data-name="Element 1">
+              <div className="relative shrink-0 size-[24px]" data-node-id="I8201:26726;1857:3136;1856:12023;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgStateEnabledCheckOn} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/300,#262626)] content-stretch flex gap-[8px] items-center overflow-clip p-[12px] relative rounded-[var(--units\/4-point\/unit-120,12px)] shrink-0 w-[343px]" data-node-id="8201:26727" data-name="Property 1=Default">
+          <div className="content-stretch flex items-center justify-center overflow-clip p-[12px] relative shrink-0" data-node-id="I8201:26727;1857:3094" data-name="Size=24px">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSize24Px5} />
+            <div className="bg-black opacity-0 relative shrink-0 size-0" data-node-id="I8201:26727;1857:3094;1467:9771" />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:26727;1856:13265" data-name="Auto Layout Vertical">
+            <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:26727;1856:13272" data-name="Labels">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="I8201:26727;1856:13275">
+                <p className="leading-[24px]">Cuisine</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex items-center relative shrink-0" data-node-id="I8201:26727;1857:3136" data-name="State=Enabled, Check=On">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:26727;1857:3136;1856:12023" data-name="Element 1">
+              <div className="relative shrink-0 size-[24px]" data-node-id="I8201:26727;1857:3136;1856:12023;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgStateEnabledCheckOn} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/300,#262626)] content-stretch flex gap-[8px] items-center overflow-clip p-[12px] relative rounded-[var(--units\/4-point\/unit-120,12px)] shrink-0 w-[343px]" data-node-id="8201:26728" data-name="Property 1=Default">
+          <div className="content-stretch flex items-center justify-center overflow-clip p-[12px] relative shrink-0" data-node-id="I8201:26728;1857:3094" data-name="Size=24px">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSize24Px6} />
+            <div className="bg-black opacity-0 relative shrink-0 size-0" data-node-id="I8201:26728;1857:3094;1467:9771" />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:26728;1856:13265" data-name="Auto Layout Vertical">
+            <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:26728;1856:13272" data-name="Labels">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="I8201:26728;1856:13275">
+                <p className="leading-[24px]">Fashion</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex items-center relative shrink-0" data-node-id="I8201:26728;1857:3136" data-name="State=Enabled, Check=On">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:26728;1857:3136;1856:12023" data-name="Element 1">
+              <div className="relative shrink-0 size-[24px]" data-node-id="I8201:26728;1857:3136;1856:12023;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgStateEnabledCheckOn} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/300,#262626)] content-stretch flex gap-[8px] items-center overflow-clip p-[12px] relative rounded-[var(--units\/4-point\/unit-120,12px)] shrink-0 w-[343px]" data-node-id="8201:26729" data-name="Property 1=Default">
+          <div className="content-stretch flex items-center justify-center overflow-clip p-[12px] relative shrink-0" data-node-id="I8201:26729;1857:3094" data-name="Size=24px">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSize24Px3} />
+            <div className="bg-black opacity-0 relative shrink-0 size-0" data-node-id="I8201:26729;1857:3094;1467:9771" />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:26729;1856:13265" data-name="Auto Layout Vertical">
+            <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:26729;1856:13272" data-name="Labels">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="I8201:26729;1856:13275">
+                <p className="leading-[24px]">Science</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex items-center relative shrink-0" data-node-id="I8201:26729;1857:3136" data-name="State=Enabled, Check=On">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:26729;1857:3136;1856:12023" data-name="Element 1">
+              <div className="relative shrink-0 size-[24px]" data-node-id="I8201:26729;1857:3136;1856:12023;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgStateEnabledCheckOn} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/300,#262626)] content-stretch flex gap-[8px] items-center overflow-clip p-[12px] relative rounded-[var(--units\/4-point\/unit-120,12px)] shrink-0 w-[343px]" data-node-id="8201:26730" data-name="Property 1=Default">
+          <div className="content-stretch flex items-center justify-center overflow-clip p-[12px] relative shrink-0" data-node-id="I8201:26730;1857:3094" data-name="Size=24px">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSize24Px7} />
+            <div className="bg-black opacity-0 relative shrink-0 size-0" data-node-id="I8201:26730;1857:3094;1467:9771" />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:26730;1856:13265" data-name="Auto Layout Vertical">
+            <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:26730;1856:13272" data-name="Labels">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="I8201:26730;1856:13275">
+                <p className="leading-[24px]">Law</p>
+              </div>
+            </div>
+          </div>
+          <div className="overflow-clip relative shrink-0 size-[24px]" data-node-id="I8201:26730;1857:3136" data-name="State=Enabled, Check=Off">
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute border-[1.5px] border-[var(--neutral\/foreground\/alpha\/100,rgba(255,255,255,0.1))] border-solid left-1/2 rounded-[var(--corner\/corner-80,8px)] size-[24px] top-1/2" data-node-id="I8201:26730;1857:3136;1405:15750" />
+          </div>
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/300,#262626)] content-stretch flex gap-[8px] items-center overflow-clip p-[12px] relative rounded-[var(--units\/4-point\/unit-120,12px)] shrink-0 w-[343px]" data-node-id="8201:26731" data-name="Property 1=Default">
+          <div className="content-stretch flex items-center justify-center overflow-clip p-[12px] relative shrink-0" data-node-id="I8201:26731;1857:3094" data-name="Size=24px">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgSize24Px8} />
+            <div className="bg-black opacity-0 relative shrink-0 size-0" data-node-id="I8201:26731;1857:3094;1467:9771" />
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:26731;1856:13265" data-name="Auto Layout Vertical">
+            <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:26731;1856:13272" data-name="Labels">
+              <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="I8201:26731;1856:13275">
+                <p className="leading-[24px]">Life</p>
+              </div>
+            </div>
+          </div>
+          <div className="overflow-clip relative shrink-0 size-[24px]" data-node-id="I8201:26731;1857:3136" data-name="State=Enabled, Check=Off">
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute border-[1.5px] border-[var(--neutral\/foreground\/alpha\/100,rgba(255,255,255,0.1))] border-solid left-1/2 rounded-[var(--corner\/corner-80,8px)] size-[24px] top-1/2" data-node-id="I8201:26731;1857:3136;1405:15750" />
+          </div>
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute bg-[var(--neutral\/background\/fill\/100,black)] bottom-0 content-stretch flex flex-col items-start left-1/2" data-node-id="8201:26732" data-name="Auto Layout Vertical">
+        <div className="content-stretch flex gap-[8px] items-start px-[var(--units\/4-point\/unit-160,16px)] py-[var(--8px,8px)] relative shrink-0 w-[375px]" data-node-id="8201:26733" data-name="Property 1=Default">
+          <div className="bg-[var(--neutral\/background\/fill\/900,white)] border border-[rgba(255,255,255,0.2)] border-solid content-stretch flex flex-[1_0_0] gap-[8px] h-[48px] isolate items-center justify-center min-w-px overflow-clip px-[var(--16px,16px)] py-[var(--12px,12px)] relative rounded-[12px]" data-node-id="I8201:26733;1963:3733" data-name="Property 1=48px, Property 2=Filled">
+            <p className="[word-break:break-word] font-['Plus_Jakarta_Sans:Medium'] font-medium leading-[24px] relative shrink-0 text-[16px] text-[color:var(--neutral\/foreground\/fill\/900,#0f0f10)] text-center whitespace-nowrap z-[2]" data-node-id="I8201:26733;1963:3733;1313:14589">
+              Button
+            </p>
+          </div>
+        </div>
+        <div className="h-[34px] relative shrink-0 w-[375px]" data-node-id="8201:26734" data-name="System / Footer">
+          <div className="absolute bg-[var(--neutral\/foreground\/fill\/100,white)] inset-[58.82%_32.27%_23.53%_32.27%] rounded-[3px]" data-node-id="I8201:26734;1303:17243" data-name="Rectangle" />
+        </div>
+      </div>
+      <div className="absolute content-stretch flex flex-col items-start left-0 top-0" data-node-id="8201:26735" data-name="Auto Layout Vertical">
+        <div className="backdrop-blur-[25px] content-stretch flex flex-col items-center overflow-clip relative shrink-0 w-[375px]" data-node-id="8201:26736" data-name="Type=Medium">
+          <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="I8201:26736;1871:13459" data-name="Device=iPhone (Notch)">
+            <div className="h-[44px] relative shrink-0 w-full" data-node-id="I8201:26736;1871:13459;1582:3372" data-name="Status Bar">
+              <div className="absolute h-[22px] left-[26px] top-[15px] w-[54px]" data-node-id="I8201:26736;1871:13459;1582:3373" data-name="Time">
+                <p className="[word-break:break-word] absolute font-['SF_Pro_Text:Semibold'] leading-[22px] left-0 not-italic right-0 text-[17px] text-[color:var(--neutral\/foreground\/fill\/100,white)] text-center top-[calc(50%-11px)]" data-node-id="I8201:26736;1871:13459;1582:3374">
+                  13:07
+                </p>
+              </div>
+              <div className="absolute h-[13px] right-[26.34px] top-[19.33px] w-[27.328px]" data-node-id="I8201:26736;1871:13459;1582:3375" data-name="Battery">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBattery} />
+              </div>
+              <div className="absolute h-[12px] right-[61px] top-[20px] w-[17px]" data-node-id="I8201:26736;1871:13459;1582:3379" data-name="Wifi">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWifi} />
+              </div>
+              <div className="absolute h-[12px] right-[85.4px] top-[20px] w-[19.2px]" data-node-id="I8201:26736;1871:13459;1582:3383" data-name="Cellular Connection">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCellularConnection} />
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex h-[52px] items-center justify-between relative shrink-0 w-full" data-node-id="I8201:26736;1878:5316" data-name="Auto Snap=On">
+            <div className="content-stretch flex flex-col h-full items-start justify-center pl-[var(--units\/4-point\/unit-160,16px)] py-[8px] relative shrink-0" data-node-id="I8201:26736;1878:5316;1878:4552" data-name="Left">
+              <div className="content-stretch flex items-center relative shrink-0" data-node-id="I8201:26736;1878:5316;1878:4553" data-name="Left">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:26736;1878:5316;1878:4553;1856:12023" data-name="Element 1">
+                  <div className="relative shrink-0 size-[24px]" data-node-id="I8201:26736;1878:5316;1878:4553;1856:12023;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearArrowsArrowLeft} />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] h-full items-center justify-center min-w-px relative" data-node-id="I8201:26736;1878:5316;1878:4554" data-name="Center" />
+            <div className="content-stretch flex flex-col h-full items-end justify-center pr-[var(--units\/4-point\/unit-160,16px)] py-[8px] relative shrink-0 w-[40px]" data-node-id="I8201:26736;1878:5316;1878:4556" data-name="Right" />
+          </div>
+          <div className="content-stretch flex items-center justify-center pb-[var(--8px,8px)] pt-[var(--units\/4-point\/unit-80,8px)] px-[var(--16px,16px)] relative shrink-0 w-full" data-node-id="I8201:26736;1856:13009" data-name="Auto Layout Horizontal">
+            <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Playfair_Display:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[32px] text-[color:var(--neutral\/foreground\/fill\/100,white)]" data-node-id="I8201:26736;1856:13010">
+              <p className="leading-[normal] mb-0">What Interests</p>
+              <p className="leading-[normal]">You?</p>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex items-start px-[var(--units\/4-point\/unit-160,16px)] py-[4px] relative shrink-0 w-[375px]" data-node-id="8201:26737" data-name="Style=Placeholder">
+          <div className="backdrop-blur-[25px] bg-[var(--neutral\/background\/alpha\/tertiary\/300,rgba(31,31,31,0.6))] border border-[var(--neutral\/background\/alpha\/invert\/100,rgba(255,255,255,0.1))] border-solid content-stretch flex flex-[1_0_0] gap-[8px] h-[44px] items-center justify-center min-w-px p-[var(--4px\/12px,12px)] relative rounded-[var(--4px\/24px,24px)]" data-node-id="I8201:26737;1858:2800" data-name="Auto Layout Horizontal">
+            <div className="content-stretch flex items-center justify-center opacity-50 relative shrink-0" data-node-id="I8201:26737;1858:2801" data-name="icons">
+              <div className="relative shrink-0 size-[20px]" data-node-id="I8201:26737;1858:2801;1370:18041" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearSearchMagnifer} />
+              </div>
+            </div>
+            <div className="content-stretch flex items-center relative shrink-0" data-node-id="I8201:26737;1858:2802" data-name="Input">
+              <p className="[word-break:break-word] font-['Plus_Jakarta_Sans:Medium'] font-medium leading-[24px] opacity-50 overflow-hidden relative shrink-0 text-[16px] text-[color:var(--neutral\/foreground\/fill\/100,white)] text-ellipsis whitespace-nowrap" data-node-id="I8201:26737;1858:2802;1515:8542">
+                Search
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Font Style/Body/16px/Semibold: Font(family: "Plus Jakarta Sans", style: SemiBold, size: 16, weight: 600, lineHeight: 24, letterSpacing: 0), Font Style/Body/16px/Medium: Font(family: "Plus Jakarta Sans", style: Medium, size: 16, weight: 500, lineHeight: 24, letterSpacing: 0), Glass Stroke: , Blur Background/Blur 50: Effect(type: BACKGROUND_BLUR, radius: 50).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Device=iPhone (Notch)
+**Node ID:** 1582:3371
+
+iOS notch
+
+## Status bar
+**Node ID:** 1582:3370
+
+Status bar
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

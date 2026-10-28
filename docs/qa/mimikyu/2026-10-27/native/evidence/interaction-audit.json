@@ -1,0 +1,24 @@
+{
+  "capturedAt": "2026-10-26T18:43:01.392Z",
+  "checks": {
+    "feed": {
+      "before": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락 이미지",
+      "right": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화 이미지",
+      "left": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락 이미지",
+      "swipe": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화 이미지",
+      "restored": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락 이미지",
+      "pass": true
+    },
+    "commentLikeRestored": true,
+    "comments": {
+      "typed": true,
+      "saveButtonEnabled": true,
+      "draftCleared": true,
+      "keyboardDismissed": true,
+      "submitted": false,
+      "note": "No native test comment was stored; submission covered by browser tests.",
+      "inputBounds": "[52,1109][912,1214]",
+      "saveBounds": "[944,1120][1028,1204]"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "verifiedAt": "2026-10-27T04:04:53.274Z",
+  "checks": [
+    {
+      "width": 1400,
+      "video": {
+        "width": 1080,
+        "height": 2220,
+        "duration": 41.562056
+      },
+      "imagesDecoded": true,
+      "iframeNextAndPrevious": true,
+      "overflow": false,
+      "errors": [],
+      "missingLinks": []
+    },
+    {
+      "width": 390,
+      "video": {
+        "width": 1080,
+        "height": 2220,
+        "duration": 41.562056
+      },
+      "imagesDecoded": true,
+      "iframeNextAndPrevious": true,
+      "overflow": false,
+      "errors": [],
+      "missingLinks": []
+    }
+  ]
+}

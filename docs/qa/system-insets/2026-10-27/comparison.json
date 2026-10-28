@@ -1,0 +1,143 @@
+{
+  "sourceAspectRatio": 1.6358974358974359,
+  "rows": [
+    {
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "imageBefore": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 170.671875,
+        "bottom": 396.671875
+      },
+      "imageAfter": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 178.484375,
+        "bottom": 404.484375
+      },
+      "cardUnchanged": true,
+      "controlsUnchanged": true,
+      "navigationUnchanged": true
+    },
+    {
+      "viewport": {
+        "width": 375,
+        "height": 764
+      },
+      "imageBefore": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 154.359375,
+        "bottom": 380.359375
+      },
+      "imageAfter": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 178.484375,
+        "bottom": 404.484375
+      },
+      "cardUnchanged": true,
+      "controlsUnchanged": true,
+      "navigationUnchanged": true
+    },
+    {
+      "viewport": {
+        "width": 375,
+        "height": 716
+      },
+      "imageBefore": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 138.03125,
+        "bottom": 364.03125
+      },
+      "imageAfter": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 178.484375,
+        "bottom": 404.484375
+      },
+      "cardUnchanged": true,
+      "controlsUnchanged": true,
+      "navigationUnchanged": true
+    },
+    {
+      "viewport": {
+        "width": 375,
+        "height": 640
+      },
+      "imageBefore": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 112.1875,
+        "bottom": 338.1875
+      },
+      "imageAfter": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 178.484375,
+        "bottom": 404.484375
+      },
+      "cardUnchanged": true,
+      "controlsUnchanged": true,
+      "navigationUnchanged": true
+    },
+    {
+      "viewport": {
+        "width": 414,
+        "height": 896
+      },
+      "imageBefore": {
+        "x": 44.140625,
+        "y": 239.5,
+        "width": 325.6875,
+        "height": 190.046875,
+        "bottom": 429.546875
+      },
+      "imageAfter": {
+        "x": 44.140625,
+        "y": 239.5,
+        "width": 325.6875,
+        "height": 199.078125,
+        "bottom": 438.578125
+      },
+      "cardUnchanged": true,
+      "controlsUnchanged": true,
+      "navigationUnchanged": true
+    },
+    {
+      "viewport": {
+        "width": 414,
+        "height": 848
+      },
+      "imageBefore": {
+        "x": 44.140625,
+        "y": 226,
+        "width": 325.6875,
+        "height": 182.90625,
+        "bottom": 408.90625
+      },
+      "imageAfter": {
+        "x": 44.140625,
+        "y": 226,
+        "width": 325.6875,
+        "height": 199.078125,
+        "bottom": 425.078125
+      },
+      "cardUnchanged": true,
+      "controlsUnchanged": true,
+      "navigationUnchanged": true
+    }
+  ]
+}

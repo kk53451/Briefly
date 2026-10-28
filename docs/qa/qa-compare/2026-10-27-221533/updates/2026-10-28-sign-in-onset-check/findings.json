@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-10-28T11:13:55.059Z",
+  "apkSha256": "9363c23068f9078ed01119bb5217f50473701bb34c40d9f5f65be0270c7e66f9",
+  "sourceUnchanged": true,
+  "scope": "Explicit login visual preview only; no real authentication",
+  "videoTiming": {
+    "raw": {
+      "frameCount": 160,
+      "windowSeconds": [
+        2.51,
+        3.3
+      ],
+      "samples": 47,
+      "intervals": 46,
+      "medianIntervalMs": 16.78899999999972,
+      "maxIntervalMs": 18.81099999999991,
+      "over33_4Ms": 0
+    },
+    "priorHtml": {
+      "frameCount": 70,
+      "windowSeconds": [
+        2.51,
+        3.3
+      ],
+      "samples": 19,
+      "intervals": 18,
+      "medianIntervalMs": 42.126000000000104,
+      "maxIntervalMs": 42.126000000000104,
+      "over33_4Ms": 18
+    },
+    "restoredHtml": {
+      "frameCount": 160,
+      "everyOriginalTimestampPreserved": true,
+      "windowSeconds": [
+        2.51,
+        3.3
+      ],
+      "samples": 47,
+      "intervals": 46,
+      "medianIntervalMs": 16.78899999999972,
+      "maxIntervalMs": 18.81099999999991,
+      "over33_4Ms": 0
+    }
+  },
+  "native": {
+    "runsWithoutRecording": 3,
+    "recordedControl": 1,
+    "aggregates": [
+      {
+        "run": 1,
+        "recording": false,
+        "totalFrames": 53,
+        "jankyFrames": 0,
+        "p99BucketMs": 16,
+        "firstProfiledFramesMs": [
+          11.747369,
+          16.378488
+        ]
+      },
+      {
+        "run": 2,
+        "recording": false,
+        "totalFrames": 46,
+        "jankyFrames": 44,
+        "p99BucketMs": 44,
+        "firstProfiledFramesMs": [
+          36.12935,
+          39.565985
+        ]
+      },
+      {
+        "run": 3,
+        "recording": false,
+        "totalFrames": 52,
+        "jankyFrames": 12,
+        "p99BucketMs": 24,
+        "firstProfiledFramesMs": [
+          16.188548,
+          14.36824
+        ]
+      },
+      {
+        "run": 4,
+        "recording": true,
+        "totalFrames": 49,
+        "jankyFrames": 3,
+        "p99BucketMs": 28,
+        "firstProfiledFramesMs": [
+          12.627996,
+          19.052692
+        ]
+      }
+    ],
+    "limitations": "gfxinfo summary includes RenderThread animation frames; PROFILEDATA on this Android10 device retained only2managed UI frames per run. Do not infer an entire60fps timeline from these2rows. First profiled rows are post-reset render frames, not exact input-to-display latency. Wi-Fi ADB command elapsed time is not user touch latency."
+  },
+  "conclusion": "Old HTML encoding reduced active motion to about23.74fps. Original spinner is changing at about60fps from first loading frame with no gap above33.4ms in the inspected window. Native profiling also found intermittent jank: one of3unrecorded runs has first profiled frame times36.1/39.6ms and p99histogram44ms; the initial two profiled frames of the other runs stay about16ms (whole-window p99 buckets are16/44/24ms). Both video degradation and some device-side jank exist. Exact recurring tap-to-first-response delay and CPU/JS/GPU root cause are not established.",
+  "appCodeModified": false,
+  "references": [
+    "https://developer.android.com/tools/dumpsys#gfxinfo",
+    "https://developer.android.com/google/play/vitals/render"
+  ]
+}

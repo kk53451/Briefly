@@ -1,0 +1,29 @@
+{
+  "builtAt": "2026-10-26T18:33:32.952Z",
+  "apk": "C:/BrieflyReleaseEvidence/mimikyu-native-final-r2-20261027/briefly-mimikyu-release.apk",
+  "sha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+  "bytes": 83855291,
+  "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+  "sourceSnapshot": "C:/BrieflyReleaseEvidence/mimikyu-native-final-r2-20261027/source",
+  "sourceManifest": "C:/BrieflyReleaseEvidence/mimikyu-native-final-r2-20261027/source-manifest.json",
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildLog": "C:/BrieflyReleaseEvidence/mimikyu-native-final-r2-20261027/build.log",
+  "buildResult": "BUILD SUCCESSFUL in 55s",
+  "architecture": "arm64-v8a",
+  "sourceCopyVerifiedAfterBuild": true,
+  "installed": {
+    "verifiedAt": "2026-10-26T18:33:32.954Z",
+    "packagePath": "/data/app/com.briefly.preview-jMUiko257SoPSUAjKJ3KwA==/base.apk",
+    "sha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "package": "com.briefly.preview",
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "nightMode": "Night mode: no",
+    "sdk": "29"
+  }
+}

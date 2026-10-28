@@ -1,0 +1,29 @@
+{
+  "apkSha256": "7bfbdae900579527d133b04146bc5abeae485d39ddfaa342ab16fe33d50178ad",
+  "results": [
+    {
+      "screen": "onboarding-feed-ready",
+      "route": "/onboarding?step=building",
+      "actual": "onboarding-feed-ready.png",
+      "capturedAt": "2026-10-28T09:52:37.045Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "9bc172637adaf194b067513f418cdd23f90bf2212aa726e3d9b6b995337ef3c7",
+      "raw": true,
+      "notes": [
+        "720ms loading-to-ready handoff; neutral check and bottom CTA."
+      ]
+    }
+  ]
+}

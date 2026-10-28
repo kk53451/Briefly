@@ -1,0 +1,56 @@
+{
+  "checks": {
+    "recentSelected": true,
+    "worldSelected": true,
+    "hotReturned": true,
+    "latestSelection": true,
+    "articleOpened": true,
+    "horizontalHeroScroll": true,
+    "restoredHome": true,
+    "runtimeErrorsAbsent": true
+  },
+  "actions": [
+    {
+      "name": "hot-to-recent",
+      "timeMs": 912
+    },
+    {
+      "name": "recent-to-world",
+      "timeMs": 4813
+    },
+    {
+      "name": "world-to-hot",
+      "timeMs": 9554
+    },
+    {
+      "name": "rapid-recent-hot-world",
+      "timeMs": 13135
+    }
+  ],
+  "limitations": [
+    "Native OS reduced-motion preference was not changed."
+  ],
+  "video": {
+    "file": "category-slide-native.mp4",
+    "sha256": "acb7303c25039cb5a4c30064ccfca4674ce0fb6e28f323f5be2995780668a5f1",
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1080,
+        "height": 2220
+      }
+    ],
+    "format": {
+      "duration": "20.320000",
+      "size": "2150675"
+    }
+  },
+  "observations": {
+    "worldVerticalScroll": {
+      "changed": false,
+      "note": "World content fits the Note9 viewport; small-height scrolling is covered by browser tests."
+    }
+  },
+  "finishedAt": "2026-10-27T06:46:50.753Z"
+}

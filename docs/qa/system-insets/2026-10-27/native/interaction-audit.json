@@ -1,0 +1,232 @@
+{
+  "checks": {
+    "next20": true,
+    "next70": true,
+    "prev20": true,
+    "prev70": true,
+    "normalReadTap": true,
+    "videoReturnedToFirst": true,
+    "homeShellUnchanged": true,
+    "article-playerShellUnchanged": true,
+    "imageRatio319to195": true,
+    "cardAndNavbarUnchanged": true,
+    "nativeMotionFramesInspected": true
+  },
+  "states": [
+    {
+      "name": "initial",
+      "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+      "image": [
+        115,
+        541,
+        965,
+        1060
+      ],
+      "card": [
+        73,
+        268,
+        1007,
+        1689
+      ],
+      "nav": [
+        0,
+        1947,
+        1080,
+        2094
+      ]
+    },
+    {
+      "name": "next20",
+      "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+      "image": [
+        115,
+        541,
+        965,
+        1060
+      ],
+      "card": [
+        73,
+        268,
+        1007,
+        1689
+      ],
+      "nav": [
+        0,
+        1947,
+        1080,
+        2094
+      ]
+    },
+    {
+      "name": "next70",
+      "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+      "image": [
+        115,
+        541,
+        965,
+        1060
+      ],
+      "card": [
+        73,
+        268,
+        1007,
+        1689
+      ],
+      "nav": [
+        0,
+        1947,
+        1080,
+        2094
+      ]
+    },
+    {
+      "name": "prev20",
+      "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+      "image": [
+        115,
+        541,
+        965,
+        1060
+      ],
+      "card": [
+        73,
+        268,
+        1007,
+        1689
+      ],
+      "nav": [
+        0,
+        1947,
+        1080,
+        2094
+      ]
+    },
+    {
+      "name": "prev70",
+      "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+      "image": [
+        115,
+        541,
+        965,
+        1060
+      ],
+      "card": [
+        73,
+        268,
+        1007,
+        1689
+      ],
+      "nav": [
+        0,
+        1947,
+        1080,
+        2094
+      ]
+    },
+    {
+      "name": "read-return",
+      "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+      "image": [
+        115,
+        541,
+        965,
+        1060
+      ],
+      "card": [
+        73,
+        268,
+        1007,
+        1689
+      ],
+      "nav": [
+        0,
+        1947,
+        1080,
+        2094
+      ]
+    },
+    {
+      "name": "after-video",
+      "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+      "image": [
+        115,
+        541,
+        965,
+        1060
+      ],
+      "card": [
+        73,
+        268,
+        1007,
+        1689
+      ],
+      "nav": [
+        0,
+        1947,
+        1080,
+        2094
+      ]
+    },
+    {
+      "name": "restored",
+      "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+      "image": [
+        115,
+        541,
+        965,
+        1060
+      ],
+      "card": [
+        73,
+        268,
+        1007,
+        1689
+      ],
+      "nav": [
+        0,
+        1947,
+        1080,
+        2094
+      ]
+    }
+  ],
+  "finishedAt": "2026-10-27T05:28:23.410Z",
+  "video": {
+    "file": "feed-system-insets-native.mp4",
+    "durationSeconds": 11.287489,
+    "sha256": "f7fd0dfa575988fd6befdfd5e7c9061bebc83894b13ed87fc22a0ec9160cba3b",
+    "raw": true,
+    "width": 1080,
+    "height": 2220
+  },
+  "unchangedScreenPixelComparisons": {
+    "home": {
+      "region": [
+        0,
+        64,
+        1080,
+        2094
+      ],
+      "beforeMd5": "f777208cc23fc93f3789cb849152a0bc",
+      "afterMd5": "f777208cc23fc93f3789cb849152a0bc",
+      "identical": true
+    },
+    "article-player": {
+      "region": [
+        0,
+        64,
+        1080,
+        2094
+      ],
+      "beforeMd5": "9ce04ac52348bc1354941389a8933b18",
+      "afterMd5": "836e9b460340629c565d46b84bc4db48",
+      "identical": false,
+      "difference": {
+        "pixelsAbove10": 607,
+        "totalPixels": 2192400,
+        "maxChannelDifference": 57,
+        "meanAbsoluteChannelDifference": 0.005247825822538466
+      }
+    }
+  }
+}

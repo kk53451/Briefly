@@ -1,0 +1,72 @@
+{
+  "scope": "Expo web browser motion regression",
+  "fullRun": {
+    "note": "Before final settings indicator, explicit aria-selected and AppModal wrapper fixes",
+    "passed": 64,
+    "failed": 0,
+    "file": "browser-full-results.json"
+  },
+  "finalAffectedRuns": [
+    {
+      "passed": 18,
+      "failed": 0,
+      "file": "browser-final-motion-modal-results.json"
+    },
+    {
+      "passed": 11,
+      "failed": 0,
+      "file": "browser-final-geometry-theme-results.json"
+    }
+  ],
+  "finalFullSuiteRerun": false,
+  "initialFinding": {
+    "passed": 9,
+    "resolution": "Runtime explicitly supplies aria-selected; original assertion restored and passed on final build",
+    "failed": 1,
+    "file": "motion-initial-results.json",
+    "cause": "Home tab missing aria-selected on web"
+  },
+  "checks": {
+    "typecheck": "passed",
+    "eslint": "passed"
+  },
+  "coverage": [
+    "Same-route content intermediate fade and stable DOM",
+    "Search input focus and node identity",
+    "Switch intermediate thumb position, rapid toggles, live reduced motion",
+    "Reading modal reopen, font focus return, closed controls inert",
+    "Playlist intermediate layout, selection, deletion and persistence",
+    "Live reduced-motion feed content and tab accessibility",
+    "Existing feed gesture and system-inset regressions in full run"
+  ],
+  "limits": [
+    "Browser evidence is not Android device evidence",
+    "Already-running layout/exit builders or native modal transitions may finish their short duration after OS reduced-motion changes; no universal immediate-cancellation claim"
+  ],
+  "finalSwitchHitAreaRun": {
+    "change": "KitSwitch track and thumb pointerEvents none",
+    "durationSeconds": 7.1,
+    "coverage": [
+      "switch intermediate frames, rapid toggles and live reduced motion",
+      "same-route reduced-motion content",
+      "reading sliders, serif, bold and defaults persistence"
+    ],
+    "file": "browser-final-switch-results.json",
+    "passed": 3,
+    "failed": 0
+  },
+  "finalFixedSwitchRun": {
+    "failed": 0,
+    "passed": 4,
+    "testSelectorChangesRequired": false,
+    "coverage": [
+      "notification persistence and keyboard reorder",
+      "switch intermediate frames, rapid toggles and live reduced motion",
+      "same-route reduced-motion content",
+      "reading settings persistence"
+    ],
+    "file": "browser-final-fixed-switch-results.json",
+    "change": "KitSwitch outer native RNPressable with fixed 44dp hit area and pressed opacity; animated inner track/thumb retain pointerEvents none",
+    "durationSeconds": 8.5
+  }
+}

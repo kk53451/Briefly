@@ -1,0 +1,31 @@
+{
+  "results": [
+    {
+      "screen": "onboarding-building-feed",
+      "route": "/onboarding?step=building&preview=true",
+      "actual": "onboarding-building-feed.png",
+      "capturedAt": "2026-10-28T08:43:49.073Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "ed3421d8d7a938b54c63020501ff370e3c494db5566d65ddd16025007fdb24de",
+      "raw": true,
+      "notes": [
+        "Animation preview holds this state for recording; normal 1800ms completion remains unchanged.",
+        "Reanimated opacity pulse on placeholder bars only: 1 to 0.45 and back, 900ms per leg.",
+        "Original capture retained at captures/onboarding-building-feed.png."
+      ]
+    }
+  ],
+  "apkSha256": "b3a722a2c0e311f4ac5536d04dcc60fe131c9411683289b6f84f93684f70764a"
+}

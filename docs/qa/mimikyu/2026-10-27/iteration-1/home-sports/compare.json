@@ -1,0 +1,27 @@
+{
+  "overall_match": 92.8,
+  "design_size": [
+    375,
+    812
+  ],
+  "screenshot_size": [
+    375,
+    812
+  ],
+  "threshold": 30,
+  "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\home-sports\\v1_diff_heatmap.png",
+  "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\home-sports\\v1_diff_overlay.png",
+  "iteration": 1,
+  "regions": {
+    "top-left": 93.7,
+    "top-center": 93.3,
+    "top-right": 90.0,
+    "mid-left": 93.2,
+    "mid-center": 95.6,
+    "mid-right": 97.2,
+    "bot-left": 91.0,
+    "bot-center": 90.1,
+    "bot-right": 91.6
+  },
+  "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\home-sports\\compare.json"
+}

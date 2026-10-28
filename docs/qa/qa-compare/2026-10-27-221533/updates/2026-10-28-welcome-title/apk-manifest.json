@@ -16,7 +16,7 @@
     "sha256": "ad85c83a72bca15f1d37844de05d10f017a93bd81146749db6e4660720d7f37e",
     "model": "SM-N960N",
     "serial": "280858a469217ece",
-    "endpoint": "<NOTE_WIFI_IPV4>:5556",
+    "endpoint": "192.168.219.101:5556",
     "adbPort": 5038,
     "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
     "density": "Physical density: 420",

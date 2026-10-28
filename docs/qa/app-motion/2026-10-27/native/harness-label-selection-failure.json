@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "switchChanged": false
+  },
+  "actions": [
+    {
+      "name": "reading-open",
+      "timeMs": 711
+    },
+    {
+      "name": "switch-off",
+      "timeMs": 1775
+    }
+  ],
+  "videos": [],
+  "limitations": [
+    "OS reduce-motion preference not changed; live reduced-motion behavior not exercised on native."
+  ],
+  "osAnimationScales": {
+    "animator": "null",
+    "transition": "1.0"
+  },
+  "error": "Recorded switch failed"
+}

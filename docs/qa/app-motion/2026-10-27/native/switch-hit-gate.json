@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "name": "center",
+      "x": 949,
+      "y": 1147,
+      "before": "true",
+      "after": "false",
+      "pass": true
+    },
+    {
+      "name": "left",
+      "x": 899,
+      "y": 1147,
+      "before": "false",
+      "after": "true",
+      "pass": true
+    },
+    {
+      "name": "right",
+      "x": 999,
+      "y": 1147,
+      "before": "true",
+      "after": "false",
+      "pass": true
+    },
+    {
+      "name": "top",
+      "x": 949,
+      "y": 1097,
+      "before": "false",
+      "after": "true",
+      "pass": true
+    },
+    {
+      "name": "bottom",
+      "x": 949,
+      "y": 1196,
+      "before": "true",
+      "after": "false",
+      "pass": true
+    }
+  ],
+  "bounds": [
+    891,
+    1089,
+    1007,
+    1204
+  ],
+  "initial": "true",
+  "restored": true
+}

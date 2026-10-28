@@ -1,0 +1,27 @@
+{
+  "overall_match": 85.6,
+  "design_size": [
+    375,
+    812
+  ],
+  "screenshot_size": [
+    375,
+    812
+  ],
+  "threshold": 30,
+  "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-building-feed\\v0_diff_heatmap.png",
+  "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-building-feed\\v0_diff_overlay.png",
+  "iteration": 0,
+  "regions": {
+    "top-left": 92.1,
+    "top-center": 94.6,
+    "top-right": 93.1,
+    "mid-left": 63.7,
+    "mid-center": 86.2,
+    "mid-right": 94.7,
+    "bot-left": 83.6,
+    "bot-center": 78.8,
+    "bot-right": 83.9
+  },
+  "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-building-feed\\compare.json"
+}

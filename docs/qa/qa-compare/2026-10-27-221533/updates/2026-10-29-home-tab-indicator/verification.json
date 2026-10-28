@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-10-28T15:13:49.718Z",
+  "lint": "passed",
+  "typecheck": "passed",
+  "webExportRoutes": 45,
+  "browserScenarios": 11,
+  "browserResult": "all passed",
+  "sourceFilesMatched": 227,
+  "productFilesChanged": [
+    "src/app/index.tsx"
+  ],
+  "nativeInstalledApkHashVerified": true,
+  "nativeLayoutEvidence": "captures/2026-10-29-home-tab-indicator/layout-verification.json",
+  "motion": "Single 24x2dp active underline moves200ms using Reanimated. Selected600/opacity1; inactive500/opacity0.68. Runtime reduced motion respected. Category content transition unchanged.",
+  "nativeVideoSequence": [
+    "hot",
+    "recent",
+    "world",
+    "hot"
+  ],
+  "performance": "No new frame-time benchmark."
+}

@@ -1,0 +1,22 @@
+{
+  "builtAt": "2026-10-28T09:24:59.956Z",
+  "apk": "C:/BrieflyReleaseEvidence/feed-completion-20261028/briefly-feed-completion-release.apk",
+  "sha256": "36a8922a83309664356e13c4d6d8d0a64f27bd3dfc017a941a21dd74d39270ee",
+  "bytes": 53359414,
+  "sourceFingerprint": "9596ab8a1fafdd818ae59a57210e00821ca7325ecc94fb5f946a3e97cc205331",
+  "changed": [
+    "src/app/onboarding.tsx",
+    "src/ui/FeedBuildingPlaceholder.tsx",
+    "src/ui/FeedBuildingScreen.tsx"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "buildResult": "BUILD SUCCESSFUL in 43s",
+  "installed": {
+    "verifiedAt": "2026-10-28T09:25:31.571Z",
+    "sha256": "36a8922a83309664356e13c4d6d8d0a64f27bd3dfc017a941a21dd74d39270ee",
+    "packagePath": "/data/app/com.briefly.preview-BXFb3AxxTaXfZP-LkeQHhA==/base.apk",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

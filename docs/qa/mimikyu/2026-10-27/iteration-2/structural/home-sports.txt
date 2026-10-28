@@ -1,0 +1,38 @@
+
+Mimikyu Structural Verify — 30 text nodes, 5 matched, 4 mismatches, 25 unmatched
+
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Home"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Feed"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Podcast"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Profile"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Highlights"
+  ⚠️  Joshua Tree Was California’s Hottest Housing Market — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Make Room, Tennis, Pickleball "
+  ⚠️  Joshua Tree Was California’s Hottest Housing Market — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Mercedes-Benz Workers in Alaba"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Edit"
+  ❌ Title ("EPL")
+      fontWeight: expected 500 / actual 400
+  ❌ Title ("MLS")
+      fontWeight: expected 500 / actual 400
+  ❌ Title ("MLB")
+      fontWeight: expected 500 / actual 400
+  ❌ Title ("NYM")
+      fontWeight: expected 500 / actual 400
+  ⚠️  Today — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Today"
+  ⚠️  Newcastle — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Newcastle"
+  ⚠️  Tottenham — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Tottenham"
+  ⚠️  Today — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Today"
+  ⚠️  Man City — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Man City"
+  ⚠️  Luton — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Luton"
+  ⚠️  Today — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Today"
+  ⚠️  Burnley — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Burnley"
+  ⚠️  Brighton — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Brighton"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Placeholder Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Explore"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Hot"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Business"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Entertainment"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Sport"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Science"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Health"
+
+  nodes: 26/30 passed · checks: 25/29 passed · overlaps: 0

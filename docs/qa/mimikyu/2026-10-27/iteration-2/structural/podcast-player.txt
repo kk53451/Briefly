@@ -1,0 +1,15 @@
+
+Mimikyu Structural Verify — 9 text nodes, 3 matched, 2 mismatches, 6 unmatched
+
+  ❌ 125 ("125")
+      fontWeight: expected 500 / actual 400
+  ⚠️  00:25 — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "00:25"
+  ❌ 10:25 ("10:25")
+      fontWeight: expected 700 / actual 400
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The Loudest Girl in the World"
+  ⚠️  Jan 2023 • 10 min 33 sec — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Jan 2023 • 10 min 33 sec"
+  ⚠️  From Where There's a Will: Finding Shakespeare — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "From Where There's a Will: Fin"
+  ⚠️  East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate market during the pandemic. Now higher interest rates, a bloated short-term rental market and the return to pre-Covid normalcy have brought the market back down to earth. East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate market during the pandemic. Now higher interest rates, a bloated short-term rental market and the return to pre-Covid normalcy have brought the market back down to earth. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "East of Los Angeles in Califor"
+
+  nodes: 7/9 passed · checks: 15/17 passed · overlaps: 0

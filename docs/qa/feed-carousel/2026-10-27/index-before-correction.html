@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Briefly · 카드 10장 슬라이드</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#171717;color:#fafafa}*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:32px 20px 64px}h1{font-size:clamp(26px,5vw,40px);margin:12px 0 16px}h2{font-size:21px;margin-top:38px}p,li{line-height:1.7;color:#c6c6c6}a{color:#ddd;text-underline-offset:4px}small{color:#aaa}video{display:block;max-width:100%;width:360px;max-height:740px;margin:20px auto;background:#080808;border-radius:16px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid #363636;border-radius:14px}figcaption{padding:12px 0;line-height:1.5}details{margin-top:32px;border-top:1px solid #444;padding-top:20px}summary{cursor:pointer}code{overflow-wrap:anywhere}nav{display:flex;gap:20px;flex-wrap:wrap}@media(max-width:600px){.grid{grid-template-columns:1fr}figure{max-width:360px;margin:auto}body{padding:24px 16px}}
+</style>
+<nav><a href="../../mimikyu/2026-10-27/index.html">전체 화면 비교</a><a href="REPORT.md">검증 기록</a></nav>
+<main>
+<small>2026년 10월 27일 · RN / Expo · Note9 설치본</small>
+<h1>카드 10장, 양방향 슬라이드</h1>
+<p>추천과 팔로잉에 기존 기사 10개씩 연결했습니다. 손가락을 따라 카드가 움직이고, 놓으면 다음 카드로 넘어갑니다. 양쪽 화살표도 같은 동작을 합니다.</p>
+<video controls playsinline preload="metadata" poster="native/card-01.png" aria-label="Note9에서 촬영한 카드 슬라이드 동작 영상"><source src="native/feed-carousel-native.mp4" type="video/mp4">브라우저에서 영상을 재생할 수 없습니다. <a href="native/feed-carousel-native.mp4">원본 영상 열기</a></video>
+<p>영상은 실제 Android 앱의 화면 녹화입니다. 좌우 버튼과 손가락 제스처로 카드를 넘기고, 첫 카드로 돌아오는 모습을 담았습니다.</p>
+<h2>실기기 캡처</h2>
+<div class="grid">
+<figure><a href="native/card-01.png"><img src="native/card-01.png" alt="추천 피드 첫 번째 비트코인 카드" width="1080" height="2220"></a><figcaption>1 / 10 · 비트코인<br><small>기존 첫 카드의 기울어진 배치 유지</small></figcaption></figure>
+<figure><a href="native/card-05.png"><img src="native/card-05.png" alt="추천 피드 다섯 번째 치매 예방 카드" width="1080" height="2220"></a><figcaption>5 / 10 · 치매 예방<br><small>앞뒤 카드 모두 이동 가능</small></figcaption></figure>
+<figure><a href="native/card-10.png"><img src="native/card-10.png" alt="추천 피드 마지막 로보택시 카드" width="1080" height="2220"></a><figcaption>10 / 10 · 로보택시<br><small>마지막 카드에서 다음 버튼 비활성화</small></figcaption></figure>
+</div>
+<h2>동작 기준</h2>
+<ul><li>왼쪽으로 밀면 다음 카드, 오른쪽으로 밀면 이전 카드.</li><li>짧게 끌면 제자리로 복귀. 세로 움직임은 카드를 넘기지 않음.</li><li>전환은 320ms. 첫 장과 마지막 장에서는 더 넘어가지 않음.</li><li>전환 중 연속 입력과 기사 열기를 막아 현재 카드와 기사 연결을 유지.</li><li>동작 줄이기 설정에서는 전환 애니메이션 생략.</li></ul>
+<details><summary>검증 자료와 기존 시안 비교</summary>
+<p>브라우저 검사 6개, 단위 검사 12개, 타입·린트 검사 통과. 실기기 동작 결과와 설치 APK 정보는 아래 기록에 있습니다.</p>
+<p><a href="native/interaction-audit.json">실기기 동작 기록</a> · <a href="native/apk-manifest.json">설치본 정보</a> · <a href="browser-results.json">브라우저 검사 결과</a></p>
+<p>같은 크기 웹 캡처의 첫 화면 비교값은 추천 90.3%, 팔로잉 88.9%로 이전과 같습니다. Mimikyu 99% 기준을 충족했다는 의미는 아닙니다. 이번 변경 범위는 카드 수와 이동 동작입니다.</p>
+<p><a href="feed-for-you/compare.json">추천 측정값</a> · <a href="feed-following/compare.json">팔로잉 측정값</a> · <a href="web-captures.json">보조 웹 캡처 목록</a></p>
+</details>
+</main>
+</html>

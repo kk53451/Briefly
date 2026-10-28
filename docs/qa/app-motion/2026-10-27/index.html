@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Briefly · 전체 화면 모션 확인</title>
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#111214;color:#f4f4f5;line-height:1.65}
+    *{box-sizing:border-box}body{margin:0}main{max-width:1140px;margin:auto;padding:48px 24px 80px}header{max-width:780px;margin-bottom:36px}
+    .eyebrow{font-size:12px;letter-spacing:.1em;color:#9ba7c4}h1{font-size:clamp(28px,5vw,42px);letter-spacing:-.045em;margin:8px 0 12px;line-height:1.25}h2{font-size:23px;margin:0 0 8px;letter-spacing:-.025em}h3{font-size:17px;margin:0 0 6px}p{margin:0 0 16px;color:#b4b8c1}a{color:#adbdff;text-underline-offset:4px}
+    section{margin-top:48px}.summary{display:flex;gap:8px;flex-wrap:wrap}.summary span{border:1px solid #363a44;border-radius:24px;padding:5px 12px;color:#d2d7e3;font-size:13px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{padding:24px;background:#1a1c20;border:1px solid #30333c;border-radius:18px;min-width:0}.panel ul{padding-left:20px;color:#c8cbd2;margin:16px 0}.panel li+li{margin-top:10px}
+    button,select{font:inherit;font-size:14px;background:#242831;color:#e4e7ee;border:1px solid #454b59;border-radius:10px;padding:10px 14px;cursor:pointer;min-height:44px}button[aria-pressed=true]{background:#e7ecff;color:#121725;border-color:#e7ecff}button:hover{border-color:#adb9d8}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #b7c7ff;outline-offset:3px}.buttons{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.demo-grid{display:grid;grid-template-columns:minmax(0,1fr) 405px;gap:24px;align-items:start}.device{width:375px;max-width:100%;margin:auto;border:1px solid #4c515e;border-radius:24px;overflow:hidden;background:#000}iframe{display:block;width:100%;height:812px;border:0;background:#171717}.hint{font-size:13px;color:#969da9}.label{font-size:12px;color:#a0abc0;margin-bottom:10px}.media{display:block;max-width:100%;height:auto;width:280px;margin:20px auto 0;border-radius:16px;border:1px solid #40444e;background:#000}video{max-height:640px}.comparison img{display:block;width:100%;max-width:375px;height:auto;margin:auto;border-radius:16px}.comparison .label{text-align:center}.comparison{margin-top:20px}.foot{margin-top:40px;padding-top:24px;border-top:1px solid #30333c;color:#969da9;font-size:13px}
+    @media(max-width:800px){main{padding:28px 16px 56px}.grid,.demo-grid{grid-template-columns:1fr}.panel{padding:18px}.device{border-radius:18px}section{margin-top:36px}}
+  </style>
+</head>
+<body><main>
+  <header>
+    <div class="eyebrow">BRIEFLY / MOTION REVIEW / 2026.10.27</div>
+    <h1>화면 사이도, 작은 조작도<br>자연스럽게 이어지도록.</h1>
+    <p>실제 React Native · Expo 화면에 적용한 모션입니다. 아래에서 직접 조작하고 Note9 실기기 영상으로 확인할 수 있습니다.</p>
+    <div class="summary"><span>탭 내용 전환</span><span>스위치·선택 반응</span><span>목록 이동·삭제</span><span>팝업·펼침</span><span>동작 줄이기 반영</span></div>
+  </header>
+  <p style="margin-top:24px"><a href="../../home-category-slide/2026-10-27/index.html">최신 수정: 홈 카테고리 좌우 슬라이드 확인</a></p>
+  <section class="demo-grid">
+    <div class="panel">
+      <h2>직접 확인</h2>
+      <p>아래 버튼으로 화면을 선택하세요. 오른쪽은 현재 Expo 앱입니다.</p>
+      <div class="buttons" id="routes">
+        <button data-route="/" aria-pressed="true">홈</button><button data-route="/feed" aria-pressed="false">추천 피드</button><button data-route="/settings" aria-pressed="false">프로필</button><button data-route="/reading-settings" aria-pressed="false">읽기 설정</button><button data-route="/topics" aria-pressed="false">주제 관리</button><button data-route="/playlist" aria-pressed="false">재생목록</button><button data-route="/onboarding?step=interests" aria-pressed="false">관심사 선택</button><button data-route="/comments?issue=chatgpt" aria-pressed="false">댓글</button><button data-route="/podcasts" aria-pressed="false">팟캐스트</button><button data-route="/search" aria-pressed="false">검색</button>
+      </div>
+      <ul>
+        <li><strong>홈·피드:</strong> 탭을 바꾸면 내용이 짧게 전환됩니다. 카드 넘김·이전 카드 복귀는 기존 동작을 유지합니다.</li>
+        <li><strong>프로필·읽기 설정:</strong> 선택 표시와 스위치가 이동합니다. 글꼴 메뉴는 부드럽게 펼쳐집니다.</li>
+        <li><strong>주제·재생목록:</strong> 순서를 바꾸거나 삭제하면 나머지 항목이 새 위치로 이동합니다.</li>
+        <li><strong>댓글·검색:</strong> 안내와 결과 상태가 전환됩니다. 검색어를 입력할 때마다 전체 목록을 움직이지 않습니다.</li>
+      </ul>
+      <div class="buttons" id="heights"><button data-height="812" aria-pressed="true">기본 높이</button><button data-height="716" aria-pressed="false">낮은 화면</button><button data-height="640" aria-pressed="false">작은 화면</button></div>
+      <p class="hint">화면 크기와 시스템 바 여백은 유지했습니다. Expo 미리보기 서버가 실행 중이어야 직접 조작할 수 있습니다.</p>
+      <a id="open-app" href="http://127.0.0.1:8780/" target="_blank" rel="noopener">앱 크게 열기</a>
+    </div>
+    <div class="device"><iframe id="app" src="http://127.0.0.1:8780/" title="실제 Briefly Expo 앱" loading="lazy"></iframe></div>
+  </section>
+  <section>
+    <h2>Note9 실기기 녹화</h2>
+    <p>설치한 Android 앱을 직접 조작한 영상입니다. 팝업 안에서 버튼이 반응하지 않던 문제도 함께 수정했습니다.</p>
+    <div class="grid">
+      <article class="panel"><div class="label">01 / 화면·설정·피드</div><h3>스위치, 팝업, 카드 넘김</h3><p class="hint">읽기 설정 열기·닫기, 설정 변경, 홈 탭과 피드의 양방향 이동.</p><video class="media" controls playsinline preload="metadata" poster="native/reading.png"><source src="native/screens-and-settings.mp4" type="video/mp4"></video></article>
+      <article class="panel"><div class="label">02 / 목록</div><h3>재생목록 재정렬·삭제</h3><p class="hint">메뉴 버튼 조작과 목록 변경 후 정착하는 모습을 확인하세요.</p><video class="media" controls playsinline preload="metadata" poster="native/playlist.png"><source src="native/playlist.mp4" type="video/mp4"></video></article>
+    </div>
+  </section>
+  <section>
+    <h2>멈췄을 때의 화면 비교</h2>
+    <p>같은 375 × 812 화면에서 찍은 전후 캡처입니다. 움직임을 추가하면서 기존 화면 배치를 보존했는지 확인했습니다.</p>
+    <label for="screen" class="hint">비교 화면 </label><select id="screen"><option value="home">홈</option><option value="feed">추천 피드</option><option value="settings">프로필</option><option value="topics">주제 관리</option><option value="playlist">재생목록</option><option value="comments">댓글</option><option value="onboarding">관심사 선택</option><option value="podcasts">팟캐스트</option><option value="article">기사</option><option value="reading">읽기 설정</option></select>
+    <div class="grid comparison"><div class="panel"><div class="label">적용 전</div><img id="before" src="before/home.png" alt="모션 적용 전 홈 화면" width="375" height="812" loading="lazy"></div><div class="panel"><div class="label">적용 후</div><img id="after" src="after/home.png" alt="모션 적용 후 홈 화면" width="375" height="812" loading="lazy"></div></div>
+  </section>
+  <div class="foot"><a href="REPORT.md">검증 범위·결과 보기</a> · <a href="../../system-insets/2026-10-27/index.html">이전 시스템 바 비교</a><p class="hint">녹화·캡처는 실제 앱의 결과입니다. 이 HTML은 비교와 탐색을 위한 화면입니다.</p></div>
+</main>
+<script>
+const app=document.getElementById('app');
+document.querySelectorAll('[data-route]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-route]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));const url='http://127.0.0.1:8780'+button.dataset.route;app.src=url;document.getElementById('open-app').href=url;}));
+document.querySelectorAll('[data-height]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-height]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));app.style.height=button.dataset.height+'px';}));
+document.getElementById('screen').addEventListener('change',event=>{const name=event.target.value;const label=event.target.selectedOptions[0].textContent;for(const side of ['before','after']){const img=document.getElementById(side);img.src=side+'/'+name+'.png';img.alt='모션 적용 '+(side==='before'?'전':'후')+' '+label+' 화면';}});
+</script>
+</body></html>

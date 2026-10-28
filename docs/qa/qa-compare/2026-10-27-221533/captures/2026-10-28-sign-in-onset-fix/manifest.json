@@ -1,0 +1,53 @@
+{
+  "results": [
+    {
+      "screen": "sign-in",
+      "route": "/sign-in",
+      "actual": "sign-in.png",
+      "capturedAt": "2026-10-28T13:26:55.314Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "cf11b6f27ca6a6a07a020cb88d661055eaebae155f71474f727b073ec5d85436",
+      "raw": true,
+      "notes": [
+        "Login onset fix. Original layout and Android safe area preserved."
+      ]
+    },
+    {
+      "screen": "sign-in-complete",
+      "route": "/sign-in?preview=complete",
+      "actual": "sign-in-complete.png",
+      "capturedAt": "2026-10-28T13:27:03.603Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "8fa8c2e27e4f8383721349b0294fb0c3094ba27f0b224bda2f39da999a39649e",
+      "raw": true,
+      "notes": [
+        "Login onset fix. Original layout and Android safe area preserved."
+      ]
+    }
+  ],
+  "failures": []
+}

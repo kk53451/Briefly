@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Briefly · 피드 움직임 검토</title>
+  <style>
+    @font-face{font-family:Briefly;src:url('../../../../client/assets/fonts/Pretendard-400.ttf') format('truetype');font-weight:400;font-display:swap}
+    @font-face{font-family:Briefly;src:url('../../../../client/assets/fonts/Pretendard-600.ttf') format('truetype');font-weight:600;font-display:swap}
+    @font-face{font-family:Editorial;src:url('../../../../client/assets/fonts/Editorial-500.ttf') format('truetype');font-weight:500;font-display:swap}
+    :root{color-scheme:dark;font-family:Briefly,system-ui,sans-serif;color:#ecece9;background:#111214;line-height:1.65;font-synthesis:none}
+    *{box-sizing:border-box}body{margin:0}button,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:default}a{color:inherit;text-underline-offset:4px}
+    :focus-visible{outline:2px solid #d5e5bd;outline-offset:5px}header,main,footer{max-width:1180px;margin:auto;padding-inline:40px}header{padding-top:38px;padding-bottom:30px}.back{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:13px;color:#a8afb5;text-decoration:none}.eyebrow{font-size:11px;letter-spacing:2px;color:#b9cfa0;margin:24px 0 12px}h1{font-size:clamp(28px,4vw,42px);font-weight:600;letter-spacing:-1.5px;line-height:1.35;margin:0 0 14px}.intro{max-width:650px;color:#b0b5bb;font-size:15px;margin:0}.workbench{display:grid;grid-template-columns:minmax(360px,1.1fr) minmax(300px,.9fr);border-top:1px solid #33363b;gap:60px;padding:34px 0 46px;align-items:start}.demo{min-width:0}.demo-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px;font-size:13px}.tag{color:#b9cfa0;font-size:11px;letter-spacing:.5px}.stage{position:relative;max-width:460px;margin:auto;height:560px;touch-action:pan-y;user-select:none;outline-offset:8px}.layers{position:absolute;left:33px;right:33px;top:16px;bottom:12px;border-radius:22px;background:#202226;border:1px solid #3b3e43;transform:rotate(6deg) scale(.95);transition:transform .22s ease}.layer-front{top:8px;transform:rotate(3deg) scale(.975);background:#24262a}.stage[data-mode="calm"] .layers{transform:translateY(7px) scale(.975)}.stage[data-mode="calm"] .layer-front{transform:translateY(3px) scale(.99)}.stage[data-last="true"] .layers{visibility:hidden}.card{position:absolute;top:0;bottom:12px;left:33px;right:33px;background:#262626;border:1px solid #414145;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;will-change:transform,opacity}.card-content{padding:24px 22px 12px;overflow-y:auto;min-height:0;flex:1}.kicker{text-align:center;color:#b8b8ba;font-size:11px;margin:0 0 13px}.card h2{font:500 23px/1.4 Editorial,serif;text-align:center;word-break:keep-all;margin:0 0 20px}.card img{width:100%;height:178px;object-fit:cover;display:block;border-radius:10px;pointer-events:none}.summary{font-size:15px;line-height:1.75;margin:18px 0 0;color:#f2f2ef;word-break:keep-all}.body-copy{font-size:12px;color:#b3b4b7;margin:12px 0 0;line-height:1.8}.sample-action{margin:12px 16px 16px;min-height:44px;border:1px solid #67696c;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#cbced2;font-size:13px}.arrow{position:absolute;top:45%;z-index:2;width:48px;height:48px;border-radius:50%;background:#17191d;color:#f3f3ef;border:1px solid #656a70;font-size:24px;display:grid;place-items:center;box-shadow:0 3px 14px #0003}.arrow:hover:not(:disabled){background:#32363d}.arrow:disabled{opacity:.28}.previous{left:0}.next{right:0}.demo-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;font-size:11px;color:#9da4ae}.demo-foot strong{color:#e6e9ed;font-weight:400;font-variant-numeric:tabular-nums}.options h2{font-size:22px;margin:0 0 7px;line-height:1.4}.sub{font-size:13px;color:#a4acb7;margin:0 0 22px}.choice{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;padding:19px 17px;background:#1c1f23;color:#edeff2;border:1px solid #3e444d;border-radius:12px;margin:12px 0;min-height:88px}.choice[aria-checked="true"]{border-color:#bed2a4;background:#242a22}.radio{width:18px;height:18px;border:1px solid #77816d;flex:none;border-radius:50%;margin-top:4px;display:grid;place-items:center}.choice[aria-checked="true"] .radio:after{content:"";width:8px;height:8px;background:#c7ddb0;border-radius:50%}.choice strong{font-size:16px;display:block;font-weight:600}.choice small{font-size:12px;color:#adb5bd;display:block;margin-top:5px}.current{display:inline-block;font-size:10px;font-weight:400;border:1px solid #5b674e;color:#c3d8aa;padding:1px 5px;margin-left:7px;vertical-align:2px;border-radius:4px}.decision{border-top:1px solid #363a41;margin-top:26px;padding-top:22px}.decision label{font-size:13px;display:block;margin-bottom:8px}.decision textarea{resize:vertical;min-height:90px;width:100%;background:#14171b;border:1px solid #414955;border-radius:8px;color:#cbd5df;padding:12px;font-size:13px;line-height:1.7}.copy{background:#e9ede4;color:#1d231c;border:0;border-radius:8px;min-height:48px;padding:10px 20px;width:100%;margin-top:12px;font-weight:600}.copy:hover{background:#fff}.notice{color:#a2acb7;font-size:12px;margin:12px 0 0}.status{min-height:20px;font-size:12px;color:#c4d8ac;margin-top:10px}.motion-status{font-size:11px;color:#b9cfa0;margin-top:10px}.applied{padding:34px 0;border-top:1px solid #363a41}.applied h2{font-size:21px;margin:0 0 18px}.motion-list{display:grid;grid-template-columns:repeat(2,1fr);column-gap:38px;row-gap:24px}.motion-list div{border-top:1px solid #2c3138;padding-top:16px}.motion-list h3{font-size:14px;margin:0 0 7px;color:#e3e8df}.motion-list p{font-size:13px;line-height:1.8;color:#a6aeb9;margin:0}.technical{font-size:11px;color:#8e98a4;margin-top:26px;max-width:850px}footer{padding-top:26px;padding-bottom:42px;font-size:12px;color:#9aa4af;border-top:1px solid #2d333a}.inline-code{font:11px ui-monospace,monospace;color:#b5c0cb}
+    @media(max-width:850px){.workbench{grid-template-columns:1fr;gap:34px}.options{max-width:560px;margin:auto;width:100%}.demo{max-width:500px;margin:auto;width:100%}}
+    @media(max-width:520px){header,main,footer{padding-inline:18px}.stage{height:535px}.card{left:28px;right:28px}.card-content{padding:20px 16px 12px}.card h2{font-size:21px}.card img{height:155px}.layers{left:28px;right:28px}.demo-foot{align-items:flex-start}.demo-foot span{max-width:220px;text-align:right}.motion-list{grid-template-columns:1fr}.workbench{padding-top:24px}.arrow{width:48px;height:48px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}.layers{transform:none!important}.card{will-change:auto}}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="back" href="index.html">← 전체 화면 비교로 돌아가기</a>
+    <p class="eyebrow">BRIEFLY / MOTION REVIEW</p>
+    <h1>넘기는 감각, 두 가지로.</h1>
+    <p class="intro">기본 구현은 시안처럼 카드를 겹쳐 넘기는 방식입니다. 더 차분한 이동이 좋다면 아래에서 비교해 보세요. 지금 선택하지 않아도 현재 구현을 그대로 사용할 수 있습니다.</p>
+  </header>
+  <main>
+    <div class="workbench">
+      <section class="demo" aria-label="피드 카드 미리보기">
+        <div class="demo-head"><span>추천 피드</span><span class="tag" id="preview-name">입체 카드</span></div>
+        <div class="stage" id="stage" tabindex="0" role="region" aria-label="카드 미리보기. 좌우 방향키로 이동할 수 있습니다." data-mode="depth">
+          <div class="layers" aria-hidden="true"></div><div class="layers layer-front" aria-hidden="true"></div>
+          <article class="card" id="card">
+            <div class="card-content">
+              <p class="kicker" id="kicker">Briefly 문화 · 편집 샘플</p>
+              <h2 id="title">한 장의 음반을 끝까지 듣는 시간</h2>
+              <img id="photo" src="../../../../client/assets/feed/record-player.png" alt="음반이 놓인 턴테이블" draggable="false">
+              <p class="summary" id="summary">다음 곡을 고르지 않고 잠시 기다리는 일. 음악을 듣는 속도가 달라집니다.</p>
+              <p class="body-copy" id="body-copy">바늘이 내려가고 첫 소리가 들릴 때, 공간의 속도가 조금 달라집니다.</p>
+            </div>
+            <div class="sample-action">기사 읽기 · 이 페이지에서는 움직임만 미리봅니다</div>
+          </article>
+          <button class="arrow previous" id="previous" type="button" aria-label="이전 카드" disabled>←</button>
+          <button class="arrow next" id="next" type="button" aria-label="다음 카드">→</button>
+        </div>
+        <div class="demo-foot"><strong id="position" aria-live="polite">1 / 3</strong><span>양쪽 버튼 · 좌우 방향키 · 가로로 드래그</span></div>
+        <div class="motion-status" id="motion-status"></div>
+      </section>
+      <section class="options" aria-labelledby="options-title">
+        <h2 id="options-title">취향에 맞게 비교해 보세요</h2>
+        <p class="sub">두 방식 모두 같은 기사와 양쪽 화살표를 사용합니다.</p>
+        <div role="radiogroup" aria-label="피드 전환 방식">
+          <button type="button" class="choice" role="radio" aria-checked="true" data-mode="depth"><span class="radio" aria-hidden="true"></span><span><strong>입체 카드 <span class="current">현재 앱 적용</span></strong><small>살짝 기울고 탄성 있게 제자리로 돌아옵니다.<br>카드가 쌓인 느낌과 직접 넘기는 감각을 살립니다.</small></span></button>
+          <button type="button" class="choice" role="radio" aria-checked="false" data-mode="calm" tabindex="-1"><span class="radio" aria-hidden="true"></span><span><strong>차분한 이동</strong><small>회전 없이 짧게 이동하며 선명해집니다.<br>읽기에 집중하는 부드러운 흐름을 만듭니다.</small></span></button>
+        </div>
+        <div class="decision">
+          <label for="selection">대화에 전달할 선택 결과</label>
+          <textarea id="selection" readonly aria-label="선택 결과"></textarea>
+          <button type="button" class="copy" id="copy">선택 결과 복사</button>
+          <p class="notice">이 선택은 이 브라우저의 검토 페이지에만 저장됩니다. 실제 앱 설정은 바뀌지 않습니다. 적용을 원하면 선택 결과를 복사해 대화에 전달해 주세요.</p>
+          <p class="status" id="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </div>
+    <section class="applied" aria-labelledby="applied-title">
+      <h2 id="applied-title">현재 앱에 넣은 움직임</h2>
+      <div class="motion-list">
+        <div><h3>피드 카드 · 손짓과 버튼이 같은 동작</h3><p>가로로 밀거나 양쪽 버튼으로 이동합니다. 이동량에 따라 작은 회전을 더하고 스프링으로 돌아옵니다. 처음과 끝에서는 해당 화살표가 비활성화됩니다.</p></div>
+        <div><h3>화면 이동 · 짧고 절제된 방향감</h3><p>일반 화면은 8px를 180ms 동안 이동합니다. 플레이어 진입·복귀에는 12px 또는 6px의 세로 이동을 220ms로 적용합니다. 재생 엔진은 화면 전환 때 다시 만들지 않습니다.</p></div>
+        <div><h3>읽기 설정 · 아래에서 올라오는 시트</h3><p>설정 시트는 아래 40px 지점에서 220ms 동안 올라옵니다. 글꼴·크기·줄 간격을 고르면 미리보기와 본문 설정이 반영됩니다.</p></div>
+        <div><h3>작은 피드백 · 누르기와 선택</h3><p>버튼은 누를 때 살짝 줄어들고 놓으면 돌아옵니다. 메뉴 선택은 180ms, 작은 콘텐츠 등장은 220ms로 연결합니다. 시스템의 모션 줄이기 설정을 따릅니다.</p></div>
+      </div>
+      <p class="technical">확인한 구현: <span class="inline-code">FeedDeck.tsx · motion.tsx · ReadingSettings.tsx</span>. 위 HTML 카드는 전환 감각을 비교하는 독립 시안이며, 실제 React Native 렌더링과 완전히 같은 측정 결과를 보장하지 않습니다. 모션 줄이기가 켜져 있으면 두 안 모두 즉시 전환합니다.</p>
+    </section>
+  </main>
+  <footer><a href="index.html">전체 화면 비교 보기</a> · 선택은 선택사항이며, 앱 구현 완료를 위한 필수 승인이 아닙니다.</footer>
+  <script>
+    (() => {
+      'use strict';
+      const stories = [
+        {title:'한 장의 음반을 끝까지 듣는 시간',topic:'문화',image:'../../../../client/assets/feed/record-player.png',alt:'음반이 놓인 턴테이블',summary:'다음 곡을 고르지 않고 잠시 기다리는 일. 음악을 듣는 속도가 달라집니다.',body:'바늘이 내려가고 첫 소리가 들릴 때, 공간의 속도가 조금 달라집니다.'},
+        {title:'자리 하나를 바꾸는 일, 여행의 예절은 누가 정할까',topic:'여행',image:'../../../../client/assets/design/seat.png',alt:'이동하는 사람들의 편집 일러스트',summary:'좌석을 바꿔 달라는 작은 부탁. 누군가의 편의와 다른 사람의 선택은 어디에서 만날 수 있을까요?',body:'함께 앉고 싶은 마음도, 미리 고른 자리를 지키고 싶은 마음도 이해되기 때문입니다.'},
+        {title:'세계의 도시는 빈 공간을 어떻게 다시 쓰고 있을까',topic:'세계',image:'../../../../client/assets/feed/desert-house.png',alt:'풍경 속 작은 건물',summary:'철길 옆 공터부터 오래된 도서관까지. 서로 다른 도시가 일상의 공간을 바꾸는 방법을 살펴봅니다.',body:'걷는 사람을 위한 작은 쉼터와 누구나 들어갈 수 있는 공간이 동네의 시간을 바꾸기도 합니다.'}
+      ];
+      const $ = id => document.getElementById(id);
+      const stage=$('stage'),card=$('card'),choices=[...document.querySelectorAll('.choice')];
+      const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+      const key='briefly-motion-review-v1';let index=0,mode='depth',animation=null,pointer=null;
+      try {const saved=localStorage.getItem(key);if(saved==='depth'||saved==='calm')mode=saved;} catch {}
+      function cancelAnimation(){if(animation){animation.cancel();animation=null;}card.style.transform='';card.style.opacity='';}
+      function frames(direction){let x=direction*34,v=0;const result=[];for(let i=0;i<=40;i++){result.push({transform:`translateX(${x}px) rotate(${x/35}deg)`,opacity:1,offset:i/40});v+=(-260*x-24*v)/60;x+=v/60;}result[result.length-1]={transform:'translateX(0) rotate(0deg)',opacity:1,offset:1};return result;}
+      function render(){const story=stories[index];$('title').textContent=story.title;$('kicker').textContent=`Briefly ${story.topic} · 편집 샘플`;$('photo').src=story.image;$('photo').alt=story.alt;$('summary').textContent=story.summary;$('body-copy').textContent=story.body;$('previous').disabled=index===0;$('next').disabled=index===stories.length-1;$('position').textContent=`${index+1} / ${stories.length}`;stage.dataset.last=String(index===stories.length-1);card.querySelector('.card-content').scrollTop=0;}
+      function playMotion(direction){cancelAnimation();if(reduced.matches)return;if(mode==='depth')animation=card.animate(frames(direction),{duration:667,easing:'linear'});else animation=card.animate([{transform:`translateX(${direction*24}px)`,opacity:.45},{transform:'translateX(0)',opacity:1}],{duration:240,easing:'cubic-bezier(.2,.7,.2,1)'});}
+      function move(direction){const next=Math.max(0,Math.min(stories.length-1,index+direction));if(next===index){cancelAnimation();return;}index=next;render();playMotion(direction);}
+      function applyMode(next,save){mode=next;stage.dataset.mode=mode;choices.forEach(button=>{const active=button.dataset.mode===mode;button.setAttribute('aria-checked',String(active));button.tabIndex=active?0:-1;});$('preview-name').textContent=mode==='depth'?'입체 카드':'차분한 이동';$('selection').value=mode==='depth'?'피드 전환은 현재 적용된 입체 카드로 유지해 주세요. 스와이프와 양쪽 이전/다음 화살표를 함께 사용합니다.':'피드 전환을 차분한 이동으로 변경해 주세요. 회전 없이 짧은 이동과 페이드로 전환하고, 스와이프와 양쪽 화살표는 유지합니다.';if(save){try{localStorage.setItem(key,mode);$('status').textContent='이 검토 페이지에 선택을 저장했습니다.';}catch{$('status').textContent='브라우저 저장이 제한되어 이번 방문에서만 유지됩니다.';}playMotion(1);}}
+      $('previous').addEventListener('click',()=>move(-1));$('next').addEventListener('click',()=>move(1));
+      stage.addEventListener('keydown',event=>{if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();move(event.key==='ArrowLeft'?-1:1);}});
+      choices.forEach(button=>{button.addEventListener('click',()=>applyMode(button.dataset.mode,true));button.addEventListener('keydown',event=>{if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key)){event.preventDefault();const target=choices.find(choice=>choice!==button);applyMode(target.dataset.mode,true);target.focus();}});});
+      stage.addEventListener('pointerdown',event=>{if(event.target.closest('button'))return;cancelAnimation();pointer={x:event.clientX,y:event.clientY,id:event.pointerId,horizontal:false};});
+      stage.addEventListener('pointermove',event=>{if(!pointer)return;const dx=event.clientX-pointer.x,dy=event.clientY-pointer.y;if(!pointer.horizontal&&Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.4){pointer.horizontal=true;stage.setPointerCapture(event.pointerId);}if(pointer.horizontal&&!reduced.matches){const value=dx*((index===0&&dx>0)||(index===stories.length-1&&dx<0)?.2:1);card.style.transform=`translateX(${value}px) rotate(${mode==='depth'?value/35:0}deg)`;}});
+      stage.addEventListener('pointerup',event=>{if(!pointer)return;const dx=event.clientX-pointer.x,horizontal=pointer.horizontal;pointer=null;if(horizontal&&Math.abs(dx)>55)move(dx<0?1:-1);else cancelAnimation();});
+      stage.addEventListener('pointercancel',()=>{pointer=null;cancelAnimation();});
+      function updateMotion(){cancelAnimation();$('motion-status').textContent=reduced.matches?'시스템 모션 줄이기 적용 중 · 애니메이션 없이 전환합니다.':'시스템 모션 설정을 따릅니다.';}reduced.addEventListener('change',updateMotion);
+      $('copy').addEventListener('click',async()=>{const field=$('selection');try{await navigator.clipboard.writeText(field.value);$('status').textContent='복사했습니다. 이 내용을 대화에 전달해 주세요.';}catch{field.focus();field.select();try{if(document.execCommand('copy')){$('status').textContent='복사했습니다. 이 내용을 대화에 전달해 주세요.';return;}}catch{}$('status').textContent='선택된 내용을 직접 복사해 대화에 전달해 주세요.';}});
+      applyMode(mode,false);render();updateMotion();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,5940 @@
+{
+  "capturedAt": "2026-10-27T03:42:52.758Z",
+  "viewport": {
+    "width": 375,
+    "height": 812
+  },
+  "results": [
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 8,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -1.3333333333333333,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -2.6666666666666665,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -4,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -5.333333333333333,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -6.666666666666667,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -8,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 16,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -2.6666666666666665,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -5.333333333333333,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -8,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -10.666666666666666,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -13.333333333333334,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -13.3333,
+            "angle": -0.6515303056619407,
+            "scale": 0.9999996530700449,
+            "opacity": 1,
+            "left": 13.390979766845703,
+            "right": 334.9423408508301,
+            "width": 321.5513610839844,
+            "height": 493.5615539550781
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -16,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -16,
+            "angle": -0.7818308264949211,
+            "scale": 1.0000000987015,
+            "opacity": 1,
+            "left": 10.171650886535645,
+            "right": 332.8283281326294,
+            "width": 322.65667724609375,
+            "height": 494.2662353515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 24,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -4,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -8,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -12,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -16,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -16,
+            "angle": -0.7818308264949211,
+            "scale": 1.0000000987015,
+            "opacity": 1,
+            "left": 10.171650886535645,
+            "right": 332.8283281326294,
+            "width": 322.65667724609375,
+            "height": 494.2662353515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -24,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -24,
+            "angle": -1.1727483257737379,
+            "scale": 1.000000468838195,
+            "opacity": 1,
+            "left": 0.5187028646469116,
+            "right": 326.48128831386566,
+            "width": 325.96258544921875,
+            "height": 496.36492919921875
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 40,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -6.666666666666667,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -13.333333333333334,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -13.3333,
+            "angle": -0.6515303056619407,
+            "scale": 0.9999996530700449,
+            "opacity": 1,
+            "left": 13.390979766845703,
+            "right": 334.9423408508301,
+            "width": 321.5513610839844,
+            "height": 493.5615539550781
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -26.666666666666668,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -26.6667,
+            "angle": -1.3030532490878328,
+            "scale": 0.9999996009846003,
+            "opacity": 1,
+            "left": -2.697270631790161,
+            "right": 324.36391711235046,
+            "width": 327.0611877441406,
+            "height": 497.059326171875
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -33.333333333333336,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -33.3333,
+            "angle": -1.6288174489405949,
+            "scale": 1.0000000548656787,
+            "opacity": 1,
+            "left": -10.73346996307373,
+            "right": 319.06679248809814,
+            "width": 329.8002624511719,
+            "height": 498.78411865234375
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -40,
+            "angle": -1.954583774770203,
+            "scale": 0.9999998233186294,
+            "opacity": 1,
+            "left": -18.76435661315918,
+            "right": 313.7643299102783,
+            "width": 332.5286865234375,
+            "height": 500.4927978515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 60,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -10,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -30,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -30,
+            "angle": -1.4659345176923027,
+            "scale": 1.0000002881758385,
+            "opacity": 1,
+            "left": -6.716033935546875,
+            "right": 321.7160339355469,
+            "width": 328.43206787109375,
+            "height": 497.9237060546875
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -40,
+            "angle": -1.954583774770203,
+            "scale": 0.9999998233186294,
+            "opacity": 1,
+            "left": -18.76435661315918,
+            "right": 313.7643299102783,
+            "width": 332.5286865234375,
+            "height": 500.4927978515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -50,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -50,
+            "angle": -2.443230694640242,
+            "scale": 1.0000000502756234,
+            "opacity": 1,
+            "left": -30.800586700439453,
+            "right": 305.80060958862305,
+            "width": 336.6011962890625,
+            "height": 503.02545166015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -60,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -60,
+            "angle": -2.9318726786656204,
+            "scale": 0.9999999412666232,
+            "opacity": 1,
+            "left": -42.8245735168457,
+            "right": 297.8245964050293,
+            "width": 340.649169921875,
+            "height": 505.52154541015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 120,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -40,
+            "angle": -1.954583774770203,
+            "scale": 0.9999998233186294,
+            "opacity": 1,
+            "left": -18.76435661315918,
+            "right": 313.7643299102783,
+            "width": 332.5286865234375,
+            "height": 500.4927978515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -60,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -60,
+            "angle": -2.9318726786656204,
+            "scale": 0.9999999412666232,
+            "opacity": 1,
+            "left": -42.8245735168457,
+            "right": 297.8245964050293,
+            "width": 340.649169921875,
+            "height": 505.52154541015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -80,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -80,
+            "angle": -3.909167721177447,
+            "scale": 0.9999996159594313,
+            "opacity": 1,
+            "left": -66.83524322509766,
+            "right": 281.8352279663086,
+            "width": 348.67047119140625,
+            "height": 510.40325927734375
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -100,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -100,
+            "angle": -4.886458399240824,
+            "scale": 0.999999542065375,
+            "opacity": 1,
+            "left": -90.7951889038086,
+            "right": 265.79520416259766,
+            "width": 356.59039306640625,
+            "height": 515.1363525390625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -120,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -120,
+            "angle": -5.863737377075785,
+            "scale": 1.0000003261964467,
+            "opacity": 1,
+            "left": -114.70326232910156,
+            "right": 249.70326232910156,
+            "width": 364.4065246582031,
+            "height": 519.7197265625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 8,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 1.3333333333333333,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 2.6666666666666665,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 4,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 5.333333333333333,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 6.666666666666667,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 8,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 16,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 2.6666666666666665,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 5.333333333333333,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 8,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 10.666666666666666,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 13.333333333333334,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -385.667,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -387.6483154296875,
+            "right": -8.68505859375,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 16,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -383,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -384.98162841796875,
+            "right": -6.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 24,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 4,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 8,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 12,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 16,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -383,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -384.98162841796875,
+            "right": -6.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 24,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -375,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -376.98162841796875,
+            "right": 1.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 1.98162841796875,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 40,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 6.666666666666667,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 13.333333333333334,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -385.667,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -387.6483154296875,
+            "right": -8.68505859375,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 26.666666666666668,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -372.333,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -374.31494140625,
+            "right": 4.6483154296875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 4.6483154296875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 33.333333333333336,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -365.667,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -367.6483154296875,
+            "right": 11.31494140625,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 11.31494140625,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -359,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -360.98162841796875,
+            "right": 17.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 17.98162841796875,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 60,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 10,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 30,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -369,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -370.98162841796875,
+            "right": 7.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 7.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -359,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -360.98162841796875,
+            "right": 17.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 17.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 50,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -349,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -350.98162841796875,
+            "right": 27.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 27.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 60,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -339,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -340.98162841796875,
+            "right": 37.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 37.98162841796875,
+          "returningOverlapWidth": 8.48162841796875
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 120,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -359,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -360.98162841796875,
+            "right": 17.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 17.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 60,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -339,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -340.98162841796875,
+            "right": 37.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 37.98162841796875,
+          "returningOverlapWidth": 8.48162841796875
+        },
+        {
+          "distance": 80,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -319,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -320.98162841796875,
+            "right": 57.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 57.98162841796875,
+          "returningOverlapWidth": 28.48162841796875
+        },
+        {
+          "distance": 100,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -299,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -300.98162841796875,
+            "right": 77.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 77.98162841796875,
+          "returningOverlapWidth": 48.48162841796875
+        },
+        {
+          "distance": 120,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -279,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -280.98162841796875,
+            "right": 97.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 97.98162841796875,
+          "returningOverlapWidth": 68.48162841796875
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 8,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -1.3333333333333333,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -2.6666666666666665,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -4,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -5.333333333333333,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -6.666666666666667,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -8,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 16,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -2.6666666666666665,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -5.333333333333333,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -8,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -10.666666666666666,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -13.333333333333334,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -13.3333,
+            "angle": -0.6515303056619407,
+            "scale": 0.9999996530700449,
+            "opacity": 1,
+            "left": 13.390979766845703,
+            "right": 334.9423408508301,
+            "width": 321.5513610839844,
+            "height": 493.5615539550781
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -16,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -16,
+            "angle": -0.7818308264949211,
+            "scale": 1.0000000987015,
+            "opacity": 1,
+            "left": 10.171650886535645,
+            "right": 332.8283281326294,
+            "width": 322.65667724609375,
+            "height": 494.2662353515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 24,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -4,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -8,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -12,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -16,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -16,
+            "angle": -0.7818308264949211,
+            "scale": 1.0000000987015,
+            "opacity": 1,
+            "left": 10.171650886535645,
+            "right": 332.8283281326294,
+            "width": 322.65667724609375,
+            "height": 494.2662353515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -16,
+            "angle": -0.7818308264949211,
+            "scale": 1.0000000987015,
+            "opacity": 1,
+            "left": 10.171650886535645,
+            "right": 332.8283281326294,
+            "width": 322.65667724609375,
+            "height": 494.2662353515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -24,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 40,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -6.666666666666667,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -13.333333333333334,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -13.3333,
+            "angle": -0.6515303056619407,
+            "scale": 0.9999996530700449,
+            "opacity": 1,
+            "left": 13.390979766845703,
+            "right": 334.9423408508301,
+            "width": 321.5513610839844,
+            "height": 493.5615539550781
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -26.666666666666668,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -33.333333333333336,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -26.6667,
+            "angle": -1.3030532490878328,
+            "scale": 0.9999996009846003,
+            "opacity": 1,
+            "left": -2.697270631790161,
+            "right": 324.36391711235046,
+            "width": 327.0611877441406,
+            "height": 497.059326171875
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -33.3333,
+            "angle": -1.6288174489405949,
+            "scale": 1.0000000548656787,
+            "opacity": 1,
+            "left": -10.73346996307373,
+            "right": 319.06679248809814,
+            "width": 329.8002624511719,
+            "height": 498.78411865234375
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 60,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -10,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -30,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -30,
+            "angle": -1.4659345176923027,
+            "scale": 1.0000002881758385,
+            "opacity": 1,
+            "left": -6.716033935546875,
+            "right": 321.7160339355469,
+            "width": 328.43206787109375,
+            "height": 497.9237060546875
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -50,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -40,
+            "angle": -1.954583774770203,
+            "scale": 0.9999998233186294,
+            "opacity": 1,
+            "left": -18.76435661315918,
+            "right": 313.7643299102783,
+            "width": 332.5286865234375,
+            "height": 500.4927978515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -60,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -50,
+            "angle": -2.443230694640242,
+            "scale": 1.0000000502756234,
+            "opacity": 1,
+            "left": -30.800586700439453,
+            "right": 305.80060958862305,
+            "width": 336.6011962890625,
+            "height": 503.02545166015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 120,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -60,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -40,
+            "angle": -1.954583774770203,
+            "scale": 0.9999998233186294,
+            "opacity": 1,
+            "left": -18.76435661315918,
+            "right": 313.7643299102783,
+            "width": 332.5286865234375,
+            "height": 500.4927978515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -80,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -60,
+            "angle": -2.9318726786656204,
+            "scale": 0.9999999412666232,
+            "opacity": 1,
+            "left": -42.8245735168457,
+            "right": 297.8245964050293,
+            "width": 340.649169921875,
+            "height": 505.52154541015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -100,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -80,
+            "angle": -3.909167721177447,
+            "scale": 0.9999996159594313,
+            "opacity": 1,
+            "left": -66.83524322509766,
+            "right": 281.8352279663086,
+            "width": 348.67047119140625,
+            "height": 510.40325927734375
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -120,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -100,
+            "angle": -4.886458399240824,
+            "scale": 0.999999542065375,
+            "opacity": 1,
+            "left": -90.7951889038086,
+            "right": 265.79520416259766,
+            "width": 356.59039306640625,
+            "height": 515.1363525390625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 8,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 1.3333333333333333,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 2.6666666666666665,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 4,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 5.333333333333333,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 6.666666666666667,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 8,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 16,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 2.6666666666666665,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 5.333333333333333,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 8,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 10.666666666666666,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 13.333333333333334,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -385.667,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -387.6483154296875,
+            "right": -8.68505859375,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 16,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -383,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -384.98162841796875,
+            "right": -6.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 24,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 4,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 8,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 12,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 16,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -383,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -384.98162841796875,
+            "right": -6.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -383,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -384.98162841796875,
+            "right": -6.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 24,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 40,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 6.666666666666667,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 13.333333333333334,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -385.667,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -387.6483154296875,
+            "right": -8.68505859375,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 26.666666666666668,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 33.333333333333336,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -372.333,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -374.31494140625,
+            "right": 4.6483154296875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 4.6483154296875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -365.667,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -367.6483154296875,
+            "right": 11.31494140625,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 11.31494140625,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 60,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 10,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 30,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -369,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -370.98162841796875,
+            "right": 7.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 7.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 50,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -359,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -360.98162841796875,
+            "right": 17.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 17.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 60,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -349,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -350.98162841796875,
+            "right": 27.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 27.98162841796875,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 120,
+      "origin": "title",
+      "duration": 1200,
+      "samples": [
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 60,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -359,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -360.98162841796875,
+            "right": 17.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 17.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 80,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -339,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -340.98162841796875,
+            "right": 37.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 37.98162841796875,
+          "returningOverlapWidth": 8.48162841796875
+        },
+        {
+          "distance": 100,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -319,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -320.98162841796875,
+            "right": 57.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 57.98162841796875,
+          "returningOverlapWidth": 28.48162841796875
+        },
+        {
+          "distance": 120,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -299,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -300.98162841796875,
+            "right": 77.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 77.98162841796875,
+          "returningOverlapWidth": 48.48162841796875
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 60,
+      "origin": "image",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": -10,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -30,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -30,
+            "angle": -1.4659345176923027,
+            "scale": 1.0000002881758385,
+            "opacity": 1,
+            "left": -6.716033935546875,
+            "right": 321.7160339355469,
+            "width": 328.43206787109375,
+            "height": 497.9237060546875
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -40,
+            "angle": -1.954583774770203,
+            "scale": 0.9999998233186294,
+            "opacity": 1,
+            "left": -18.76435661315918,
+            "right": 313.7643299102783,
+            "width": 332.5286865234375,
+            "height": 500.4927978515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -50,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -50,
+            "angle": -2.443230694640242,
+            "scale": 1.0000000502756234,
+            "opacity": 1,
+            "left": -30.800586700439453,
+            "right": 305.80060958862305,
+            "width": 336.6011962890625,
+            "height": 503.02545166015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -60,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -60,
+            "angle": -2.9318726786656204,
+            "scale": 0.9999999412666232,
+            "opacity": 1,
+            "left": -42.8245735168457,
+            "right": 297.8245964050293,
+            "width": 340.649169921875,
+            "height": 505.52154541015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 60,
+      "origin": "body",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": -10,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -30,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -30,
+            "angle": -1.4659345176923027,
+            "scale": 1.0000002881758385,
+            "opacity": 1,
+            "left": -6.716033935546875,
+            "right": 321.7160339355469,
+            "width": 328.43206787109375,
+            "height": 497.9237060546875
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -40,
+            "angle": -1.954583774770203,
+            "scale": 0.9999998233186294,
+            "opacity": 1,
+            "left": -18.76435661315918,
+            "right": 313.7643299102783,
+            "width": 332.5286865234375,
+            "height": 500.4927978515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -50,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -50,
+            "angle": -2.443230694640242,
+            "scale": 1.0000000502756234,
+            "opacity": 1,
+            "left": -30.800586700439453,
+            "right": 305.80060958862305,
+            "width": 336.6011962890625,
+            "height": 503.02545166015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -60,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -60,
+            "angle": -2.9318726786656204,
+            "scale": 0.9999999412666232,
+            "opacity": 1,
+            "left": -42.8245735168457,
+            "right": 297.8245964050293,
+            "width": 340.649169921875,
+            "height": 505.52154541015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 60,
+      "origin": "read",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": -10,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -30,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -50,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -60,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/stories/bitcoin",
+        "title": null,
+        "active": null,
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 60,
+      "origin": "image",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": 10,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 30,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -369,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -370.98162841796875,
+            "right": 7.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 7.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -359,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -360.98162841796875,
+            "right": 17.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 17.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 50,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -349,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -350.98162841796875,
+            "right": 27.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 27.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 60,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -339,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -340.98162841796875,
+            "right": 37.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 37.98162841796875,
+          "returningOverlapWidth": 8.48162841796875
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 60,
+      "origin": "body",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": 10,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 30,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -369,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -370.98162841796875,
+            "right": 7.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 7.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -359,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -360.98162841796875,
+            "right": 17.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 17.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 50,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -349,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -350.98162841796875,
+            "right": 27.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 27.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 60,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -339,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -340.98162841796875,
+            "right": 37.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 37.98162841796875,
+          "returningOverlapWidth": 8.48162841796875
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 60,
+      "origin": "read",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": 10,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 30,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 50,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 60,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/stories/england-medication",
+        "title": null,
+        "active": null,
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 60,
+      "origin": "image",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": -10,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -30,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -30,
+            "angle": -1.4659345176923027,
+            "scale": 1.0000002881758385,
+            "opacity": 1,
+            "left": -6.716033935546875,
+            "right": 321.7160339355469,
+            "width": 328.43206787109375,
+            "height": 497.9237060546875
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -50,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -40,
+            "angle": -1.954583774770203,
+            "scale": 0.9999998233186294,
+            "opacity": 1,
+            "left": -18.76435661315918,
+            "right": 313.7643299102783,
+            "width": 332.5286865234375,
+            "height": 500.4927978515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -60,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -50,
+            "angle": -2.443230694640242,
+            "scale": 1.0000000502756234,
+            "opacity": 1,
+            "left": -30.800586700439453,
+            "right": 305.80060958862305,
+            "width": 336.6011962890625,
+            "height": 503.02545166015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 60,
+      "origin": "body",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": -10,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -30,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -20,
+            "angle": -0.9772894775988972,
+            "scale": 1.0000004657859967,
+            "opacity": 1,
+            "left": 5.344233512878418,
+            "right": 329.6557569503784,
+            "width": 324.3115234375,
+            "height": 495.31842041015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -30,
+            "angle": -1.4659345176923027,
+            "scale": 1.0000002881758385,
+            "opacity": 1,
+            "left": -6.716033935546875,
+            "right": 321.7160339355469,
+            "width": 328.43206787109375,
+            "height": 497.9237060546875
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -50,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -40,
+            "angle": -1.954583774770203,
+            "scale": 0.9999998233186294,
+            "opacity": 1,
+            "left": -18.76435661315918,
+            "right": 313.7643299102783,
+            "width": 332.5286865234375,
+            "height": 500.4927978515625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -60,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": -50,
+            "angle": -2.443230694640242,
+            "scale": 1.0000000502756234,
+            "opacity": 1,
+            "left": -30.800586700439453,
+            "right": 305.80060958862305,
+            "width": 336.6011962890625,
+            "height": 503.02545166015625
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 60,
+      "origin": "read",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": -10,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -20,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -30,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -40,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -50,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": -60,
+          "url": "/feed",
+          "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": null,
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 60,
+      "origin": "image",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": 10,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 30,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -369,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -370.98162841796875,
+            "right": 7.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 7.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 50,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -359,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -360.98162841796875,
+            "right": 17.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 17.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 60,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -349,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -350.98162841796875,
+            "right": 27.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 27.98162841796875,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 60,
+      "origin": "body",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": 10,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 30,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -379,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -380.98162841796875,
+            "right": -2.01837158203125,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -369,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -370.98162841796875,
+            "right": 7.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 7.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 50,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -359,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -360.98162841796875,
+            "right": 17.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 17.98162841796875,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 60,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -349,
+            "angle": -7.72057287388049,
+            "scale": 0.9999999735944998,
+            "opacity": 1,
+            "left": -350.98162841796875,
+            "right": 27.98162841796875,
+            "width": 378.9632568359375,
+            "height": 528.0103759765625
+          },
+          "returningVisibleWidth": 27.98162841796875,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": null,
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 60,
+      "origin": "read",
+      "duration": 2000,
+      "samples": [
+        {
+          "distance": 10,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 20,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 30,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 40,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 50,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        },
+        {
+          "distance": 60,
+          "url": "/feed",
+          "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+          "active": {
+            "x": 0,
+            "angle": 0,
+            "scale": 1,
+            "opacity": 1,
+            "left": 29.5,
+            "right": 345.5,
+            "width": 316,
+            "height": 490
+          },
+          "returning": {
+            "x": -399,
+            "angle": 0,
+            "scale": 0.900285,
+            "opacity": 0,
+            "left": -353.7449951171875,
+            "right": -69.25497436523438,
+            "width": 284.4900207519531,
+            "height": 441.1396179199219
+          },
+          "returningVisibleWidth": 0,
+          "returningOverlapWidth": 0
+        }
+      ],
+      "released": {
+        "url": "/feed",
+        "title": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화",
+        "active": {
+          "x": 0,
+          "angle": 0,
+          "scale": 1,
+          "opacity": 1,
+          "left": 29.5,
+          "right": 345.5,
+          "width": 316,
+          "height": 490
+        },
+        "returning": {
+          "x": -399,
+          "angle": 0,
+          "scale": 0.900285,
+          "opacity": 0,
+          "left": -353.7449951171875,
+          "right": -69.25497436523438,
+          "width": 284.4900207519531,
+          "height": 441.1396179199219
+        },
+        "returningVisibleWidth": 0,
+        "returningOverlapWidth": 0
+      }
+    }
+  ]
+}

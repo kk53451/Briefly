@@ -1,0 +1,12 @@
+{
+  "home": "/",
+  "feed": "/feed",
+  "settings": "/settings",
+  "topics": "/topics",
+  "playlist": "/playlist",
+  "comments": "/comments?issue=chatgpt",
+  "onboarding": "/onboarding?step=interests",
+  "podcasts": "/podcasts",
+  "article": "/article",
+  "reading": "/reading-settings"
+}

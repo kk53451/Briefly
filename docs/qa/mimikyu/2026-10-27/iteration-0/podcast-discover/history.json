@@ -1,0 +1,38 @@
+[
+  {
+    "iteration": 0,
+    "overall_match": 44.2,
+    "bg_match": null,
+    "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-discover\\v0_diff_heatmap.png",
+    "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-discover\\v0_diff_overlay.png",
+    "regions": {
+      "top-left": 46.9,
+      "top-center": 45.0,
+      "top-right": 48.4,
+      "mid-left": 29.6,
+      "mid-center": 32.4,
+      "mid-right": 36.8,
+      "bot-left": 60.4,
+      "bot-center": 52.3,
+      "bot-right": 45.6
+    }
+  },
+  {
+    "iteration": 0,
+    "overall_match": 43.7,
+    "bg_match": null,
+    "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-discover\\v0_diff_heatmap.png",
+    "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-discover\\v0_diff_overlay.png",
+    "regions": {
+      "top-left": 45.9,
+      "top-center": 45.0,
+      "top-right": 47.4,
+      "mid-left": 29.6,
+      "mid-center": 32.4,
+      "mid-right": 36.8,
+      "bot-left": 59.4,
+      "bot-center": 52.3,
+      "bot-right": 44.6
+    }
+  }
+]

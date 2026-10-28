@@ -1,0 +1,26 @@
+{
+  "builtAt": "2026-10-28T10:50:46.989Z",
+  "apk": "C:/BrieflyReleaseEvidence/sign-in-motion-20261028/briefly-sign-in-motion-release.apk",
+  "sha256": "9363c23068f9078ed01119bb5217f50473701bb34c40d9f5f65be0270c7e66f9",
+  "bytes": 53367834,
+  "sourceFingerprint": "86d1b85e607dea43cb6b7182a9b33b22e6a11bfed8ff00184babed465613e19c",
+  "changed": [
+    "src/app/_layout.tsx",
+    "src/app/sign-in.tsx",
+    "src/ui/CompletionMark.tsx",
+    "src/ui/FeedBuildingScreen.tsx",
+    "src/ui/ScreenSwap.tsx",
+    "src/ui/SignInButton.tsx",
+    "src/ui/motion.tsx"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "buildResult": "BUILD SUCCESSFUL in 1m 17s",
+  "installed": {
+    "verifiedAt": "2026-10-28T10:50:46.990Z",
+    "sha256": "9363c23068f9078ed01119bb5217f50473701bb34c40d9f5f65be0270c7e66f9",
+    "packagePath": "/data/app/com.briefly.preview-v6p-8EJg-Q6Wn5vvgB-uPA==/base.apk",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "width": 375,
+    "height": 812,
+    "errors": [],
+    "card": {
+      "x": 12,
+      "y": 100,
+      "width": 351,
+      "height": 546
+    },
+    "previous": {
+      "x": 123.5,
+      "y": 656,
+      "width": 52,
+      "height": 52
+    },
+    "next": {
+      "x": 199.5,
+      "y": 656,
+      "width": 52,
+      "height": 52
+    },
+    "nav": {
+      "x": 0,
+      "y": 722,
+      "width": 375,
+      "height": 56
+    },
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "height": 640,
+    "errors": [],
+    "card": {
+      "x": 12,
+      "y": 100,
+      "width": 296,
+      "height": 374
+    },
+    "previous": {
+      "x": 96,
+      "y": 484,
+      "width": 52,
+      "height": 52
+    },
+    "next": {
+      "x": 172,
+      "y": 484,
+      "width": 52,
+      "height": 52
+    },
+    "nav": {
+      "x": 0,
+      "y": 550,
+      "width": 320,
+      "height": 56
+    },
+    "overflow": false
+  },
+  {
+    "width": 414,
+    "height": 896,
+    "errors": [],
+    "card": {
+      "x": 12,
+      "y": 100,
+      "width": 390,
+      "height": 630
+    },
+    "previous": {
+      "x": 143,
+      "y": 740,
+      "width": 52,
+      "height": 52
+    },
+    "next": {
+      "x": 219,
+      "y": 740,
+      "width": 52,
+      "height": 52
+    },
+    "nav": {
+      "x": 0,
+      "y": 806,
+      "width": 414,
+      "height": 56
+    },
+    "overflow": false
+  }
+]

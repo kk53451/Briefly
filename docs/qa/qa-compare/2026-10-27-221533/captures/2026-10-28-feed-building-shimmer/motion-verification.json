@@ -1,0 +1,359 @@
+{
+  "verifiedAt": "2026-10-28T09:12:53.940Z",
+  "nativeVideoSamples": {
+    "fps": 5,
+    "region": {
+      "left": 290,
+      "top": 632,
+      "width": 266,
+      "height": 2
+    },
+    "firstRightwardPass": [
+      {
+        "frame": "frame-001.png",
+        "maxRed": 104,
+        "peakX": 405
+      },
+      {
+        "frame": "frame-002.png",
+        "maxRed": 104,
+        "peakX": 448
+      },
+      {
+        "frame": "frame-003.png",
+        "maxRed": 104,
+        "peakX": 491
+      },
+      {
+        "frame": "frame-004.png",
+        "maxRed": 104,
+        "peakX": 534
+      }
+    ],
+    "allSamples": [
+      {
+        "frame": "frame-001.png",
+        "maxRed": 104,
+        "peakX": 405
+      },
+      {
+        "frame": "frame-002.png",
+        "maxRed": 104,
+        "peakX": 448
+      },
+      {
+        "frame": "frame-003.png",
+        "maxRed": 104,
+        "peakX": 491
+      },
+      {
+        "frame": "frame-004.png",
+        "maxRed": 104,
+        "peakX": 534
+      },
+      {
+        "frame": "frame-005.png",
+        "maxRed": 86,
+        "peakX": 554
+      },
+      {
+        "frame": "frame-006.png",
+        "maxRed": 58,
+        "peakX": 295
+      },
+      {
+        "frame": "frame-007.png",
+        "maxRed": 93,
+        "peakX": 290
+      },
+      {
+        "frame": "frame-008.png",
+        "maxRed": 105,
+        "peakX": 319
+      },
+      {
+        "frame": "frame-009.png",
+        "maxRed": 104,
+        "peakX": 363
+      },
+      {
+        "frame": "frame-010.png",
+        "maxRed": 104,
+        "peakX": 405
+      },
+      {
+        "frame": "frame-011.png",
+        "maxRed": 104,
+        "peakX": 448
+      },
+      {
+        "frame": "frame-012.png",
+        "maxRed": 104,
+        "peakX": 491
+      },
+      {
+        "frame": "frame-013.png",
+        "maxRed": 104,
+        "peakX": 533
+      },
+      {
+        "frame": "frame-014.png",
+        "maxRed": 89,
+        "peakX": 555
+      },
+      {
+        "frame": "frame-015.png",
+        "maxRed": 58,
+        "peakX": 551
+      },
+      {
+        "frame": "frame-016.png",
+        "maxRed": 89,
+        "peakX": 290
+      },
+      {
+        "frame": "frame-017.png",
+        "maxRed": 105,
+        "peakX": 316
+      },
+      {
+        "frame": "frame-018.png",
+        "maxRed": 104,
+        "peakX": 359
+      },
+      {
+        "frame": "frame-019.png",
+        "maxRed": 104,
+        "peakX": 401
+      },
+      {
+        "frame": "frame-020.png",
+        "maxRed": 104,
+        "peakX": 444
+      },
+      {
+        "frame": "frame-021.png",
+        "maxRed": 104,
+        "peakX": 487
+      },
+      {
+        "frame": "frame-022.png",
+        "maxRed": 104,
+        "peakX": 530
+      },
+      {
+        "frame": "frame-023.png",
+        "maxRed": 89,
+        "peakX": 555
+      },
+      {
+        "frame": "frame-024.png",
+        "maxRed": 58,
+        "peakX": 295
+      },
+      {
+        "frame": "frame-025.png",
+        "maxRed": 89,
+        "peakX": 290
+      },
+      {
+        "frame": "frame-026.png",
+        "maxRed": 104,
+        "peakX": 315
+      },
+      {
+        "frame": "frame-027.png",
+        "maxRed": 104,
+        "peakX": 359
+      },
+      {
+        "frame": "frame-028.png",
+        "maxRed": 104,
+        "peakX": 401
+      },
+      {
+        "frame": "frame-029.png",
+        "maxRed": 104,
+        "peakX": 444
+      },
+      {
+        "frame": "frame-030.png",
+        "maxRed": 104,
+        "peakX": 487
+      },
+      {
+        "frame": "frame-031.png",
+        "maxRed": 104,
+        "peakX": 530
+      },
+      {
+        "frame": "frame-032.png",
+        "maxRed": 89,
+        "peakX": 555
+      },
+      {
+        "frame": "frame-033.png",
+        "maxRed": 58,
+        "peakX": 295
+      },
+      {
+        "frame": "frame-034.png",
+        "maxRed": 89,
+        "peakX": 290
+      },
+      {
+        "frame": "frame-035.png",
+        "maxRed": 104,
+        "peakX": 315
+      },
+      {
+        "frame": "frame-036.png",
+        "maxRed": 104,
+        "peakX": 359
+      },
+      {
+        "frame": "frame-037.png",
+        "maxRed": 104,
+        "peakX": 401
+      },
+      {
+        "frame": "frame-038.png",
+        "maxRed": 104,
+        "peakX": 444
+      },
+      {
+        "frame": "frame-039.png",
+        "maxRed": 104,
+        "peakX": 483
+      },
+      {
+        "frame": "frame-040.png",
+        "maxRed": 104,
+        "peakX": 530
+      },
+      {
+        "frame": "frame-041.png",
+        "maxRed": 93,
+        "peakX": 555
+      },
+      {
+        "frame": "frame-042.png",
+        "maxRed": 58,
+        "peakX": 295
+      },
+      {
+        "frame": "frame-043.png",
+        "maxRed": 89,
+        "peakX": 290
+      },
+      {
+        "frame": "frame-044.png",
+        "maxRed": 104,
+        "peakX": 312
+      },
+      {
+        "frame": "frame-045.png",
+        "maxRed": 104,
+        "peakX": 355
+      },
+      {
+        "frame": "frame-046.png",
+        "maxRed": 104,
+        "peakX": 398
+      },
+      {
+        "frame": "frame-047.png",
+        "maxRed": 104,
+        "peakX": 441
+      },
+      {
+        "frame": "frame-048.png",
+        "maxRed": 104,
+        "peakX": 483
+      },
+      {
+        "frame": "frame-049.png",
+        "maxRed": 104,
+        "peakX": 527
+      },
+      {
+        "frame": "frame-050.png",
+        "maxRed": 93,
+        "peakX": 555
+      },
+      {
+        "frame": "frame-051.png",
+        "maxRed": 58,
+        "peakX": 551
+      },
+      {
+        "frame": "frame-052.png",
+        "maxRed": 87,
+        "peakX": 290
+      },
+      {
+        "frame": "frame-053.png",
+        "maxRed": 104,
+        "peakX": 312
+      },
+      {
+        "frame": "frame-054.png",
+        "maxRed": 104,
+        "peakX": 355
+      },
+      {
+        "frame": "frame-055.png",
+        "maxRed": 104,
+        "peakX": 398
+      },
+      {
+        "frame": "frame-056.png",
+        "maxRed": 104,
+        "peakX": 441
+      },
+      {
+        "frame": "frame-057.png",
+        "maxRed": 104,
+        "peakX": 483
+      },
+      {
+        "frame": "frame-058.png",
+        "maxRed": 104,
+        "peakX": 527
+      },
+      {
+        "frame": "frame-059.png",
+        "maxRed": 93,
+        "peakX": 555
+      },
+      {
+        "frame": "frame-060.png",
+        "maxRed": 58,
+        "peakX": 291
+      }
+    ]
+  },
+  "staticCaptureRegions": [
+    {
+      "name": "header-title",
+      "rect": {
+        "left": 0,
+        "top": 63,
+        "width": 1080,
+        "height": 837
+      },
+      "changedChannels": 0
+    },
+    {
+      "name": "bottom-safe-area",
+      "rect": {
+        "left": 0,
+        "top": 1450,
+        "width": 1080,
+        "height": 770
+      },
+      "changedChannels": 0
+    }
+  ],
+  "scope": "Confirms a moving highlight rather than uniform opacity pulsing. Excludes OS status bar; no frame performance or whole-screen pixel score."
+}

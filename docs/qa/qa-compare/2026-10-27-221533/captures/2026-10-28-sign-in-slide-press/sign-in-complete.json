@@ -1,0 +1,24 @@
+{
+  "screen": "sign-in-complete",
+  "route": "/sign-in?preview=complete",
+  "actual": "sign-in-complete.png",
+  "capturedAt": "2026-10-28T14:25:11.907Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "16760cfa6e2ea96d392efe1c276404f1eeef89aca1cc9220a081a96e2541e6fe",
+  "raw": true,
+  "notes": [
+    "Login-only center-to-side loader and compressed completion mark. No authentication."
+  ]
+}

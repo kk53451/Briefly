@@ -1,0 +1,13 @@
+{
+  "screens": 30,
+  "dimensions": [
+    1080,
+    2220
+  ],
+  "hashMismatches": [],
+  "builds": {
+    "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867": 24,
+    "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00": 6
+  },
+  "resized": false
+}

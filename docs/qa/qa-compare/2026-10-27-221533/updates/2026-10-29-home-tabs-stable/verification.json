@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-10-28T15:37:25.501Z",
+  "lint": "passed",
+  "typecheck": "passed",
+  "webExportRoutes": 59,
+  "browserScenarios": 13,
+  "browserResult": "passed",
+  "sourceFilesMatched": 227,
+  "productFilesChanged": [
+    "src/app/index.tsx",
+    "src/data/feed-catalog.ts"
+  ],
+  "installedApkHashVerified": true,
+  "nativeLayoutEvidence": "captures/2026-10-29-home-tabs-stable/layout-verification.json",
+  "nativeSequence": [
+    "hot",
+    "sports",
+    "science",
+    "scroll",
+    "scroll"
+  ],
+  "scienceAndHealthStoriesEach": 8,
+  "newFictionalStories": 14,
+  "videoFrames": 200,
+  "sourceFrameTimestampsPreserved": true,
+  "performance": "No new frame-time benchmark."
+}

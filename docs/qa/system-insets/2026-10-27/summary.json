@@ -1,0 +1,47 @@
+{
+  "verifiedAt": "2026-10-27T05:30:11.757Z",
+  "distinctPassed": 25,
+  "sources": [
+    {
+      "file": "browser-results.json",
+      "kind": "combined original run",
+      "stats": {
+        "startTime": "2026-10-27T05:25:23.727Z",
+        "duration": 146016.535,
+        "expected": 24,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0
+      },
+      "acceptedSuite": "feed.spec.ts",
+      "acceptedPassed": 20
+    },
+    {
+      "file": "browser-system-insets-final.json",
+      "kind": "targeted final rerun",
+      "stats": {
+        "startTime": "2026-10-27T05:29:12.007Z",
+        "duration": 13882.199,
+        "expected": 5,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "acceptedSuite": "system-insets.spec.ts",
+      "acceptedPassed": 5
+    }
+  ],
+  "qualification": "25 distinct passing scenarios across the original feed suite and the corrected targeted system-insets rerun. A single final all-25 rerun was not performed.",
+  "originalFailure": "The test expected 72px for podcast image pixels; the 72px frame includes a 1px border on each side, so the inner image is 70px. The final test checks both dimensions. No application source change was needed for this failure.",
+  "additionalRegression": "375x680 produces a 370px card, above the former 360px scroll threshold. The final test verifies that the new content-based threshold enables scrolling to Read while preserving the image aspect ratio.",
+  "checks": {
+    "testFileEslint": "passed",
+    "typecheck": "passed"
+  },
+  "measurementFiles": [
+    "baseline.json",
+    "after.json",
+    "comparison.json"
+  ],
+  "baselineFailureEvidence": "browser-red.json"
+}

@@ -1,0 +1,374 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/e8e5d247-869b-4470-a2f0-7ddc7b08ca4f";
+const imgGroup = `${assetPathPrefix}/20ffe.png`;
+const imgSize44Px = `${assetPathPrefix}/62c92.png`;
+const imgFrame = `${assetPathPrefix}/ff690.svg`;
+const imgLinearArrowsArrowLeft = `${assetPathPrefix}/4db61.svg`;
+const imgLinearMessagesConversationChatLine = `${assetPathPrefix}/b193b.svg`;
+const imgLinearElectronicDevicesHeadphonesRound = `${assetPathPrefix}/4c4dd.svg`;
+const imgLinearSchoolBookmark = `${assetPathPrefix}/f5a07.svg`;
+const imgEllipse25 = `${assetPathPrefix}/32d6e.svg`;
+const imgLinearVideoAudioSoundRepeatOne = `${assetPathPrefix}/067f5.svg`;
+const imgLinearVideoAudioSoundRewind10SecondsBack = `${assetPathPrefix}/f4620.svg`;
+const imgBoldVideoAudioSoundPlayCircle = `${assetPathPrefix}/9abe2.svg`;
+const imgLinearVideoAudioSoundRewind10SecondsForward = `${assetPathPrefix}/90d38.svg`;
+const imgLinearVideoAudioSoundLibrary = `${assetPathPrefix}/3154c.svg`;
+const imgBattery = `${assetPathPrefix}/8193a.svg`;
+const imgWifi = `${assetPathPrefix}/95e71.svg`;
+const imgCellularConnection = `${assetPathPrefix}/210d9.svg`;
+const imgLinearMessagesConversationClose = `${assetPathPrefix}/23d68.svg`;
+const imgLinearEssentionalUiDotsDrag = `${assetPathPrefix}/4f4a7.svg`;
+
+export default function Frame() {
+  return (
+    <div className="bg-[var(--neutral\/background\/fill\/200,#171717)] overflow-clip relative rounded-[40px] size-full" data-node-id="8201:29141" data-name="Frame">
+      <div className="absolute contents inset-0" data-node-id="8201:29142" data-name="Group">
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgGroup} />
+        <div className="absolute backdrop-blur-[50px] bg-[rgba(0,0,0,0.2)] inset-0" data-node-id="8201:29144" data-name="Rectangle" />
+      </div>
+      <div className="-translate-x-1/2 absolute bottom-0 content-stretch flex flex-col items-start left-1/2 w-[375px]" data-node-id="8201:29145" data-name="Tool Bar / Base">
+        <div className="h-[52px] relative shrink-0 w-[375px]" data-node-id="I8201:29145;6209:51306" data-name="Frame">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFrame} />
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/900,black)] content-stretch flex h-[56px] items-center justify-between pt-[12px] px-[16px] relative shrink-0 w-full" data-node-id="I8201:29145;6209:51310" data-name="Auto Layout Horizontal">
+          <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29145;6209:51473" data-name="Element 1">
+            <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29145;6209:51473;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearArrowsArrowLeft} />
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[20px] items-center relative shrink-0" data-node-id="I8201:29145;6209:51337">
+            <div className="bg-[var(--neutral\/background\/alpha\/primary\/200,rgba(255,255,255,0.2))] border border-[rgba(255,255,255,0.2)] border-solid content-stretch flex gap-[8px] items-center px-[var(--units\/4-point\/unit-120,12px)] py-[var(--units\/4-point\/unit-80,8px)] relative rounded-[34px] shrink-0" data-node-id="I8201:29145;6209:51933">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29145;6209:51934" data-name="icons">
+                <div className="relative shrink-0 size-[20px]" data-node-id="I8201:29145;6209:51934;1370:18041" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearMessagesConversationChatLine} />
+                </div>
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans:Medium'] font-medium justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--neutral\/foreground\/fill\/900,white)] whitespace-nowrap" data-node-id="I8201:29145;6209:51935">
+                <p className="leading-[20px]">125</p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29145;6209:52037" data-name="Element 3">
+              <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29145;6209:52037;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearElectronicDevicesHeadphonesRound} />
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-[24px]" data-node-id="I8201:29145;6289:12513" data-name="Right">
+              <div className="[word-break:break-word] flex flex-col font-['Slabo_13px:Regular'] justify-center leading-[0] not-italic relative shrink-0 text-[20px] text-[color:var(--neutral\/foreground\/fill\/900,white)] text-center whitespace-nowrap" data-node-id="I8201:29145;6289:12513;2100:4878">
+                <p className="leading-[normal]">Aa</p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29145;6209:51589" data-name="Element 2">
+              <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29145;6209:51589;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearSchoolBookmark} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--neutral\/background\/fill\/900,black)] h-[34px] relative shrink-0 w-full" data-node-id="I8201:29145;6209:51315" data-name="System / Footer">
+          <div className="absolute bg-[var(--neutral\/foreground\/fill\/900,white)] inset-[58.82%_32.27%_23.53%_32.27%] rounded-[3px]" data-node-id="I8201:29145;6209:51315;1303:17243" data-name="home indicator" />
+        </div>
+      </div>
+      <div className="-translate-x-1/2 absolute content-stretch flex flex-col items-start left-1/2 top-[589px]" data-node-id="8201:29146" data-name="Auto Layout Vertical">
+        <div className="content-stretch flex flex-col gap-[5px] items-start px-[20px] py-[8px] relative shrink-0 w-[375px]" data-node-id="8201:29147" data-name="Auto Layout Vertical">
+          <div className="content-stretch flex flex-col gap-[8px] isolate items-start relative shrink-0 w-full" data-node-id="8201:29148" data-name="Progress=50%">
+            <div className="content-stretch flex items-center relative shrink-0 w-full z-[2]" data-node-id="I8201:29148;1908:2536" data-name="Auto Layout Horizontal">
+              <div className="bg-[var(--neutral\/foreground\/fill\/900,white)] h-[4px] mr-[-12px] relative rounded-[2px] shrink-0 w-[160px]" data-node-id="I8201:29148;1908:2537" />
+              <div className="relative shrink-0 size-[12px]" data-node-id="I8201:29148;1908:2538">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse25} />
+              </div>
+            </div>
+            <div className="-translate-y-1/2 absolute bg-[var(--neutral\/background\/alpha\/tertiary\/200,rgba(233,233,233,0.3))] h-[4px] left-0 right-0 rounded-[11px] top-1/2 z-[1]" data-node-id="I8201:29148;1908:2539" data-name="Rectangle" />
+          </div>
+          <div className="[word-break:break-word] content-stretch flex font-['Plus_Jakarta_Sans:Bold'] font-bold items-center justify-between leading-[0] relative shrink-0 text-[12px] text-[color:var(--neutral\/foreground\/fill\/900,white)] w-full whitespace-nowrap" data-node-id="8201:29149" data-name="Auto Layout Horizontal">
+            <div className="flex flex-col justify-center overflow-hidden relative shrink-0 text-ellipsis" data-node-id="8201:29150">
+              <p className="leading-[16px]">00:25</p>
+            </div>
+            <div className="flex flex-col justify-center overflow-hidden relative shrink-0 text-ellipsis text-right" data-node-id="8201:29151">
+              <p className="leading-[16px]">10:25</p>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex items-center justify-between pb-[16px] pt-[4px] px-[24px] relative shrink-0 w-[375px]" data-node-id="8201:29152" data-name="Auto Layout Horizontal">
+          <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="8201:29153" data-name="Size=28px">
+            <div className="relative shrink-0 size-[28px]" data-node-id="I8201:29153;1467:14684" data-name="Linear / Video, Audio, Sound / Full Screen">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearVideoAudioSoundRepeatOne} />
+            </div>
+          </div>
+          <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="8201:29154" data-name="Size=36px">
+            <div className="relative shrink-0 size-[36px]" data-node-id="I8201:29154;1370:18053" data-name="Linear / Video, Audio, Sound / Full Screen">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearVideoAudioSoundRewind10SecondsBack} />
+            </div>
+          </div>
+          <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="8201:29155" data-name="Size=64px">
+            <div className="relative shrink-0 size-[64px]" data-node-id="I8201:29155;1442:12247" data-name="Linear / Video, Audio, Sound / Full Screen">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBoldVideoAudioSoundPlayCircle} />
+            </div>
+          </div>
+          <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="8201:29156" data-name="Size=36px">
+            <div className="relative shrink-0 size-[36px]" data-node-id="I8201:29156;1370:18053" data-name="Linear / Video, Audio, Sound / Full Screen">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearVideoAudioSoundRewind10SecondsForward} />
+            </div>
+          </div>
+          <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="8201:29157" data-name="Size=28px">
+            <div className="relative shrink-0 size-[28px]" data-node-id="I8201:29157;1467:14684" data-name="Linear / Video, Audio, Sound / Full Screen">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearVideoAudioSoundLibrary} />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute content-stretch flex flex-col items-start left-0 top-0" data-node-id="8201:29158" data-name="Auto Layout Vertical">
+        <div className="backdrop-blur-[25px] content-stretch flex flex-col items-center overflow-clip px-[var(--0px,0px)] py-[var(--units\/4-point\/unit-0,0px)] relative shrink-0 w-[375px]" data-node-id="8201:29159" data-name="Type=Default">
+          <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="I8201:29159;1871:13436" data-name="Device=iPhone (Notch)">
+            <div className="h-[44px] relative shrink-0 w-full" data-node-id="I8201:29159;1871:13436;1582:3372" data-name="Status Bar">
+              <div className="absolute h-[22px] left-[26px] top-[15px] w-[54px]" data-node-id="I8201:29159;1871:13436;1582:3373" data-name="Time">
+                <p className="[word-break:break-word] absolute font-['SF_Pro_Text:Semibold'] leading-[22px] left-0 not-italic right-0 text-[17px] text-[color:var(--neutral\/foreground\/fill\/900,white)] text-center top-[calc(50%-11px)]" data-node-id="I8201:29159;1871:13436;1582:3374">
+                  13:07
+                </p>
+              </div>
+              <div className="absolute h-[13px] right-[26.34px] top-[19.33px] w-[27.328px]" data-node-id="I8201:29159;1871:13436;1582:3375" data-name="Battery">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBattery} />
+              </div>
+              <div className="absolute h-[12px] right-[61px] top-[20px] w-[17px]" data-node-id="I8201:29159;1871:13436;1582:3379" data-name="Wifi">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWifi} />
+              </div>
+              <div className="absolute h-[12px] right-[85.4px] top-[20px] w-[19.2px]" data-node-id="I8201:29159;1871:13436;1582:3383" data-name="Cellular Connection">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCellularConnection} />
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex h-[52px] items-center justify-between relative shrink-0 w-full" data-node-id="I8201:29159;1878:4577" data-name="Auto Snap=On">
+            <div className="content-stretch flex flex-col h-full items-start justify-center pl-[var(--units\/4-point\/unit-160,16px)] py-[8px] relative shrink-0 w-[40px]" data-node-id="I8201:29159;1878:4577;1878:4552" data-name="Left" />
+            <div className="content-stretch flex flex-[1_0_0] h-full items-center justify-center min-w-px relative" data-node-id="I8201:29159;1878:4577;1878:4554" data-name="Center">
+              <div className="content-stretch flex gap-[8px] h-full items-center justify-center relative shrink-0" data-node-id="I8201:29159;1878:4577;1878:4555" data-name="Center">
+                <div className="content-stretch flex flex-col items-center justify-center relative shrink-0" data-node-id="I8201:29159;1878:4577;1878:4555;1891:10151">
+                  <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[16px] text-[color:var(--neutral\/foreground\/fill\/900,white)] whitespace-nowrap" data-node-id="I8201:29159;1878:4577;1878:4555;1871:1641">
+                    <p className="leading-[24px]">Playlist</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col h-full items-end justify-center pr-[var(--units\/4-point\/unit-160,16px)] py-[8px] relative shrink-0 w-[40px]" data-node-id="I8201:29159;1878:4577;1878:4556" data-name="Right" />
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col items-start px-[16px] py-[8px] relative shrink-0" data-node-id="8201:29160" data-name="Auto Layout Vertical">
+          <div className="bg-[var(--neutral\/background\/alpha\/primary\/100,rgba(255,255,255,0.1))] border-[1.5px] border-[rgba(255,255,255,0.2)] border-solid content-stretch flex gap-[8px] items-start p-[var(--units\/4-point\/unit-120,12px)] relative rounded-[16px] shrink-0 w-full" data-node-id="8201:29161" data-name="Auto Layout Horizontal">
+            <div className="content-stretch flex items-center justify-center overflow-clip p-[22px] relative rounded-[var(--units\/4-point\/unit-40,4px)] shrink-0" data-node-id="8201:29162" data-name="Size=44px">
+              <div aria-hidden className="absolute inset-0 pointer-events-none rounded-[var(--units\/4-point\/unit-40,4px)]">
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgGroup} />
+              </div>
+              <div className="opacity-0 relative shrink-0 size-0" data-node-id="I8201:29162;1467:9794" data-name="Rectangle" />
+            </div>
+            <div className="content-stretch flex flex-col items-start justify-center relative shrink-0 w-[259px]" data-node-id="8201:29163" data-name="Auto Layout Vertical">
+              <div className="[word-break:break-word] flex flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] relative shrink-0 text-[14px] text-[color:var(--neutral\/foreground\/fill\/900,white)] w-full" data-node-id="8201:29164">
+                <p className="leading-[20px]">{`From Where There's a Will: Finding Shakespeare`}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col h-[409px] items-start overflow-clip px-[16px] relative shrink-0" data-node-id="8201:29165" data-name="Auto Layout Vertical">
+          <div className="border-[var(--neutral\/background\/alpha\/primary\/100,rgba(255,255,255,0.1))] border-b border-solid content-stretch flex gap-[8px] items-center overflow-clip py-[12px] relative shrink-0 w-[343px]" data-node-id="8201:29166" data-name="Property 1=Default">
+            <div className="content-stretch flex items-center justify-center overflow-clip p-[22px] relative rounded-[var(--units\/4-point\/unit-40,4px)] shrink-0" data-node-id="I8201:29166;1857:3094" data-name="Size=44px">
+              <div aria-hidden className="absolute inset-0 pointer-events-none rounded-[var(--units\/4-point\/unit-40,4px)]">
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgGroup} />
+              </div>
+              <div className="opacity-0 relative shrink-0 size-0" data-node-id="I8201:29166;1857:3094;1467:9794" />
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:29166;1856:13265" data-name="Auto Layout Vertical">
+              <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:29166;1856:13272" data-name="Labels">
+                <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[14px] text-[color:var(--neutral\/foreground\/fill\/900,white)]" data-node-id="I8201:29166;1856:13275">
+                  <p className="leading-[20px]">You Might Also Like: McCartney: A Life in Lyrics</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="I8201:29166;1857:3136" data-name="Elements=2">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29166;1857:3136;1856:11845" data-name="Element 1">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29166;1857:3136;1856:11845;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearMessagesConversationClose} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29166;1857:3136;1856:11847" data-name="Element 2">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29166;1857:3136;1856:11847;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearEssentionalUiDotsDrag} />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="border-[var(--neutral\/background\/alpha\/primary\/100,rgba(255,255,255,0.1))] border-b border-solid content-stretch flex gap-[8px] items-center overflow-clip py-[12px] relative shrink-0 w-[343px]" data-node-id="8201:29167" data-name="Property 1=Default">
+            <div className="content-stretch flex items-center justify-center overflow-clip p-[22px] relative rounded-[var(--units\/4-point\/unit-40,4px)] shrink-0" data-node-id="I8201:29167;1857:3094" data-name="Size=44px">
+              <div aria-hidden className="absolute inset-0 pointer-events-none rounded-[var(--units\/4-point\/unit-40,4px)]">
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgGroup} />
+              </div>
+              <div className="opacity-0 relative shrink-0 size-0" data-node-id="I8201:29167;1857:3094;1467:9794" />
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:29167;1856:13265" data-name="Auto Layout Vertical">
+              <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:29167;1856:13272" data-name="Labels">
+                <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[14px] text-[color:var(--neutral\/foreground\/fill\/900,white)]" data-node-id="I8201:29167;1856:13275">
+                  <p className="leading-[20px]">{`Katherine May's walk with autism`}</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="I8201:29167;1857:3136" data-name="Elements=2">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29167;1857:3136;1856:11845" data-name="Element 1">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29167;1857:3136;1856:11845;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearMessagesConversationClose} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29167;1857:3136;1856:11847" data-name="Element 2">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29167;1857:3136;1856:11847;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearEssentionalUiDotsDrag} />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="border-[var(--neutral\/background\/alpha\/primary\/100,rgba(255,255,255,0.1))] border-b border-solid content-stretch flex gap-[8px] items-center overflow-clip py-[12px] relative shrink-0 w-[343px]" data-node-id="8201:29168" data-name="Property 1=Default">
+            <div className="content-stretch flex items-center justify-center overflow-clip p-[22px] relative rounded-[var(--units\/4-point\/unit-40,4px)] shrink-0" data-node-id="I8201:29168;1857:3094" data-name="Size=44px">
+              <div aria-hidden className="absolute inset-0 pointer-events-none rounded-[var(--units\/4-point\/unit-40,4px)]">
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgGroup} />
+              </div>
+              <div className="opacity-0 relative shrink-0 size-0" data-node-id="I8201:29168;1857:3094;1467:9794" />
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:29168;1856:13265" data-name="Auto Layout Vertical">
+              <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:29168;1856:13272" data-name="Labels">
+                <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[14px] text-[color:var(--neutral\/foreground\/fill\/900,white)]" data-node-id="I8201:29168;1856:13275">
+                  <p className="leading-[20px]">Ladyhawke is afraid of puke</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="I8201:29168;1857:3136" data-name="Elements=2">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29168;1857:3136;1856:11845" data-name="Element 1">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29168;1857:3136;1856:11845;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearMessagesConversationClose} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29168;1857:3136;1856:11847" data-name="Element 2">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29168;1857:3136;1856:11847;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearEssentionalUiDotsDrag} />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="border-[var(--neutral\/background\/alpha\/primary\/100,rgba(255,255,255,0.1))] border-b border-solid content-stretch flex gap-[8px] items-center overflow-clip py-[12px] relative shrink-0 w-[343px]" data-node-id="8201:29169" data-name="Property 1=Default">
+            <div className="content-stretch flex items-center justify-center overflow-clip p-[22px] relative rounded-[var(--units\/4-point\/unit-40,4px)] shrink-0" data-node-id="I8201:29169;1857:3094" data-name="Size=44px">
+              <div aria-hidden className="absolute inset-0 pointer-events-none rounded-[var(--units\/4-point\/unit-40,4px)]">
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgGroup} />
+              </div>
+              <div className="opacity-0 relative shrink-0 size-0" data-node-id="I8201:29169;1857:3094;1467:9794" />
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:29169;1856:13265" data-name="Auto Layout Vertical">
+              <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:29169;1856:13272" data-name="Labels">
+                <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[14px] text-[color:var(--neutral\/foreground\/fill\/900,white)]" data-node-id="I8201:29169;1856:13275">
+                  <p className="leading-[20px]">Chelsea Wolfe, your everyday trans autistic BMX Olympian</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="I8201:29169;1857:3136" data-name="Elements=2">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29169;1857:3136;1856:11845" data-name="Element 1">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29169;1857:3136;1856:11845;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearMessagesConversationClose} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29169;1857:3136;1856:11847" data-name="Element 2">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29169;1857:3136;1856:11847;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearEssentionalUiDotsDrag} />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="border-[var(--neutral\/background\/alpha\/primary\/100,rgba(255,255,255,0.1))] border-b border-solid content-stretch flex gap-[8px] items-center overflow-clip py-[12px] relative shrink-0 w-[343px]" data-node-id="8201:29170" data-name="Property 1=Default">
+            <div className="content-stretch flex items-center justify-center overflow-clip p-[22px] relative rounded-[var(--units\/4-point\/unit-40,4px)] shrink-0" data-node-id="I8201:29170;1857:3094" data-name="Size=44px">
+              <div aria-hidden className="absolute inset-0 pointer-events-none rounded-[var(--units\/4-point\/unit-40,4px)]">
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgGroup} />
+              </div>
+              <div className="opacity-0 relative shrink-0 size-0" data-node-id="I8201:29170;1857:3094;1467:9794" />
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:29170;1856:13265" data-name="Auto Layout Vertical">
+              <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:29170;1856:13272" data-name="Labels">
+                <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[14px] text-[color:var(--neutral\/foreground\/fill\/900,white)]" data-node-id="I8201:29170;1856:13275">
+                  <p className="leading-[20px]">The almost-lost art of Susan Te Kahurangi King</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="I8201:29170;1857:3136" data-name="Elements=2">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29170;1857:3136;1856:11845" data-name="Element 1">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29170;1857:3136;1856:11845;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearMessagesConversationClose} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29170;1857:3136;1856:11847" data-name="Element 2">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29170;1857:3136;1856:11847;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearEssentionalUiDotsDrag} />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="border-[var(--neutral\/background\/alpha\/primary\/100,rgba(255,255,255,0.1))] border-b border-solid content-stretch flex gap-[8px] items-center overflow-clip py-[12px] relative shrink-0 w-[343px]" data-node-id="8201:29171" data-name="Property 1=Default">
+            <div className="content-stretch flex items-center justify-center overflow-clip p-[22px] relative rounded-[var(--units\/4-point\/unit-40,4px)] shrink-0" data-node-id="I8201:29171;1857:3094" data-name="Size=44px">
+              <div aria-hidden className="absolute inset-0 pointer-events-none rounded-[var(--units\/4-point\/unit-40,4px)]">
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgSize44Px} />
+                <img alt="" className="absolute max-w-none object-cover rounded-[var(--units\/4-point\/unit-40,4px)] size-full" src={imgGroup} />
+              </div>
+              <div className="opacity-0 relative shrink-0 size-0" data-node-id="I8201:29171;1857:3094;1467:9794" />
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] flex-col items-start justify-center min-w-px overflow-clip relative" data-node-id="I8201:29171;1856:13265" data-name="Auto Layout Vertical">
+              <div className="content-stretch flex gap-[8px] items-baseline relative shrink-0 w-full" data-node-id="I8201:29171;1856:13272" data-name="Labels">
+                <div className="[word-break:break-word] flex flex-[1_0_0] flex-col font-['Plus_Jakarta_Sans:SemiBold'] font-semibold justify-center leading-[0] min-w-px relative text-[14px] text-[color:var(--neutral\/foreground\/fill\/900,white)]" data-node-id="I8201:29171;1856:13275">
+                  <p className="leading-[20px]">9 - 1 Love You. Sweetheart</p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="I8201:29171;1857:3136" data-name="Elements=2">
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29171;1857:3136;1856:11845" data-name="Element 1">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29171;1857:3136;1856:11845;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearMessagesConversationClose} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="I8201:29171;1857:3136;1856:11847" data-name="Element 2">
+                <div className="relative shrink-0 size-[24px]" data-node-id="I8201:29171;1857:3136;1856:11847;1370:18029" data-name="Linear / Video, Audio, Sound / Full Screen">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLinearEssentionalUiDotsDrag} />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+These styles are contained in the design: Blur Background/Blur 100: Effect(type: BACKGROUND_BLUR, radius: 100), Font Style/Body/14px/Medium: Font(family: "Plus Jakarta Sans", style: Medium, size: 14, weight: 500, lineHeight: 20, letterSpacing: 0), Glass Stroke: , Font Style/Caption/12px/Bold: Font(family: "Plus Jakarta Sans", style: Bold, size: 12, weight: 700, lineHeight: 16, letterSpacing: 0), Font Style/Body/16px/Semibold: Font(family: "Plus Jakarta Sans", style: SemiBold, size: 16, weight: 600, lineHeight: 24, letterSpacing: 0), Blur Background/Blur 50: Effect(type: BACKGROUND_BLUR, radius: 50), Font Style/Body/14px/Semibold: Font(family: "Plus Jakarta Sans", style: SemiBold, size: 14, weight: 600, lineHeight: 20, letterSpacing: 0).
+
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## Device=iPhone (Notch)
+**Node ID:** 1582:3371
+
+iOS notch
+
+## Status bar
+**Node ID:** 1582:3370
+
+Status bar
+
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

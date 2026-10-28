@@ -1,0 +1,278 @@
+{
+  "note": "Fresh Figma exports paired with immutable property extraction. Original Oct23 captures retained. No reference PNG is used as an app asset.",
+  "fileKey": "D0l6pgIQRqw9YkdiHLkplv",
+  "sessionId": "49ede35d-6162-4f35-a3ca-c57001cf9c97",
+  "frames": [
+    {
+      "screen": "article-detail",
+      "nodeId": "8201:25514",
+      "file": "references/8201-25514.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "c61dc0a55e88f082a9d02a04e9aa8805268a761de325c4f221b86dea16b5af13",
+      "downloadedAt": "2026-10-26T18:16:20.314Z"
+    },
+    {
+      "screen": "article-related-stories",
+      "nodeId": "8201:25665",
+      "file": "references/8201-25665.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "a753d60b62d3d01b67b784c5f861f857ae52ebb6088d3b939718913864d91081",
+      "downloadedAt": "2026-10-26T18:16:20.394Z"
+    },
+    {
+      "screen": "feed-for-you",
+      "nodeId": "8201:25769",
+      "file": "references/8201-25769.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "9dc7c2f39055ab63ecc169ab8f688abff18f28374d2aca82a93f589d4d5a947c",
+      "downloadedAt": "2026-10-26T18:16:21.795Z"
+    },
+    {
+      "screen": "home-hot-grid",
+      "nodeId": "8201:25863",
+      "file": "references/8201-25863.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "6bbc4d49ff977833f6041b8548bb2f887869e7fcb2aa6acd5080fc89e1602b8f",
+      "downloadedAt": "2026-10-26T18:16:24.116Z"
+    },
+    {
+      "screen": "home-hot-featured",
+      "nodeId": "8201:26057",
+      "file": "references/8201-26057.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "42428c6cf0ce34cb91fa710167b171cbc0b1751e95831f67230775e146c7a8a7",
+      "downloadedAt": "2026-10-26T18:16:24.366Z"
+    },
+    {
+      "screen": "home-recent-timeline",
+      "nodeId": "8201:26237",
+      "file": "references/8201-26237.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "0349719ffccc09dc5304d6a8cc664345dde973e879d47949657ee7e52b54dd07",
+      "downloadedAt": "2026-10-26T18:16:25.315Z"
+    },
+    {
+      "screen": "onboarding-welcome",
+      "nodeId": "8201:26303",
+      "file": "references/8201-26303.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "f16c00b6909583c7dd43fe157a34927c5a817f527628fe87009d76736a7662fa",
+      "downloadedAt": "2026-10-26T18:16:27.079Z"
+    },
+    {
+      "screen": "home-world",
+      "nodeId": "8201:26563",
+      "file": "references/8201-26563.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "c2498c6752410faf79e68402b59c459c49d453594c036e4faaa6eb44fcd6f8d6",
+      "downloadedAt": "2026-10-26T18:16:28.086Z"
+    },
+    {
+      "screen": "onboarding-interests",
+      "nodeId": "8201:26720",
+      "file": "references/8201-26720.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "d2da56a9ba1d58ef43516816cab5b68f0c9f1c5ae41f110be735420c38ffd421",
+      "downloadedAt": "2026-10-26T18:16:28.270Z"
+    },
+    {
+      "screen": "onboarding-publishers",
+      "nodeId": "8201:26905",
+      "file": "references/8201-26905.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "da29810a6e7168342fe7b4b3418887cf0c69b9b0b0a0fa157d9bfbd798725d12",
+      "downloadedAt": "2026-10-26T18:16:30.373Z"
+    },
+    {
+      "screen": "feed-following",
+      "nodeId": "8201:27041",
+      "file": "references/8201-27041.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "99d6e728c47f01ef4ec2a809bff264820939b69e50e029751619520f6b1c79a7",
+      "downloadedAt": "2026-10-26T18:16:32.543Z"
+    },
+    {
+      "screen": "onboarding-building-feed",
+      "nodeId": "8201:27137",
+      "file": "references/8201-27137.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "e460ad13a4f54bb57e4b806e21a0fca80bd3216ba78120b17c77baf548f3f684",
+      "downloadedAt": "2026-10-26T18:16:31.248Z"
+    },
+    {
+      "screen": "reading-preferences-sheet",
+      "nodeId": "8201:27200",
+      "file": "references/8201-27200.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "00609b22e1f7747819f95cc9bd59b40b4f24d810cbac1eccc141c91ad7d38627",
+      "downloadedAt": "2026-10-26T18:16:35.040Z"
+    },
+    {
+      "screen": "sign-in",
+      "nodeId": "8201:27518",
+      "file": "references/8201-27518.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "1b9056983e4866a7b3aa15d2765e40a143af912bf8ac87e50fe1814a601542a2",
+      "downloadedAt": "2026-10-26T18:16:34.205Z"
+    },
+    {
+      "screen": "topics-edit",
+      "nodeId": "8201:27659",
+      "file": "references/8201-27659.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "ca6add7437dbf60eaa671911007f5233ff73bd9d2a6b43f01c1540ca49ced4ed",
+      "downloadedAt": "2026-10-26T18:16:35.861Z"
+    },
+    {
+      "screen": "search-trending",
+      "nodeId": "8201:27736",
+      "file": "references/8201-27736.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "9b8f2139763703639d431279ed9436c4f5a2804e17b7502f9d7c335777756a58",
+      "downloadedAt": "2026-10-26T18:16:37.734Z"
+    },
+    {
+      "screen": "home-sports",
+      "nodeId": "8201:27806",
+      "file": "references/8201-27806.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "649c60da08c91df78f903351b28cb318585c4f6643ba643638174940d4e5849c",
+      "downloadedAt": "2026-10-26T18:16:39.468Z"
+    },
+    {
+      "screen": "notifications-empty",
+      "nodeId": "8201:27911",
+      "file": "references/8201-27911.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "81c7f81bf5c86a62ba306c745ece9ca83a3b37ad16e2cca8847021f05f833673",
+      "downloadedAt": "2026-10-26T18:16:38.859Z"
+    },
+    {
+      "screen": "notification-preferences",
+      "nodeId": "8201:28160",
+      "file": "references/8201-28160.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "6b62b6ca9184bde15b780b0199360e0c96ae7cc454bdb5acd3badcd201e65c7c",
+      "downloadedAt": "2026-10-26T18:16:40.885Z"
+    },
+    {
+      "screen": "article-audio-player",
+      "nodeId": "8201:28298",
+      "file": "references/8201-28298.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "db2c352e4325dbef6f4b3e611c8dad34d99471b5c292b38cdfc17e86d553c3bc",
+      "downloadedAt": "2026-10-26T18:16:43.108Z"
+    },
+    {
+      "screen": "comments-reply-keyboard",
+      "nodeId": "8201:28371",
+      "file": "references/8201-28371.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "dc1688e04851c34206e1f6a6922bfd1e710b63d11d05bf800f3e1c2f522541e1",
+      "downloadedAt": "2026-10-26T18:16:43.199Z"
+    },
+    {
+      "screen": "comments-thread",
+      "nodeId": "8201:28477",
+      "file": "references/8201-28477.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "c7ce17a924e996576bd59654dcbde11109c39a2ed7c6429404e1fc97fa95d583",
+      "downloadedAt": "2026-10-26T18:16:44.003Z"
+    },
+    {
+      "screen": "podcast-episodes",
+      "nodeId": "8201:28654",
+      "file": "references/8201-28654.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "4f0b661d81e28eb95f7d5f043a893329069e70e95d9d9fe0308268377dbd27ef",
+      "downloadedAt": "2026-10-26T18:16:46.106Z"
+    },
+    {
+      "screen": "podcast-home",
+      "nodeId": "8201:28715",
+      "file": "references/8201-28715.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "9f4d9695da5a59ee86874b6524f2303b10b00cd0f7a98e05c0575cb421fbcde0",
+      "downloadedAt": "2026-10-26T18:16:46.673Z"
+    },
+    {
+      "screen": "podcast-player",
+      "nodeId": "8201:28848",
+      "file": "references/8201-28848.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "27b0e1d10de1180f9df118364051bd28910c894f48ee8836720b089bdccfc34f",
+      "downloadedAt": "2026-10-26T18:16:47.029Z"
+    },
+    {
+      "screen": "podcast-home-mini-player-bottom",
+      "nodeId": "8201:28928",
+      "file": "references/8201-28928.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "95f0863fe09173898f6dc449224dff17113d0c1ab8f68ced10baf3f559b719ef",
+      "downloadedAt": "2026-10-26T18:16:49.989Z"
+    },
+    {
+      "screen": "playlist-player",
+      "nodeId": "8201:29141",
+      "file": "references/8201-29141.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "91558d8e6b809740c3600c88e8c7e6845f9e329a407119f9f3acd3441a8bb8b1",
+      "downloadedAt": "2026-10-26T18:16:51.255Z"
+    },
+    {
+      "screen": "podcast-discover",
+      "nodeId": "8201:29207",
+      "file": "references/8201-29207.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "7b0e68f8d3f0e37e60fa7f111436446c7d2a811dd96b872285cea9e32e118ccb",
+      "downloadedAt": "2026-10-26T18:16:51.049Z"
+    },
+    {
+      "screen": "profile-settings",
+      "nodeId": "8201:29502",
+      "file": "references/8201-29502.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "d8a46b37c74cf9f8ac566afd897c55af06f7e1acaae022c9c2491a38ec8f05b5",
+      "downloadedAt": "2026-10-26T18:16:53.468Z"
+    },
+    {
+      "screen": "podcast-show-detail",
+      "nodeId": "8201:29605",
+      "file": "references/8201-29605.png",
+      "width": 375,
+      "height": 812,
+      "sha256": "242f6a97ae65e69c425214e3238ec1d2b9d7b4f5347fe616dd5946358f2408a7",
+      "downloadedAt": "2026-10-26T18:16:54.590Z"
+    }
+  ],
+  "errors": []
+}

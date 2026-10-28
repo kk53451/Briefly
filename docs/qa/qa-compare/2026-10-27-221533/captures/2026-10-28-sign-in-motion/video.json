@@ -1,0 +1,16 @@
+{
+  "actual": "captures/2026-10-28-sign-in-motion/note9-sign-in-motion.mp4",
+  "recordedAt": "2026-10-28T10:52:08.168Z",
+  "route": "/sign-in?preview=motion",
+  "previewOnly": true,
+  "noCredentialsEntered": true,
+  "noProfileCreated": true,
+  "durationSeconds": 6.740156,
+  "width": 720,
+  "height": 1480,
+  "bytes": 338182,
+  "sha256": "c7e6a431243686831b3fee98f4f8f3985dd237e3e43d94634d69ab0ad5a4773d",
+  "apkSha256": "9363c23068f9078ed01119bb5217f50473701bb34c40d9f5f65be0270c7e66f9",
+  "localRaw": "C:/BrieflyReleaseEvidence/sign-in-motion-20261028/note9-sign-in-motion-raw.mp4",
+  "note": "Explicit visual preview only: tap Login, loading1100ms, shared neutral completion check1100ms, image-ready600ms home dissolve. Normal login still reports auth service unavailable."
+}

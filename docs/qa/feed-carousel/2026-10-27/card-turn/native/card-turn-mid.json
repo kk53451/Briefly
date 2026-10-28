@@ -1,0 +1,11 @@
+{
+  "file": "card-turn-mid.png",
+  "source": "feed-card-turn-native.mp4",
+  "videoTimeSeconds": 4.6,
+  "width": 1080,
+  "height": 2220,
+  "sha256": "bd60489b8301e18c5dc92420bb9fdb0f97fa3c89e25932a34fe475d8f6b93cdf",
+  "resized": false,
+  "cropped": false,
+  "note": "Single full-resolution frame extracted from actual Android screenrecord; foreground rotation and rising real next card visible."
+}

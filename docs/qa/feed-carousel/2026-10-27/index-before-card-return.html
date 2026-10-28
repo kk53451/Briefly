@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Briefly · 여백이 있는 카드 넘김</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#171717;color:#fafafa}*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:32px 20px 64px}h1{font-size:clamp(26px,5vw,40px);margin:12px 0 16px}h2{font-size:21px;margin-top:38px}p,li{line-height:1.7;color:#c6c6c6}a{color:#ddd;text-underline-offset:4px}small{color:#aaa}video{display:block;max-width:100%;width:360px;max-height:740px;margin:20px auto;background:#080808;border-radius:16px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid #363636;border-radius:14px}figcaption{padding:12px 0;line-height:1.5}details{margin-top:32px;border-top:1px solid #444;padding-top:20px}summary{cursor:pointer}code{overflow-wrap:anywhere}nav{display:flex;gap:20px;flex-wrap:wrap}@media(max-width:600px){.grid{grid-template-columns:1fr}figure{max-width:360px;margin:auto}body{padding:24px 16px}}
+</style>
+<style>.live{display:block;width:375px;max-width:100%;height:812px;border:0;margin:20px auto;background:#171717}.live-link{display:block;text-align:center;margin:12px 0}.motion-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:780px;margin:auto}@media(max-width:600px){.motion-grid{grid-template-columns:1fr}}</style>
+<nav><a href="../../mimikyu/2026-10-27/index.html">전체 화면 비교</a><a href="REPORT.md">검증 기록</a></nav>
+<main>
+<small>2026년 10월 27일 · RN / Expo · Note9 설치본</small>
+<h1>여백을 두고, 실제 카드처럼 넘기기</h1>
+<p>카드를 약 10% 줄여 주변 여백을 확보했습니다. 손가락을 따라 앞 카드가 살짝 들리고 기울어지며 빠져나가고, 다음 카드는 작게 올라와 중앙에 자리 잡습니다. 대기할 때는 카드 한 장이 똑바로 보입니다.</p>
+<h2>수정된 실기기 영상</h2>
+<video controls playsinline preload="metadata" poster="card-turn/native/card-01.png" aria-label="Note9에서 촬영한 작은 카드의 회전과 넘김 영상"><source src="card-turn/native/feed-card-turn-native.mp4" type="video/mp4">브라우저에서 영상을 재생할 수 없습니다. <a href="card-turn/native/feed-card-turn-native.mp4">원본 영상 열기</a></video>
+<p>실제 Note9에 설치한 RN·Expo 앱입니다. 카드 아래 화살표 클릭, 손가락 슬라이드, 중앙으로 복귀하는 동작을 녹화했습니다.</p>
+<h2>직접 눌러보기</h2>
+<p>아래는 같은 Expo 코드의 웹 실행 화면입니다. 카드 아래 화살표를 누르거나 카드를 좌우로 끌 수 있습니다.</p>
+<iframe class="live" title="카드 동작 직접 확인" src="http://127.0.0.1:8780/feed?tab=for-you" loading="lazy"></iframe>
+<a class="live-link" href="http://127.0.0.1:8780/feed?tab=for-you" target="_blank" rel="noopener">실행 화면 크게 보기</a>
+<h2>대기할 때와 넘길 때</h2>
+<div class="grid motion-grid">
+<figure><a href="card-turn/native/card-01.png"><img src="card-turn/native/card-01.png" alt="주변 여백이 있는 첫 번째 비트코인 카드와 아래쪽 화살표" width="1080" height="2220"></a><figcaption>대기 · 중앙에 똑바로<br><small>실기기 원본 화면 캡처</small></figcaption></figure>
+<figure><a href="card-turn/native/card-turn-mid.png"><img src="card-turn/native/card-turn-mid.png" alt="실제 영상에서 추출한 카드가 기울어지며 넘어가는 순간" width="1080" height="2220"></a><figcaption>넘김 · 기울어지며 다음 카드 노출<br><small>실기기 영상에서 추출한 실제 프레임</small></figcaption></figure>
+</div>
+<p><a href="card-turn/native/card-05.png">5번째 카드 캡처</a> · <a href="card-turn/native/card-10.png">10번째 카드 캡처</a></p>
+<h2>동작 기준</h2>
+<ul><li>대기 중에는 첫 카드를 포함해 모든 카드가 중앙에 똑바로 표시됨.</li><li>손가락을 따라 좌우 이동하며 최대 약 7.7° 기울어짐. 다음 카드가 작게 올라오며 자리를 채움.</li><li>짧게 끌면 위치와 기울기가 함께 복귀. 첫 장과 마지막 장에서는 더 넘어가지 않음.</li><li>화살표는 카드 아래, 하단 메뉴 위에 별도로 배치. 버튼 크기는 52×52.</li><li>높이가 매우 작은 화면에서는 카드 내부를 세로로 스크롤해 읽기 버튼에 접근.</li><li>전환 중 연속 입력과 기사 열기를 막음. 동작 줄이기 설정에서는 회전·들림·확대 생략.</li></ul>
+<details><summary>검증 자료와 기존 시안 비교</summary>
+<p>주변 여백, 회전 방향·복귀, 다음 카드의 확대, 버튼 클릭, 10장 순회, 감소 모션을 검사했습니다. 실기기 동작 결과와 설치 APK 정보는 아래 기록에 있습니다.</p>
+<p><a href="card-turn/native/interaction-audit.json">실기기 동작 기록</a> · <a href="card-turn/native/apk-manifest.json">설치본 정보</a> · <a href="card-turn/browser-results.json">브라우저 검사 결과</a> · <a href="card-turn/web/layout-motion.json">크기·움직임 측정값</a></p>
+<p>고정 Figma 원본의 작은 카드 비율, 기울기, 그림자를 참고했습니다. 초기 중앙 배치와 아래쪽 화살표는 요청대로 유지했습니다. 정지 PNG 일치율을 실제 모션 점수로 표시하지 않습니다.</p>
+</details>
+</main>
+</html>

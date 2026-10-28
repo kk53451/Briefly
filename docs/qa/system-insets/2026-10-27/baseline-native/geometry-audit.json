@@ -1,0 +1,135 @@
+{
+  "capturedAt": "2026-10-27T05:21:49.169Z",
+  "device": {
+    "model": "SM-N960N",
+    "hardwareSerial": "280858a469217ece",
+    "adbPort": 5038,
+    "endpoint": "192.168.219.101:5556",
+    "densityScale": 2.625,
+    "screenPx": [
+      1080,
+      2220
+    ]
+  },
+  "installedApkSha256": "bb217641708d038e76a658b7309c1f005fbd7a0fa1aee725c0472e52e907e7c1",
+  "geometry": {
+    "statusBarPx": 63,
+    "statusBarDp": 24,
+    "systemNavigationBarPx": 126,
+    "systemNavigationBarDp": 48,
+    "androidContentBounds": [
+      0,
+      0,
+      1080,
+      2094
+    ],
+    "appShellBounds": [
+      0,
+      63,
+      1080,
+      2094
+    ],
+    "appUsableHeightDp": 773.7142857142857,
+    "appTabsBounds": [
+      0,
+      1947,
+      1080,
+      2094
+    ],
+    "appTabsHeightDp": 56,
+    "homeAndFeedScreenHeightDp": 717.7142857142857,
+    "extraBottomSafeAreaGapPx": 0,
+    "feed": {
+      "viewportBounds": [
+        0,
+        200,
+        1080,
+        1758
+      ],
+      "cardBounds": [
+        73,
+        268,
+        1007,
+        1689
+      ],
+      "imageBounds": [
+        115,
+        541,
+        965,
+        1024
+      ],
+      "imageRatio": 1.7598343685300206,
+      "controlsBounds": [
+        0,
+        1759,
+        1080,
+        1927
+      ]
+    },
+    "articlePlayer": {
+      "transcriptBounds": [
+        42,
+        483,
+        1038,
+        1577
+      ]
+    },
+    "podcastPlayer": {
+      "transcriptBounds": [
+        42,
+        462,
+        1038,
+        1577
+      ]
+    }
+  },
+  "findings": [
+    "No duplicate bottom safe-area allocation on this Android10 Note9: tab bottom equals app-shell/content bottom 2094; OS navigation starts there.",
+    "Home hero has fixed 319x336dp card and 156dp image height inside ScrollView, so vertical system bar consumes visible scrolling space rather than scaling the hero.",
+    "Feed card and its image height depend on available viewport; 934x1421px card and 850x483px image are real adaptive sizing. Image uses contentFit cover, so reduced frame changes crop rather than stretching bitmap.",
+    "Design players allocate remaining height to transcript ScrollView; cover and transport stay fixed. Both bottom toolbar and transport remain above system navigation.",
+    "Removing the legitimate 48dp system space or bottom handling globally would not recover safe usable area on this device. Compare Figma content regions separately from platform status/navigation areas."
+  ],
+  "limits": [
+    "One physical Android10 Note9, portrait, existing density/font settings; no iOS/gesture-navigation claim.",
+    "No application source changes, builds, installs or device preference changes in this diagnostic pass."
+  ],
+  "screens": [
+    {
+      "name": "home",
+      "png": "home.png",
+      "width": 1080,
+      "height": 2220,
+      "sha256": "ca1790d77358348a35ac205507d15231b3f6d7b63b768f259e96b5d215c760ea",
+      "xml": "home.xml",
+      "window": "home.window.txt"
+    },
+    {
+      "name": "feed",
+      "png": "feed.png",
+      "width": 1080,
+      "height": 2220,
+      "sha256": "431e1d378f3aab5fcc1e915b64845231d1f94cd173c84352b578e0b13337f37c",
+      "xml": "feed.xml",
+      "window": "feed.window.txt"
+    },
+    {
+      "name": "article-player",
+      "png": "article-player.png",
+      "width": 1080,
+      "height": 2220,
+      "sha256": "78000ba579d2f73bcf0a2605369fee24973ad649c6a9e495fdc61a05993f4ef8",
+      "xml": "article-player.xml",
+      "window": "article-player.window.txt"
+    },
+    {
+      "name": "podcast-player",
+      "png": "podcast-player.png",
+      "width": 1080,
+      "height": 2220,
+      "sha256": "de68c87e4ca3b82244ad8d64cd4003a8a1ab50d8e0f4443663bee0e3e34fab2e",
+      "xml": "podcast-player.xml",
+      "window": "podcast-player.window.txt"
+    }
+  ]
+}

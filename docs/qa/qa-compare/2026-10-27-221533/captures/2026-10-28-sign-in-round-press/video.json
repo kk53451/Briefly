@@ -1,0 +1,19 @@
+{
+  "actual": "captures/2026-10-28-sign-in-round-press/note9-sign-in-round-press.mp4",
+  "recordedAt": "2026-10-28T14:33:25.736Z",
+  "route": "/sign-in?preview=motion",
+  "apkSha256": "cdb1cb1b5b8913f5d552acc8621db577cc9bfa2631dbdc1cd6e106fbe13ceca8",
+  "previewOnly": true,
+  "noCredentialsEntered": true,
+  "homeReached": true,
+  "buttonBounds": "[53,1520][1028,1646]",
+  "width": 1080,
+  "height": 2220,
+  "nb_frames": "168",
+  "durationSeconds": 5.062944,
+  "bytes": 1250837,
+  "sha256": "ebebf6bd29e4c6337447baf698485c06f2e0f3243ed07b5dcf1427173d5a78f2",
+  "allSourceFramesAndTimestampsRetained": true,
+  "localRaw": "C:\\BrieflyReleaseEvidence\\sign-in-round-press-20261028/note9-round-press-raw.mp4",
+  "note": "Login-only uniform button-like press of the completion circle, with no squashing or translation. Explicit visual preview only; no authentication."
+}

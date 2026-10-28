@@ -1,0 +1,20 @@
+{
+  "builtAt": "2026-10-28T10:15:38.457Z",
+  "apk": "C:/BrieflyReleaseEvidence/feed-home-no-flash-20261028/briefly-feed-home-no-flash-release.apk",
+  "sha256": "bcf8befdb4ca79d77ef6efd540534fbcded69f45154fb08419ef0557369f23a8",
+  "bytes": 53363754,
+  "sourceFingerprint": "81e573231ba2f103d6271bd766587abd6593ef92dc2da5415e3aa5d095eb9ce5",
+  "changed": [
+    "src/ui/ScreenSwap.tsx"
+  ],
+  "buildResult": "BUILD SUCCESSFUL in 1m 1s",
+  "sourceCopyVerifiedAfterBuild": true,
+  "installed": {
+    "verifiedAt": "2026-10-28T10:15:38.458Z",
+    "sha256": "bcf8befdb4ca79d77ef6efd540534fbcded69f45154fb08419ef0557369f23a8",
+    "packagePath": "/data/app/com.briefly.preview-xvYryuVhSTAzFsGP0LFpfg==/base.apk",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

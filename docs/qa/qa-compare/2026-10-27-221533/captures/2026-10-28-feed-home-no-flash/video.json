@@ -1,0 +1,13 @@
+{
+  "actual": "captures/2026-10-28-feed-home-no-flash/note9-no-flash.mp4",
+  "recordedAt": "2026-10-28T10:16:47.421Z",
+  "route": "/onboarding?step=building",
+  "durationSeconds": 5.15,
+  "width": 720,
+  "height": 1480,
+  "bytes": 298939,
+  "sha256": "fbb3cc15b1d39eb464eb1578f74d503085d72f06fdc2c3d8743a4b1598cde58b",
+  "apkSha256": "bcf8befdb4ca79d77ef6efd540534fbcded69f45154fb08419ef0557369f23a8",
+  "localRaw": "C:/BrieflyReleaseEvidence/feed-home-no-flash-20261028/note9-no-flash-raw.mp4",
+  "note": "Initialize progress before mounting visible layers; dissolve one opaque outgoing surface over opaque prepared home. No first-frame flash or composite brightness dip; horizontal slide remains disabled."
+}

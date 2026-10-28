@@ -1,0 +1,25 @@
+{
+  "builtAt": "2026-10-27T00:04:46.612Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\feed-carousel-20261027-r2\\briefly-feed-carousel-release.apk",
+  "sha256": "ed7b80ad31b232ae6caaa76d59c896411409594f271f9fa0395c9bdd231590c3",
+  "bytes": 83857355,
+  "sourceFingerprint": "7971ac228de3c240faa7228cf5d5ca0489f5bda0125dc835a55ff577317a9fd4",
+  "changed": [
+    "src/ui/FeedDeck.tsx"
+  ],
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 44s",
+  "sourceCopyVerifiedAfterBuild": true,
+  "installed": {
+    "verifiedAt": "2026-10-27T00:04:54.192Z",
+    "packagePath": "/data/app/com.briefly.preview-sT6q1Q2OxRSWcGOVP-ISGQ==/base.apk",
+    "sha256": "ed7b80ad31b232ae6caaa76d59c896411409594f271f9fa0395c9bdd231590c3",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0"
+  }
+}

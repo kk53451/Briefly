@@ -1,0 +1,25 @@
+{
+  "actual": "captures/2026-10-29-home-tab-indicator/note9-home-tabs.mp4",
+  "recordedAt": "2026-10-28T15:12:34.144Z",
+  "apkSha256": "4b27ea4a1b658f9b668c33e21ba35b1a409f537df4410c7622f286ec3cb7c74e",
+  "model": "SM-N960N",
+  "serial": "280858a469217ece",
+  "adbPort": 5038,
+  "sequence": [
+    "hot",
+    "recent",
+    "world",
+    "hot"
+  ],
+  "finalSelected": "hot",
+  "noPerformanceBenchmark": true,
+  "width": 1080,
+  "height": 2220,
+  "nb_frames": "102",
+  "durationSeconds": 7.204033,
+  "bytes": 1742919,
+  "sha256": "c29cf45c93e560f12ff90a5ffd4d88505ecad3ed2cbc40e05b1da04cc1aab6e1",
+  "allSourceFramesAndTimestampsRetained": true,
+  "sourceFrames": 102,
+  "localRaw": "C:\\BrieflyReleaseEvidence\\home-tab-indicator-20261029/note9-home-tabs-raw.mp4"
+}

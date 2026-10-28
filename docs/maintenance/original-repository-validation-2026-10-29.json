@@ -1,0 +1,47 @@
+{
+  "date_kst": "2026-10-29",
+  "scope": "Original Briefly working-tree source before archival commits",
+  "source_base_commit": "8baedac9f943bb1ede9863ddb9473b67fe6cc8d9",
+  "source_branch": "codex/briefly-brand-mobile-revision",
+  "tests": {
+    "api": 8,
+    "backend": 75,
+    "load_workload": 4,
+    "load_runner": 6,
+    "enqueue": 1,
+    "client_unit": 12,
+    "total_passed": 106,
+    "failed": 0
+  },
+  "api_typecheck": "passed",
+  "api_build": "passed",
+  "client_expo_lint": "passed",
+  "client_typecheck": "passed",
+  "existing_dependencies_reused": true,
+  "additional_full_eslint": {
+    "status": "failed",
+    "errors": 8,
+    "warnings": 10,
+    "details": "Existing CommonJS tools omit __dirname globals and mimikyu-verify.ts uses array type spelling flagged by ESLint. This broader check is separate from the passing Expo project lint. Tool source was preserved."
+  },
+  "lockfile_fix": {
+    "declared_dependencies_changed": false,
+    "existing_locked_versions_changed": 0,
+    "added_existing_transitive_entries": [
+      "@emnapi/core@1.11.3",
+      "@emnapi/runtime@1.11.3"
+    ]
+  },
+  "publication_scan": {
+    "candidate_files": 1862,
+    "explicit_token_private_key_signed_url_pattern_findings": 0,
+    "individual_files_at_or_above_100_MiB": 0,
+    "scope": "Changed and new candidate text files after local-data exclusions; not an exhaustive audit of historical commits."
+  },
+  "limitations": [
+    "No fresh dependency installation in the original workspace.",
+    "Browser and native-device tests were not repeated.",
+    "No model/NotebookLM generation, deployment, live OAuth, production DB export/import or service cutover.",
+    "Ignored local research, environment files, caches and operation evidence remain on disk and are outside the public archival commits."
+  ]
+}

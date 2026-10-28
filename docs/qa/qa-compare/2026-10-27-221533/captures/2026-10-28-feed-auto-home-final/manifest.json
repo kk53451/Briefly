@@ -1,0 +1,54 @@
+{
+  "results": [
+    {
+      "screen": "onboarding-building-feed",
+      "route": "/onboarding?step=building&preview=true",
+      "actual": "onboarding-building-feed.png",
+      "capturedAt": "2026-10-28T10:04:11.522Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "2211858737a880ca49501a698e7a84df44f7f82095cca3e0a314da8582826674",
+      "raw": true,
+      "notes": [
+        "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
+      ],
+      "xmlError": ""
+    },
+    {
+      "screen": "onboarding-feed-ready",
+      "route": "/onboarding?step=building&preview=complete",
+      "actual": "onboarding-feed-ready.png",
+      "capturedAt": "2026-10-28T10:04:17.338Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "acdef97bc21b6a49cb16ea4ea92477f82f8807e0effd365a440ff30cbc2d69b1",
+      "raw": true,
+      "notes": [
+        "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
+      ]
+    }
+  ],
+  "failures": []
+}

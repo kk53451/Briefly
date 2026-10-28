@@ -1,0 +1,20 @@
+[
+  {
+    "iteration": 2,
+    "overall_match": 68.5,
+    "bg_match": null,
+    "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-player\\v2_diff_heatmap.png",
+    "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-player\\v2_diff_overlay.png",
+    "regions": {
+      "top-left": 53.1,
+      "top-center": 65.2,
+      "top-right": 42.9,
+      "mid-left": 61.0,
+      "mid-center": 78.2,
+      "mid-right": 64.6,
+      "bot-left": 79.2,
+      "bot-center": 93.4,
+      "bot-right": 79.1
+    }
+  }
+]

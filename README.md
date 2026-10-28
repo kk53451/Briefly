@@ -1,5 +1,9 @@
 # Briefly
 
+> **2026-10-29 원본 보존 정리:** 이 브랜치에는 저장소 분리 전의 코드·디자인·검증 기록을 보존합니다. 후속 마이그레이션은 별도 저장소에서 진행합니다. [Git 정리 범위와 검증](docs/maintenance/original-repository-cleanup-2026-10-29.md), [노트북 서버 계획](docs/plans/briefly-home-laptop-server-2026-10-28.md)을 참고하세요. 아래 설치 안내는 기존 구현 기준입니다.
+
+모바일·웹 통합을 위한 [Expo 기술 검증 클라이언트](client/README.md)가 `client/`에 추가되었습니다. 확정 디자인 0.3의 샘플 회차를 읽고 같은 구간의 실제 음성을 재생합니다. 아래 Python/Flutter 실행 안내는 기존 제품 기준입니다.
+
 > 디자인 리비전을 이어가는 다음 세션은 [HANDOFF.md](HANDOFF.md)를 먼저 읽어 주세요. 확정 BI, 최신 시안, 실행·검증 방법과 Git 보관 상태를 정리했습니다.
 
 한국어 뉴스를 모아 주요 이슈를 정리하고, 두 진행자가 대화하는 팟캐스트로 만드는 개인 프로젝트입니다.
@@ -30,7 +34,7 @@ flowchart LR
 배치는 다음 순서로 동작합니다.
 
 1. 네이버 기사 수집 → KURE-v1 임베딩 → 중복 제거 → UMAP/HDBSCAN 클러스터링
-2. 토픽 순위와 대표 기사를 `news_cards`에 저장하고, Ollama Gemma4로 헤드라인을 생성해 `headlines`에 저장
+2. 토픽 순위와 대표 기사를 `news_cards`에 저장하고, 로컬 Gemma4(llama.cpp 기본, Ollama 선택)로 헤드라인을 생성해 `headlines`에 저장
 3. 하드뉴스 3분야의 주요 토픽으로 OpenAI 대본 생성 → NotebookLM 오디오 생성 → `podcasts`와 Storage에 저장
 
 대본에는 기사 출처 태그를 사용하며, 숫자 대조와 문장 후처리를 수행합니다.
@@ -39,7 +43,7 @@ Discord 알림과 Grafana Loki 계측은 선택적으로 연결할 수 있습니
 | 구성 | 주요 기술 |
 |---|---|
 | 수집·분석 | Python 3.12, httpx, BeautifulSoup, sentence-transformers, UMAP, HDBSCAN |
-| 생성 | KURE-v1, Ollama `gemma4:e4b-it-q4_K_M`, OpenAI `gpt-5.4`, `notebooklm-py` |
+| 생성 | KURE-v1, llama.cpp Gemma 4 E4B (Ollama 선택), OpenAI `gpt-5.4`, `notebooklm-py` |
 | 데이터·인증 | Supabase Postgres, Storage, Auth |
 | 앱 | Flutter, Riverpod, go_router, just_audio |
 
@@ -68,7 +72,7 @@ Briefly/
 | 실행 범위 | 필요한 환경 |
 |---|---|
 | 공통 | Git, 본인 소유의 Supabase 프로젝트 |
-| 배치 | Python 3.12, Ollama, 모델을 저장할 디스크 공간. GPU 사용 권장 |
+| 배치 | Python 3.12, llama.cpp 또는 Ollama, 모델을 저장할 디스크 공간. GPU 사용 권장 |
 | 대본 생성 | OpenAI API 키와 모델 사용 권한 |
 | 오디오 생성 | NotebookLM을 사용할 Google 계정과 브라우저 로그인. 정확한 재생 길이 추출을 위해 FFmpeg의 `ffprobe` 권장 |
 | 앱 | [Flutter SDK](https://docs.flutter.dev/install), Dart `>=3.11.5 <4.0.0`을 만족하는 버전 |
@@ -168,7 +172,7 @@ python -m pip install -r requirements.txt
 python -m pip check
 ```
 
-`requirements.txt`에서 현재 코드와 호환되는 `notebooklm-py==0.4.1`, `openai==1.109.1`, `supabase==2.33.0`을 지정합니다.
+`requirements.txt`에서 현재 코드와 호환되는 `notebooklm-py[browser]==0.8.5`, `openai==1.109.1`, `supabase==2.33.0`을 지정합니다.
 Windows·Python 3.12·CPU 환경의 검증 버전을 그대로 설치하려면
 `python -m pip install -r requirements-windows-cpu.lock.txt`를 사용하세요.
 이 lockfile은 CUDA·다른 OS용이 아닙니다. 해당 환경에서는 위의 `requirements.txt`와 하드웨어에 맞는 PyTorch를 사용하세요.
@@ -180,7 +184,9 @@ Windows·Python 3.12·CPU 환경의 검증 버전을 그대로 설치하려면
 | `SUPABASE_URL` | 사용할 프로젝트의 `https://<project-ref>.supabase.co` 주소 |
 | `SUPABASE_SERVICE_ROLE_KEY` | 배치 쓰기용 **legacy `service_role` JWT 키** |
 | `SUPABASE_AUDIO_BUCKET` | 기본 `briefly-audio`. Flutter와 같은 버킷 |
-| `OLLAMA_BASE_URL`, `OLLAMA_MODEL` | 기본 `http://localhost:11434`, `gemma4:e4b-it-q4_K_M`. 피드 생성에도 필요 |
+| `HEADLINE_PROVIDER` | 기본 `llama_cpp`. 기존 Ollama 사용 시 `ollama` |
+| `LLAMA_CPP_BASE_URL`, `LLAMA_CPP_MODEL` | 기본 `http://127.0.0.1:8080/v1`, `gemma4-e4b`. 서버의 `--alias`와 일치해야 함 |
+| `OLLAMA_BASE_URL`, `OLLAMA_MODEL` | Ollama 선택 시 `http://localhost:11434`, `gemma4:e4b-it-q4_K_M` |
 | `OPENAI_API_KEY` | 대본 생성·평가에 사용하는 키 |
 | `OPENAI_MODEL`, `OPENAI_JUDGE_MODEL` | 기본 예시 `gpt-5.4`. 계정에서 사용할 모델로 설정 |
 | `DISCORD_WEBHOOK_URL`, `DISCORD_PIPELINE_WEBHOOK_URL` | 선택: 오류·진행 알림. 미설정 시 알림 생략 |
@@ -192,6 +198,9 @@ Windows·Python 3.12·CPU 환경의 검증 버전을 그대로 설치하려면
 이 키는 백엔드에만 두고 Flutter `.env`에는 넣지 마세요.
 
 **로컬 모델 준비**
+
+기본 llama.cpp 실행 방법은 아래 [수집·요약 실행 안내](#실제-뉴스-수집요약만-실행-llamacpp)를 따릅니다.
+아래는 `backend/.env`에 `HEADLINE_PROVIDER=ollama`를 지정한 경우의 설치 방법입니다.
 
 [Ollama](https://docs.ollama.com/quickstart)를 설치하고 실행한 뒤, 코드에서 사용하는 모델을 받습니다.
 
@@ -212,7 +221,9 @@ python -m playwright install chromium
 notebooklm login
 ```
 
-브라우저에서 Google 로그인을 마친 뒤 터미널 안내에 따라 인증을 저장합니다.
+브라우저에서 Google 로그인 후 NotebookLM 메인 화면까지 이동하면 인증이 자동 저장됩니다(0.8.5의 기본 로그인 경로는 Enter 입력 불필요).
+Windows에서 Google이 자동 브라우저 로그인을 거부하고 네이버 웨일을 사용하려면 [웨일 재로그인 안내](docs/notebooklm-setup.md)를 따르세요.
+인증 저장 후 `python -m notebooklm auth check --test --passive`로 실제 연결을 확인합니다.
 배치를 실행할 OS 사용자 계정에서 진행하세요. Linux에서 브라우저 시스템 라이브러리가 부족하면 `python -m playwright install-deps chromium`이 추가로 필요할 수 있습니다.
 `notebooklm-py`는 비공식 클라이언트이며, 인증이 만료되면 다시 로그인해야 합니다. [프로젝트 설치 안내](https://github.com/teng-lin/notebooklm-py/blob/main/docs/installation.md)
 오디오를 생략하는 `--skip-podcast` 또는 `--skip-script` 실행에는 이 로그인 단계가 필요하지 않습니다.
@@ -260,7 +271,75 @@ iOS Google 로그인에는 `.env` 외에 `Info.plist`의 **Google `REVERSED_CLIE
 
 ## 실행
 
+### 실제 뉴스 수집·요약만 실행 (llama.cpp)
+
+`app.tasks.news_summary`는 네이버 수집 → KURE-v1 임베딩 → 중복 제거 → 기존 UMAP/HDBSCAN·토픽 랭킹 → Gemma 4 E4B 헤드라인·요약까지 실행합니다.
+기본 범위는 6개 분야, 분야당 최대 120개 기사 상세 요청, 상위 3개 토픽입니다.
+같은 클러스터에서 대표 기사와 KURE 코사인 유사도 0.75 이상인 기사를 선별하고, 언론사를 중복하지 않는 최대 3개 본문 발췌를 요약에 사용합니다.
+이 기준은 사건 일치의 보장은 아니므로 원문 출처와 함께 결과를 검토하세요.
+원문·출처·토픽·요약은 `backend/outputs/news_summary_*/`에 저장합니다. 이 명령은 DB 저장, 대본·오디오 생성, 외부 알림을 호출하지 않습니다.
+
+먼저 [llama.cpp Windows Vulkan 실행 파일](https://github.com/ggml-org/llama.cpp/releases)과
+[Google 공식 Gemma 4 E4B QAT Q4_0 GGUF](https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-gguf)를 준비합니다.
+텍스트 요약에는 `gemma-4-E4B_q4_0-it.gguf`만 필요합니다.
+별도 터미널에서 서버를 실행하세요. 아래 GPU 레이어 24 설정은 GTX 980 Ti 6GB에서 사용한 값입니다.
+
+```powershell
+& <llama-server.exe 경로> -m <gemma-4-E4B_q4_0-it.gguf 경로> --alias gemma4-e4b --host 127.0.0.1 --port 8080 -c 8192 -np 1 -ngl 24 --reasoning off --jinja -fa off
+```
+
+`backend/.env` 설정:
+
+```dotenv
+HEADLINE_PROVIDER=llama_cpp
+LLAMA_CPP_BASE_URL=http://127.0.0.1:8080/v1
+LLAMA_CPP_MODEL=gemma4-e4b
+```
+
+`backend/`의 가상환경에서:
+
+```powershell
+python -X utf8 -m app.tasks.news_summary
+# 경제만 실행하거나 범위를 조절할 때
+python -X utf8 -m app.tasks.news_summary --categories economy --max-articles 120 --top-n 3
+```
+
+메모리가 부족하면 수집·분석과 모델 실행을 분리합니다. `run-dir`는 첫 수집 때 새 경로여야 합니다.
+
+```powershell
+python -X utf8 -m app.tasks.news_summary --stage collect --run-dir outputs/my-news-run
+python -X utf8 -m app.tasks.news_summary --stage analyze --run-dir outputs/my-news-run
+# 위 llama-server를 시작한 다음
+python -X utf8 -m app.tasks.news_summary --stage summarize --run-dir outputs/my-news-run
+```
+
+`articles.json`은 수집 원문, `topics.json`은 분석 결과, `summaries.json`은 생성 결과·출처·시간,
+`summary.txt`는 읽기용 요약입니다. 날짜는 KST이며 `--date YYYYMMDD`로 수집 날짜를 지정할 수 있습니다.
+이 날짜는 네이버 목록 요청 기준입니다. 목록에 전날 기사가 섞일 수 있으며, 실제 발행 시각 범위는 결과에 별도로 기록합니다.
+모델 응답이 비어 있거나 JSON 형식이 잘못되면 종료 코드 1을 반환합니다. 정상 완료는 `summaries.json`의 `status: complete`로 확인합니다.
+이전 Ollama 실행을 유지하려면 `HEADLINE_PROVIDER=ollama`로 지정하세요.
+
 ### 백엔드
+
+이미 `news_summary`로 수집한 자료를 팟캐스트로 이어가려면 `app.tasks.podcast_from_summary`를 사용합니다.
+수집을 반복하지 않고 기존 `script_service`의 프롬프트·출처 태그·숫자 검증·후처리와 `notebooklm_service`를 호출합니다.
+아래 `outputs/my-news-run`을 실제 수집 결과 폴더로 바꾸세요. 각 단계의 결과는 해당 폴더의 `podcast/`에 남습니다.
+
+```powershell
+python -X utf8 -m app.tasks.podcast_from_summary --run-dir outputs/my-news-run --stage prepare
+python -X utf8 -m app.tasks.podcast_from_summary --run-dir outputs/my-news-run --stage script --script-engine llama_cpp
+python -X utf8 -m app.tasks.podcast_from_summary --run-dir outputs/my-news-run --stage audio
+python -X utf8 -m app.tasks.podcast_from_summary --run-dir outputs/my-news-run --stage store
+```
+
+대본은 기본 OpenAI 엔진을 사용하며 `--script-engine llama_cpp`로 로컬 Gemma를 선택할 수 있습니다.
+대본 프롬프트는 개별 요약보다 길어 llama-server의 컨텍스트를 `-c 32768` 이상으로 준비하세요.
+`script` 후에는 `script_with_sources.txt`와 원문을 대조해 사실관계·전망 표현·이슈별 분량을 검토하세요.
+숫자·화자 형식 검사는 의미상의 오류를 모두 검출하지 못합니다. 방송 대본은 개별 기사 요약과 별도 파일입니다.
+`prepare --exclude-topic politics:2`처럼 지정하면 검토한 중복 토픽을 방송에서 제외할 수 있습니다.
+`audio`는 인증 확인·갱신, 실제 생성·다운로드, MP3 포맷 정규화, 전체 디코딩과 길이 검증까지 수행합니다.
+`store`는 기존 `save_podcast`로 저장하고 DB 대본·길이 및 Storage 파일 해시를 다시 확인합니다.
+같은 날짜·슬롯을 교체하는 경우 기존 행과 오디오를 로컬에 먼저 백업합니다. 저장만 실패하면 `--stage store`로 재개합니다.
 
 `backend/`에서 가상환경을 활성화한 상태로 실행합니다.
 아래 명령은 실제 기사를 수집하고 Supabase에 데이터를 저장합니다. 같은 날짜·슬롯의 콘텐츠는 갱신될 수 있습니다.

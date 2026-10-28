@@ -4,7 +4,7 @@
   "device": {
     "model": "SM-N960N",
     "serial": "280858a469217ece",
-    "endpoint": "<NOTE_WIFI_IPV4>:5556",
+    "endpoint": "192.168.219.101:5556",
     "adbPort": 5038
   },
   "apkSha256": "eb8c888e2f8d9c67a670fe325645e00fdc9d22f37aba184b2b514115de455bc3",

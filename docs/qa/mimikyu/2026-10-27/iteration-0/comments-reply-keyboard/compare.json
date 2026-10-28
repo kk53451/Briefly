@@ -1,0 +1,27 @@
+{
+  "overall_match": 74.1,
+  "design_size": [
+    375,
+    812
+  ],
+  "screenshot_size": [
+    375,
+    812
+  ],
+  "threshold": 30,
+  "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-reply-keyboard\\v0_diff_heatmap.png",
+  "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-reply-keyboard\\v0_diff_overlay.png",
+  "iteration": 0,
+  "regions": {
+    "top-left": 79.8,
+    "top-center": 86.5,
+    "top-right": 92.2,
+    "mid-left": 81.1,
+    "mid-center": 87.1,
+    "mid-right": 88.0,
+    "bot-left": 55.6,
+    "bot-center": 46.3,
+    "bot-right": 50.3
+  },
+  "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-reply-keyboard\\compare.json"
+}

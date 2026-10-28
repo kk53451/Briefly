@@ -1,0 +1,25 @@
+{
+  "screen": "onboarding-feed-ready",
+  "route": "/onboarding?step=building",
+  "actual": "onboarding-feed-ready.png",
+  "capturedAt": "2026-10-28T09:48:55.174Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "46c1e3c48c27d80f62e6feafca7b402479c6c8317007081698ae6ce4688e402d",
+  "raw": true,
+  "notes": [
+    "720ms staged handoff: loading fades/moves out; ready text, drawn check and CTA enter sequentially.",
+    "No automatic navigation; neutral colors and bottom CTA retained."
+  ]
+}

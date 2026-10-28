@@ -1,0 +1,24 @@
+{
+  "builtAt": "2026-10-28T15:35:47.937Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\home-tabs-stable-20261029/briefly-home-tabs-stable-release.apk",
+  "sha256": "a1d2152dfe3390af8d2a461522095a22f6501bcee8c4997a5242070b51455e0b",
+  "bytes": 53373842,
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 44s",
+  "sourceFingerprint": "09ad2233b9d381d413b48906be9aa7870443d94d0edf526d333d2f621f86f2f3",
+  "changed": [
+    "src/app/index.tsx",
+    "src/data/feed-catalog.ts"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "filesVerified": 227,
+  "installed": {
+    "verifiedAt": "2026-10-28T15:35:55.672Z",
+    "sha256": "a1d2152dfe3390af8d2a461522095a22f6501bcee8c4997a5242070b51455e0b",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  },
+  "baselineVerifiedAt": "2026-10-28T15:42:11.031Z",
+  "installedSha256": "a1d2152dfe3390af8d2a461522095a22f6501bcee8c4997a5242070b51455e0b"
+}

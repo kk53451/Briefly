@@ -1,0 +1,898 @@
+{
+  "platform": "Android native release, raw ADB screencap",
+  "apk": "C:/BrieflyReleaseEvidence/mimikyu-native-final-r3-20261027/briefly-mimikyu-release.apk",
+  "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+  "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+  "sourceManifest": "evidence/r3-source-manifest.json",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "package": "com.briefly.preview",
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "nightMode": "Night mode: no",
+    "sdk": "29",
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "densityScale": 2.625,
+    "appFramePx": [
+      0,
+      0,
+      1080,
+      2220
+    ],
+    "systemContentPx": [
+      0,
+      63,
+      1080,
+      2094
+    ],
+    "systemInsetsPx": {
+      "top": 63,
+      "bottom": 126,
+      "left": 0,
+      "right": 0
+    },
+    "logicalFullSizeDp": {
+      "width": 411.42857142857144,
+      "height": 845.7142857142857
+    }
+  },
+  "referenceViewport": {
+    "width": 375,
+    "height": 812
+  },
+  "resized": false,
+  "notes": [
+    "Actual Android system bars and keyboard are preserved.",
+    "Native density and size differ from the Figma iOS reference; no resizing or native pixel-equality claim.",
+    "App remains dark; device OS night mode is off, so profile appearance selection differs from the source system selection.",
+    "캡처는 R2 24개와 R3 6개이며, 각 결과의 apkSha256과 build가 실제 출처를 가리킵니다. 최종 설치는 댓글 키보드 보정을 포함한 R3입니다.",
+    "우측 삼성 Edge 패널 손잡이, 상태 표시줄, 하단 3버튼, 삼성 키보드는 실제 OS UI이며 앱에 추가한 UI가 아닙니다.",
+    "읽기 설정은 기존 titleSize24/defaultTitleSize=true를 보존했습니다. 원본 title20/custom과 다르며, UI로 기존 값 조합을 정확히 복원할 수 없어 변경하지 않았습니다.",
+    "관심 주제·언론사·주제·알림 선택과 댓글 공감은 캡처에 필요한 값만 실제 UI로 임시 변경한 뒤 기존 값으로 복원했습니다."
+  ],
+  "results": [
+    {
+      "screen": "feed-for-you",
+      "route": "/feed?tab=for-you",
+      "actual": "feed-for-you.png",
+      "capturedAt": "2026-10-26T18:33:40.081Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "cb17194f936f8272eb2125bf0bb7ca0685b95df1a1c8e3d78849d8a4d536ccd8",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "article-detail",
+      "route": "/article",
+      "actual": "article-detail.png",
+      "capturedAt": "2026-10-26T18:34:17.516Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "4f08ad5e7ca7eec3485d46921f598729bde70f6ddbdf29a4d36b34352e8ad3c4",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "article-related-stories",
+      "route": "/article?related=1",
+      "actual": "article-related-stories.png",
+      "capturedAt": "2026-10-26T18:34:23.675Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "b3dbdd411e58a0de1dc60bd46ef67ff80b42dfcd19c5027c218391fa544b62f6",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "home-hot-grid",
+      "route": "/?view=grid",
+      "actual": "home-hot-grid.png",
+      "capturedAt": "2026-10-26T18:34:29.830Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "251ce25ae590098aeb6ea8035260dc793c23271a67063b58a3987eb70ab506e3",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "home-hot-featured",
+      "route": "/",
+      "actual": "home-hot-featured.png",
+      "capturedAt": "2026-10-26T18:34:35.929Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "bec7f5f787a3baa9e1a2e38447b8030d76fc25ea687ca99ab6c83ead07f4d6e6",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "home-recent-timeline",
+      "route": "/?view=recent",
+      "actual": "home-recent-timeline.png",
+      "capturedAt": "2026-10-26T18:34:41.919Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "50c925047e41b4008e2c7a0d32e4d4aaf77852c89ffcb658a55e4bd8bbf2f3e0",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "onboarding-welcome",
+      "route": "/welcome",
+      "actual": "onboarding-welcome.png",
+      "capturedAt": "2026-10-26T18:34:47.789Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "633d5bb8355b54cb99aaf985ff37de287e99e16f95e55043d7fbdad6c77dfd40",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "home-world",
+      "route": "/?view=world",
+      "actual": "home-world.png",
+      "capturedAt": "2026-10-26T18:34:53.897Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "ea641a4844239584d9970058106fccab62fce9ecf05fa7ea19e4e97a3e0d9c2d",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "onboarding-interests",
+      "route": "/onboarding?step=interests",
+      "actual": "onboarding-interests.png",
+      "capturedAt": "2026-10-26T18:41:23.341Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "ffe3600b54b8eaf9196ea6cf175c1d8e9cb416e44089983cffab91aaeeca3123",
+      "raw": true,
+      "notes": [
+        "Reference selections prepared through native UI; prior user selections restored after capture."
+      ],
+      "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+      "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+      "build": "r3"
+    },
+    {
+      "screen": "onboarding-publishers",
+      "route": "/onboarding?step=publishers",
+      "actual": "onboarding-publishers.png",
+      "capturedAt": "2026-10-26T18:41:45.302Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "77c181e368ba2821953a68fcf90527e06ed1daedd656254911d9941e49798fa9",
+      "raw": true,
+      "notes": [
+        "Reference selections prepared through native UI; prior user selections restored after capture."
+      ],
+      "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+      "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+      "build": "r3"
+    },
+    {
+      "screen": "feed-following",
+      "route": "/feed?tab=following",
+      "actual": "feed-following.png",
+      "capturedAt": "2026-10-26T18:35:11.742Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "477175e6f04658c837c5561ac3110908474f1d85291b430eebc2067a9a8443c7",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "onboarding-building-feed",
+      "route": "/onboarding?step=building&preview=true",
+      "actual": "onboarding-building-feed.png",
+      "capturedAt": "2026-10-26T18:35:17.291Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "ebb43e4ab3d0fc5cc53f57f2c29a55d960235f5b539147e97df19445d5362c89",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "sign-in",
+      "route": "/sign-in",
+      "actual": "sign-in.png",
+      "capturedAt": "2026-10-26T18:35:22.832Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "987f7a63516b00df065c06abaf10600d3143f7c15324c9b0eef7b8ab442f7de1",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "search-trending",
+      "route": "/search",
+      "actual": "search-trending.png",
+      "capturedAt": "2026-10-26T18:35:28.594Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "278c73627a9f24080352fc6508426d9b5ae2572c6def0fe2a9c10db591a4f59b",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "home-sports",
+      "route": "/?view=sports",
+      "actual": "home-sports.png",
+      "capturedAt": "2026-10-26T18:35:34.589Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "516ecf78e2c1754d0a7c60d71569262af4b297a968ab55c92c539e83c9122afd",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "notifications-empty",
+      "route": "/notifications",
+      "actual": "notifications-empty.png",
+      "capturedAt": "2026-10-26T18:35:40.159Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "987fba2db2a675627bab4bce868a33e5d554216823522ecb62b8e2cc85d097ad",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "notification-preferences",
+      "route": "/notification-settings",
+      "actual": "notification-preferences.png",
+      "capturedAt": "2026-10-26T18:42:31.108Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "c32a068587578cef49da728f447b39a07e583e17202afe0d83467b9d68fe4ba9",
+      "raw": true,
+      "notes": [
+        "Reference selections prepared through native UI; prior user selections restored after capture."
+      ],
+      "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+      "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+      "build": "r3"
+    },
+    {
+      "screen": "article-audio-player",
+      "route": "/article-player",
+      "actual": "article-audio-player.png",
+      "capturedAt": "2026-10-26T18:35:51.975Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "8bf63a6168e4c07a8d6b832591654965fca5bfc3a568b8899baa164a66d777d2",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "comments-reply-keyboard",
+      "route": "/comments?issue=chatgpt&reply=sample-1",
+      "actual": "comments-reply-keyboard.png",
+      "capturedAt": "2026-10-26T18:43:51.003Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": true,
+      "pngSha256": "fc36d533965bdc5f3e27aa2666dce037385c6f31dbd33b614dd40f1e8cfb3016",
+      "raw": true,
+      "notes": [
+        "Actual Samsung Korean keyboard; reference like state prepared and restored."
+      ],
+      "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+      "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+      "build": "r3"
+    },
+    {
+      "screen": "comments-thread",
+      "route": "/comments?issue=chatgpt",
+      "actual": "comments-thread.png",
+      "capturedAt": "2026-10-26T18:43:45.417Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "c212190154e8e143c25b0d3315bc3743b9f858b1a0162928ad46b8d2347d30cc",
+      "raw": true,
+      "notes": [
+        "Reference like state prepared through native UI; previous like restored."
+      ],
+      "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+      "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+      "build": "r3"
+    },
+    {
+      "screen": "podcast-episodes",
+      "route": "/episodes?show=curiosity",
+      "actual": "podcast-episodes.png",
+      "capturedAt": "2026-10-26T18:36:15.940Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "d07492814206040cd725a3c4b250231e18bf9ec10b660a7e58f07994b8fc9a9d",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "podcast-home",
+      "route": "/podcasts",
+      "actual": "podcast-home.png",
+      "capturedAt": "2026-10-26T18:36:21.956Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "568d04c8181d7c90963f44e034bc2975541f4f5079809e95ae07fa92ee30af4e",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "podcast-player",
+      "route": "/podcast-player",
+      "actual": "podcast-player.png",
+      "capturedAt": "2026-10-26T18:36:27.824Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "196f795b02ed06c1d3c5375e08a8fb8f1948359797d0dac3850700f47df62497",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "podcast-home-mini-player-bottom",
+      "route": "/podcasts?mini=1",
+      "actual": "podcast-home-mini-player-bottom.png",
+      "capturedAt": "2026-10-26T18:36:33.843Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "cecb3075594d0710ada7b044a75e8b4f09569c619b7ac04544adfe6d5fbecea3",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "playlist-player",
+      "route": "/playlist",
+      "actual": "playlist-player.png",
+      "capturedAt": "2026-10-26T18:36:40.122Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "18483d4d9649bcf5b5a7a86e872f7e5d77e54cb506b5ca4176b4ce05d7c9544d",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "podcast-discover",
+      "route": "/shows",
+      "actual": "podcast-discover.png",
+      "capturedAt": "2026-10-26T18:36:46.611Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "66c2e1445c1ed2d6f74c2e7b2a8983a2f922331f9249538eea16f887c893a55f",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "podcast-show-detail",
+      "route": "/show?id=loudest",
+      "actual": "podcast-show-detail.png",
+      "capturedAt": "2026-10-26T18:36:52.658Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "037843cb34ec19a7b5ad7c990189ae20a524f175eab46cd2ca8e085e9b59a663",
+      "raw": true,
+      "notes": [],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "reading-preferences-sheet",
+      "route": "/reading-settings",
+      "actual": "reading-preferences-sheet.png",
+      "capturedAt": "2026-10-26T18:38:40.832Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "03e3043948c9166ad43407818947628f32b4ab280a5605d41fc6137483642385",
+      "raw": true,
+      "notes": [
+        "Preserved legacy titleSize24 defaultTitleSize=true; source title20 custom cannot be restored exactly through existing UI."
+      ],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "profile-settings",
+      "route": "/settings",
+      "actual": "profile-settings.png",
+      "capturedAt": "2026-10-26T18:38:46.902Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "31378f66d3bd13b969c8e94b43893233602aacff561af4d2d592f98a8f93d3b0",
+      "raw": true,
+      "notes": [
+        "App appearance remains dark because actual OS night mode is off; source system selection differs."
+      ],
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "build": "r2"
+    },
+    {
+      "screen": "topics-edit",
+      "route": "/topics",
+      "actual": "topics-edit.png",
+      "capturedAt": "2026-10-26T18:42:07.834Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.101:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "c7d5d95a793c57e113d9e8d270668afbe30c7eb173ebeeff877e4411328c5036",
+      "raw": true,
+      "notes": [
+        "Reference selections prepared through native UI; prior user selections restored after capture."
+      ],
+      "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+      "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+      "build": "r3"
+    }
+  ],
+  "generatedAt": "2026-10-26T18:45:22.340Z",
+  "finalInstalledApkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+  "capturesFromMultipleApks": true,
+  "builds": [
+    {
+      "build": "r2",
+      "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+      "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+      "captures": 24
+    },
+    {
+      "build": "r3",
+      "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+      "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+      "captures": 6
+    }
+  ],
+  "changesBetweenBuilds": [
+    "src/app/comments.tsx",
+    "test/browser/flow.spec.ts",
+    "test/browser/motion.spec.ts",
+    "test/browser/player-integration.spec.ts",
+    "test/browser/player-preview.spec.ts",
+    "test/browser/reading-settings.spec.ts",
+    "tools/serve.cjs"
+  ],
+  "runtimeChangesBetweenBuilds": [
+    "src/app/comments.tsx"
+  ],
+  "validation": {
+    "rawPngCount": 30,
+    "dimensions": "1080x2220",
+    "resized": false,
+    "allPngHashesVerified": true,
+    "stateRestoreAudits": [
+      {
+        "screen": "notification-preferences",
+        "restored": true
+      },
+      {
+        "screen": "onboarding-interests",
+        "restored": true
+      },
+      {
+        "screen": "onboarding-publishers",
+        "restored": true
+      },
+      {
+        "screen": "topics-edit",
+        "restored": true
+      }
+    ],
+    "interactionAudit": "evidence/interaction-audit.json",
+    "keyboardFix": {
+      "beforeInputBoundsPx": [
+        52,
+        1172,
+        912,
+        1277
+      ],
+      "afterInputBoundsPx": [
+        52,
+        1109,
+        912,
+        1214
+      ],
+      "imeTopPx": 1234,
+      "gapPx": 20
+    },
+    "runtimeErrors": "evidence/runtime-errors.txt",
+    "nativeCommentSubmitted": false
+  }
+}

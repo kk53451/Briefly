@@ -1,0 +1,16 @@
+{
+  "recordedAt": "2026-10-28T15:45:26.523Z",
+  "apkSha256": "926e6126401131c39e2135c98fa6dcd0dda94555f66a26218d44c4c9584764c8",
+  "model": "SM-N960N",
+  "serial": "280858a469217ece",
+  "adbPort": 5038,
+  "sequence": [
+    "hot",
+    "sports",
+    "science",
+    "scroll",
+    "scroll"
+  ],
+  "finalSelected": "science",
+  "noPerformanceBenchmark": true
+}

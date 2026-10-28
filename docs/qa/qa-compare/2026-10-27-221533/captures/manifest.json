@@ -15,7 +15,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -40,7 +40,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -70,7 +70,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -95,7 +95,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -120,7 +120,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -145,7 +145,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -170,7 +170,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -195,7 +195,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -220,7 +220,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -245,7 +245,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -270,7 +270,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -295,7 +295,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -320,7 +320,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -345,7 +345,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -370,7 +370,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -395,7 +395,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -420,7 +420,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -445,7 +445,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -470,7 +470,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -495,7 +495,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -520,7 +520,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -545,7 +545,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -570,7 +570,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -595,7 +595,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -620,7 +620,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -645,7 +645,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -670,7 +670,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -695,7 +695,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -720,7 +720,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,
@@ -745,7 +745,7 @@
       "device": {
         "model": "SM-N960N",
         "serial": "280858a469217ece",
-        "endpoint": "<NOTE_WIFI_IPV4>:5556",
+        "endpoint": "192.168.219.101:5556",
         "adbPort": 5038,
         "pixelWidth": 1080,
         "pixelHeight": 2220,

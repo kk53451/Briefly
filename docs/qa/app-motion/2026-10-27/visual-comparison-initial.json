@@ -1,0 +1,116 @@
+{
+  "threshold": 4,
+  "screens": [
+    {
+      "name": "home",
+      "route": "/",
+      "width": 375,
+      "height": 812,
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "maximumChannelDelta": 0,
+      "bounds": null
+    },
+    {
+      "name": "feed",
+      "route": "/feed",
+      "width": 375,
+      "height": 812,
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "maximumChannelDelta": 0,
+      "bounds": null
+    },
+    {
+      "name": "settings",
+      "route": "/settings",
+      "width": 375,
+      "height": 812,
+      "changedPixels": 380,
+      "changedPercent": 0.12479474548440066,
+      "maximumChannelDelta": 132,
+      "bounds": {
+        "left": 137,
+        "top": 461,
+        "right": 238,
+        "bottom": 486
+      }
+    },
+    {
+      "name": "topics",
+      "route": "/topics",
+      "width": 375,
+      "height": 812,
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "maximumChannelDelta": 0,
+      "bounds": null
+    },
+    {
+      "name": "playlist",
+      "route": "/playlist",
+      "width": 375,
+      "height": 812,
+      "changedPixels": 30,
+      "changedPercent": 0.009852216748768473,
+      "maximumChannelDelta": 8,
+      "bounds": {
+        "left": 21,
+        "top": 213,
+        "right": 21,
+        "bottom": 559
+      }
+    },
+    {
+      "name": "comments",
+      "route": "/comments?issue=chatgpt",
+      "width": 375,
+      "height": 812,
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "maximumChannelDelta": 0,
+      "bounds": null
+    },
+    {
+      "name": "onboarding",
+      "route": "/onboarding?step=interests",
+      "width": 375,
+      "height": 812,
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "maximumChannelDelta": 0,
+      "bounds": null
+    },
+    {
+      "name": "podcasts",
+      "route": "/podcasts",
+      "width": 375,
+      "height": 812,
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "maximumChannelDelta": 0,
+      "bounds": null
+    },
+    {
+      "name": "article",
+      "route": "/article",
+      "width": 375,
+      "height": 812,
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "maximumChannelDelta": 0,
+      "bounds": null
+    },
+    {
+      "name": "reading",
+      "route": "/reading-settings",
+      "width": 375,
+      "height": 812,
+      "changedPixels": 0,
+      "changedPercent": 0,
+      "maximumChannelDelta": 0,
+      "bounds": null
+    }
+  ],
+  "errors": []
+}

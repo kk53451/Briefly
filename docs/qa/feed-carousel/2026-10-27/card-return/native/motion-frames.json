@@ -1,0 +1,22 @@
+[
+  {
+    "file": "next-mid.png",
+    "source": "feed-card-return-native.mp4",
+    "videoTimeSeconds": 9.8,
+    "width": 1080,
+    "height": 2220,
+    "sha256": "88a3f24da06b073cb56f96ec343e89d64090ce8703527f399573042919757f65",
+    "resized": false,
+    "cropped": false
+  },
+  {
+    "file": "previous-mid.png",
+    "source": "feed-card-return-native.mp4",
+    "videoTimeSeconds": 15.65,
+    "width": 1080,
+    "height": 2220,
+    "sha256": "909a27e956b63035f65cd08db964247faa0e151a8107a486eaa819a13fe3b50e",
+    "resized": false,
+    "cropped": false
+  }
+]

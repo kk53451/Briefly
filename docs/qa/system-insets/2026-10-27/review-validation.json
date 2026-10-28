@@ -1,0 +1,65 @@
+{
+  "verifiedAt": "2026-10-27T05:33:08.088Z",
+  "checks": [
+    {
+      "width": 1400,
+      "video": {
+        "width": 1080,
+        "height": 2220,
+        "duration": 11.287489
+      },
+      "sizes": [
+        {
+          "height": 812,
+          "imageWidth": 292,
+          "imageHeight": 178.484375
+        },
+        {
+          "height": 764,
+          "imageWidth": 292,
+          "imageHeight": 178.484375
+        },
+        {
+          "height": 640,
+          "imageWidth": 292,
+          "imageHeight": 178.484375
+        }
+      ],
+      "scrollToRead": true,
+      "iframeArrows": true,
+      "missingLinks": [],
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "video": {
+        "width": 1080,
+        "height": 2220,
+        "duration": 11.287489
+      },
+      "sizes": [
+        {
+          "height": 812,
+          "imageWidth": 277.296875,
+          "imageHeight": 169.515625
+        },
+        {
+          "height": 764,
+          "imageWidth": 277.296875,
+          "imageHeight": 169.515625
+        },
+        {
+          "height": 640,
+          "imageWidth": 277.296875,
+          "imageHeight": 169.515625
+        }
+      ],
+      "scrollToRead": true,
+      "iframeArrows": true,
+      "missingLinks": [],
+      "errors": [],
+      "overflow": false
+    }
+  ]
+}

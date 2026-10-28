@@ -18,7 +18,7 @@
       "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
       "model": "SM-N960N",
       "serial": "280858a469217ece",
-      "endpoint": "<NOTE_WIFI_IPV4>:5556",
+      "endpoint": "192.168.219.101:5556",
       "adbPort": 5038,
       "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
       "density": "Physical density: 420",
@@ -73,7 +73,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -129,7 +129,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -201,7 +201,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -257,7 +257,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -315,18 +315,18 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/home-hot-featured.png",
+      "actual": "captures/2026-10-29-home-category-fixtures/home-hot-featured.png",
       "route": "/",
       "theme": "dark",
       "capture": {
         "screen": "home-hot-featured",
         "route": "/",
         "actual": "home-hot-featured.png",
-        "capturedAt": "2026-10-27T13:16:57.724Z",
+        "capturedAt": "2026-10-28T15:45:11.105Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.102:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -336,11 +336,10 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "21f69e94b10e1b678cac4d04ccc5aaada22c0864c1d70489096e85d0885a4414",
+        "pngSha256": "4780457cc88928e7bc4327e833ac7a2529044d2c37421516d4cd7682863e67f5",
         "raw": true,
         "notes": [
-          "Fresh native screenshot; sample content; current preferences preserved.",
-          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+          "Selected topic text and 24x2dp underline; unchanged header/card/safe area geometry."
         ]
       },
       "mappingStatus": "대응",
@@ -349,13 +348,409 @@
       "intentionalDifferences": [
         "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
         "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
-        "카테고리 이모지 제거는 최신 사용자 승인 변경이다."
+        "카테고리 이모지 제거는 최신 사용자 승인 변경이다.",
+        "2026-10-29 사용자 승인으로 카테고리 이모지 없이 글자 대비와 짧은 선택 밑줄을 추가했다."
       ],
       "stateNotes": [
-        "인기 대표 카드, 가로 카드 목록 시작 위치. 핵심 카드·후속 기사·하단 탐색 가림 없음.",
-        "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
+        "사용자 요청으로 홈의 하단 앱 탐색 바만56→72dp(하단 패딩16dp 추가)로 높임. 다른 라우트 탐색 바 높이 유지.",
+        "대표 카드 화면의 스크롤 끝 패딩24→8dp. 그리드/다른 카테고리의 콘텐츠 하단 패딩24dp 유지.",
+        "Note9 초기 위치의 마지막 카드→탐색 바 간격140→98px(53.33→37.33dp). 카드 bounds[42,1471][1038,1807]과 하단 시스템 영역126px 유지.",
+        "샘플 데이터·다크·키보드 닫힘·스크롤 초기 위치. 이전 PNG 및 수정 직전 동일 기기의 캡처 보존.",
+        "2026-10-29 승인된 홈 탭 강조: 선택600/불투명도1 유지, 비선택500/불투명도0.5→0.68. 선택 탭 아래24×2dp 밑줄을 추가하고 Reanimated200ms로 이동. 탭48dp·44dp터치영역·카드·Android 안전 영역의 동일 기기 bounds 유지. 모션 줄이기 시 즉시 정착.",
+        "2026-10-29 탭 목록/폭/순서를 선택과 독립적으로 고정하고 ScrollView 재마운트·202dp 강제 스크롤 제거. 기존 밑줄200ms·대비 유지. 과학/건강8개, 비즈니스/문화4개. 신규14개는 [샘플] 표시 가상기사이며 상세 경로 연결.",
+        "2026-10-29 모든카테고리8개·다양한뉴스체제목/요약/이미지. [샘플]/Briefly 샘플 UI표시제거. 데이터는 로컬가상편집fixture. 인기/최신/세계/스포츠 기존상단layout유지.",
+        "2026-10-29 탭 목록/폭/순서를 선택과 독립적으로 고정하고 ScrollView 재마운트·202dp 강제 스크롤 제거. 기존 밑줄200ms·대비 유지. 과학/건강8개, 비즈니스/문화4개. 신규14개는 [샘플] 표시 가상기사이며 상세 경로 연결."
       ],
-      "unverifiedReason": null
+      "unverifiedReason": null,
+      "previousCaptures": [
+        {
+          "actual": "captures/home-hot-featured.png",
+          "capture": {
+            "screen": "home-hot-featured",
+            "route": "/",
+            "actual": "home-hot-featured.png",
+            "capturedAt": "2026-10-27T13:16:57.724Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "21f69e94b10e1b678cac4d04ccc5aaada22c0864c1d70489096e85d0885a4414",
+            "raw": true,
+            "notes": [
+              "Fresh native screenshot; sample content; current preferences preserved.",
+              "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-27T12:33:24.257Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\navigation-latency-20261027\\final\\briefly-navigation-latency-release.apk",
+            "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+            "bytes": 53351866,
+            "sourceFingerprint": "8457fb7833d2b537f4df7c0b3ea66cf38676816e9bb32160a31d33b7a5889680",
+            "changed": [
+              "src/ui/ScreenSwap.tsx"
+            ],
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 40s",
+            "sourceCopyVerifiedAfterBuild": true,
+            "installed": {
+              "verifiedAt": "2026-10-27T12:33:31.659Z",
+              "packagePath": "/data/app/com.briefly.preview-i1lugD6N_CS7hEvv-mSBiQ==/base.apk",
+              "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0"
+            }
+          },
+          "stateNotes": [
+            "인기 대표 카드, 가로 카드 목록 시작 위치. 핵심 카드·후속 기사·하단 탐색 가림 없음.",
+            "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
+          ]
+        },
+        {
+          "actual": "captures/2026-10-28-home-nav-spacing/home-hot-featured.png",
+          "capture": {
+            "screen": "home-hot-featured",
+            "route": "/",
+            "actual": "home-hot-featured.png",
+            "capturedAt": "2026-10-28T10:38:57.910Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "e1dafc2626c916111343282f914e5c5108d2cefde0c127e1452eef1ca5ec3bf8",
+            "raw": true,
+            "notes": [
+              "Home-only nav56→72dp; featured scroll padding24→8dp; Android safe area unchanged."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-28T10:38:46.159Z",
+            "apk": "C:/BrieflyReleaseEvidence/home-nav-spacing-20261028/briefly-home-nav-spacing-release.apk",
+            "sha256": "ab3f7687f09dd98870297d707cba01cd7a59007aeb5c953d16171ad36d3b1d54",
+            "bytes": 53363870,
+            "sourceFingerprint": "4a63e1904cd2ba6f6ed5e534044820da00e53058330e1c1d595df7c68e6041a5",
+            "changed": [
+              "src/app/index.tsx",
+              "src/ui/HomeCategoryPager.tsx",
+              "src/ui/common.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "buildResult": "BUILD SUCCESSFUL in 1m 54s",
+            "installed": {
+              "verifiedAt": "2026-10-28T10:38:46.169Z",
+              "sha256": "ab3f7687f09dd98870297d707cba01cd7a59007aeb5c953d16171ad36d3b1d54",
+              "packagePath": "/data/app/com.briefly.preview-P1qTJS6hs1usKBpvV9RJrQ==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "stateNotes": [
+            "사용자 요청으로 홈의 하단 앱 탐색 바만56→72dp(하단 패딩16dp 추가)로 높임. 다른 라우트 탐색 바 높이 유지.",
+            "대표 카드 화면의 스크롤 끝 패딩24→8dp. 그리드/다른 카테고리의 콘텐츠 하단 패딩24dp 유지.",
+            "Note9 초기 위치의 마지막 카드→탐색 바 간격140→98px(53.33→37.33dp). 카드 bounds[42,1471][1038,1807]과 하단 시스템 영역126px 유지.",
+            "샘플 데이터·다크·키보드 닫힘·스크롤 초기 위치. 이전 PNG 및 수정 직전 동일 기기의 캡처 보존."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "8 home category slide/scroll/reduced-motion/resize scenarios passed",
+            "releaseBuild": "BUILD SUCCESSFUL in 1m 54s",
+            "installedApkHashVerified": true,
+            "nativeLayoutEvidence": "captures/2026-10-28-home-nav-spacing/layout-verification.json"
+          }
+        },
+        {
+          "actual": "captures/2026-10-29-home-tab-indicator/home-hot-featured.png",
+          "capture": {
+            "screen": "home-hot-featured",
+            "route": "/",
+            "actual": "home-hot-featured.png",
+            "capturedAt": "2026-10-28T15:12:23.627Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "bcc68d0785efd04cf2b93ee0430e5391786f71b43f62c5a91649d5633ce51c75",
+            "raw": true,
+            "notes": [
+              "Selected topic text and 24x2dp underline; unchanged header/card/safe area geometry."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-28T15:12:08.355Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-tab-indicator-20261029/briefly-home-tab-indicator-release.apk",
+            "sha256": "4b27ea4a1b658f9b668c33e21ba35b1a409f537df4410c7622f286ec3cb7c74e",
+            "bytes": 53372698,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 58s",
+            "sourceFingerprint": "13d34f73e876b52c8cd0b07d24fa3267ae9151fd3761d510f834df61ca8e5ef6",
+            "changed": [
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-28T15:12:16.409Z",
+              "sha256": "4b27ea4a1b658f9b668c33e21ba35b1a409f537df4410c7622f286ec3cb7c74e",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "stateNotes": [
+            "사용자 요청으로 홈의 하단 앱 탐색 바만56→72dp(하단 패딩16dp 추가)로 높임. 다른 라우트 탐색 바 높이 유지.",
+            "대표 카드 화면의 스크롤 끝 패딩24→8dp. 그리드/다른 카테고리의 콘텐츠 하단 패딩24dp 유지.",
+            "Note9 초기 위치의 마지막 카드→탐색 바 간격140→98px(53.33→37.33dp). 카드 bounds[42,1471][1038,1807]과 하단 시스템 영역126px 유지.",
+            "샘플 데이터·다크·키보드 닫힘·스크롤 초기 위치. 이전 PNG 및 수정 직전 동일 기기의 캡처 보존.",
+            "2026-10-29 승인된 홈 탭 강조: 선택600/불투명도1 유지, 비선택500/불투명도0.5→0.68. 선택 탭 아래24×2dp 밑줄을 추가하고 Reanimated200ms로 이동. 탭48dp·44dp터치영역·카드·Android 안전 영역의 동일 기기 bounds 유지. 모션 줄이기 시 즉시 정착."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "11 home topic indicator and existing category scenarios passed",
+            "releaseBuild": "BUILD SUCCESSFUL in 58s",
+            "installedApkHashVerified": true,
+            "nativeLayoutEvidence": "captures/2026-10-29-home-tab-indicator/layout-verification.json",
+            "verificationEvidence": "updates/2026-10-29-home-tab-indicator/verification.json"
+          }
+        },
+        {
+          "actual": "captures/2026-10-29-home-tabs-stable/home-hot-featured.png",
+          "capture": {
+            "screen": "home-hot-featured",
+            "route": "/",
+            "actual": "home-hot-featured.png",
+            "capturedAt": "2026-10-28T15:36:03.133Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "d1eda4ec43082cc4aae0de35ecd36f67a9775e25a4b926ba1a293c0e9d10bf2f",
+            "raw": true,
+            "notes": [
+              "Selected topic text and 24x2dp underline; unchanged header/card/safe area geometry."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-28T15:35:47.937Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-tabs-stable-20261029/briefly-home-tabs-stable-release.apk",
+            "sha256": "a1d2152dfe3390af8d2a461522095a22f6501bcee8c4997a5242070b51455e0b",
+            "bytes": 53373842,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 44s",
+            "sourceFingerprint": "09ad2233b9d381d413b48906be9aa7870443d94d0edf526d333d2f621f86f2f3",
+            "changed": [
+              "src/app/index.tsx",
+              "src/data/feed-catalog.ts"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-28T15:35:55.672Z",
+              "sha256": "a1d2152dfe3390af8d2a461522095a22f6501bcee8c4997a5242070b51455e0b",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "stateNotes": [
+            "사용자 요청으로 홈의 하단 앱 탐색 바만56→72dp(하단 패딩16dp 추가)로 높임. 다른 라우트 탐색 바 높이 유지.",
+            "대표 카드 화면의 스크롤 끝 패딩24→8dp. 그리드/다른 카테고리의 콘텐츠 하단 패딩24dp 유지.",
+            "Note9 초기 위치의 마지막 카드→탐색 바 간격140→98px(53.33→37.33dp). 카드 bounds[42,1471][1038,1807]과 하단 시스템 영역126px 유지.",
+            "샘플 데이터·다크·키보드 닫힘·스크롤 초기 위치. 이전 PNG 및 수정 직전 동일 기기의 캡처 보존.",
+            "2026-10-29 승인된 홈 탭 강조: 선택600/불투명도1 유지, 비선택500/불투명도0.5→0.68. 선택 탭 아래24×2dp 밑줄을 추가하고 Reanimated200ms로 이동. 탭48dp·44dp터치영역·카드·Android 안전 영역의 동일 기기 bounds 유지. 모션 줄이기 시 즉시 정착.",
+            "2026-10-29 탭 목록/폭/순서를 선택과 독립적으로 고정하고 ScrollView 재마운트·202dp 강제 스크롤 제거. 기존 밑줄200ms·대비 유지. 과학/건강8개, 비즈니스/문화4개. 신규14개는 [샘플] 표시 가상기사이며 상세 경로 연결."
+          ],
+          "validation": {
+            "checkedAt": "2026-10-28T15:37:25.501Z",
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExportRoutes": 59,
+            "browserScenarios": 13,
+            "browserResult": "passed",
+            "sourceFilesMatched": 227,
+            "productFilesChanged": [
+              "src/app/index.tsx",
+              "src/data/feed-catalog.ts"
+            ],
+            "installedApkHashVerified": true,
+            "nativeLayoutEvidence": "captures/2026-10-29-home-tabs-stable/layout-verification.json",
+            "nativeSequence": [
+              "hot",
+              "sports",
+              "science",
+              "scroll",
+              "scroll"
+            ],
+            "scienceAndHealthStoriesEach": 8,
+            "newFictionalStories": 14,
+            "videoFrames": 200,
+            "sourceFrameTimestampsPreserved": true,
+            "performance": "No new frame-time benchmark."
+          }
+        }
+      ],
+      "captureBuild": {
+        "builtAt": "2026-10-28T15:44:54.368Z",
+        "apk": "C:\\BrieflyReleaseEvidence\\home-category-fixtures-20261029/briefly-home-category-fixtures-release.apk",
+        "sha256": "926e6126401131c39e2135c98fa6dcd0dda94555f66a26218d44c4c9584764c8",
+        "bytes": 53382886,
+        "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+        "buildResult": "BUILD SUCCESSFUL in 1m 12s",
+        "sourceFingerprint": "b97db1e589220af68e5c6c202ac850e9e1b674cae23eff328ef88158a377ccdf",
+        "changed": [
+          "src/app/index.tsx",
+          "src/data/feed-catalog.ts"
+        ],
+        "sourceCopyVerifiedAfterBuild": true,
+        "filesVerified": 227,
+        "installed": {
+          "verifiedAt": "2026-10-28T15:45:03.800Z",
+          "sha256": "926e6126401131c39e2135c98fa6dcd0dda94555f66a26218d44c4c9584764c8",
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "adbPort": 5038
+        }
+      },
+      "validation": {
+        "checkedAt": "2026-10-28T15:45:34.237Z",
+        "lint": "passed",
+        "typecheck": "passed",
+        "webExportRoutes": 80,
+        "browserScenarios": 21,
+        "browserResult": "passed",
+        "sourceFilesMatched": 227,
+        "productFilesChanged": [
+          "src/app/index.tsx",
+          "src/data/feed-catalog.ts"
+        ],
+        "installedApkHashVerified": true,
+        "nativeLayoutEvidence": "captures/2026-10-29-home-category-fixtures/layout-verification.json",
+        "nativeSequence": [
+          "hot",
+          "sports",
+          "science",
+          "scroll",
+          "scroll"
+        ],
+        "articlesPerCategory": 8,
+        "categoryCount": 8,
+        "fictionalEditorialFixtures": true,
+        "videoFrames": 220,
+        "sourceFrameTimestampsPreserved": true,
+        "performance": "No new frame-time benchmark."
+      },
+      "video": {
+        "actual": "captures/2026-10-29-home-category-fixtures/note9-home-tabs.mp4",
+        "recordedAt": "2026-10-28T15:45:26.523Z",
+        "apkSha256": "926e6126401131c39e2135c98fa6dcd0dda94555f66a26218d44c4c9584764c8",
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "adbPort": 5038,
+        "sequence": [
+          "hot",
+          "sports",
+          "science",
+          "scroll",
+          "scroll"
+        ],
+        "finalSelected": "science",
+        "noPerformanceBenchmark": true,
+        "durationSeconds": 8.150867,
+        "sourceFrames": 220,
+        "sourceFrameTimestampsPreserved": true
+      },
+      "previousVideos": [
+        {
+          "actual": "captures/2026-10-29-home-tab-indicator/note9-home-tabs.mp4",
+          "recordedAt": "2026-10-28T15:12:34.144Z",
+          "apkSha256": "4b27ea4a1b658f9b668c33e21ba35b1a409f537df4410c7622f286ec3cb7c74e",
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "adbPort": 5038,
+          "sequence": [
+            "hot",
+            "recent",
+            "world",
+            "hot"
+          ],
+          "finalSelected": "hot",
+          "noPerformanceBenchmark": true,
+          "width": 1080,
+          "height": 2220,
+          "nb_frames": "102",
+          "durationSeconds": 7.204033,
+          "bytes": 1742919,
+          "sha256": "c29cf45c93e560f12ff90a5ffd4d88505ecad3ed2cbc40e05b1da04cc1aab6e1",
+          "allSourceFramesAndTimestampsRetained": true,
+          "sourceFrames": 102,
+          "localRaw": "C:\\BrieflyReleaseEvidence\\home-tab-indicator-20261029/note9-home-tabs-raw.mp4"
+        },
+        {
+          "actual": "captures/2026-10-29-home-tabs-stable/note9-home-tabs.mp4",
+          "recordedAt": "2026-10-28T15:36:18.424Z",
+          "apkSha256": "a1d2152dfe3390af8d2a461522095a22f6501bcee8c4997a5242070b51455e0b",
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "adbPort": 5038,
+          "sequence": [
+            "hot",
+            "sports",
+            "science",
+            "scroll",
+            "scroll"
+          ],
+          "finalSelected": "science",
+          "noPerformanceBenchmark": true,
+          "durationSeconds": 11.245989,
+          "sourceFrames": 200,
+          "sourceFrameTimestampsPreserved": true
+        }
+      ]
     },
     {
       "mode": "dark",
@@ -382,7 +777,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -451,7 +846,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -498,7 +893,7 @@
             "device": {
               "model": "SM-N960N",
               "serial": "280858a469217ece",
-              "endpoint": "<NOTE_WIFI_IPV4>:5556",
+              "endpoint": "192.168.219.101:5556",
               "adbPort": 5038,
               "pixelWidth": 1080,
               "pixelHeight": 2220,
@@ -533,7 +928,7 @@
               "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
               "model": "SM-N960N",
               "serial": "280858a469217ece",
-              "endpoint": "<NOTE_WIFI_IPV4>:5556",
+              "endpoint": "192.168.219.101:5556",
               "adbPort": 5038,
               "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
               "density": "Physical density: 420",
@@ -555,7 +950,7 @@
             "device": {
               "model": "SM-N960N",
               "serial": "280858a469217ece",
-              "endpoint": "<NOTE_WIFI_IPV4>:5556",
+              "endpoint": "192.168.219.101:5556",
               "adbPort": 5038,
               "pixelWidth": 1080,
               "pixelHeight": 2220,
@@ -591,7 +986,7 @@
               "sha256": "ad85c83a72bca15f1d37844de05d10f017a93bd81146749db6e4660720d7f37e",
               "model": "SM-N960N",
               "serial": "280858a469217ece",
-              "endpoint": "<NOTE_WIFI_IPV4>:5556",
+              "endpoint": "192.168.219.101:5556",
               "adbPort": 5038,
               "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
               "density": "Physical density: 420",
@@ -634,7 +1029,7 @@
           "sha256": "eb8c888e2f8d9c67a670fe325645e00fdc9d22f37aba184b2b514115de455bc3",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
           "density": "Physical density: 420",
@@ -658,7 +1053,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038
         },
         "apkSha256": "eb8c888e2f8d9c67a670fe325645e00fdc9d22f37aba184b2b514115de455bc3",
@@ -701,7 +1096,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -759,18 +1154,18 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/onboarding-interests.png",
+      "actual": "captures/2026-10-28-interests-card-height/onboarding-interests.png",
       "route": "/onboarding?step=interests",
       "theme": "dark",
       "capture": {
         "screen": "onboarding-interests",
         "route": "/onboarding?step=interests",
         "actual": "onboarding-interests.png",
-        "capturedAt": "2026-10-27T13:17:21.129Z",
+        "capturedAt": "2026-10-28T08:19:44.097Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -780,11 +1175,12 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "388520597e2a7578673da07c63b4fcb2df137c20e73f17e14619487f54dd727d",
+        "pngSha256": "fe63e25e7bdd31ad07b402358db2ebb68655d9af5335d4443e71ac09be05f3cb",
         "raw": true,
         "notes": [
-          "Fresh native screenshot; sample content; current preferences preserved.",
-          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+          "Only interests card height changed from 48dp to 54dp; width, gap, layout and Android safe area retained.",
+          "Current topic selections preserved; original capture remains at captures/onboarding-interests.png.",
+          "Installed release APK SHA256 1f674ed54dfecafe20c9224dbb3b2342416ce6929e0dbfac1208e88911f8c558"
         ]
       },
       "mappingStatus": "대응",
@@ -792,13 +1188,111 @@
       "findings": [],
       "intentionalDifferences": [
         "한국어 제목·항목과 현재 선택 상태 차이.",
-        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이.",
+        "사용자 승인: Note9의 넓은 카드 비율을 보정하도록 이 화면의 카드 높이만48→54dp로 조정."
       ],
       "stateNotes": [
         "관심사 선택 화면 최초 위치. 비즈니스·엔터테인먼트가 선택된 현재 사용자 상태를 보존했다.",
-        "마지막 항목 일부는 고정 계속 버튼 위에서 스크롤 영역에 이어진다. 전체 리스트와 검색 동작은 별도 검증 대상이다."
+        "카드 높이54dp, 가로폭379.43dp·간격8dp·첫 카드 상단 위치는 유지했다.",
+        "제목·검색·하단 계속 버튼 bounds와 Android 안전 영역이 이전 캡처와 같다. 상단 앱 영역과 고정 하단/시스템 내비게이션 바의 픽셀 차이는0이다.",
+        "리스트를 끝까지 스크롤해 마지막 라이프 항목이 계속 버튼 위에 완전히 보임을 확인한 뒤 최초 위치로 복귀했다. 기존 비즈니스·엔터테인먼트 선택 상태를 보존했다.",
+        "이전 캡처 captures/onboarding-interests.png 보존. 소개 화면은 직전 캡처·영상을 유지하며 다른28개 화면은 이번에 다시 촬영하지 않았다."
       ],
-      "unverifiedReason": null
+      "unverifiedReason": null,
+      "previousCaptures": [
+        {
+          "actual": "captures/onboarding-interests.png",
+          "capture": {
+            "screen": "onboarding-interests",
+            "route": "/onboarding?step=interests",
+            "actual": "onboarding-interests.png",
+            "capturedAt": "2026-10-27T13:17:21.129Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "388520597e2a7578673da07c63b4fcb2df137c20e73f17e14619487f54dd727d",
+            "raw": true,
+            "notes": [
+              "Fresh native screenshot; sample content; current preferences preserved.",
+              "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+            ]
+          },
+          "build": {
+            "builtAt": "2026-10-27T12:33:24.257Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\navigation-latency-20261027\\final\\briefly-navigation-latency-release.apk",
+            "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+            "bytes": 53351866,
+            "sourceFingerprint": "8457fb7833d2b537f4df7c0b3ea66cf38676816e9bb32160a31d33b7a5889680",
+            "changed": [
+              "src/ui/ScreenSwap.tsx"
+            ],
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 40s",
+            "sourceCopyVerifiedAfterBuild": true,
+            "installed": {
+              "verifiedAt": "2026-10-27T12:33:31.659Z",
+              "packagePath": "/data/app/com.briefly.preview-i1lugD6N_CS7hEvv-mSBiQ==/base.apk",
+              "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0"
+            }
+          },
+          "stateNotes": [
+            "관심사 선택 화면 최초 위치. 비즈니스·엔터테인먼트가 선택된 현재 사용자 상태를 보존했다.",
+            "마지막 항목 일부는 고정 계속 버튼 위에서 스크롤 영역에 이어진다. 전체 리스트와 검색 동작은 별도 검증 대상이다."
+          ]
+        }
+      ],
+      "captureBuild": {
+        "builtAt": "2026-10-28T08:19:14.291Z",
+        "apk": "C:/BrieflyReleaseEvidence/interests-card-height-20261028/briefly-interests-card-height-release.apk",
+        "sha256": "1f674ed54dfecafe20c9224dbb3b2342416ce6929e0dbfac1208e88911f8c558",
+        "bytes": 53354470,
+        "previousApkSha256": "eb8c888e2f8d9c67a670fe325645e00fdc9d22f37aba184b2b514115de455bc3",
+        "sourceFingerprint": "cd8e4851fe4d7ab285f7e692350bdc2d3dade847b0d4cbd731a965ea5d33c3de",
+        "changed": [
+          "src/app/onboarding.tsx"
+        ],
+        "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+        "buildResult": "BUILD SUCCESSFUL in 54s",
+        "sourceCopyVerifiedAfterBuild": true,
+        "installed": {
+          "verifiedAt": "2026-10-28T08:19:38.075Z",
+          "packagePath": "/data/app/com.briefly.preview-VoTSf2qLv1Y_OEOzhUn6mA==/base.apk",
+          "sha256": "1f674ed54dfecafe20c9224dbb3b2342416ce6929e0dbfac1208e88911f8c558",
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "adbPort": 5038,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0"
+        }
+      },
+      "validation": {
+        "lint": "passed",
+        "typecheck": "passed",
+        "webExport": "45 routes",
+        "browserScenario": "onboarding selection persists and the bounded preparation state returns home: passed",
+        "releaseBuild": "BUILD SUCCESSFUL in 54s",
+        "installedApkHashVerified": true,
+        "layoutEvidence": "captures/2026-10-28-interests-card-height/layout-verification.json",
+        "nativeScrollEvidence": "captures/2026-10-28-interests-card-height/scroll-bottom.xml"
+      }
     },
     {
       "mode": "dark",
@@ -825,7 +1319,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -880,7 +1374,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -925,18 +1419,18 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/onboarding-building-feed.png",
-      "route": "/onboarding?step=building&preview=true",
+      "actual": "captures/2026-10-28-feed-home-no-flash/onboarding-feed-ready.png",
+      "route": "/onboarding?step=building&preview=complete",
       "theme": "dark",
       "capture": {
-        "screen": "onboarding-building-feed",
-        "route": "/onboarding?step=building&preview=true",
-        "actual": "onboarding-building-feed.png",
-        "capturedAt": "2026-10-27T13:17:38.423Z",
+        "screen": "onboarding-feed-ready",
+        "route": "/onboarding?step=building&preview=complete",
+        "actual": "onboarding-feed-ready.png",
+        "capturedAt": "2026-10-28T10:15:59.215Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -946,11 +1440,10 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "0b015e083018eaf327a4daf90a2c04e23e270a664ffc5ac3338daf3698597e27",
+        "pngSha256": "44bab28fd374be112818538d563ad1246fc60d981ead5ef44adcbd08eabea02e",
         "raw": true,
         "notes": [
-          "Fresh native screenshot; sample content; current preferences preserved.",
-          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+          "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
         ]
       },
       "mappingStatus": "대응",
@@ -961,10 +1454,1031 @@
         "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
       ],
       "stateNotes": [
-        "/onboarding?step=building&preview=true 로 진입한 정지 비교 상태.",
-        "제목과 CNN·CNBC·CBS 로딩 모형을 확인했다. 실제 피드 생성 완료 및 애니메이션 품질을 판정하지 않았다."
+        "홈을 공개하기 전에 progress를0으로 초기화해 한 프레임 먼저 나타났다 숨는 오류 수정. 준비된 홈은 불투명하게 유지하고 기존 화면의 canvas 표면만 사라지도록 하여 이중 opacity의 밝기 하강도 제거. 가로 이동 없음 유지.",
+        "공통 ScreenTransition의8dp 가로 이동이600ms 홈 crossfade에 겹쳤던 문제 수정. 온보딩→홈에서만 가로 이동을 생략한다. 브라우저 전환 프레임별 translateX 절댓값0.01px 미만 검증.",
+        "사용자 요청으로 하단 버튼 제거. 로딩1800ms와720ms 완료 전환 후 체크를900ms 보여주고 자동 홈 이동한다.",
+        "홈 이미지를 준비하는 동안 완료 화면 유지. 이미지 표시 완료 후600ms 동안 이전 화면이 흐려지고 홈이18dp 아래에서 겹쳐 나타난다. 하단 내비게이션도 흐리게 등장한다.",
+        "흰 체크/중립색 표면,1200ms shimmer, 기존 배치/Android 안전 영역, WebP와 이미지 준비 후 전환 유지. 모션 줄이기 시 이동/겹침 없이 자동 완료.",
+        "오른쪽 PNG는 preview=complete로 유지한 완료 상태이고 영상은 자동 이동하는 일반 흐름이다. 실제 서버 추천 처리/동적 성능 판정 아님."
       ],
-      "unverifiedReason": null
+      "unverifiedReason": null,
+      "previousCaptures": [
+        {
+          "actual": "captures/onboarding-building-feed.png",
+          "capture": {
+            "screen": "onboarding-building-feed",
+            "route": "/onboarding?step=building&preview=true",
+            "actual": "onboarding-building-feed.png",
+            "capturedAt": "2026-10-27T13:17:38.423Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "0b015e083018eaf327a4daf90a2c04e23e270a664ffc5ac3338daf3698597e27",
+            "raw": true,
+            "notes": [
+              "Fresh native screenshot; sample content; current preferences preserved.",
+              "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+            ]
+          },
+          "build": {
+            "builtAt": "2026-10-27T12:33:24.257Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\navigation-latency-20261027\\final\\briefly-navigation-latency-release.apk",
+            "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+            "bytes": 53351866,
+            "sourceFingerprint": "8457fb7833d2b537f4df7c0b3ea66cf38676816e9bb32160a31d33b7a5889680",
+            "changed": [
+              "src/ui/ScreenSwap.tsx"
+            ],
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 40s",
+            "sourceCopyVerifiedAfterBuild": true,
+            "installed": {
+              "verifiedAt": "2026-10-27T12:33:31.659Z",
+              "packagePath": "/data/app/com.briefly.preview-i1lugD6N_CS7hEvv-mSBiQ==/base.apk",
+              "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0"
+            }
+          },
+          "stateNotes": [
+            "/onboarding?step=building&preview=true 로 진입한 정지 비교 상태.",
+            "제목과 CNN·CNBC·CBS 로딩 모형을 확인했다. 실제 피드 생성 완료 및 애니메이션 품질을 판정하지 않았다."
+          ]
+        },
+        {
+          "actual": "captures/2026-10-28-feed-building-motion/onboarding-building-feed.png",
+          "capture": {
+            "screen": "onboarding-building-feed",
+            "route": "/onboarding?step=building&preview=true",
+            "actual": "onboarding-building-feed.png",
+            "capturedAt": "2026-10-28T08:43:49.073Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "ed3421d8d7a938b54c63020501ff370e3c494db5566d65ddd16025007fdb24de",
+            "raw": true,
+            "notes": [
+              "Animation preview holds this state for recording; normal 1800ms completion remains unchanged.",
+              "Reanimated opacity pulse on placeholder bars only: 1 to 0.45 and back, 900ms per leg.",
+              "Original capture retained at captures/onboarding-building-feed.png."
+            ]
+          },
+          "build": {
+            "builtAt": "2026-10-28T08:42:52.511Z",
+            "apk": "C:/BrieflyReleaseEvidence/feed-building-motion-20261028/briefly-feed-building-motion-release.apk",
+            "sha256": "b3a722a2c0e311f4ac5536d04dcc60fe131c9411683289b6f84f93684f70764a",
+            "bytes": 53355654,
+            "sourceFingerprint": "5ce619810945c08f3b5120902bb65693dfb36aba628bca08fae0c8209fdf7031",
+            "changed": [
+              "src/app/onboarding.tsx",
+              "src/ui/FeedBuildingPlaceholder.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "buildResult": "BUILD SUCCESSFUL in 49s",
+            "installed": {
+              "verifiedAt": "2026-10-28T08:43:19.787Z",
+              "sha256": "b3a722a2c0e311f4ac5536d04dcc60fe131c9411683289b6f84f93684f70764a",
+              "packagePath": "/data/app/com.briefly.preview-UmXkjp38AgGZPZe6Of_cvg==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "stateNotes": [
+            "사용자 요청으로 회색 placeholder 막대에만 Reanimated 반복 밝기 모션 추가.900ms씩 어두워졌다 밝아지는1.8초 주기.",
+            "제목·언론사 로고·막대 크기·배치·Android 안전 영역 유지. 포커스 이탈 시 애니메이션 취소, 모션 줄이기 설정 시 정지.",
+            "실제 Note9 12초 영상. preview=true로 생성 화면을 유지해 여러 주기를 촬영했으며 일반 흐름의1800ms 완료 이동은 그대로다.",
+            "이전 PNG와 캡처 메타데이터 보존. 다른29개 상태는 이번에 다시 촬영하지 않았다."
+          ],
+          "video": {
+            "recordedAt": "2026-10-28T08:43:35.245Z",
+            "actual": "captures/2026-10-28-feed-building-motion/note9-feed-building.mp4",
+            "localRaw": "C:/BrieflyReleaseEvidence/feed-building-motion-20261028/note9-feed-building-raw.mp4",
+            "route": "/onboarding?step=building&preview=true",
+            "previewNote": "Preview keeps the screen visible to show multiple cycles; normal flow still completes after 1800ms.",
+            "durationSeconds": 12.012,
+            "width": 720,
+            "height": 1480,
+            "sha256": "656141536968b55f90b2890e57a6f60452a54efadcf21ddcb18ee2af16dea7e2",
+            "bytes": 105608,
+            "apkSha256": "b3a722a2c0e311f4ac5536d04dcc60fe131c9411683289b6f84f93684f70764a",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "pulse/layout and live reduced motion: 2 passed; existing onboarding persistence/completion: passed",
+            "releaseBuild": "BUILD SUCCESSFUL in 49s",
+            "installedApkHashVerified": true,
+            "nativeMotionEvidence": "captures/2026-10-28-feed-building-motion/motion-verification.json"
+          }
+        },
+        {
+          "actual": "captures/2026-10-28-feed-building-shimmer/onboarding-building-feed.png",
+          "capture": {
+            "screen": "onboarding-building-feed",
+            "route": "/onboarding?step=building&preview=true",
+            "actual": "onboarding-building-feed.png",
+            "capturedAt": "2026-10-28T09:11:34.590Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "c91fc1c1bb3f8748ae9e45057d9f2ced855c7921ca0c8479b4f59f1c30d5321a",
+            "raw": true,
+            "notes": [
+              "Horizontal shimmer replaces whole-bar pulse; 1.8s left-to-right loop; rows delayed by 270ms.",
+              "Base bars, logo positions, safe areas and normal completion timing retained.",
+              "Preview holds this screen for multiple recorded cycles."
+            ],
+            "xmlError": ""
+          },
+          "video": {
+            "recordedAt": "2026-10-28T09:11:47.055Z",
+            "actual": "captures/2026-10-28-feed-building-shimmer/note9-feed-shimmer.mp4",
+            "localRaw": "C:/BrieflyReleaseEvidence/feed-building-shimmer-20261028/note9-feed-shimmer-raw.mp4",
+            "route": "/onboarding?step=building&preview=true",
+            "previewNote": "Preview holds this state to show multiple loops; normal completion remains 1800ms.",
+            "durationSeconds": 12.012,
+            "width": 720,
+            "height": 1480,
+            "sha256": "47ee49dafc102cdd187f5ced53bb7f0e53d09e201fe81554d4c0f51a89ea1052",
+            "bytes": 129409,
+            "apkSha256": "805528eb1e8309675ecc3377fd5baa4f630919d8a44596b183ec629bed3f3146",
+            "device": {
+              "verifiedAt": "2026-10-28T09:11:20.062Z",
+              "sha256": "805528eb1e8309675ecc3377fd5baa4f630919d8a44596b183ec629bed3f3146",
+              "packagePath": "/data/app/com.briefly.preview-ZXhztv5lOLypLbkF1uGUVQ==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "build": {
+            "builtAt": "2026-10-28T09:10:55.367Z",
+            "apk": "C:/BrieflyReleaseEvidence/feed-building-shimmer-20261028/briefly-feed-building-shimmer-release.apk",
+            "sha256": "805528eb1e8309675ecc3377fd5baa4f630919d8a44596b183ec629bed3f3146",
+            "bytes": 53356826,
+            "sourceFingerprint": "2d28015cb8bcc516681fa1013d6bc786e7e4f1775554479b6f92e436b22bc129",
+            "changed": [
+              "src/ui/FeedBuildingPlaceholder.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "buildResult": "BUILD SUCCESSFUL in 1m 1s",
+            "installed": {
+              "verifiedAt": "2026-10-28T09:11:20.062Z",
+              "sha256": "805528eb1e8309675ecc3377fd5baa4f630919d8a44596b183ec629bed3f3146",
+              "packagePath": "/data/app/com.briefly.preview-ZXhztv5lOLypLbkF1uGUVQ==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          }
+        },
+        {
+          "actual": "captures/2026-10-28-feed-building-shimmer/onboarding-building-feed-fast.png",
+          "capture": {
+            "screen": "onboarding-building-feed",
+            "route": "/onboarding?step=building&preview=true",
+            "actual": "captures/2026-10-28-feed-building-shimmer/onboarding-building-feed-fast.png",
+            "capturedAt": "2026-10-28T09:17:42.552Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "daee5716997316e72afa53e8f0c47553d407737a2b461fd5e28a9920f3ad5670",
+            "raw": true,
+            "notes": [
+              "Horizontal shimmer replaces whole-bar pulse; 1.8s left-to-right loop; rows delayed by 270ms.",
+              "Base bars, logo positions, safe areas and normal completion timing retained.",
+              "Preview holds this screen for multiple recorded cycles."
+            ],
+            "xmlError": ""
+          },
+          "video": {
+            "recordedAt": "2026-10-28T09:11:47.055Z",
+            "actual": "captures/2026-10-28-feed-building-shimmer/note9-feed-shimmer-fast.mp4",
+            "localRaw": "C:/BrieflyReleaseEvidence/feed-building-shimmer-20261028/note9-feed-shimmer-raw.mp4",
+            "route": "/onboarding?step=building&preview=true",
+            "previewNote": "Preview holds this state to show multiple loops; normal completion remains 1800ms.",
+            "durationSeconds": 8,
+            "width": 720,
+            "height": 1480,
+            "sha256": "47ee49dafc102cdd187f5ced53bb7f0e53d09e201fe81554d4c0f51a89ea1052",
+            "bytes": 129409,
+            "apkSha256": "4c37ac73711912649439ca915928ba38091902d5e8f2c34de9d295d0b7c800cc",
+            "device": {
+              "verifiedAt": "2026-10-28T09:11:20.062Z",
+              "sha256": "805528eb1e8309675ecc3377fd5baa4f630919d8a44596b183ec629bed3f3146",
+              "packagePath": "/data/app/com.briefly.preview-ZXhztv5lOLypLbkF1uGUVQ==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "build": {
+            "builtAt": "2026-10-28T09:10:55.367Z",
+            "apk": "C:/BrieflyReleaseEvidence/feed-building-shimmer-20261028/briefly-feed-building-shimmer-release.apk",
+            "sha256": "4c37ac73711912649439ca915928ba38091902d5e8f2c34de9d295d0b7c800cc",
+            "bytes": 53356826,
+            "sourceFingerprint": "2d28015cb8bcc516681fa1013d6bc786e7e4f1775554479b6f92e436b22bc129",
+            "changed": [
+              "src/ui/FeedBuildingPlaceholder.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "buildResult": "BUILD SUCCESSFUL in 51s",
+            "installed": {
+              "verifiedAt": "2026-10-28T09:11:20.062Z",
+              "sha256": "4c37ac73711912649439ca915928ba38091902d5e8f2c34de9d295d0b7c800cc",
+              "packagePath": "/data/app/com.briefly.preview-ZXhztv5lOLypLbkF1uGUVQ==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "stateNotes": [
+            "사용자 요청으로 밝기 맥동을 제거하고, 회색 막대 안에서 밝은 띠가 왼쪽→오른쪽으로 이동하는 shimmer로 교체했다.",
+            "Reanimated shared progress1.8초 반복, 줄마다270ms 지연. 막대 기본 밝기·위치·크기·로고·Android 안전 영역·일반1800ms 완료 이동 유지.",
+            "포커스 이탈 시 취소, 모션 줄이기 설정 시 움직이는 빛 숨김. 기존 pulse 영상과 PNG, 최초 캡처 모두 보존.",
+            "영상은 preview=true로 여러 주기를 보여주는 실제 Note9 녹화이며 서버 추천 처리의 증거가 아니다.",
+            "속도 추가 조정: 주기1200ms, 줄별180ms. 이전 영상/PNG 보존."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "3 passed: rightward travel/stagger/static layout; live reduced motion; existing onboarding completion/persistence",
+            "releaseBuild": "BUILD SUCCESSFUL in 1m 1s",
+            "installedApkHashVerified": true,
+            "nativeMotionEvidence": "captures/2026-10-28-feed-building-shimmer/motion-verification.json"
+          }
+        },
+        {
+          "actual": "captures/2026-10-28-feed-completion/onboarding-building-feed.png",
+          "capture": {
+            "screen": "onboarding-building-feed",
+            "route": "/onboarding?step=building&preview=true",
+            "actual": "onboarding-building-feed.png",
+            "capturedAt": "2026-10-28T09:26:01.738Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "1ca01d48ec165593eb2b7f498cd3444f157b392b95a2b376768d5b9fb58ef75c",
+            "raw": true,
+            "notes": [
+              "Loading preview retains 1200ms shimmer."
+            ],
+            "xmlError": ""
+          },
+          "video": {
+            "actual": "captures/2026-10-28-feed-completion/note9-feed-completion.mp4",
+            "recordedAt": "2026-10-28T09:27:30.605Z",
+            "route": "/onboarding?step=building",
+            "durationSeconds": 4.75475,
+            "width": 720,
+            "height": 1480,
+            "bytes": 194041,
+            "sha256": "370e9fd858f64e63241c8e43721fa5874de0e5cc34b620e741dd03a2cb62a18e",
+            "apkSha256": "36a8922a83309664356e13c4d6d8d0a64f27bd3dfc017a941a21dd74d39270ee",
+            "localRaw": "C:/BrieflyReleaseEvidence/feed-completion-20261028/note9-feed-completion-raw.mp4",
+            "note": "Normal flow recorded: loading, ready mark/text, home. Android screenrecord time-limit 10s; encoded duration from ffprobe is4.75475s."
+          },
+          "build": {
+            "builtAt": "2026-10-28T09:24:59.956Z",
+            "apk": "C:/BrieflyReleaseEvidence/feed-completion-20261028/briefly-feed-completion-release.apk",
+            "sha256": "36a8922a83309664356e13c4d6d8d0a64f27bd3dfc017a941a21dd74d39270ee",
+            "bytes": 53359414,
+            "sourceFingerprint": "9596ab8a1fafdd818ae59a57210e00821ca7325ecc94fb5f946a3e97cc205331",
+            "changed": [
+              "src/app/onboarding.tsx",
+              "src/ui/FeedBuildingPlaceholder.tsx",
+              "src/ui/FeedBuildingScreen.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "buildResult": "BUILD SUCCESSFUL in 43s",
+            "installed": {
+              "verifiedAt": "2026-10-28T09:25:31.571Z",
+              "sha256": "36a8922a83309664356e13c4d6d8d0a64f27bd3dfc017a941a21dd74d39270ee",
+              "packagePath": "/data/app/com.briefly.preview-BXFb3AxxTaXfZP-LkeQHhA==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "completionCapture": {
+            "actual": "captures/2026-10-28-feed-completion/onboarding-feed-ready.png",
+            "capture": {
+              "screen": "onboarding-feed-ready",
+              "route": "/onboarding?step=building&preview=complete",
+              "actual": "onboarding-feed-ready.png",
+              "capturedAt": "2026-10-28T09:26:07.042Z",
+              "device": {
+                "model": "SM-N960N",
+                "serial": "280858a469217ece",
+                "endpoint": "192.168.219.101:5556",
+                "adbPort": 5038,
+                "pixelWidth": 1080,
+                "pixelHeight": 2220,
+                "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+                "density": "Physical density: 420",
+                "fontScale": "1.0",
+                "sdk": "29"
+              },
+              "keyboardVisible": false,
+              "pngSha256": "267ef7f7a9c0a78b8168adc178058e5231bbcb5df1b3cca05b20654d906d64e0",
+              "raw": true,
+              "notes": [
+                "Completion preview holds ready state after normal 1800ms loading; production flow leaves after 850ms ready phase."
+              ]
+            }
+          },
+          "stateNotes": [
+            "사용자 요청으로 로딩1800ms 후 완료 단계850ms를 추가했다. 480ms 동안 체크를 그리고 파란 원이 커지며 나타난 뒤 홈으로 이동한다.",
+            "1.2초 shimmer 유지. 완료 단계에서 placeholder를 제거해 반복 모션 취소. 모션 줄이기 설정 시 완료 표시는 즉시 나타난다.",
+            "preview=true는 로딩 유지, preview=complete는 완료 표시 후 유지. 전체 전환 영상은 preview 없는 실제 일반 흐름으로 촬영했다.",
+            "최초 시안은 로딩 상태이며 체크/완료 문구는 사용자 승인 확장이다. 다른29개 비교 기록과 이전 캡처·영상 보존."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "5 passed: shimmer travel/stagger; live reduced motion; completion before home; held completion preview; onboarding persistence",
+            "releaseBuild": "BUILD SUCCESSFUL in 43s",
+            "installedApkHashVerified": true,
+            "nativeEvidence": "captures/2026-10-28-feed-completion/home-after.xml",
+            "completionScreenshot": "captures/2026-10-28-feed-completion/onboarding-feed-ready.png"
+          }
+        },
+        {
+          "actual": "captures/2026-10-28-feed-ready-button/onboarding-feed-ready.png",
+          "capture": {
+            "screen": "onboarding-feed-ready",
+            "route": "/onboarding?step=building",
+            "actual": "onboarding-feed-ready.png",
+            "capturedAt": "2026-10-28T09:32:37.276Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "375b95551f00b5f0e4b4d04bc26c85494f3c27efd320e35ebf8f4487a6ccc01f",
+            "raw": true,
+            "notes": [
+              "Normal flow remains on ready screen until explicit button tap; neutral check and bottom CTA."
+            ]
+          },
+          "video": {
+            "actual": "captures/2026-10-28-feed-ready-button/note9-ready-button.mp4",
+            "recordedAt": "2026-10-28T09:33:56.773Z",
+            "route": "/onboarding?step=building",
+            "durationSeconds": 13.166667,
+            "width": 720,
+            "height": 1480,
+            "bytes": 223673,
+            "sha256": "b526840a6d9350c66f1fbb3f15bcf7ccb403579ca4e4f0f3bd325719d49cd787",
+            "apkSha256": "b41f9dfdc946f7a968f92706d87ade641491b46daadf426fdff062d838d573e6",
+            "localRaw": "C:/BrieflyReleaseEvidence/feed-ready-button-20261028/note9-ready-button-raw.mp4",
+            "note": "Normal loading to held ready screen, then explicit button tap opens home; no automatic navigation."
+          },
+          "build": {
+            "builtAt": "2026-10-28T09:31:34.891Z",
+            "apk": "C:/BrieflyReleaseEvidence/feed-ready-button-20261028/briefly-feed-ready-button-release.apk",
+            "sha256": "b41f9dfdc946f7a968f92706d87ade641491b46daadf426fdff062d838d573e6",
+            "bytes": 53359514,
+            "sourceFingerprint": "7af96e3b29b7a2b7c2d1741d45303e2a7c880a142b01014ee230fce314fbdd07",
+            "changed": [
+              "src/ui/FeedBuildingScreen.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "buildResult": "BUILD SUCCESSFUL in 52s",
+            "installed": {
+              "verifiedAt": "2026-10-28T09:32:15.847Z",
+              "sha256": "b41f9dfdc946f7a968f92706d87ade641491b46daadf426fdff062d838d573e6",
+              "packagePath": "/data/app/com.briefly.preview-3Y1B2SVN2Lxb3Lv55B2-jQ==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "completionCapture": {
+            "actual": "captures/2026-10-28-feed-ready-button/onboarding-feed-ready.png",
+            "capture": {
+              "screen": "onboarding-feed-ready",
+              "route": "/onboarding?step=building",
+              "actual": "onboarding-feed-ready.png",
+              "capturedAt": "2026-10-28T09:32:37.276Z",
+              "device": {
+                "model": "SM-N960N",
+                "serial": "280858a469217ece",
+                "endpoint": "192.168.219.101:5556",
+                "adbPort": 5038,
+                "pixelWidth": 1080,
+                "pixelHeight": 2220,
+                "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+                "density": "Physical density: 420",
+                "fontScale": "1.0",
+                "sdk": "29"
+              },
+              "keyboardVisible": false,
+              "pngSha256": "375b95551f00b5f0e4b4d04bc26c85494f3c27efd320e35ebf8f4487a6ccc01f",
+              "raw": true,
+              "notes": [
+                "Normal flow remains on ready screen until explicit button tap; neutral check and bottom CTA."
+              ]
+            }
+          },
+          "loadingCapture": {
+            "actual": "captures/2026-10-28-feed-ready-button/onboarding-building-feed.png",
+            "capture": {
+              "screen": "onboarding-building-feed",
+              "route": "/onboarding?step=building&preview=true",
+              "actual": "onboarding-building-feed.png",
+              "capturedAt": "2026-10-28T09:32:30.444Z",
+              "device": {
+                "model": "SM-N960N",
+                "serial": "280858a469217ece",
+                "endpoint": "192.168.219.101:5556",
+                "adbPort": 5038,
+                "pixelWidth": 1080,
+                "pixelHeight": 2220,
+                "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+                "density": "Physical density: 420",
+                "fontScale": "1.0",
+                "sdk": "29"
+              },
+              "keyboardVisible": false,
+              "pngSha256": "d56f7866b9b9befc08622da880fbf52bea0c6419c5bc2f09394734f3401ab26d",
+              "raw": true,
+              "notes": [
+                "1200ms shimmer retained."
+              ],
+              "xmlError": ""
+            }
+          },
+          "stateNotes": [
+            "사용자 피드백으로 파란 완료 원을 없애고 흰 체크와 은은한 회색 표면/테두리로 변경했다.",
+            "1800ms 로딩 후 완료 화면에 머문다. 하단 내 피드 보기 버튼을 누를 때만 온보딩을 저장하고 홈으로 이동한다. 자동 홈 이동 타이머 제거.",
+            "하단 버튼 bounds[42,1947][1038,2073]은 기존 계속 버튼과 동일하며 Android 안전 영역 위에 있다. 로딩1.2초 shimmer와 모션 줄이기 반영 유지.",
+            "왼쪽 Figma는 기존 로딩 시안, 오른쪽은 사용자 요청으로 추가한 완료 상태다. 같은 빌드의 로딩 캡처와 정상 흐름 영상도 보존했다."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "5 passed including held ready state, explicit CTA navigation, reduced motion and onboarding persistence",
+            "releaseBuild": "BUILD SUCCESSFUL in 52s",
+            "installedApkHashVerified": true,
+            "nativeLayoutEvidence": "captures/2026-10-28-feed-ready-button/layout-verification.json",
+            "nativeHomeAfterTap": "captures/2026-10-28-feed-ready-button/home-after-tap.xml"
+          }
+        },
+        {
+          "actual": "captures/2026-10-28-feed-ready-handoff-final/onboarding-feed-ready.png",
+          "capture": {
+            "screen": "onboarding-feed-ready",
+            "route": "/onboarding?step=building",
+            "actual": "onboarding-feed-ready.png",
+            "capturedAt": "2026-10-28T09:52:37.045Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "9bc172637adaf194b067513f418cdd23f90bf2212aa726e3d9b6b995337ef3c7",
+            "raw": true,
+            "notes": [
+              "720ms loading-to-ready handoff; neutral check and bottom CTA."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-28T09:52:01.968Z",
+            "apk": "C:/BrieflyReleaseEvidence/feed-ready-handoff-20261028/briefly-feed-ready-handoff-final-release.apk",
+            "sha256": "7bfbdae900579527d133b04146bc5abeae485d39ddfaa342ab16fe33d50178ad",
+            "bytes": 53362330,
+            "sourceFingerprint": "0ff3ff6b2fab1d7b6074acac092a1b2e81eeacb18f3d4c6255b5be627aba92db",
+            "changed": [
+              "src/ui/FeedBuildingScreen.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "buildResult": "BUILD SUCCESSFUL in 1m 28s",
+            "installed": {
+              "verifiedAt": "2026-10-28T09:52:26.646Z",
+              "sha256": "7bfbdae900579527d133b04146bc5abeae485d39ddfaa342ab16fe33d50178ad",
+              "packagePath": "/data/app/com.briefly.preview-H0nZbk0TPu1tW1Tcjrjdag==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "video": {
+            "actual": "captures/2026-10-28-feed-ready-handoff-final/note9-ready-handoff.mp4",
+            "recordedAt": "2026-10-28T09:53:45.646Z",
+            "route": "/onboarding?step=building",
+            "durationSeconds": 12.76275,
+            "width": 720,
+            "height": 1480,
+            "bytes": 244963,
+            "sha256": "cff86b1845d7a44cd77927fd2ced89524d3e195c459ba5703318abdaa692b4d8",
+            "apkSha256": "7bfbdae900579527d133b04146bc5abeae485d39ddfaa342ab16fe33d50178ad",
+            "localRaw": "C:/BrieflyReleaseEvidence/feed-ready-handoff-20261028/note9-ready-handoff-final-raw.mp4",
+            "note": "Normal flow: staged loading-to-ready handoff, held neutral completion screen, explicit CTA tap to home."
+          },
+          "stateNotes": [
+            "사용자 요청으로 로딩→완료 전환에720ms 연속 모션을 추가했다. 로딩 문구/줄이18dp 위로 이동하며 축소/퇴장하고, 완료 문구/체크가14dp 아래에서 나타난 뒤 하단 버튼이12dp 올라오며 나타난다.",
+            "완료 체크는180ms 늦게 그리기 시작한다. 버튼은 전환 완료 후 활성화하고, disabled 표면의 밝기 변화가 끼지 않게 opacity를 고정해 부모에서 부드럽게 표시한다.",
+            "흰 체크/중립색 표면, 하단 버튼 위치, 자동 이동 없음,1200ms shimmer 유지. 모션 줄이기 시 전환 즉시 완료.",
+            "왼쪽은 기존 로딩 Figma, 오른쪽은 사용자 요청으로 추가한 완료 상태. 다른29개 기록과 이전 캡처/영상 보존."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "6 passed including observed intermediate fade, staged ready/action settle, reduced motion, explicit CTA and onboarding persistence",
+            "releaseBuild": "BUILD SUCCESSFUL in 1m 28s",
+            "installedApkHashVerified": true,
+            "nativeHeldState": "captures/2026-10-28-feed-ready-handoff-final/held-ready.xml",
+            "nativeAfterTap": "captures/2026-10-28-feed-ready-handoff-final/home-after-tap.xml",
+            "nativeTransitionFrames": "C:/BrieflyReleaseEvidence/feed-ready-handoff-20261028/final-transition-01.png through final-transition-20.png"
+          },
+          "completionCapture": {
+            "actual": "captures/2026-10-28-feed-ready-handoff-final/onboarding-feed-ready.png",
+            "capture": {
+              "screen": "onboarding-feed-ready",
+              "route": "/onboarding?step=building",
+              "actual": "onboarding-feed-ready.png",
+              "capturedAt": "2026-10-28T09:52:37.045Z",
+              "device": {
+                "model": "SM-N960N",
+                "serial": "280858a469217ece",
+                "endpoint": "192.168.219.101:5556",
+                "adbPort": 5038,
+                "pixelWidth": 1080,
+                "pixelHeight": 2220,
+                "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+                "density": "Physical density: 420",
+                "fontScale": "1.0",
+                "sdk": "29"
+              },
+              "keyboardVisible": false,
+              "pngSha256": "9bc172637adaf194b067513f418cdd23f90bf2212aa726e3d9b6b995337ef3c7",
+              "raw": true,
+              "notes": [
+                "720ms loading-to-ready handoff; neutral check and bottom CTA."
+              ]
+            }
+          },
+          "loadingCapture": {
+            "actual": "captures/2026-10-28-feed-ready-handoff-final/onboarding-building-feed.png",
+            "capture": {
+              "route": "/onboarding?step=building&preview=true",
+              "capturedAt": "2026-10-28T09:52:30.059Z",
+              "raw": true,
+              "pngSha256": "f8c50f877c0d189f46a3cc2358c303b83665b2ff0f45230ea88a7d620ef6f285",
+              "apkSha256": "7bfbdae900579527d133b04146bc5abeae485d39ddfaa342ab16fe33d50178ad"
+            }
+          }
+        },
+        {
+          "actual": "captures/2026-10-28-feed-auto-home-final/onboarding-feed-ready.png",
+          "capture": {
+            "screen": "onboarding-feed-ready",
+            "route": "/onboarding?step=building&preview=complete",
+            "actual": "onboarding-feed-ready.png",
+            "capturedAt": "2026-10-28T10:04:17.338Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "acdef97bc21b6a49cb16ea4ea92477f82f8807e0effd365a440ff30cbc2d69b1",
+            "raw": true,
+            "notes": [
+              "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-28T10:03:56.176Z",
+            "apk": "C:/BrieflyReleaseEvidence/feed-auto-home-20261028/briefly-feed-auto-home-final-release.apk",
+            "sha256": "02ef8d7982c0e3ba120d1f1e724dfb4f6147fc4dad34d0b6f6a0e5a1f62be361",
+            "bytes": 53363658,
+            "sourceFingerprint": "71487b344432766a79f57572a11febc1bd574b640e16da71d1a3d6bade99f322",
+            "changed": [
+              "src/app/_layout.tsx",
+              "src/ui/ScreenSwap.tsx",
+              "src/ui/FeedBuildingScreen.tsx"
+            ],
+            "buildResult": "BUILD SUCCESSFUL in 28s",
+            "sourceCopyVerifiedAfterBuild": true,
+            "installed": {
+              "verifiedAt": "2026-10-28T10:03:56.177Z",
+              "sha256": "02ef8d7982c0e3ba120d1f1e724dfb4f6147fc4dad34d0b6f6a0e5a1f62be361",
+              "packagePath": "/data/app/com.briefly.preview-ht2NbT1wyl5r69rXhuzK8A==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "video": {
+            "actual": "captures/2026-10-28-feed-auto-home-final/note9-auto-home.mp4",
+            "recordedAt": "2026-10-28T10:05:36.767Z",
+            "route": "/onboarding?step=building",
+            "durationSeconds": 5.166667,
+            "width": 720,
+            "height": 1480,
+            "bytes": 301071,
+            "sha256": "9f149de5cc926ef1c2fe9fde5c84e2a83d0ba4bdf79e79e6412d9f8f23ce23d2",
+            "apkSha256": "02ef8d7982c0e3ba120d1f1e724dfb4f6147fc4dad34d0b6f6a0e5a1f62be361",
+            "localRaw": "C:/BrieflyReleaseEvidence/feed-auto-home-20261028/note9-auto-home-final-raw.mp4",
+            "note": "Normal flow; no CTA. Loading1800ms, ready handoff720ms, ready hold900ms, then image-ready gated600ms crossfade into home."
+          },
+          "stateNotes": [
+            "공통 ScreenTransition의8dp 가로 이동이600ms 홈 crossfade에 겹쳤던 문제 수정. 온보딩→홈에서만 가로 이동을 생략한다. 브라우저 전환 프레임별 translateX 절댓값0.01px 미만 검증.",
+            "사용자 요청으로 하단 버튼 제거. 로딩1800ms와720ms 완료 전환 후 체크를900ms 보여주고 자동 홈 이동한다.",
+            "홈 이미지를 준비하는 동안 완료 화면 유지. 이미지 표시 완료 후600ms 동안 이전 화면이 흐려지고 홈이18dp 아래에서 겹쳐 나타난다. 하단 내비게이션도 흐리게 등장한다.",
+            "흰 체크/중립색 표면,1200ms shimmer, 기존 배치/Android 안전 영역, WebP와 이미지 준비 후 전환 유지. 모션 줄이기 시 이동/겹침 없이 자동 완료.",
+            "오른쪽 PNG는 preview=complete로 유지한 완료 상태이고 영상은 자동 이동하는 일반 흐름이다. 실제 서버 추천 처리/동적 성능 판정 아님."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "12 passed, including automatic home, no CTA, simultaneous intermediate crossfade, persistence and reduced motion",
+            "releaseBuild": "BUILD SUCCESSFUL in 28s",
+            "installedApkHashVerified": true,
+            "nativeAfterAuto": "captures/2026-10-28-feed-auto-home-final/home-after-auto.xml",
+            "nativeTransitionFrames": "captures/2026-10-28-feed-auto-home-final/transition-strip.png"
+          },
+          "completionCapture": {
+            "actual": "captures/2026-10-28-feed-auto-home-final/onboarding-feed-ready.png",
+            "capture": {
+              "screen": "onboarding-feed-ready",
+              "route": "/onboarding?step=building&preview=complete",
+              "actual": "onboarding-feed-ready.png",
+              "capturedAt": "2026-10-28T10:04:17.338Z",
+              "device": {
+                "model": "SM-N960N",
+                "serial": "280858a469217ece",
+                "endpoint": "192.168.219.101:5556",
+                "adbPort": 5038,
+                "pixelWidth": 1080,
+                "pixelHeight": 2220,
+                "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+                "density": "Physical density: 420",
+                "fontScale": "1.0",
+                "sdk": "29"
+              },
+              "keyboardVisible": false,
+              "pngSha256": "acdef97bc21b6a49cb16ea4ea92477f82f8807e0effd365a440ff30cbc2d69b1",
+              "raw": true,
+              "notes": [
+                "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
+              ]
+            }
+          },
+          "loadingCapture": {
+            "actual": "captures/2026-10-28-feed-auto-home-final/onboarding-building-feed.png",
+            "capture": {
+              "screen": "onboarding-building-feed",
+              "route": "/onboarding?step=building&preview=true",
+              "actual": "onboarding-building-feed.png",
+              "capturedAt": "2026-10-28T10:04:11.522Z",
+              "device": {
+                "model": "SM-N960N",
+                "serial": "280858a469217ece",
+                "endpoint": "192.168.219.101:5556",
+                "adbPort": 5038,
+                "pixelWidth": 1080,
+                "pixelHeight": 2220,
+                "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+                "density": "Physical density: 420",
+                "fontScale": "1.0",
+                "sdk": "29"
+              },
+              "keyboardVisible": false,
+              "pngSha256": "2211858737a880ca49501a698e7a84df44f7f82095cca3e0a314da8582826674",
+              "raw": true,
+              "notes": [
+                "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
+              ],
+              "xmlError": ""
+            }
+          }
+        },
+        {
+          "actual": "captures/2026-10-28-feed-home-no-slide/onboarding-feed-ready.png",
+          "capture": {
+            "screen": "onboarding-feed-ready",
+            "route": "/onboarding?step=building&preview=complete",
+            "actual": "onboarding-feed-ready.png",
+            "capturedAt": "2026-10-28T10:09:50.220Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "4e719e4658f52b846ba95435742085044367a20b041049b20d7a5d7cb90d43f5",
+            "raw": true,
+            "notes": [
+              "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-28T10:09:29.350Z",
+            "apk": "C:/BrieflyReleaseEvidence/feed-home-no-slide-20261028/briefly-feed-home-no-slide-release.apk",
+            "sha256": "ab9ce35a44b84ef243d5f60bf4747bbb4e9e85b78badd6df4c309f905bceafdb",
+            "bytes": 53363678,
+            "sourceFingerprint": "06e69102ca9f68411eae6cd8b8f618ac929489739727b21b6082e793e1dc693c",
+            "changed": [
+              "src/ui/motion.tsx"
+            ],
+            "buildResult": "BUILD SUCCESSFUL in 54s",
+            "sourceCopyVerifiedAfterBuild": true,
+            "installed": {
+              "verifiedAt": "2026-10-28T10:09:29.351Z",
+              "sha256": "ab9ce35a44b84ef243d5f60bf4747bbb4e9e85b78badd6df4c309f905bceafdb",
+              "packagePath": "/data/app/com.briefly.preview-LQvZ5m8ZG2jaxLzZ7zbSVQ==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "video": {
+            "actual": "captures/2026-10-28-feed-home-no-slide/note9-no-slide.mp4",
+            "recordedAt": "2026-10-28T10:10:20.009Z",
+            "route": "/onboarding?step=building",
+            "durationSeconds": 6.2,
+            "width": 720,
+            "height": 1480,
+            "bytes": 540255,
+            "sha256": "980e2eb13996dbbf701103641f3e2df2e94152254e893cc2c898de3ae5965417",
+            "apkSha256": "ab9ce35a44b84ef243d5f60bf4747bbb4e9e85b78badd6df4c309f905bceafdb",
+            "localRaw": "C:/BrieflyReleaseEvidence/feed-home-no-slide-20261028/note9-no-slide-raw.mp4",
+            "note": "Removed generic8dp horizontal slide only from onboarding-to-home; preserved image-ready600ms crossfade and vertical18dp entrance."
+          },
+          "stateNotes": [
+            "홈을 공개하기 전에 progress를0으로 초기화해 한 프레임 먼저 나타났다 숨는 오류 수정. 준비된 홈은 불투명하게 유지하고 기존 화면의 canvas 표면만 사라지도록 하여 이중 opacity의 밝기 하강도 제거. 가로 이동 없음 유지.",
+            "공통 ScreenTransition의8dp 가로 이동이600ms 홈 crossfade에 겹쳤던 문제 수정. 온보딩→홈에서만 가로 이동을 생략한다. 브라우저 전환 프레임별 translateX 절댓값0.01px 미만 검증.",
+            "사용자 요청으로 하단 버튼 제거. 로딩1800ms와720ms 완료 전환 후 체크를900ms 보여주고 자동 홈 이동한다.",
+            "홈 이미지를 준비하는 동안 완료 화면 유지. 이미지 표시 완료 후600ms 동안 이전 화면이 흐려지고 홈이18dp 아래에서 겹쳐 나타난다. 하단 내비게이션도 흐리게 등장한다.",
+            "흰 체크/중립색 표면,1200ms shimmer, 기존 배치/Android 안전 영역, WebP와 이미지 준비 후 전환 유지. 모션 줄이기 시 이동/겹침 없이 자동 완료.",
+            "오른쪽 PNG는 preview=complete로 유지한 완료 상태이고 영상은 자동 이동하는 일반 흐름이다. 실제 서버 추천 처리/동적 성능 판정 아님."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "7 passed including each crossfade frame horizontal position fixed below0.01px tolerance",
+            "releaseBuild": "BUILD SUCCESSFUL in 54s",
+            "installedApkHashVerified": true,
+            "nativeAfterAuto": "captures/2026-10-28-feed-home-no-slide/home-after-auto.xml",
+            "nativeTransitionFrames": "captures/2026-10-28-feed-home-no-slide/transition-strip.png"
+          },
+          "completionCapture": {
+            "actual": "captures/2026-10-28-feed-home-no-slide/onboarding-feed-ready.png",
+            "capture": {
+              "screen": "onboarding-feed-ready",
+              "route": "/onboarding?step=building&preview=complete",
+              "actual": "onboarding-feed-ready.png",
+              "capturedAt": "2026-10-28T10:09:50.220Z",
+              "device": {
+                "model": "SM-N960N",
+                "serial": "280858a469217ece",
+                "endpoint": "192.168.219.101:5556",
+                "adbPort": 5038,
+                "pixelWidth": 1080,
+                "pixelHeight": 2220,
+                "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+                "density": "Physical density: 420",
+                "fontScale": "1.0",
+                "sdk": "29"
+              },
+              "keyboardVisible": false,
+              "pngSha256": "4e719e4658f52b846ba95435742085044367a20b041049b20d7a5d7cb90d43f5",
+              "raw": true,
+              "notes": [
+                "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
+              ]
+            }
+          },
+          "loadingCapture": {
+            "actual": "captures/2026-10-28-feed-home-no-slide/onboarding-building-feed.png",
+            "capture": {
+              "screen": "onboarding-building-feed",
+              "route": "/onboarding?step=building&preview=true",
+              "actual": "onboarding-building-feed.png",
+              "capturedAt": "2026-10-28T10:09:44.436Z",
+              "device": {
+                "model": "SM-N960N",
+                "serial": "280858a469217ece",
+                "endpoint": "192.168.219.101:5556",
+                "adbPort": 5038,
+                "pixelWidth": 1080,
+                "pixelHeight": 2220,
+                "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+                "density": "Physical density: 420",
+                "fontScale": "1.0",
+                "sdk": "29"
+              },
+              "keyboardVisible": false,
+              "pngSha256": "add6e16413c9f1422af3026717ea19c67b8c5a2c28e6fca2b6340a6d3ceff17b",
+              "raw": true,
+              "notes": [
+                "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
+              ],
+              "xmlError": ""
+            }
+          }
+        }
+      ],
+      "captureBuild": {
+        "builtAt": "2026-10-28T10:15:38.457Z",
+        "apk": "C:/BrieflyReleaseEvidence/feed-home-no-flash-20261028/briefly-feed-home-no-flash-release.apk",
+        "sha256": "bcf8befdb4ca79d77ef6efd540534fbcded69f45154fb08419ef0557369f23a8",
+        "bytes": 53363754,
+        "sourceFingerprint": "81e573231ba2f103d6271bd766587abd6593ef92dc2da5415e3aa5d095eb9ce5",
+        "changed": [
+          "src/ui/ScreenSwap.tsx"
+        ],
+        "buildResult": "BUILD SUCCESSFUL in 1m 1s",
+        "sourceCopyVerifiedAfterBuild": true,
+        "installed": {
+          "verifiedAt": "2026-10-28T10:15:38.458Z",
+          "sha256": "bcf8befdb4ca79d77ef6efd540534fbcded69f45154fb08419ef0557369f23a8",
+          "packagePath": "/data/app/com.briefly.preview-xvYryuVhSTAzFsGP0LFpfg==/base.apk",
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "adbPort": 5038
+        }
+      },
+      "video": {
+        "actual": "captures/2026-10-28-feed-home-no-flash/note9-no-flash.mp4",
+        "recordedAt": "2026-10-28T10:16:47.421Z",
+        "route": "/onboarding?step=building",
+        "durationSeconds": 5.15,
+        "width": 720,
+        "height": 1480,
+        "bytes": 298939,
+        "sha256": "fbb3cc15b1d39eb464eb1578f74d503085d72f06fdc2c3d8743a4b1598cde58b",
+        "apkSha256": "bcf8befdb4ca79d77ef6efd540534fbcded69f45154fb08419ef0557369f23a8",
+        "localRaw": "C:/BrieflyReleaseEvidence/feed-home-no-flash-20261028/note9-no-flash-raw.mp4",
+        "note": "Initialize progress before mounting visible layers; dissolve one opaque outgoing surface over opaque prepared home. No first-frame flash or composite brightness dip; horizontal slide remains disabled."
+      },
+      "validation": {
+        "lint": "passed",
+        "typecheck": "passed",
+        "webExport": "45 routes",
+        "browserScenarios": "7 passed: home stays opaque, outgoing fades, horizontal position stays fixed, reduced motion and automatic home preserved",
+        "releaseBuild": "BUILD SUCCESSFUL in 1m 1s",
+        "installedApkHashVerified": true,
+        "nativeAfterAuto": "captures/2026-10-28-feed-home-no-flash/home-after-auto.xml",
+        "nativeTransitionFrames": "captures/2026-10-28-feed-home-no-flash/transition-strip.png",
+        "nativeFlashEvidence": "updates/2026-10-28-feed-home-no-flash/native-frame-verification.json"
+      },
+      "completionCapture": {
+        "actual": "captures/2026-10-28-feed-home-no-flash/onboarding-feed-ready.png",
+        "capture": {
+          "screen": "onboarding-feed-ready",
+          "route": "/onboarding?step=building&preview=complete",
+          "actual": "onboarding-feed-ready.png",
+          "capturedAt": "2026-10-28T10:15:59.215Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "44bab28fd374be112818538d563ad1246fc60d981ead5ef44adcbd08eabea02e",
+          "raw": true,
+          "notes": [
+            "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
+          ]
+        }
+      },
+      "loadingCapture": {
+        "actual": "captures/2026-10-28-feed-home-no-flash/onboarding-building-feed.png",
+        "capture": {
+          "screen": "onboarding-building-feed",
+          "route": "/onboarding?step=building&preview=true",
+          "actual": "onboarding-building-feed.png",
+          "capturedAt": "2026-10-28T10:15:53.629Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "71bd95a597c80dc171ffc1d3b10716943ef8684e5c14510fdd19fedda78507a4",
+          "raw": true,
+          "notes": [
+            "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
+          ],
+          "xmlError": ""
+        }
+      }
     },
     {
       "mode": "dark",
@@ -991,7 +2505,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1035,18 +2549,18 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/sign-in.png",
+      "actual": "captures/2026-10-28-sign-in-round-press/sign-in.png",
       "route": "/sign-in",
       "theme": "dark",
       "capture": {
         "screen": "sign-in",
         "route": "/sign-in",
         "actual": "sign-in.png",
-        "capturedAt": "2026-10-27T13:17:50.216Z",
+        "capturedAt": "2026-10-28T14:33:00.419Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.102:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1056,11 +2570,10 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "bdab8bb111fac2fc52a85d30fb815b3bec17ae0e52419229c260982ba91960f4",
+        "pngSha256": "a397430d4ecc910b027e98c43d34063fbb60307172163d5d7a2413398b77a206",
         "raw": true,
         "notes": [
-          "Fresh native screenshot; sample content; current preferences preserved.",
-          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+          "Login-only center-to-side loader and uniform button-like completion press. No authentication."
         ]
       },
       "mappingStatus": "대응",
@@ -1071,10 +2584,440 @@
         "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
       ],
       "stateNotes": [
-        "로그인 초기 상태. 입력값 없음, 키보드 닫힘. 소셜 버튼·이메일·비밀번호·로그인·가입 링크가 노출된다.",
-        "실제 인증 및 외부 계정 연결은 미검증이다."
+        "일반 로그인 화면은 원래 배치/검증/인증 미연결 안내를 유지한다. 버튼 모션은 SignInButton의 idle/loading/success 상태로 제어한다.",
+        "명시적 preview=motion에서만1100ms 로딩→버튼 폭을320ms 동안48dp 원으로 축소→공유 CompletionMark 체크→1100ms 완료 표시 후 홈으로 이동. 실제 인증/프로필 생성/입력 정보 전송 없음.",
+        "피드 완료 체크를 CompletionMark로 추출해 같은 중립색/180ms 지연/480ms 그리기 모션을 재사용했다. 피드 기본80dp 유지, 로그인은48dp.",
+        "버튼의 외부48dp 높이와 입력창 배치 유지, 처리 중 중복 탭 차단, 모션 줄이기 시 회전/크기 변화 생략. 이미지 준비 후 홈 전환과 가로 흔들림/선노출 방지 유지.",
+        "2026-10-28 로그인 직후: 폼 전체 phase 렌더링을 버튼 요청 컨트롤러로 분리하고, 로딩 표시를 미리 고정 배치했다. native busy 입력이 press-out spring을 즉시 초기화하지 않도록 했으며 키보드/버튼 제출 경로와 중복 차단을 공유한다. 별도 계측에서 일시적 프레임 지연은 남아 있어 전체60fps를 보장하지 않는다.",
+        "2026-10-28 사용자 요청: 로딩 원은 버튼 가운데에서 왼쪽으로360ms 이동하고 로딩 문구는 오른쪽으로 자리 잡는다. 체크 원은380ms 후 세로82%/가로104%로 눌렸다가 spring으로 복원한다. 로그인에만 적용, 공용 CompletionMark/피드 동작은 그대로다. 모션 줄이기 시 슬라이드·압축·회전을 생략한다.",
+        "2026-10-28 사용자 정정: 완료 체크 원을 위아래로 찌그러뜨리고 아래로 이동시키던 모션을 되돌렸다. 원형·중심 위치를 유지하고 전체 scale1→0.9→1 및 opacity1→0.88→1로 버튼처럼 자동 눌림/복원한다. 로딩 슬라이드·공유 피드 체크·안전 영역은 유지한다."
       ],
-      "unverifiedReason": null
+      "unverifiedReason": null,
+      "previousCaptures": [
+        {
+          "actual": "captures/sign-in.png",
+          "capture": {
+            "screen": "sign-in",
+            "route": "/sign-in",
+            "actual": "sign-in.png",
+            "capturedAt": "2026-10-27T13:17:50.216Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "bdab8bb111fac2fc52a85d30fb815b3bec17ae0e52419229c260982ba91960f4",
+            "raw": true,
+            "notes": [
+              "Fresh native screenshot; sample content; current preferences preserved.",
+              "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-27T12:33:24.257Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\navigation-latency-20261027\\final\\briefly-navigation-latency-release.apk",
+            "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+            "bytes": 53351866,
+            "sourceFingerprint": "8457fb7833d2b537f4df7c0b3ea66cf38676816e9bb32160a31d33b7a5889680",
+            "changed": [
+              "src/ui/ScreenSwap.tsx"
+            ],
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 40s",
+            "sourceCopyVerifiedAfterBuild": true,
+            "installed": {
+              "verifiedAt": "2026-10-27T12:33:31.659Z",
+              "packagePath": "/data/app/com.briefly.preview-i1lugD6N_CS7hEvv-mSBiQ==/base.apk",
+              "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0"
+            }
+          },
+          "stateNotes": [
+            "로그인 초기 상태. 입력값 없음, 키보드 닫힘. 소셜 버튼·이메일·비밀번호·로그인·가입 링크가 노출된다.",
+            "실제 인증 및 외부 계정 연결은 미검증이다."
+          ]
+        },
+        {
+          "actual": "captures/2026-10-28-sign-in-motion/sign-in.png",
+          "capture": {
+            "screen": "sign-in",
+            "route": "/sign-in",
+            "actual": "sign-in.png",
+            "capturedAt": "2026-10-28T10:50:56.037Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "006c59783979fa4f672b261560e75588f9059da0e5b8b4fe06b8d77854a560fc",
+            "raw": true,
+            "notes": [
+              "Shared feed completion circle in login button. Complete state is visual preview, no authentication."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-28T10:50:46.989Z",
+            "apk": "C:/BrieflyReleaseEvidence/sign-in-motion-20261028/briefly-sign-in-motion-release.apk",
+            "sha256": "9363c23068f9078ed01119bb5217f50473701bb34c40d9f5f65be0270c7e66f9",
+            "bytes": 53367834,
+            "sourceFingerprint": "86d1b85e607dea43cb6b7182a9b33b22e6a11bfed8ff00184babed465613e19c",
+            "changed": [
+              "src/app/_layout.tsx",
+              "src/app/sign-in.tsx",
+              "src/ui/CompletionMark.tsx",
+              "src/ui/FeedBuildingScreen.tsx",
+              "src/ui/ScreenSwap.tsx",
+              "src/ui/SignInButton.tsx",
+              "src/ui/motion.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "buildResult": "BUILD SUCCESSFUL in 1m 17s",
+            "installed": {
+              "verifiedAt": "2026-10-28T10:50:46.990Z",
+              "sha256": "9363c23068f9078ed01119bb5217f50473701bb34c40d9f5f65be0270c7e66f9",
+              "packagePath": "/data/app/com.briefly.preview-v6p-8EJg-Q6Wn5vvgB-uPA==/base.apk",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "stateNotes": [
+            "일반 로그인 화면은 원래 배치/검증/인증 미연결 안내를 유지한다. 버튼 모션은 SignInButton의 idle/loading/success 상태로 제어한다.",
+            "명시적 preview=motion에서만1100ms 로딩→버튼 폭을320ms 동안48dp 원으로 축소→공유 CompletionMark 체크→1100ms 완료 표시 후 홈으로 이동. 실제 인증/프로필 생성/입력 정보 전송 없음.",
+            "피드 완료 체크를 CompletionMark로 추출해 같은 중립색/180ms 지연/480ms 그리기 모션을 재사용했다. 피드 기본80dp 유지, 로그인은48dp.",
+            "버튼의 외부48dp 높이와 입력창 배치 유지, 처리 중 중복 탭 차단, 모션 줄이기 시 회전/크기 변화 생략. 이미지 준비 후 홈 전환과 가로 흔들림/선노출 방지 유지.",
+            "2026-10-28 로그인 직후: 폼 전체 phase 렌더링을 버튼 요청 컨트롤러로 분리하고, 로딩 표시를 미리 고정 배치했다. native busy 입력이 press-out spring을 즉시 초기화하지 않도록 했으며 키보드/버튼 제출 경로와 중복 차단을 공유한다. 별도 계측에서 일시적 프레임 지연은 남아 있어 전체60fps를 보장하지 않는다."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "16 passed: normal login validation/service-unavailable, preview loading/check/home, reduced motion, geometry, feed completion regression and existing community scenarios",
+            "releaseBuild": "BUILD SUCCESSFUL in 1m 17s",
+            "installedApkHashVerified": true,
+            "nativeLayoutEvidence": "captures/2026-10-28-sign-in-motion/layout-verification.json",
+            "nativeHomeAfterPreview": "captures/2026-10-28-sign-in-motion/home-after-preview.xml"
+          }
+        },
+        {
+          "actual": "captures/2026-10-28-sign-in-onset-fix/sign-in.png",
+          "capture": {
+            "screen": "sign-in",
+            "route": "/sign-in",
+            "actual": "sign-in.png",
+            "capturedAt": "2026-10-28T13:26:55.314Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "cf11b6f27ca6a6a07a020cb88d661055eaebae155f71474f727b073ec5d85436",
+            "raw": true,
+            "notes": [
+              "Login onset fix. Original layout and Android safe area preserved."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-28T13:23:19.755Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\sign-in-onset-fix-20261028\\briefly-sign-in-onset-fix-release.apk",
+            "sha256": "e56928fc8e13684f343633f578ab2f577bf8ac071057c46e7d20ca1f743218c4",
+            "bytes": 53369286,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 40s",
+            "sourceFingerprint": "2501bd336eb183ea37f1e3f8347558c22f721e4218625288742fa045eb3acaa9",
+            "changed": [
+              "src/app/sign-in.tsx",
+              "src/ui/SignInButton.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-28T13:26:47.028Z",
+              "sha256": "e56928fc8e13684f343633f578ab2f577bf8ac071057c46e7d20ca1f743218c4",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "stateNotes": [
+            "일반 로그인 화면은 원래 배치/검증/인증 미연결 안내를 유지한다. 버튼 모션은 SignInButton의 idle/loading/success 상태로 제어한다.",
+            "명시적 preview=motion에서만1100ms 로딩→버튼 폭을320ms 동안48dp 원으로 축소→공유 CompletionMark 체크→1100ms 완료 표시 후 홈으로 이동. 실제 인증/프로필 생성/입력 정보 전송 없음.",
+            "피드 완료 체크를 CompletionMark로 추출해 같은 중립색/180ms 지연/480ms 그리기 모션을 재사용했다. 피드 기본80dp 유지, 로그인은48dp.",
+            "버튼의 외부48dp 높이와 입력창 배치 유지, 처리 중 중복 탭 차단, 모션 줄이기 시 회전/크기 변화 생략. 이미지 준비 후 홈 전환과 가로 흔들림/선노출 방지 유지.",
+            "2026-10-28 로그인 직후: 폼 전체 phase 렌더링을 버튼 요청 컨트롤러로 분리하고, 로딩 표시를 미리 고정 배치했다. native busy 입력이 press-out spring을 즉시 초기화하지 않도록 했으며 키보드/버튼 제출 경로와 중복 차단을 공유한다. 별도 계측에서 일시적 프레임 지연은 남아 있어 전체60fps를 보장하지 않는다.",
+            "2026-10-28 사용자 요청: 로딩 원은 버튼 가운데에서 왼쪽으로360ms 이동하고 로딩 문구는 오른쪽으로 자리 잡는다. 체크 원은380ms 후 세로82%/가로104%로 눌렸다가 spring으로 복원한다. 로그인에만 적용, 공용 CompletionMark/피드 동작은 그대로다. 모션 줄이기 시 슬라이드·압축·회전을 생략한다."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "18 passed",
+            "releaseBuild": "BUILD SUCCESSFUL in 40s",
+            "installedApkHashVerified": true,
+            "nativeLayoutEvidence": "captures/2026-10-28-sign-in-onset-fix/layout-verification.json",
+            "performanceEvidence": "updates/2026-10-28-sign-in-onset-fix/findings.json"
+          }
+        },
+        {
+          "actual": "captures/2026-10-28-sign-in-slide-press/sign-in.png",
+          "capture": {
+            "screen": "sign-in",
+            "route": "/sign-in",
+            "actual": "sign-in.png",
+            "capturedAt": "2026-10-28T14:25:03.475Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "a9480419692ce6fdcfdeda6ec74dae07be12432ae6aec5a87dfe3672341cfd28",
+            "raw": true,
+            "notes": [
+              "Login-only center-to-side loader and compressed completion mark. No authentication."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-28T14:14:00.228Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\sign-in-slide-press-20261028\\briefly-sign-in-slide-press-release.apk",
+            "sha256": "5ca0963594d212d2d77c6fab975dfb8386890fae4d9bec9ddde51bece3981837",
+            "bytes": 53371482,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 1m 6s",
+            "sourceFingerprint": "6dc4d0da140f10cda5100f2304d614ddcfcf09dc4981d39a653e93945d55e5c5",
+            "changed": [
+              "src/ui/SignInButton.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-28T14:24:54.751Z",
+              "sha256": "5ca0963594d212d2d77c6fab975dfb8386890fae4d9bec9ddde51bece3981837",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "stateNotes": [
+            "일반 로그인 화면은 원래 배치/검증/인증 미연결 안내를 유지한다. 버튼 모션은 SignInButton의 idle/loading/success 상태로 제어한다.",
+            "명시적 preview=motion에서만1100ms 로딩→버튼 폭을320ms 동안48dp 원으로 축소→공유 CompletionMark 체크→1100ms 완료 표시 후 홈으로 이동. 실제 인증/프로필 생성/입력 정보 전송 없음.",
+            "피드 완료 체크를 CompletionMark로 추출해 같은 중립색/180ms 지연/480ms 그리기 모션을 재사용했다. 피드 기본80dp 유지, 로그인은48dp.",
+            "버튼의 외부48dp 높이와 입력창 배치 유지, 처리 중 중복 탭 차단, 모션 줄이기 시 회전/크기 변화 생략. 이미지 준비 후 홈 전환과 가로 흔들림/선노출 방지 유지.",
+            "2026-10-28 로그인 직후: 폼 전체 phase 렌더링을 버튼 요청 컨트롤러로 분리하고, 로딩 표시를 미리 고정 배치했다. native busy 입력이 press-out spring을 즉시 초기화하지 않도록 했으며 키보드/버튼 제출 경로와 중복 차단을 공유한다. 별도 계측에서 일시적 프레임 지연은 남아 있어 전체60fps를 보장하지 않는다.",
+            "2026-10-28 사용자 요청: 로딩 원은 버튼 가운데에서 왼쪽으로360ms 이동하고 로딩 문구는 오른쪽으로 자리 잡는다. 체크 원은380ms 후 세로82%/가로104%로 눌렸다가 spring으로 복원한다. 로그인에만 적용, 공용 CompletionMark/피드 동작은 그대로다. 모션 줄이기 시 슬라이드·압축·회전을 생략한다.",
+            "2026-10-28 사용자 정정: 완료 체크 원을 위아래로 찌그러뜨리고 아래로 이동시키던 모션을 되돌렸다. 원형·중심 위치를 유지하고 전체 scale1→0.9→1 및 opacity1→0.88→1로 버튼처럼 자동 눌림/복원한다. 로딩 슬라이드·공유 피드 체크·안전 영역은 유지한다."
+          ],
+          "validation": {
+            "lint": "passed",
+            "typecheck": "passed",
+            "webExport": "45 routes",
+            "browserScenarios": "19 distinct scenarios verified; existing feed timing test1recheck passed",
+            "releaseBuild": "BUILD SUCCESSFUL in 1m 6s",
+            "installedApkHashVerified": true,
+            "nativeLayoutEvidence": "captures/2026-10-28-sign-in-slide-press/layout-verification.json",
+            "verificationEvidence": "updates/2026-10-28-sign-in-slide-press/verification.json"
+          }
+        }
+      ],
+      "captureBuild": {
+        "builtAt": "2026-10-28T14:32:41.670Z",
+        "apk": "C:\\BrieflyReleaseEvidence\\sign-in-round-press-20261028\\briefly-sign-in-round-press-release.apk",
+        "sha256": "cdb1cb1b5b8913f5d552acc8621db577cc9bfa2631dbdc1cd6e106fbe13ceca8",
+        "bytes": 53371402,
+        "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+        "buildResult": "BUILD SUCCESSFUL in 1m 3s",
+        "sourceFingerprint": "a84ad98b201baac6b4403932e00b7ca19618b73af9054d23834624a0ee614764",
+        "changed": [
+          "src/ui/SignInButton.tsx"
+        ],
+        "sourceCopyVerifiedAfterBuild": true,
+        "filesVerified": 227,
+        "installed": {
+          "verifiedAt": "2026-10-28T14:32:51.731Z",
+          "sha256": "cdb1cb1b5b8913f5d552acc8621db577cc9bfa2631dbdc1cd6e106fbe13ceca8",
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "adbPort": 5038
+        }
+      },
+      "video": {
+        "actual": "captures/2026-10-28-sign-in-round-press/note9-sign-in-round-press.mp4",
+        "recordedAt": "2026-10-28T14:33:25.736Z",
+        "route": "/sign-in?preview=motion",
+        "apkSha256": "cdb1cb1b5b8913f5d552acc8621db577cc9bfa2631dbdc1cd6e106fbe13ceca8",
+        "previewOnly": true,
+        "noCredentialsEntered": true,
+        "homeReached": true,
+        "buttonBounds": "[53,1520][1028,1646]",
+        "width": 1080,
+        "height": 2220,
+        "nb_frames": "168",
+        "durationSeconds": 5.062944,
+        "bytes": 1250837,
+        "sha256": "ebebf6bd29e4c6337447baf698485c06f2e0f3243ed07b5dcf1427173d5a78f2",
+        "allSourceFramesAndTimestampsRetained": true,
+        "localRaw": "C:\\BrieflyReleaseEvidence\\sign-in-round-press-20261028/note9-round-press-raw.mp4",
+        "note": "Login-only uniform button-like press of the completion circle, with no squashing or translation. Explicit visual preview only; no authentication."
+      },
+      "completionCapture": {
+        "actual": "captures/2026-10-28-sign-in-round-press/sign-in-complete.png",
+        "capture": {
+          "screen": "sign-in-complete",
+          "route": "/sign-in?preview=complete",
+          "actual": "sign-in-complete.png",
+          "capturedAt": "2026-10-28T14:33:08.877Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.102:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "cee37d0b710a2d8fc97ef46e05d55616c9c7001b28f638b5f83668c1ac0719d9",
+          "raw": true,
+          "notes": [
+            "Login-only center-to-side loader and uniform button-like completion press. No authentication."
+          ]
+        }
+      },
+      "validation": {
+        "lint": "passed",
+        "typecheck": "passed",
+        "webExport": "45 routes",
+        "browserScenarios": "12 passed",
+        "releaseBuild": "BUILD SUCCESSFUL in 1m 3s",
+        "installedApkHashVerified": true,
+        "nativeLayoutEvidence": "captures/2026-10-28-sign-in-round-press/layout-verification.json",
+        "verificationEvidence": "updates/2026-10-28-sign-in-round-press/verification.json"
+      },
+      "previousVideos": [
+        {
+          "actual": "captures/2026-10-28-sign-in-motion/note9-sign-in-motion.mp4",
+          "recordedAt": "2026-10-28T10:52:08.168Z",
+          "route": "/sign-in?preview=motion",
+          "previewOnly": true,
+          "noCredentialsEntered": true,
+          "noProfileCreated": true,
+          "durationSeconds": 6.740156,
+          "width": 720,
+          "height": 1480,
+          "bytes": 338182,
+          "sha256": "c7e6a431243686831b3fee98f4f8f3985dd237e3e43d94634d69ab0ad5a4773d",
+          "apkSha256": "9363c23068f9078ed01119bb5217f50473701bb34c40d9f5f65be0270c7e66f9",
+          "localRaw": "C:/BrieflyReleaseEvidence/sign-in-motion-20261028/note9-sign-in-motion-raw.mp4",
+          "note": "Explicit visual preview only: tap Login, loading1100ms, shared neutral completion check1100ms, image-ready600ms home dissolve. Normal login still reports auth service unavailable."
+        },
+        {
+          "actual": "captures/2026-10-28-sign-in-motion/note9-sign-in-motion-original-timing.mp4",
+          "recordedAt": "2026-10-28T10:52:08.168Z",
+          "route": "/sign-in?preview=motion",
+          "previewOnly": true,
+          "noCredentialsEntered": true,
+          "noProfileCreated": true,
+          "durationSeconds": 6.740156,
+          "width": 1080,
+          "height": 2220,
+          "bytes": 964194,
+          "sha256": "d69624e2c29a13ddc974f0cf5613bc2273f523c077ba197f82abce398741562f",
+          "apkSha256": "9363c23068f9078ed01119bb5217f50473701bb34c40d9f5f65be0270c7e66f9",
+          "localRaw": "C:/BrieflyReleaseEvidence/sign-in-motion-20261028/note9-sign-in-motion-raw.mp4",
+          "note": "Explicit visual preview only: tap Login, loading1100ms, shared neutral completion check1100ms, image-ready600ms home dissolve. Normal login still reports auth service unavailable.",
+          "time_base": "1/90000",
+          "nb_frames": "160",
+          "encodingNote": "Stream-copy remux with faststart; all160source frames and PTS retained. Static parts are VFR; active spinner is about60fps.",
+          "checkedAt": "2026-10-28T11:13:55.059Z"
+        },
+        {
+          "actual": "captures/2026-10-28-sign-in-onset-fix/note9-sign-in-onset-fix.mp4",
+          "recordedAt": "2026-10-28T13:24:17.927Z",
+          "route": "/sign-in?preview=motion",
+          "previewOnly": true,
+          "noCredentialsEntered": true,
+          "noProfileCreated": true,
+          "durationSeconds": 6.045244,
+          "width": 1080,
+          "height": 2220,
+          "nb_frames": "150",
+          "bytes": 1126590,
+          "sha256": "65beca116e8e14c9402de0dfe860f7a0c80174afbae45623cf4c019bc42e87be",
+          "apkSha256": "e56928fc8e13684f343633f578ab2f577bf8ac071057c46e7d20ca1f743218c4",
+          "localRaw": "C:\\BrieflyReleaseEvidence\\sign-in-onset-fix-20261028/note9-onset-raw.mp4",
+          "allSourceFramesAndTimestampsRetained": true,
+          "note": "New Note9 recording after login onset fix. Stream-copy remux; no frame-rate reduction. Visual preview only; authentication is not connected."
+        },
+        {
+          "actual": "captures/2026-10-28-sign-in-slide-press/note9-sign-in-slide-press.mp4",
+          "recordedAt": "2026-10-28T14:25:28.607Z",
+          "route": "/sign-in?preview=motion",
+          "apkSha256": "5ca0963594d212d2d77c6fab975dfb8386890fae4d9bec9ddde51bece3981837",
+          "previewOnly": true,
+          "noCredentialsEntered": true,
+          "homeReached": true,
+          "buttonBounds": "[53,1520][1028,1646]",
+          "width": 1080,
+          "height": 2220,
+          "nb_frames": "186",
+          "durationSeconds": 10.267022,
+          "bytes": 1193219,
+          "sha256": "e0d7454772fddf295f0208a8f393ab6e8c4324a610f010f3d515011418dddb23",
+          "allSourceFramesAndTimestampsRetained": true,
+          "localRaw": "C:\\BrieflyReleaseEvidence\\sign-in-slide-press-20261028/note9-slide-press-raw.mp4",
+          "note": "Login-only center-to-left spinner slide360ms, label slides right, completion circle compresses to82%height then springs back. Visual preview only, no authentication."
+        }
+      ],
+      "performanceCheck": {
+        "currentBuild": "not benchmarked",
+        "previousEvidence": "updates/2026-10-28-sign-in-onset-fix/findings.json"
+      },
+      "previousPerformanceCheck": {
+        "evidence": "updates/2026-10-28-sign-in-onset-fix/findings.json",
+        "appCodeModified": true,
+        "rootCauseWorkRemoved": true,
+        "allJankEliminated": false
+      }
     },
     {
       "mode": "dark",
@@ -1101,7 +3044,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1156,7 +3099,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1211,7 +3154,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1267,7 +3210,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1322,7 +3265,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1391,7 +3334,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1459,7 +3402,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1516,7 +3459,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1584,7 +3527,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1639,7 +3582,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1695,7 +3638,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1764,7 +3707,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1820,7 +3763,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1877,7 +3820,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1932,7 +3875,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -1987,7 +3930,7 @@
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "endpoint": "192.168.219.101:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -2019,7 +3962,7 @@
       "unverifiedReason": null
     }
   ],
-  "updatedAt": "2026-10-28T07:49:35.840Z",
+  "updatedAt": "2026-10-28T15:45:34.320Z",
   "updates": [
     {
       "updatedAt": "2026-10-28T07:30:09.611Z",
@@ -2039,6 +3982,160 @@
       "actual": "captures/2026-10-28-welcome-logos/onboarding-welcome.png",
       "video": "captures/2026-10-28-welcome-logos/note9-welcome-logos.mp4",
       "previousActual": "captures/2026-10-28-welcome-title/onboarding-welcome.png"
+    },
+    {
+      "updatedAt": "2026-10-28T08:21:32.660Z",
+      "screen": "onboarding-interests",
+      "description": "사용자 요청으로 관심 주제 카드 높이48→54dp. 가로폭·간격·배치·안전 영역 유지. Note9 해당 상태만 재촬영, 이전 캡처 보존.",
+      "buildManifest": "updates/2026-10-28-interests-card-height/apk-manifest.json",
+      "sourceManifest": "updates/2026-10-28-interests-card-height/source-manifest.json",
+      "actual": "captures/2026-10-28-interests-card-height/onboarding-interests.png",
+      "previousActual": "captures/onboarding-interests.png"
+    },
+    {
+      "updatedAt": "2026-10-28T08:46:25.946Z",
+      "screen": "onboarding-building-feed",
+      "description": "피드 생성 placeholder 밝기 반복 모션 추가 및 Note9 12초 영상. 기존 배치·일반 완료 시간 유지.",
+      "buildManifest": "updates/2026-10-28-feed-building-motion/apk-manifest.json",
+      "sourceManifest": "updates/2026-10-28-feed-building-motion/source-manifest.json",
+      "actual": "captures/2026-10-28-feed-building-motion/onboarding-building-feed.png",
+      "video": "captures/2026-10-28-feed-building-motion/note9-feed-building.mp4",
+      "previousActual": "captures/onboarding-building-feed.png"
+    },
+    {
+      "updatedAt": "2026-10-28T09:13:29.525Z",
+      "screen": "onboarding-building-feed",
+      "description": "밝기 반복을 좌→우로 흐르는 shimmer와 줄별270ms 시차로 교체. Note9 12초 영상 갱신.",
+      "buildManifest": "updates/2026-10-28-feed-building-shimmer/apk-manifest.json",
+      "sourceManifest": "updates/2026-10-28-feed-building-shimmer/source-manifest.json",
+      "actual": "captures/2026-10-28-feed-building-shimmer/onboarding-building-feed.png",
+      "video": "captures/2026-10-28-feed-building-shimmer/note9-feed-shimmer.mp4",
+      "previousActual": "captures/2026-10-28-feed-building-motion/onboarding-building-feed.png",
+      "previousVideo": "captures/2026-10-28-feed-building-motion/note9-feed-building.mp4"
+    },
+    {
+      "updatedAt": "2026-10-28T09:27:30.606Z",
+      "screen": "onboarding-building-feed",
+      "description": "피드 준비 완료 체크/문구 모션 및 홈 연결. 실제 일반 흐름 Note9 녹화.",
+      "actual": "captures/2026-10-28-feed-completion/onboarding-building-feed.png",
+      "video": "captures/2026-10-28-feed-completion/note9-feed-completion.mp4",
+      "completionActual": "captures/2026-10-28-feed-completion/onboarding-feed-ready.png",
+      "previousActual": "captures/2026-10-28-feed-building-shimmer/onboarding-building-feed-fast.png",
+      "previousVideo": "captures/2026-10-28-feed-building-shimmer/note9-feed-shimmer-fast.mp4",
+      "buildManifest": "updates/2026-10-28-feed-completion/apk-manifest.json",
+      "sourceManifest": "updates/2026-10-28-feed-completion/source-manifest.json"
+    },
+    {
+      "updatedAt": "2026-10-28T09:33:56.774Z",
+      "screen": "onboarding-building-feed",
+      "description": "완료 표시를 중립색으로 변경, 자동 홈 이동 제거 및 하단 내 피드 보기 버튼 추가.",
+      "actual": "captures/2026-10-28-feed-ready-button/onboarding-feed-ready.png",
+      "video": "captures/2026-10-28-feed-ready-button/note9-ready-button.mp4",
+      "previousActual": "captures/2026-10-28-feed-completion/onboarding-building-feed.png",
+      "previousVideo": "captures/2026-10-28-feed-completion/note9-feed-completion.mp4",
+      "buildManifest": "updates/2026-10-28-feed-ready-button/apk-manifest.json",
+      "sourceManifest": "updates/2026-10-28-feed-ready-button/source-manifest.json"
+    },
+    {
+      "updatedAt": "2026-10-28T09:53:45.656Z",
+      "screen": "onboarding-building-feed",
+      "description": "로딩 요소 퇴장→완료 문구/체크→버튼의720ms 순차 전환 모션 추가.",
+      "actual": "captures/2026-10-28-feed-ready-handoff-final/onboarding-feed-ready.png",
+      "video": "captures/2026-10-28-feed-ready-handoff-final/note9-ready-handoff.mp4",
+      "previousActual": "captures/2026-10-28-feed-ready-button/onboarding-feed-ready.png",
+      "previousVideo": "captures/2026-10-28-feed-ready-button/note9-ready-button.mp4",
+      "buildManifest": "updates/2026-10-28-feed-ready-handoff/apk-manifest.json",
+      "sourceManifest": "updates/2026-10-28-feed-ready-handoff/source-manifest.json"
+    },
+    {
+      "at": "2026-10-28T10:05:36.771Z",
+      "screen": "onboarding-building-feed",
+      "description": "버튼 제거, 완료 후 이미지 준비를 기다려 자동 홈 crossfade",
+      "build": "updates/2026-10-28-feed-auto-home/apk-manifest.json",
+      "video": "captures/2026-10-28-feed-auto-home-final/note9-auto-home.mp4"
+    },
+    {
+      "at": "2026-10-28T10:10:20.013Z",
+      "screen": "onboarding-building-feed",
+      "description": "온보딩→홈의 공통8dp 가로 이동 제거",
+      "build": "updates/2026-10-28-feed-home-no-slide/apk-manifest.json",
+      "video": "captures/2026-10-28-feed-home-no-slide/note9-no-slide.mp4"
+    },
+    {
+      "at": "2026-10-28T10:16:47.425Z",
+      "screen": "onboarding-building-feed",
+      "description": "홈 첫 프레임 노출/되돌림 및 이중 opacity 밝기 하강 제거",
+      "build": "updates/2026-10-28-feed-home-no-flash/apk-manifest.json",
+      "video": "captures/2026-10-28-feed-home-no-flash/note9-no-flash.mp4"
+    },
+    {
+      "at": "2026-10-28T10:40:07.074Z",
+      "screen": "home-hot-featured",
+      "description": "홈 탐색 바 높이와 카드 아래 간격 조정",
+      "build": "updates/2026-10-28-home-nav-spacing/apk-manifest.json",
+      "capture": "captures/2026-10-28-home-nav-spacing/home-hot-featured.png"
+    },
+    {
+      "at": "2026-10-28T10:52:08.175Z",
+      "screen": "sign-in",
+      "description": "공유 원형 체크를 쓰는 로그인 모션 미리보기",
+      "build": "updates/2026-10-28-sign-in-motion/apk-manifest.json",
+      "video": "captures/2026-10-28-sign-in-motion/note9-sign-in-motion.mp4"
+    },
+    {
+      "at": "2026-10-28T11:13:55.059Z",
+      "screen": "sign-in",
+      "description": "로그인 직후 지연 계측 및 HTML 영상 원본 프레임 보존",
+      "evidence": "updates/2026-10-28-sign-in-onset-check/findings.json",
+      "video": "captures/2026-10-28-sign-in-motion/note9-sign-in-motion-original-timing.mp4"
+    },
+    {
+      "at": "2026-10-28T13:29:15.438Z",
+      "screen": "sign-in",
+      "description": "로그인 직후 렌더링·첫 로딩 마운트·눌림 복원 보정",
+      "build": "updates/2026-10-28-sign-in-onset-fix/apk-manifest.json",
+      "video": "captures/2026-10-28-sign-in-onset-fix/note9-sign-in-onset-fix.mp4",
+      "evidence": "updates/2026-10-28-sign-in-onset-fix/findings.json"
+    },
+    {
+      "at": "2026-10-28T14:26:06.837Z",
+      "screen": "sign-in",
+      "description": "가운데에서 옆으로 나오는 로딩 원과 완료 원 눌림 복원",
+      "build": "updates/2026-10-28-sign-in-slide-press/apk-manifest.json",
+      "video": "captures/2026-10-28-sign-in-slide-press/note9-sign-in-slide-press.mp4",
+      "verification": "updates/2026-10-28-sign-in-slide-press/verification.json"
+    },
+    {
+      "at": "2026-10-28T14:33:59.121Z",
+      "screen": "sign-in",
+      "description": "찌그러짐을 되돌리고 원형을 유지하는 자동 버튼 눌림으로 교체",
+      "build": "updates/2026-10-28-sign-in-round-press/apk-manifest.json",
+      "video": "captures/2026-10-28-sign-in-round-press/note9-sign-in-round-press.mp4",
+      "verification": "updates/2026-10-28-sign-in-round-press/verification.json"
+    },
+    {
+      "at": "2026-10-28T15:13:50.727Z",
+      "screen": "home-hot-featured",
+      "description": "홈 탭 글자 대비·선택 밑줄과 이동 모션 추가",
+      "build": "updates/2026-10-29-home-tab-indicator/apk-manifest.json",
+      "video": "captures/2026-10-29-home-tab-indicator/note9-home-tabs.mp4",
+      "verification": "updates/2026-10-29-home-tab-indicator/verification.json"
+    },
+    {
+      "at": "2026-10-28T15:37:25.575Z",
+      "screen": "home-hot-featured",
+      "description": "스포츠→과학 탭 위치 고정 및 카테고리 스크롤용 샘플 기사 추가",
+      "video": "captures/2026-10-29-home-tabs-stable/note9-home-tabs.mp4",
+      "build": "updates/2026-10-29-home-tabs-stable/apk-manifest.json",
+      "verification": "updates/2026-10-29-home-tabs-stable/verification.json"
+    },
+    {
+      "at": "2026-10-28T15:45:34.320Z",
+      "screen": "home-hot-featured",
+      "description": "모든 카테고리 기사8개·뉴스체 제목과 이미지 다양화",
+      "video": "captures/2026-10-29-home-category-fixtures/note9-home-tabs.mp4",
+      "build": "updates/2026-10-29-home-category-fixtures/apk-manifest.json",
+      "verification": "updates/2026-10-29-home-category-fixtures/verification.json"
     }
   ]
 }

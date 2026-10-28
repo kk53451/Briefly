@@ -1,0 +1,15 @@
+{
+  "control": "플레이어 접기",
+  "box": {
+    "x": 323,
+    "y": 0,
+    "width": 48,
+    "height": 40
+  },
+  "expectedMinimum": {
+    "width": 44,
+    "height": 44
+  },
+  "source": "client/src/ui/PlayerFrame.tsx:193",
+  "time": "2026-10-26T16:40:39.355Z"
+}

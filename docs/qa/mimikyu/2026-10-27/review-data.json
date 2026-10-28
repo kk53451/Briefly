@@ -1,0 +1,2457 @@
+{
+  "generatedAt": "2026-10-26T18:46:09.138Z",
+  "nativeCount": 30,
+  "referenceCount": 30,
+  "webCaptureIteration": "iteration-2",
+  "webPixelIteration": "iteration-2",
+  "nativeManifest": "native/manifest.json",
+  "gatePassed": false,
+  "screens": [
+    {
+      "screen": "onboarding-welcome",
+      "label": "온보딩·시작",
+      "group": "start",
+      "node": "8201:26303",
+      "route": "/welcome",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-26303.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/onboarding-welcome.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "onboarding-welcome",
+          "route": "/welcome",
+          "actual": "onboarding-welcome.png",
+          "capturedAt": "2026-10-26T18:34:47.789Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "633d5bb8355b54cb99aaf985ff37de287e99e16f95e55043d7fbdad6c77dfd40",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/onboarding-welcome.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "onboarding-welcome",
+        "nodeId": "8201:26303",
+        "overall_match": 92.7,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-welcome\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-welcome\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 94.5,
+          "top-center": 91.7,
+          "top-right": 93.1,
+          "mid-left": 94.4,
+          "mid-center": 90.2,
+          "mid-right": 93.6,
+          "bot-left": 96,
+          "bot-center": 85,
+          "bot-right": 96
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-welcome\\compare.json",
+        "minimumRegion": 85,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "onboarding-interests",
+      "label": "온보딩·관심 주제 선택",
+      "group": "start",
+      "node": "8201:26720",
+      "route": "/onboarding?step=interests",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-26720.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/onboarding-interests.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "onboarding-interests",
+          "route": "/onboarding?step=interests",
+          "actual": "onboarding-interests.png",
+          "capturedAt": "2026-10-26T18:41:23.341Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "ffe3600b54b8eaf9196ea6cf175c1d8e9cb416e44089983cffab91aaeeca3123",
+          "raw": true,
+          "notes": [
+            "Reference selections prepared through native UI; prior user selections restored after capture."
+          ],
+          "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+          "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+          "build": "r3"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/onboarding-interests.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "onboarding-interests",
+        "nodeId": "8201:26720",
+        "overall_match": 95.4,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-interests\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-interests\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 89.1,
+          "top-center": 92.1,
+          "top-right": 97.4,
+          "mid-left": 92.3,
+          "mid-center": 99,
+          "mid-right": 99.2,
+          "bot-left": 94.6,
+          "bot-center": 96.6,
+          "bot-right": 98.2
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-interests\\compare.json",
+        "minimumRegion": 89.1,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "주제 선택은 이 기기에 저장합니다. 원본의 관심 주제 선택 상태와 주제 편집 화면의 표시 상태는 서로 다릅니다."
+    },
+    {
+      "screen": "onboarding-publishers",
+      "label": "온보딩·언론사 팔로우",
+      "group": "start",
+      "node": "8201:26905",
+      "route": "/onboarding?step=publishers",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-26905.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/onboarding-publishers.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "onboarding-publishers",
+          "route": "/onboarding?step=publishers",
+          "actual": "onboarding-publishers.png",
+          "capturedAt": "2026-10-26T18:41:45.302Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "77c181e368ba2821953a68fcf90527e06ed1daedd656254911d9941e49798fa9",
+          "raw": true,
+          "notes": [
+            "Reference selections prepared through native UI; prior user selections restored after capture."
+          ],
+          "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+          "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+          "build": "r3"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/onboarding-publishers.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "onboarding-publishers",
+        "nodeId": "8201:26905",
+        "overall_match": 93.6,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-publishers\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-publishers\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 88.2,
+          "top-center": 91,
+          "top-right": 96.4,
+          "mid-left": 96.5,
+          "mid-center": 92.1,
+          "mid-right": 96.2,
+          "bot-left": 96.1,
+          "bot-center": 88.7,
+          "bot-right": 96.7
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-publishers\\compare.json",
+        "minimumRegion": 88.2,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "언론사 선택은 로컬 선호 설정입니다. 실제 구독 계정은 연결하지 않습니다."
+    },
+    {
+      "screen": "onboarding-building-feed",
+      "label": "온보딩·피드 생성 중",
+      "group": "start",
+      "node": "8201:27137",
+      "route": "/onboarding?step=building&preview=true",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-27137.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/onboarding-building-feed.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "onboarding-building-feed",
+          "route": "/onboarding?step=building&preview=true",
+          "actual": "onboarding-building-feed.png",
+          "capturedAt": "2026-10-26T18:35:17.291Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "ebb43e4ab3d0fc5cc53f57f2c29a55d960235f5b539147e97df19445d5362c89",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/onboarding-building-feed.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "onboarding-building-feed",
+        "nodeId": "8201:27137",
+        "overall_match": 97.5,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-building-feed\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-building-feed\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 93.9,
+          "top-center": 94.6,
+          "top-right": 94.1,
+          "mid-left": 99.4,
+          "mid-center": 100,
+          "mid-right": 100,
+          "bot-left": 98.8,
+          "bot-center": 97.8,
+          "bot-right": 98.8
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\onboarding-building-feed\\compare.json",
+        "minimumRegion": 93.9,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "로컬 준비 상태입니다. 실제 추천 서버의 진행률이 아닙니다. 캡처는 preview 경로로 상태를 유지합니다."
+    },
+    {
+      "screen": "sign-in",
+      "label": "로그인",
+      "group": "start",
+      "node": "8201:27518",
+      "route": "/sign-in",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-27518.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/sign-in.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "sign-in",
+          "route": "/sign-in",
+          "actual": "sign-in.png",
+          "capturedAt": "2026-10-26T18:35:22.832Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "987f7a63516b00df065c06abaf10600d3143f7c15324c9b0eef7b8ab442f7de1",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/sign-in.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "sign-in",
+        "nodeId": "8201:27518",
+        "overall_match": 94.6,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\sign-in\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\sign-in\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 89.6,
+          "top-center": 93.9,
+          "top-right": 96.9,
+          "mid-left": 96.1,
+          "mid-center": 91.2,
+          "mid-right": 98.1,
+          "bot-left": 96.5,
+          "bot-center": 91.6,
+          "bot-right": 97.6
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\sign-in\\compare.json",
+        "minimumRegion": 89.6,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "이메일·비밀번호는 비어 있는 상태입니다. 입력 검증 후 인증 미연결 오류를 표시하며 저장·전송·로그인 성공 처리를 하지 않습니다."
+    },
+    {
+      "screen": "home-hot-featured",
+      "label": "홈·인기 뉴스 대표 카드",
+      "group": "home",
+      "node": "8201:26057",
+      "route": "/",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-26057.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/home-hot-featured.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "home-hot-featured",
+          "route": "/",
+          "actual": "home-hot-featured.png",
+          "capturedAt": "2026-10-26T18:34:35.929Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "bec7f5f787a3baa9e1a2e38447b8030d76fc25ea687ca99ab6c83ead07f4d6e6",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/home-hot-featured.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "home-hot-featured",
+        "nodeId": "8201:26057",
+        "overall_match": 91.2,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-hot-featured\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-hot-featured\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 90.5,
+          "top-center": 94.8,
+          "top-right": 92.5,
+          "mid-left": 87.3,
+          "mid-center": 86.8,
+          "mid-right": 92.3,
+          "bot-left": 89.7,
+          "bot-center": 90.1,
+          "bot-right": 97.1
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-hot-featured\\compare.json",
+        "minimumRegion": 86.8,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "home-hot-grid",
+      "label": "홈·인기 뉴스 그리드",
+      "group": "home",
+      "node": "8201:25863",
+      "route": "/?view=grid",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-25863.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/home-hot-grid.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "home-hot-grid",
+          "route": "/?view=grid",
+          "actual": "home-hot-grid.png",
+          "capturedAt": "2026-10-26T18:34:29.830Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "251ce25ae590098aeb6ea8035260dc793c23271a67063b58a3987eb70ab506e3",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/home-hot-grid.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "home-hot-grid",
+        "nodeId": "8201:25863",
+        "overall_match": 91,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-hot-grid\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-hot-grid\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 89.6,
+          "top-center": 90.8,
+          "top-right": 94.2,
+          "mid-left": 91,
+          "mid-center": 91.7,
+          "mid-right": 91.7,
+          "bot-left": 86.5,
+          "bot-center": 86.5,
+          "bot-right": 96.8
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-hot-grid\\compare.json",
+        "minimumRegion": 86.5,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "home-recent-timeline",
+      "label": "홈·최신 뉴스 타임라인",
+      "group": "home",
+      "node": "8201:26237",
+      "route": "/?view=recent",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-26237.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/home-recent-timeline.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "home-recent-timeline",
+          "route": "/?view=recent",
+          "actual": "home-recent-timeline.png",
+          "capturedAt": "2026-10-26T18:34:41.919Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "50c925047e41b4008e2c7a0d32e4d4aaf77852c89ffcb658a55e4bd8bbf2f3e0",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/home-recent-timeline.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "home-recent-timeline",
+        "nodeId": "8201:26237",
+        "overall_match": 87.9,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-recent-timeline\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-recent-timeline\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 89.3,
+          "top-center": 86.8,
+          "top-right": 89.6,
+          "mid-left": 90.1,
+          "mid-center": 85.8,
+          "mid-right": 88.8,
+          "bot-left": 86.8,
+          "bot-center": 84.6,
+          "bot-right": 89.7
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-recent-timeline\\compare.json",
+        "minimumRegion": 84.6,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "home-world",
+      "label": "홈·세계 뉴스",
+      "group": "home",
+      "node": "8201:26563",
+      "route": "/?view=world",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-26563.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/home-world.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "home-world",
+          "route": "/?view=world",
+          "actual": "home-world.png",
+          "capturedAt": "2026-10-26T18:34:53.897Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "ea641a4844239584d9970058106fccab62fce9ecf05fa7ea19e4e97a3e0d9c2d",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/home-world.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "home-world",
+        "nodeId": "8201:26563",
+        "overall_match": 89.3,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-world\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-world\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 96,
+          "top-center": 95,
+          "top-right": 94.3,
+          "mid-left": 87.7,
+          "mid-center": 87.6,
+          "mid-right": 93.1,
+          "bot-left": 84,
+          "bot-center": 77.7,
+          "bot-right": 88.3
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-world\\compare.json",
+        "minimumRegion": 77.7,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "home-sports",
+      "label": "홈·스포츠",
+      "group": "home",
+      "node": "8201:27806",
+      "route": "/?view=sports",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-27806.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/home-sports.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "home-sports",
+          "route": "/?view=sports",
+          "actual": "home-sports.png",
+          "capturedAt": "2026-10-26T18:35:34.589Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "516ecf78e2c1754d0a7c60d71569262af4b297a968ab55c92c539e83c9122afd",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/home-sports.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "home-sports",
+        "nodeId": "8201:27806",
+        "overall_match": 93.4,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-sports\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-sports\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 93.6,
+          "top-center": 95,
+          "top-right": 92.6,
+          "mid-left": 93.2,
+          "mid-center": 95.6,
+          "mid-right": 97.2,
+          "bot-left": 91,
+          "bot-center": 90.1,
+          "bot-right": 92.5
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\home-sports\\compare.json",
+        "minimumRegion": 90.1,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "경기·뉴스는 디자인 검토용 샘플입니다. 실시간 경기 결과가 아닙니다."
+    },
+    {
+      "screen": "search-trending",
+      "label": "검색·인기 검색어",
+      "group": "home",
+      "node": "8201:27736",
+      "route": "/search",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-27736.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/search-trending.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "search-trending",
+          "route": "/search",
+          "actual": "search-trending.png",
+          "capturedAt": "2026-10-26T18:35:28.594Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "278c73627a9f24080352fc6508426d9b5ae2572c6def0fe2a9c10db591a4f59b",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/search-trending.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "search-trending",
+        "nodeId": "8201:27736",
+        "overall_match": 94.8,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\search-trending\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\search-trending\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 90.7,
+          "top-center": 97.3,
+          "top-right": 97.4,
+          "mid-left": 86.9,
+          "mid-center": 99.1,
+          "mid-right": 100,
+          "bot-left": 88.6,
+          "bot-center": 95.2,
+          "bot-right": 98
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\search-trending\\compare.json",
+        "minimumRegion": 86.9,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "feed-for-you",
+      "label": "추천 피드",
+      "group": "feed",
+      "node": "8201:25769",
+      "route": "/feed?tab=for-you",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-25769.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/feed-for-you.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "feed-for-you",
+          "route": "/feed?tab=for-you",
+          "actual": "feed-for-you.png",
+          "capturedAt": "2026-10-26T18:33:40.081Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "cb17194f936f8272eb2125bf0bb7ca0685b95df1a1c8e3d78849d8a4d536ccd8",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/feed-for-you.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "feed-for-you",
+        "nodeId": "8201:25769",
+        "overall_match": 90.3,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\feed-for-you\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\feed-for-you\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 95.2,
+          "top-center": 93,
+          "top-right": 87,
+          "mid-left": 93.3,
+          "mid-center": 84.9,
+          "mid-right": 82,
+          "bot-left": 96.4,
+          "bot-center": 92.6,
+          "bot-right": 88.4
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\feed-for-you\\compare.json",
+        "minimumRegion": 82,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "추천 카드에 스와이프와 양쪽 화살표를 제공합니다. 뉴스 추천은 샘플 데이터입니다."
+    },
+    {
+      "screen": "feed-following",
+      "label": "팔로잉 피드",
+      "group": "feed",
+      "node": "8201:27041",
+      "route": "/feed?tab=following",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-27041.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/feed-following.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "feed-following",
+          "route": "/feed?tab=following",
+          "actual": "feed-following.png",
+          "capturedAt": "2026-10-26T18:35:11.742Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "477175e6f04658c837c5561ac3110908474f1d85291b430eebc2067a9a8443c7",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/feed-following.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "feed-following",
+        "nodeId": "8201:27041",
+        "overall_match": 88.9,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\feed-following\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\feed-following\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 94.7,
+          "top-center": 90.2,
+          "top-right": 94.2,
+          "mid-left": 84.1,
+          "mid-center": 79,
+          "mid-right": 86,
+          "bot-left": 92.3,
+          "bot-center": 87.4,
+          "bot-right": 92.7
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\feed-following\\compare.json",
+        "minimumRegion": 79,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "선택한 언론사 설정과 샘플 피드입니다. 실제 구독 서버와 연결되지 않았습니다."
+    },
+    {
+      "screen": "article-detail",
+      "label": "기사 상세",
+      "group": "article",
+      "node": "8201:25514",
+      "route": "/article",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-25514.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/article-detail.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "article-detail",
+          "route": "/article",
+          "actual": "article-detail.png",
+          "capturedAt": "2026-10-26T18:34:17.516Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "4f08ad5e7ca7eec3485d46921f598729bde70f6ddbdf29a4d36b34352e8ad3c4",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/article-detail.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "article-detail",
+        "nodeId": "8201:25514",
+        "overall_match": 89,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\article-detail\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\article-detail\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 91,
+          "top-center": 84.3,
+          "top-right": 90.4,
+          "mid-left": 89.8,
+          "mid-center": 88.6,
+          "mid-right": 91.5,
+          "bot-left": 89.1,
+          "bot-center": 85.7,
+          "bot-right": 90.9
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\article-detail\\compare.json",
+        "minimumRegion": 84.3,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "article-related-stories",
+      "label": "기사 하단·관련 기사",
+      "group": "article",
+      "node": "8201:25665",
+      "route": "/article?related=1",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-25665.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/article-related-stories.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "article-related-stories",
+          "route": "/article?related=1",
+          "actual": "article-related-stories.png",
+          "capturedAt": "2026-10-26T18:34:23.675Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "b3dbdd411e58a0de1dc60bd46ef67ff80b42dfcd19c5027c218391fa544b62f6",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/article-related-stories.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "article-related-stories",
+        "nodeId": "8201:25665",
+        "overall_match": 84.9,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\article-related-stories\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\article-related-stories\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 76.3,
+          "top-center": 72.5,
+          "top-right": 80.7,
+          "mid-left": 84.9,
+          "mid-center": 86.2,
+          "mid-right": 97.9,
+          "bot-left": 86.5,
+          "bot-center": 85.5,
+          "bot-right": 93.3
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\article-related-stories\\compare.json",
+        "minimumRegion": 72.5,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "article-audio-player",
+      "label": "기사 오디오 플레이어",
+      "group": "article",
+      "node": "8201:28298",
+      "route": "/article-player",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-28298.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/article-audio-player.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "article-audio-player",
+          "route": "/article-player",
+          "actual": "article-audio-player.png",
+          "capturedAt": "2026-10-26T18:35:51.975Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "8bf63a6168e4c07a8d6b832591654965fca5bfc3a568b8899baa164a66d777d2",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/article-audio-player.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "article-audio-player",
+        "nodeId": "8201:28298",
+        "overall_match": 85.7,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\article-audio-player\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\article-audio-player\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 90.2,
+          "top-center": 81.6,
+          "top-right": 87.7,
+          "mid-left": 73.1,
+          "mid-center": 87.6,
+          "mid-right": 71.2,
+          "bot-left": 93.9,
+          "bot-center": 92.6,
+          "bot-right": 93
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\article-audio-player\\compare.json",
+        "minimumRegion": 71.2,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "comments-thread",
+      "label": "댓글·답글 목록",
+      "group": "article",
+      "node": "8201:28477",
+      "route": "/comments?issue=chatgpt",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-28477.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/comments-thread.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "comments-thread",
+          "route": "/comments?issue=chatgpt",
+          "actual": "comments-thread.png",
+          "capturedAt": "2026-10-26T18:43:45.417Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "c212190154e8e143c25b0d3315bc3743b9f858b1a0162928ad46b8d2347d30cc",
+          "raw": true,
+          "notes": [
+            "Reference like state prepared through native UI; previous like restored."
+          ],
+          "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+          "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+          "build": "r3"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/comments-thread.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "comments-thread",
+        "nodeId": "8201:28477",
+        "overall_match": 89.4,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\comments-thread\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\comments-thread\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 85.6,
+          "top-center": 89,
+          "top-right": 91.7,
+          "mid-left": 86.7,
+          "mid-center": 86.1,
+          "mid-right": 91.2,
+          "bot-left": 91.2,
+          "bot-center": 88.6,
+          "bot-right": 94.8
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\comments-thread\\compare.json",
+        "minimumRegion": 85.6,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "댓글·답글·공감은 로컬 저장입니다. 댓글 저장 시 서버에 게시되지 않았음을 알립니다."
+    },
+    {
+      "screen": "comments-reply-keyboard",
+      "label": "댓글·답글 입력·키보드",
+      "group": "article",
+      "node": "8201:28371",
+      "route": "/comments?issue=chatgpt&reply=sample-1",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-28371.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/comments-reply-keyboard.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "comments-reply-keyboard",
+          "route": "/comments?issue=chatgpt&reply=sample-1",
+          "actual": "comments-reply-keyboard.png",
+          "capturedAt": "2026-10-26T18:43:51.003Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": true,
+          "pngSha256": "fc36d533965bdc5f3e27aa2666dce037385c6f31dbd33b614dd40f1e8cfb3016",
+          "raw": true,
+          "notes": [
+            "Actual Samsung Korean keyboard; reference like state prepared and restored."
+          ],
+          "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+          "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+          "build": "r3"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/comments-reply-keyboard.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "comments-reply-keyboard",
+        "nodeId": "8201:28371",
+        "overall_match": 73.3,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\comments-reply-keyboard\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\comments-reply-keyboard\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 85.6,
+          "top-center": 89,
+          "top-right": 91.7,
+          "mid-left": 81.2,
+          "mid-center": 85.4,
+          "mid-right": 87.2,
+          "bot-left": 46.5,
+          "bot-center": 45.5,
+          "bot-right": 48
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\comments-reply-keyboard\\compare.json",
+        "minimumRegion": 45.5,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "실제 TextInput에 초점을 줍니다. 키보드를 이미지로 합성하지 않습니다. 웹에는 OS 가상 키보드가 없으므로 네이티브 기록을 별도로 확인해야 합니다."
+    },
+    {
+      "screen": "podcast-home",
+      "label": "팟캐스트 홈",
+      "group": "podcast",
+      "node": "8201:28715",
+      "route": "/podcasts",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-28715.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/podcast-home.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "podcast-home",
+          "route": "/podcasts",
+          "actual": "podcast-home.png",
+          "capturedAt": "2026-10-26T18:36:21.956Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "568d04c8181d7c90963f44e034bc2975541f4f5079809e95ae07fa92ee30af4e",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/podcast-home.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "podcast-home",
+        "nodeId": "8201:28715",
+        "overall_match": 79.4,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-home\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-home\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 87.4,
+          "top-center": 93.3,
+          "top-right": 93.2,
+          "mid-left": 49.7,
+          "mid-center": 68.7,
+          "mid-right": 62.6,
+          "bot-left": 82.3,
+          "bot-center": 83.9,
+          "bot-right": 93.2
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-home\\compare.json",
+        "minimumRegion": 49.7,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "podcast-home-mini-player-bottom",
+      "label": "팟캐스트 홈·하단 미니 플레이어",
+      "group": "podcast",
+      "node": "8201:28928",
+      "route": "/podcasts?mini=1",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-28928.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/podcast-home-mini-player-bottom.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "podcast-home-mini-player-bottom",
+          "route": "/podcasts?mini=1",
+          "actual": "podcast-home-mini-player-bottom.png",
+          "capturedAt": "2026-10-26T18:36:33.843Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "cecb3075594d0710ada7b044a75e8b4f09569c619b7ac04544adfe6d5fbecea3",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/podcast-home-mini-player-bottom.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "podcast-home-mini-player-bottom",
+        "nodeId": "8201:28928",
+        "overall_match": 70.3,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-home-mini-player-bottom\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-home-mini-player-bottom\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 87.4,
+          "top-center": 93.3,
+          "top-right": 93.2,
+          "mid-left": 51.5,
+          "mid-center": 60.6,
+          "mid-right": 61.6,
+          "bot-left": 59.8,
+          "bot-center": 59.8,
+          "bot-right": 65.5
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-home-mini-player-bottom\\compare.json",
+        "minimumRegion": 51.5,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "podcast-discover",
+      "label": "팟캐스트·새 프로그램 탐색",
+      "group": "podcast",
+      "node": "8201:29207",
+      "route": "/shows",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-29207.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/podcast-discover.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "podcast-discover",
+          "route": "/shows",
+          "actual": "podcast-discover.png",
+          "capturedAt": "2026-10-26T18:36:46.611Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "66c2e1445c1ed2d6f74c2e7b2a8983a2f922331f9249538eea16f887c893a55f",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/podcast-discover.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "podcast-discover",
+        "nodeId": "8201:29207",
+        "overall_match": 96.1,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-discover\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-discover\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 95,
+          "top-center": 95.4,
+          "top-right": 97,
+          "mid-left": 93.3,
+          "mid-center": 94.2,
+          "mid-right": 98.6,
+          "bot-left": 97.9,
+          "bot-center": 95.6,
+          "bot-right": 97.7
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-discover\\compare.json",
+        "minimumRegion": 93.3,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "podcast-show-detail",
+      "label": "팟캐스트 프로그램 상세",
+      "group": "podcast",
+      "node": "8201:29605",
+      "route": "/show?id=loudest",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-29605.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/podcast-show-detail.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "podcast-show-detail",
+          "route": "/show?id=loudest",
+          "actual": "podcast-show-detail.png",
+          "capturedAt": "2026-10-26T18:36:52.658Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "037843cb34ec19a7b5ad7c990189ae20a524f175eab46cd2ca8e085e9b59a663",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/podcast-show-detail.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "podcast-show-detail",
+        "nodeId": "8201:29605",
+        "overall_match": 72.2,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-show-detail\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-show-detail\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 53.1,
+          "top-center": 87,
+          "top-right": 49.7,
+          "mid-left": 57.4,
+          "mid-center": 80.7,
+          "mid-right": 58.1,
+          "bot-left": 83.9,
+          "bot-center": 85.9,
+          "bot-right": 94.1
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-show-detail\\compare.json",
+        "minimumRegion": 49.7,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "podcast-episodes",
+      "label": "팟캐스트 에피소드 목록",
+      "group": "podcast",
+      "node": "8201:28654",
+      "route": "/episodes?show=curiosity",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-28654.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/podcast-episodes.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "podcast-episodes",
+          "route": "/episodes?show=curiosity",
+          "actual": "podcast-episodes.png",
+          "capturedAt": "2026-10-26T18:36:15.940Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "d07492814206040cd725a3c4b250231e18bf9ec10b660a7e58f07994b8fc9a9d",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/podcast-episodes.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "podcast-episodes",
+        "nodeId": "8201:28654",
+        "overall_match": 88.2,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-episodes\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-episodes\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 83.9,
+          "top-center": 86.3,
+          "top-right": 93.6,
+          "mid-left": 82.4,
+          "mid-center": 88.9,
+          "mid-right": 93.7,
+          "bot-left": 84.8,
+          "bot-center": 85,
+          "bot-right": 95.1
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-episodes\\compare.json",
+        "minimumRegion": 82.4,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "podcast-player",
+      "label": "팟캐스트 플레이어",
+      "group": "podcast",
+      "node": "8201:28848",
+      "route": "/podcast-player",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-28848.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/podcast-player.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "podcast-player",
+          "route": "/podcast-player",
+          "actual": "podcast-player.png",
+          "capturedAt": "2026-10-26T18:36:27.824Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "196f795b02ed06c1d3c5375e08a8fb8f1948359797d0dac3850700f47df62497",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/podcast-player.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "podcast-player",
+        "nodeId": "8201:28848",
+        "overall_match": 68.5,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-player\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-player\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 53.1,
+          "top-center": 65.2,
+          "top-right": 42.9,
+          "mid-left": 61,
+          "mid-center": 78.2,
+          "mid-right": 64.6,
+          "bot-left": 79.2,
+          "bot-center": 93.4,
+          "bot-right": 79.1
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-player\\compare.json",
+        "minimumRegion": 42.9,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "playlist-player",
+      "label": "재생목록·플레이어",
+      "group": "podcast",
+      "node": "8201:29141",
+      "route": "/playlist",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-29141.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/playlist-player.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "playlist-player",
+          "route": "/playlist",
+          "actual": "playlist-player.png",
+          "capturedAt": "2026-10-26T18:36:40.122Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "18483d4d9649bcf5b5a7a86e872f7e5d77e54cb506b5ca4176b4ce05d7c9544d",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/playlist-player.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "playlist-player",
+        "nodeId": "8201:29141",
+        "overall_match": 72.5,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\playlist-player\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\playlist-player\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 54.6,
+          "top-center": 75.2,
+          "top-right": 52.7,
+          "mid-left": 73.7,
+          "mid-center": 83.6,
+          "mid-right": 70.7,
+          "bot-left": 77.9,
+          "bot-center": 89.9,
+          "bot-right": 73.7
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\playlist-player\\compare.json",
+        "minimumRegion": 52.7,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "원본 구성에 한국어 콘텐츠를 적용한 화면입니다. 외부 서비스의 실제 데이터 연동 여부와 화면 구현을 구분해 확인하세요."
+    },
+    {
+      "screen": "profile-settings",
+      "label": "프로필·설정",
+      "group": "settings",
+      "node": "8201:29502",
+      "route": "/settings",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-29502.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/profile-settings.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "profile-settings",
+          "route": "/settings",
+          "actual": "profile-settings.png",
+          "capturedAt": "2026-10-26T18:38:46.902Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "31378f66d3bd13b969c8e94b43893233602aacff561af4d2d592f98a8f93d3b0",
+          "raw": true,
+          "notes": [
+            "App appearance remains dark because actual OS night mode is off; source system selection differs."
+          ],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/profile-settings.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "profile-settings",
+        "nodeId": "8201:29502",
+        "overall_match": 94.9,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\profile-settings\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\profile-settings\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 90.2,
+          "top-center": 95.6,
+          "top-right": 95.2,
+          "mid-left": 93.7,
+          "mid-center": 96.8,
+          "mid-right": 98.9,
+          "bot-left": 92.3,
+          "bot-center": 93.7,
+          "bot-right": 97.4
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\profile-settings\\compare.json",
+        "minimumRegion": 90.2,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "프로필 이름·이메일은 원본 디자인의 표시 내용입니다. 실제 로그인 계정이 아니며 프로필을 누르면 이를 알립니다."
+    },
+    {
+      "screen": "topics-edit",
+      "label": "주제 순서·표시 편집",
+      "group": "settings",
+      "node": "8201:27659",
+      "route": "/topics",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-27659.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/topics-edit.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "topics-edit",
+          "route": "/topics",
+          "actual": "topics-edit.png",
+          "capturedAt": "2026-10-26T18:42:07.834Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "c7d5d95a793c57e113d9e8d270668afbe30c7eb173ebeeff877e4411328c5036",
+          "raw": true,
+          "notes": [
+            "Reference selections prepared through native UI; prior user selections restored after capture."
+          ],
+          "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+          "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+          "build": "r3"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/topics-edit.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "topics-edit",
+        "nodeId": "8201:27659",
+        "overall_match": 96.6,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\topics-edit\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\topics-edit\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 93.1,
+          "top-center": 98,
+          "top-right": 97.4,
+          "mid-left": 94.1,
+          "mid-center": 100,
+          "mid-right": 98.2,
+          "bot-left": 94.6,
+          "bot-center": 96.1,
+          "bot-right": 97.9
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\topics-edit\\compare.json",
+        "minimumRegion": 93.1,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "눈 아이콘으로 표시 여부를 바꾸고 핸들을 끌어 순서를 조절합니다. 변경은 이 기기에 저장합니다."
+    },
+    {
+      "screen": "reading-preferences-sheet",
+      "label": "읽기 설정 바텀시트",
+      "group": "settings",
+      "node": "8201:27200",
+      "route": "/reading-settings",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-27200.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/reading-preferences-sheet.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "reading-preferences-sheet",
+          "route": "/reading-settings",
+          "actual": "reading-preferences-sheet.png",
+          "capturedAt": "2026-10-26T18:38:40.832Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "03e3043948c9166ad43407818947628f32b4ab280a5605d41fc6137483642385",
+          "raw": true,
+          "notes": [
+            "Preserved legacy titleSize24 defaultTitleSize=true; source title20 custom cannot be restored exactly through existing UI."
+          ],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/reading-preferences-sheet.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "reading-preferences-sheet",
+        "nodeId": "8201:27200",
+        "overall_match": 95.4,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\reading-preferences-sheet\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\reading-preferences-sheet\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 92.3,
+          "top-center": 96.2,
+          "top-right": 93.8,
+          "mid-left": 93.1,
+          "mid-center": 98.4,
+          "mid-right": 97.3,
+          "bot-left": 93.4,
+          "bot-center": 95.2,
+          "bot-right": 98.7
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\reading-preferences-sheet\\compare.json",
+        "minimumRegion": 92.3,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "본문·제목의 크기와 행간을 실제로 변경합니다. 원본 시트는 제목 기본값을 끈 20px 설정 상태입니다."
+    },
+    {
+      "screen": "notifications-empty",
+      "label": "알림·빈 상태",
+      "group": "notifications",
+      "node": "8201:27911",
+      "route": "/notifications",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-27911.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/notifications-empty.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "notifications-empty",
+          "route": "/notifications",
+          "actual": "notifications-empty.png",
+          "capturedAt": "2026-10-26T18:35:40.159Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "987fba2db2a675627bab4bce868a33e5d554216823522ecb62b8e2cc85d097ad",
+          "raw": true,
+          "notes": [],
+          "apkSha256": "c00cfa911d0199805713be73d037c3247e4c57e86932cdf1c97cb3c3c1071867",
+          "sourceFingerprint": "4fb2da66eeefa7d4da16d126a4f6d5d916cbe08aa120d0666aabac52b872ab76",
+          "build": "r2"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/notifications-empty.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "notifications-empty",
+        "nodeId": "8201:27911",
+        "overall_match": 97.8,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\notifications-empty\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\notifications-empty\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 98.2,
+          "top-center": 98.4,
+          "top-right": 96.5,
+          "mid-left": 99,
+          "mid-center": 93.7,
+          "mid-right": 99.1,
+          "bot-left": 98.8,
+          "bot-center": 97.8,
+          "bot-right": 98.8
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\notifications-empty\\compare.json",
+        "minimumRegion": 93.7,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "알림 빈 상태입니다. 실제 푸시를 수신하거나 발송하지 않습니다."
+    },
+    {
+      "screen": "notification-preferences",
+      "label": "언론사별 알림 설정",
+      "group": "notifications",
+      "node": "8201:28160",
+      "route": "/notification-settings",
+      "reference": {
+        "path": "../../../design/mimikyu/references/8201-28160.png",
+        "width": 375,
+        "height": 812
+      },
+      "native": {
+        "path": "native/notification-preferences.png",
+        "width": 1080,
+        "height": 2220,
+        "metadata": {
+          "screen": "notification-preferences",
+          "route": "/notification-settings",
+          "actual": "notification-preferences.png",
+          "capturedAt": "2026-10-26T18:42:31.108Z",
+          "device": {
+            "model": "SM-N960N",
+            "serial": "280858a469217ece",
+            "endpoint": "192.168.219.101:5556",
+            "adbPort": 5038,
+            "pixelWidth": 1080,
+            "pixelHeight": 2220,
+            "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+            "density": "Physical density: 420",
+            "fontScale": "1.0",
+            "sdk": "29"
+          },
+          "keyboardVisible": false,
+          "pngSha256": "c32a068587578cef49da728f447b39a07e583e17202afe0d83467b9d68fe4ba9",
+          "raw": true,
+          "notes": [
+            "Reference selections prepared through native UI; prior user selections restored after capture."
+          ],
+          "apkSha256": "ba2eaedd1b581cf39086b69864ae62f775945d34b9be0fe2d92421e58c06ba00",
+          "sourceFingerprint": "e9f86c7e810a211a2aca013553c33569bff8404387c49d74ed3477b46f6b50e5",
+          "build": "r3"
+        }
+      },
+      "web": {
+        "path": "iteration-2/captures/notification-preferences.png",
+        "iteration": "iteration-2",
+        "errors": [],
+        "horizontalOverflow": false
+      },
+      "webPixelMeasurement": {
+        "screen": "notification-preferences",
+        "nodeId": "8201:28160",
+        "overall_match": 95.6,
+        "design_size": [
+          375,
+          812
+        ],
+        "screenshot_size": [
+          375,
+          812
+        ],
+        "threshold": 30,
+        "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\notification-preferences\\v2_diff_heatmap.png",
+        "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\notification-preferences\\v2_diff_overlay.png",
+        "iteration": 2,
+        "regions": {
+          "top-left": 92.4,
+          "top-center": 97.4,
+          "top-right": 97.4,
+          "mid-left": 93.2,
+          "mid-center": 97.5,
+          "mid-right": 99.8,
+          "bot-left": 91.1,
+          "bot-center": 92.5,
+          "bot-right": 98.8
+        },
+        "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\notification-preferences\\compare.json",
+        "minimumRegion": 91.1,
+        "gate": false,
+        "sourceIteration": "iteration-2"
+      },
+      "note": "언론사별 스위치는 로컬 설정이며 서버 구독·기기 푸시 권한과 연결되지 않았습니다."
+    }
+  ]
+}

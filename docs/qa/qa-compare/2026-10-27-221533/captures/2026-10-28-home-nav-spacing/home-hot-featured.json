@@ -1,0 +1,24 @@
+{
+  "screen": "home-hot-featured",
+  "route": "/",
+  "actual": "home-hot-featured.png",
+  "capturedAt": "2026-10-28T10:38:57.910Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "e1dafc2626c916111343282f914e5c5108d2cefde0c127e1452eef1ca5ec3bf8",
+  "raw": true,
+  "notes": [
+    "Home-only nav56→72dp; featured scroll padding24→8dp; Android safe area unchanged."
+  ]
+}

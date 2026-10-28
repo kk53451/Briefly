@@ -1,0 +1,56 @@
+{
+  "screen": "notification-preferences",
+  "before": [
+    {
+      "label": "CBS 뉴스 알림",
+      "checked": false
+    },
+    {
+      "label": "뉴욕타임스 알림",
+      "checked": false
+    },
+    {
+      "label": "가디언 알림",
+      "checked": false
+    },
+    {
+      "label": "CNN 알림",
+      "checked": false
+    },
+    {
+      "label": "CNBC 알림",
+      "checked": false
+    },
+    {
+      "label": "워싱턴포스트 알림",
+      "checked": false
+    },
+    {
+      "label": "월스트리트저널 알림",
+      "checked": false
+    },
+    {
+      "label": "폭스 뉴스 알림",
+      "checked": false
+    },
+    {
+      "label": "BBC 뉴스 알림",
+      "checked": false
+    }
+  ],
+  "desired": [
+    "CBS 뉴스 알림",
+    "뉴욕타임스 알림",
+    "가디언 알림",
+    "CNN 알림",
+    "워싱턴포스트 알림"
+  ],
+  "changes": [
+    "CBS 뉴스 알림",
+    "뉴욕타임스 알림",
+    "가디언 알림",
+    "CNN 알림",
+    "워싱턴포스트 알림"
+  ],
+  "restored": true
+}

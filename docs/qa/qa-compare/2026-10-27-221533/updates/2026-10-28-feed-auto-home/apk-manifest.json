@@ -1,0 +1,22 @@
+{
+  "builtAt": "2026-10-28T10:03:56.176Z",
+  "apk": "C:/BrieflyReleaseEvidence/feed-auto-home-20261028/briefly-feed-auto-home-final-release.apk",
+  "sha256": "02ef8d7982c0e3ba120d1f1e724dfb4f6147fc4dad34d0b6f6a0e5a1f62be361",
+  "bytes": 53363658,
+  "sourceFingerprint": "71487b344432766a79f57572a11febc1bd574b640e16da71d1a3d6bade99f322",
+  "changed": [
+    "src/app/_layout.tsx",
+    "src/ui/ScreenSwap.tsx",
+    "src/ui/FeedBuildingScreen.tsx"
+  ],
+  "buildResult": "BUILD SUCCESSFUL in 28s",
+  "sourceCopyVerifiedAfterBuild": true,
+  "installed": {
+    "verifiedAt": "2026-10-28T10:03:56.177Z",
+    "sha256": "02ef8d7982c0e3ba120d1f1e724dfb4f6147fc4dad34d0b6f6a0e5a1f62be361",
+    "packagePath": "/data/app/com.briefly.preview-ht2NbT1wyl5r69rXhuzK8A==/base.apk",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}
