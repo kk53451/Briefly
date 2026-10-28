@@ -1,0 +1,6 @@
+{$API_DOMAIN} {
+    encode zstd gzip
+    reverse_proxy api:3000
+    header X-Content-Type-Options nosniff
+    header Referrer-Policy no-referrer
+}

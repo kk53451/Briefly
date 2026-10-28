@@ -1,0 +1,8 @@
+[Unit]
+Description=Briefly 05:00 Korea batch enqueue
+[Timer]
+OnCalendar=*-*-* 20:00:00 UTC
+Unit=briefly-enqueue@AM.service
+Persistent=false
+[Install]
+WantedBy=timers.target
