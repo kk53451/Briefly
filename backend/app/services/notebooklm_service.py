@@ -521,9 +521,10 @@ async def _generate_podcast_async(
     Returns:
         생성된 오디오 파일 경로 (str), 실패 시 None
     """
-    from notebooklm import NotebookLMClient, AudioLength, DEFAULT_STORAGE_PATH
+    from notebooklm import NotebookLMClient, AudioLength
+    from notebooklm.paths import get_storage_path
 
-    storage = Path(DEFAULT_STORAGE_PATH)
+    storage = get_storage_path()
     if not storage.exists():
         logger.error(
             f"❌ NotebookLM 인증 파일 없음: {storage}. "
@@ -553,7 +554,7 @@ async def _generate_podcast_async(
 
     t0 = time.time()
 
-    async with await NotebookLMClient.from_storage() as client:
+    async with NotebookLMClient.from_storage() as client:
         nb = await client.notebooks.create(nb_title)
         logger.info(f"📓 Notebook 생성: {nb.id} ({method_label or 'default'})")
 
@@ -581,58 +582,27 @@ async def _generate_podcast_async(
             # 2026-04-27 결정: 사용자가 "너무 길다" 피드백 → SHORT 로 다시 전환.
             # instructions 의 "약 8~10분" 표기는 그대로 두지만 SHORT 가 hard cap 으로 작동.
             #
-            # 2026-04-21 발견된 notebooklm-py 버그 우회:
-            # CREATE_ARTIFACT RPC 가 서버에서 거절되면(rate-limit/quota/장애) 라이브러리가
-            # 에러를 ERROR 로그로만 찍고 status 객체를 여전히 반환. 이후 wait_for_completion
-            # 이 존재하지 않는 task 를 30분 폴링하며 헛 대기. 이를 막기 위해 일시적으로
-            # 로그 핸들러를 붙여 해당 에러 로그를 감지하면 즉시 RuntimeError 로 중단.
-
-            class _CreateArtifactErrorSniffer(logging.Handler):
-                """CREATE_ARTIFACT RPC 실패 로그를 감지."""
-                def __init__(self):
-                    super().__init__(level=logging.ERROR)
-                    self.failed = False
-                    self.detail = ""
-                def emit(self, record):
-                    try:
-                        msg = record.getMessage()
-                        if "CREATE_ARTIFACT" in msg and "failed" in msg:
-                            self.failed = True
-                            self.detail = msg
-                    except Exception:
-                        pass
-
-            sniffer = _CreateArtifactErrorSniffer()
-            root_logger = logging.getLogger()
-            root_logger.addHandler(sniffer)
-            try:
-                logger.info(
-                    f"🎧 오디오 생성 요청 (language={language}, length=SHORT)..."
-                )
-                status = await client.artifacts.generate_audio(
-                    nb.id,
-                    source_ids=source_ids,
-                    language=language,
-                    instructions=instructions,
-                    audio_length=AudioLength.SHORT,
-                )
-                # ERROR 로그가 flush 될 시간 (라이브러리 내부 async 처리 여유)
-                await asyncio.sleep(0.5)
-                if sniffer.failed:
-                    raise RuntimeError(
-                        f"NotebookLM CREATE_ARTIFACT RPC 거절됨 — {sniffer.detail}. "
-                        "서버 rate-limit / quota / 장애 의심. 30분 헛 대기 방지를 위해 즉시 중단."
-                    )
-            finally:
-                root_logger.removeHandler(sniffer)
+            # 0.8.x는 생성 요청 거절을 예외로 전달하므로 로그 감시 우회가 필요 없다.
+            logger.info(f"🎧 오디오 생성 요청 (language={language}, length=SHORT)...")
+            status = await client.artifacts.generate_audio(
+                nb.id,
+                source_ids=source_ids,
+                language=language,
+                instructions=instructions,
+                audio_length=AudioLength.SHORT,
+            )
+            if not status.task_id or status.is_failed:
+                raise RuntimeError(f"NotebookLM 생성 요청 실패: {status.status}")
 
             # 2026-04-20 실측: 대본 7,220자 + REF 37건 구성에서 SHORT 이어도 NotebookLM
             # 생성 시간이 20분을 초과해 timeout. 서버 부하·대본 길이 증가에 여유 두고
             # 30분으로 상향. 정상 케이스는 여전히 10~15분 안에 완료됨.
             logger.info(f"⏳ 생성 완료 대기 (최대 30분)...")
-            await client.artifacts.wait_for_completion(
+            completed = await client.artifacts.wait_for_completion(
                 nb.id, status.task_id, timeout=1800.0
             )
+            if not completed.is_complete:
+                raise RuntimeError(f"NotebookLM 오디오 생성 미완료: {completed.status}")
 
             output_dir = Path("outputs")
             output_dir.mkdir(exist_ok=True)
@@ -640,7 +610,9 @@ async def _generate_podcast_async(
                 output_dir / f"podcast_{time_slot}{label}_{ts}.mp3"
             )
 
-            await client.artifacts.download_audio(nb.id, output_path)
+            await client.artifacts.download_audio(
+                nb.id, output_path, artifact_id=status.task_id
+            )
             elapsed = time.time() - t0
 
             logger.info(
@@ -772,9 +744,9 @@ def generate_podcast(
 
 def check_auth() -> bool:
     """NotebookLM 인증 상태를 확인합니다."""
-    from notebooklm import DEFAULT_STORAGE_PATH
+    from notebooklm.paths import get_storage_path
 
-    storage = Path(DEFAULT_STORAGE_PATH)
+    storage = get_storage_path()
     if not storage.exists():
         return False
 
@@ -782,75 +754,49 @@ def check_auth() -> bool:
     async def _check():
         from notebooklm import NotebookLMClient
         try:
-            async with await NotebookLMClient.from_storage() as client:
+            async with NotebookLMClient.from_storage() as client:
                 await client.notebooks.list()
                 return True
-        except Exception:
+        except Exception as exc:
+            logger.warning("NotebookLM 인증 확인 실패 (%s)", type(exc).__name__)
             return False
 
     return asyncio.run(_check())
 
 
-def refresh_auth(wait_before_enter: float = 10.0) -> bool:
-    """
-    NotebookLM 인증을 자동 갱신합니다.
+def refresh_auth() -> bool:
+    """현재 가상환경에서 저장된 세션을 갱신하고 실제 API 접근을 확인한다.
 
-    `notebooklm login`을 실행하면 브라우저가 열리고 Google OAuth로 리다이렉트됩니다.
-    브라우저에 이미 Google 로그인이 돼 있으면 자동으로 인증이 완료되고,
-    CLI에서 Enter만 치면 쿠키가 저장됩니다.
-
-    이 함수는 login 프로세스 실행 → 10초 대기(OAuth 완료 대기) → Enter 전송 →
-    완료 대기 → check_auth()로 성공 여부 확인 순서로 동작합니다.
-
-    Args:
-        wait_before_enter: Enter 전송 전 대기 시간 (초). 기본 10초.
-
-    Returns:
-        갱신 성공 여부
+    사용자 입력이나 브라우저 로그인이 필요하면 False를 반환하여 대본만 저장한다.
+    수동 로그인은 별도로 수행한다. 0.8.x의 login은 Enter 입력을 받지 않는다.
     """
     import subprocess
+    import sys
 
-    logger.info(f"🔐 NotebookLM 인증 갱신 시도 (Enter 전 {wait_before_enter}초 대기)...")
-
+    logger.info("🔐 NotebookLM 저장된 인증 갱신 시도...")
     try:
-        proc = subprocess.Popen(
-            ["notebooklm", "login"],
-            stdin=subprocess.PIPE,
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
+        proc = subprocess.run(
+            [sys.executable, "-m", "notebooklm", "auth", "refresh", "--verify", "--quiet"],
+            stdin=subprocess.DEVNULL,
+            capture_output=True,
+            timeout=90,
+            check=False,
         )
-
-        # 브라우저가 열리고 OAuth 리다이렉트가 완료될 때까지 대기
-        time.sleep(wait_before_enter)
-
-        # Enter 전송
-        proc.stdin.write(b"\n")
-        proc.stdin.flush()
-
-        # 프로세스 완료 대기 (최대 30초)
-        proc.wait(timeout=30)
-
         if proc.returncode != 0:
-            stderr = proc.stderr.read().decode(errors="replace")
-            logger.warning(f"  ⚠️ notebooklm login 비정상 종료 (code={proc.returncode}): {stderr[:200]}")
-
+            logger.warning("NotebookLM 인증 갱신 실패 (code=%s). 수동 로그인 필요.", proc.returncode)
+            return False
     except subprocess.TimeoutExpired:
-        proc.kill()
-        logger.error("  ❌ notebooklm login 타임아웃 (30초)")
+        logger.error("NotebookLM 인증 갱신 타임아웃 (90초)")
         return False
-    except FileNotFoundError:
-        logger.error("  ❌ notebooklm CLI를 찾을 수 없습니다. pip install notebooklm 필요.")
-        return False
-    except Exception as e:
-        logger.error(f"  ❌ 인증 갱신 실패: {e}")
+    except OSError as exc:
+        logger.error("NotebookLM 인증 갱신 실행 실패 (%s)", type(exc).__name__)
         return False
 
-    # 갱신 성공 여부 확인
     ok = check_auth()
     if ok:
-        logger.info("  ✅ 인증 갱신 성공")
+        logger.info("✅ NotebookLM 인증 갱신 성공")
     else:
-        logger.error("  ❌ 인증 갱신 후에도 인증 실패")
+        logger.warning("NotebookLM 인증 갱신 후에도 API 접근 실패. 수동 로그인 필요.")
     return ok
 
 

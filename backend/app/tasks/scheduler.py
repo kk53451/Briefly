@@ -588,22 +588,23 @@ def process_category_feed(
             )
 
         # ── 5-b. NewsCards 저장 (홈 탭용, 클러스터 대표 기사 rank 1~20) ──
-        log_step(category_ko, "5️⃣-b 홈 탭 NewsCards 저장 시작")
-        try:
-            from app.services.supabase_storage_service import save_news_cards
-            saved_count = save_news_cards(
-                topics=all_ranked_topics,
-                category_en=category_en,
-                date_str=date_str,
-                max_cards=20,
-                slot=slot_str,
-            )
-            result["news_cards_saved"] = saved_count
-            log_step(category_ko, f"5️⃣-b NewsCards 저장 완료: {saved_count}건")
-        except Exception as e:
-            log_step(category_ko, f"❌ 5️⃣-b NewsCards 저장 실패: {str(e)[:100]}", color=0xFF0000)
-            # NewsCards 저장 실패는 치명적이지 않으므로 계속 진행
-            result["news_cards_saved"] = 0
+        if os.getenv("BRIEFLY_STORAGE_BACKEND", "supabase") != "oracle":
+            log_step(category_ko, "5️⃣-b 홈 탭 NewsCards 저장 시작")
+            try:
+                from app.services.supabase_storage_service import save_news_cards
+                saved_count = save_news_cards(
+                    topics=all_ranked_topics,
+                    category_en=category_en,
+                    date_str=date_str,
+                    max_cards=20,
+                    slot=slot_str,
+                )
+                result["news_cards_saved"] = saved_count
+                log_step(category_ko, f"5️⃣-b NewsCards 저장 완료: {saved_count}건")
+            except Exception as e:
+                log_step(category_ko, f"❌ 5️⃣-b NewsCards 저장 실패: {str(e)[:100]}", color=0xFF0000)
+                # 기존 Supabase 경로의 비치명적 저장 동작을 유지한다.
+                result["news_cards_saved"] = 0
 
         # ── 6. 오늘의 브리핑 헤드라인 생성 (Gemma4 로컬) ──
         log_step(category_ko, "6️⃣ 헤드라인 생성 시작 (Gemma4)")
@@ -612,13 +613,21 @@ def process_category_feed(
             from app.services.headline_service import generate_all_headlines
             topics_with_headlines = generate_all_headlines(headline_topics)
 
-            from app.services.supabase_storage_service import save_headlines
-            save_headlines(
-                category_en=category_en,
-                date_str=date_str,
-                headlines=topics_with_headlines,
-                slot=slot_str,
-            )
+            if os.getenv("BRIEFLY_STORAGE_BACKEND", "supabase") == "oracle":
+                from app.services.oracle_publish_service import OraclePublishClient
+                receipt = OraclePublishClient.from_env().publish_topic_feed(
+                    all_ranked_topics, category_en, date_str, slot_str, topics_with_headlines,
+                )
+                result["feed_publication"] = receipt["publication_id"]
+                result["news_cards_saved"] = min(len(all_ranked_topics), 20)
+            else:
+                from app.services.supabase_storage_service import save_headlines
+                save_headlines(
+                    category_en=category_en,
+                    date_str=date_str,
+                    headlines=topics_with_headlines,
+                    slot=slot_str,
+                )
             # title 생성(Gemma4 헤드라인 재활용) 에 필요하므로 briefing phase 로 전달
             result["topics_with_headlines"] = topics_with_headlines
             log_step(category_ko, f"6️⃣ 헤드라인 완료: {len(topics_with_headlines)}건 저장")
@@ -770,7 +779,10 @@ def generate_integrated_briefing(
         generate_podcast,
         probe_audio_duration_seconds,
     )
-    from app.services.supabase_storage_service import save_podcast
+    if os.getenv("BRIEFLY_STORAGE_BACKEND", "supabase") == "oracle":
+        from app.services.oracle_publish_service import save_podcast
+    else:
+        from app.services.supabase_storage_service import save_podcast
 
     brief_label = f"통합브리핑#{time_slot_ko}"
     t0 = time.time()
@@ -934,8 +946,8 @@ def generate_integrated_briefing(
             result["audio"] = "failed"
             # 오디오 실패는 저장 단계를 중단시키지 않음 (대본은 저장)
 
-    # ── Supabase 저장 (Storage + podcasts, UNIQUE(date, slot)) ──
-    log_step(brief_label, "💾 Supabase 저장 시작")
+    # ── 선택된 저장 경계 (통합 회차 UNIQUE(date, slot)) ──
+    log_step(brief_label, "💾 회차 저장 시작")
     try:
         storage = save_podcast(
             date_str=date_str,
@@ -949,9 +961,9 @@ def generate_integrated_briefing(
         result["storage"] = storage
         log_step(brief_label, f"💾 저장 완료: {storage['podcast_id']}")
     except Exception as e:
-        log_step(brief_label, f"❌ Supabase 저장 실패: {str(e)[:100]}", color=0xFF0000)
+        log_step(brief_label, f"❌ 회차 저장 실패: {str(e)[:100]}", color=0xFF0000)
         from app.services.notify_service import notify_pipeline_error
-        notify_pipeline_error(brief_label, f"Supabase 저장 실패: {str(e)[:300]}")
+        notify_pipeline_error(brief_label, f"회차 저장 실패: {str(e)[:300]}")
         logger.exception("통합 브리핑 저장 실패")
         result["status"] = "storage_failed"
         result["error"] = str(e)
@@ -991,6 +1003,19 @@ def run_pipeline(
     now = get_now_kst()
     date_str = get_today_kst()
     slot_str = _slot_label(time_slot_ko)
+    oracle = os.getenv("BRIEFLY_STORAGE_BACKEND", "supabase") == "oracle"
+    if oracle:
+        expected_date = os.getenv("BRIEFLY_JOB_DATE", date_str)
+        expected_slot = os.getenv("BRIEFLY_JOB_SLOT", slot_str)
+        if expected_date != date_str or expected_slot != slot_str:
+            raise ValueError("Oracle job date/slot does not match today's requested KST run")
+        if not os.getenv("BRIEFLY_RUN_ID"):
+            raise ValueError("Oracle runs require a retained BRIEFLY_RUN_ID")
+        # Pilot runs must not inherit the existing deployment's notification or
+        # telemetry destinations. Empty values also survive later dotenv loads.
+        if os.getenv("BRIEFLY_ENABLE_PILOT_NOTIFICATIONS") != "1":
+            for name in ("DISCORD_WEBHOOK_URL", "DISCORD_PIPELINE_WEBHOOK_URL", "GRAFANA_LOKI_URL", "GRAFANA_LOKI_USER", "GRAFANA_LOKI_TOKEN"):
+                os.environ[name] = ""
 
     # 시간 윈도우 계산
     window_start, window_end = compute_time_window(time_slot_ko, now)
@@ -1018,7 +1043,10 @@ def run_pipeline(
             notify_auth_failure()
 
     # 직전 팟캐스트들의 covered_keywords 로드 (previous-topics dedup)
-    from app.services.supabase_storage_service import fetch_recent_covered_keywords
+    if oracle:
+        from app.services.oracle_publish_service import fetch_recent_covered_keywords
+    else:
+        from app.services.supabase_storage_service import fetch_recent_covered_keywords
     prev_kw_sets = fetch_recent_covered_keywords(lookback_hours=DEDUP_LOOKBACK_HOURS)
 
     # 카테고리 필터
@@ -1176,6 +1204,21 @@ def run_pipeline(
         }, f, ensure_ascii=False, indent=2)
 
     logger.info(f"  결과 저장: {output_file}")
+    if oracle and os.getenv("BRIEFLY_RUN_RECEIPT_PATH"):
+        from app.tasks.cloud_runner import _write_json
+        # The cloud's scheduled_batch requires every selected feed and a playable
+        # integrated episode. A skip/script-only run is useful locally, not a
+        # successful scheduled publication.
+        success = bool(feed_results) and all(r.get("status") == "success" and r.get("feed_publication") for r in feed_results)
+        storage = briefing_result.get("storage") or {}
+        success = bool(success and briefing_result.get("status") == "success" and storage.get("saved") and storage.get("audio_path"))
+        _write_json(Path(os.environ["BRIEFLY_RUN_RECEIPT_PATH"]), {
+            "date": date_str, "slot": slot_str, "status": "succeeded" if success else "failed",
+            "result": {"feed_publications": sum(bool(r.get("feed_publication")) for r in feed_results),
+                       "feed_statuses": {r["category_en"]: r["status"] for r in feed_results},
+                       "briefing_status": briefing_result.get("status"),
+                       "podcast_publication": storage.get("publication_id"), "pipeline_result": str(output_file)},
+        })
 
 
 def main():

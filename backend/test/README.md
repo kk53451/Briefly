@@ -11,12 +11,20 @@
 | `test_metrics_loki_smoke.py` | 파이프라인 계측 전송 확인 | 설정된 Loki로 메트릭 전송 |
 | `transcribe_and_evaluate.py` | 통합 브리핑 전사 및 품질 평가 | 로컬 Whisper 모델, Supabase 조회, LLM 평가 호출 |
 | `test_dryrun_exit.py` | 대본 검증 CLI의 실패·성공 종료 코드 회귀 검사 | 외부 호출 없음 |
+| `test_news_summary.py` | llama.cpp 요청·원문 전달·모델 오류·부분 결과 검증 | 외부 호출 없음 |
+| `test_notebooklm_service.py` | NotebookLM 0.8.x 인증·갱신·생성 실패·다운로드 대상 회귀 검사 | 외부 호출 없음 |
+| `test_podcast_from_summary.py` | 저장된 뉴스에서 대본·오디오 재개 시 엔진 계약과 중복 생성 방지 | 외부 호출 없음 |
 
 대부분 외부 서비스·모델 실행이 필요한 스크립트입니다. 전체 파일을 단순한 오프라인 단위 테스트로 일괄 실행하지 마세요.
 각 스크립트의 CLI 인자와 환경변수 설명을 확인한 뒤 실행합니다.
 
 종료 코드 회귀 검사만 실행하려면 `backend/`에서 `python -X utf8 -m unittest test.test_dryrun_exit`를 사용합니다.
 대본 dry-run은 샘플·분석·대본 생성 실패 시 종료 코드 1을 반환합니다. API 키가 유효하더라도 크레딧 부족으로 생성이 실패할 수 있습니다.
+
+llama.cpp 요약 검증은 `python -X utf8 -m unittest test.test_news_summary`로 실행합니다.
+NotebookLM 연동 검증은 `python -X utf8 -W error::DeprecationWarning -m unittest test.test_notebooklm_service`로 실행합니다. 실제 SDK 시그니처를 사용하지만 Google 호출은 모의 처리합니다.
+실제 뉴스 수집부터 로컬 요약까지는 `python -X utf8 -m app.tasks.news_summary`를 사용하세요.
+전체 범위와 메모리를 나눠 쓰는 단계별 실행 방법은 [수집·요약 실행 안내](../../README.md#실제-뉴스-수집요약만-실행-llamacpp)를 참고하세요.
 
 전사 도구는 기본 배치 의존성 외에 `faster-whisper`가 필요합니다.
 `regenerate_audio.py`의 오디오 길이 측정에는 실행 경로에 `ffprobe`가 있어야 합니다.

@@ -18,8 +18,8 @@ numpy>=1.26
 # 팟캐스트
 # 대본 생성과 품질 평가 엔진에서 직접 사용; 로컬 검증 버전
 openai==1.109.1
-# DEFAULT_STORAGE_PATH를 사용하는 현재 코드와 호환되는 버전
-notebooklm-py==0.4.1
+# 0.8.x 인증 및 오디오 생성 API 회귀 검사 기준
+notebooklm-py[browser]==0.8.5
 playwright>=1.40
 # MP3 길이(초) 메타데이터 추출 — 순수 Python, MP3 헤더만 읽어 디코딩 없이 duration 뽑음
 mutagen>=1.47
