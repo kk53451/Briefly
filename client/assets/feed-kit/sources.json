@@ -1,0 +1,712 @@
+{
+  "airline-illustration.png": {
+    "url": "https://www.figma.com/api/mcp/asset/e5497884-4609-482b-a9e4-5175bfda2e44/5ff02.png",
+    "frames": [
+      {
+        "frame": "8201:26057",
+        "variable": "imgImage",
+        "nodes": [
+          "I8201:26060;6203:48611"
+        ]
+      }
+    ],
+    "sha256": "4e95f70ec12e8a3cacae8ad298d090ac6c91a303cd75fd3645f6be6305719cb8"
+  },
+  "wall-street-journal.png": {
+    "url": "https://www.figma.com/api/mcp/asset/e5497884-4609-482b-a9e4-5175bfda2e44/1e818.png",
+    "frames": [
+      {
+        "frame": "8201:26057",
+        "variable": "imgSize20Px",
+        "nodes": [
+          "I8201:26060;6203:48615"
+        ]
+      },
+      {
+        "frame": "8201:25863",
+        "variable": "imgSize20Px3",
+        "nodes": [
+          "I8201:25889;6203:48578"
+        ]
+      }
+    ],
+    "sha256": "ebe6787a2f66bf03ab4a05a67ce7ae8e702b65e229c20ab91e97fa46359cc858"
+  },
+  "desert-house.png": {
+    "url": "https://www.figma.com/api/mcp/asset/e5497884-4609-482b-a9e4-5175bfda2e44/ca986.png",
+    "frames": [
+      {
+        "frame": "8201:26057",
+        "variable": "imgImage1",
+        "nodes": [
+          "I8201:26061;6203:48611"
+        ]
+      },
+      {
+        "frame": "8201:25769",
+        "variable": "imgImage",
+        "nodes": [
+          "8201:25775"
+        ]
+      },
+      {
+        "frame": "8201:27041",
+        "variable": "imgImage",
+        "nodes": [
+          "8201:27048"
+        ]
+      }
+    ],
+    "sha256": "c2c464eac0197a9917799c8103ebc092a0c3b70a76628cb31670e7186d7967e0"
+  },
+  "coindesk.png": {
+    "url": "https://www.figma.com/api/mcp/asset/e5497884-4609-482b-a9e4-5175bfda2e44/63c75.png",
+    "frames": [
+      {
+        "frame": "8201:26057",
+        "variable": "imgSize20Px1",
+        "nodes": [
+          "I8201:26061;6203:48615"
+        ]
+      }
+    ],
+    "sha256": "d722ec3032742ced8afd806e14e330596375a69d9666f73ae62a9fb84bf8a3ab"
+  },
+  "cnn.png": {
+    "url": "https://www.figma.com/api/mcp/asset/e5497884-4609-482b-a9e4-5175bfda2e44/df1cd.png",
+    "frames": [
+      {
+        "frame": "8201:26057",
+        "variable": "imgSize20Px2",
+        "nodes": [
+          "I8201:26063;6203:48578"
+        ]
+      },
+      {
+        "frame": "8201:25863",
+        "variable": "imgSize20Px1",
+        "nodes": [
+          "8201:25870"
+        ]
+      },
+      {
+        "frame": "8201:26563",
+        "variable": "imgSize20Px",
+        "nodes": [
+          "8201:26578"
+        ]
+      }
+    ],
+    "sha256": "f9cb59e5942f2b1a03f06e7e2ec126c7e4c010395f38b44b08cda5739691dc0d"
+  },
+  "silhouette-portrait.png": {
+    "url": "https://www.figma.com/api/mcp/asset/e5497884-4609-482b-a9e4-5175bfda2e44/4f708.png",
+    "frames": [
+      {
+        "frame": "8201:26057",
+        "variable": "imgImage4",
+        "nodes": [
+          "I8201:26063;6203:48543"
+        ]
+      }
+    ],
+    "sha256": "221f6d8cb873fb1b3c7daf907e6e663baae2b6fdae67d423c87d1e55af31f4ca"
+  },
+  "fire.png": {
+    "url": "https://www.figma.com/api/mcp/asset/e5497884-4609-482b-a9e4-5175bfda2e44/a9a0a.png",
+    "frames": [
+      {
+        "frame": "8201:26057",
+        "variable": "imgImages1",
+        "nodes": [
+          "I8201:26069;1346:14915;6239:9423"
+        ]
+      },
+      {
+        "frame": "8201:25863",
+        "variable": "imgImages1",
+        "nodes": [
+          "I8201:25895;1346:14915;6239:9423"
+        ]
+      },
+      {
+        "frame": "8201:27806",
+        "variable": "imgImages1",
+        "nodes": [
+          "I8201:27845;1346:14915;6239:9423"
+        ]
+      }
+    ],
+    "sha256": "f420585a5d01e1b0ee63f1afefee4c95f48bec244c73703274a6788a3555ef28"
+  },
+  "search.svg": {
+    "url": "https://www.figma.com/api/mcp/asset/e5497884-4609-482b-a9e4-5175bfda2e44/a08bc.svg",
+    "frames": [
+      {
+        "frame": "8201:26057",
+        "variable": "imgLinearSearchMagnifer",
+        "nodes": [
+          "I8201:26066;1878:4577;1878:4555;1858:2801;1370:18041"
+        ]
+      },
+      {
+        "frame": "8201:25863",
+        "variable": "imgLinearSearchMagnifer",
+        "nodes": [
+          "I8201:25892;1878:4577;1878:4555;1858:2801;1370:18041"
+        ]
+      },
+      {
+        "frame": "8201:26237",
+        "variable": "imgLinearSearchMagnifer",
+        "nodes": [
+          "I8201:26289;1878:4577;1878:4555;1858:2801;1370:18041"
+        ]
+      },
+      {
+        "frame": "8201:26563",
+        "variable": "imgLinearSearchMagnifer",
+        "nodes": [
+          "I8201:26585;1878:4577;1878:4555;1858:2801;1370:18041"
+        ]
+      },
+      {
+        "frame": "8201:27806",
+        "variable": "imgLinearSearchMagnifer",
+        "nodes": [
+          "I8201:27844;1878:4577;1878:4555;1858:2801;1370:18041"
+        ]
+      }
+    ],
+    "sha256": "d04747aa09f5e2e23bb448817e118688b88e0e10de9c035fbebc39c18a5fcece"
+  },
+  "bell.svg": {
+    "url": "https://www.figma.com/api/mcp/asset/e5497884-4609-482b-a9e4-5175bfda2e44/30cd2.svg",
+    "frames": [
+      {
+        "frame": "8201:26057",
+        "variable": "imgLinearNotificationsBell",
+        "nodes": [
+          "I8201:26066;1878:4577;1878:4557;1856:11847;1370:18029"
+        ]
+      },
+      {
+        "frame": "8201:25863",
+        "variable": "imgLinearNotificationsBell",
+        "nodes": [
+          "I8201:25892;1878:4577;1878:4557;1856:11847;1370:18029"
+        ]
+      },
+      {
+        "frame": "8201:26237",
+        "variable": "imgLinearNotificationsBell",
+        "nodes": [
+          "I8201:26289;1878:4577;1878:4557;1856:11847;1370:18029"
+        ]
+      },
+      {
+        "frame": "8201:26563",
+        "variable": "imgLinearNotificationsBell",
+        "nodes": [
+          "I8201:26585;1878:4577;1878:4557;1856:11847;1370:18029"
+        ]
+      },
+      {
+        "frame": "8201:27806",
+        "variable": "imgLinearNotificationsBell",
+        "nodes": [
+          "I8201:27844;1878:4577;1878:4557;1856:11847;1370:18029"
+        ]
+      },
+      {
+        "frame": "8201:25769",
+        "variable": "imgLinearNotificationsBell",
+        "nodes": [
+          "I8201:25800;1878:4577;1878:4557;1856:11847;1370:18029"
+        ]
+      },
+      {
+        "frame": "8201:27041",
+        "variable": "imgLinearNotificationsBell",
+        "nodes": [
+          "I8201:27063;1878:4577;1878:4557;1856:11847;1370:18029"
+        ]
+      }
+    ],
+    "sha256": "af25961984a6e471e44a0de556528493addfdcefcc80467656a7220e1a5f3384"
+  },
+  "list.svg": {
+    "url": "https://www.figma.com/api/mcp/asset/e5497884-4609-482b-a9e4-5175bfda2e44/c6a03.svg",
+    "frames": [
+      {
+        "frame": "8201:26057",
+        "variable": "imgBrokenListList",
+        "nodes": [
+          "I8201:26068;1370:18029"
+        ]
+      },
+      {
+        "frame": "8201:25863",
+        "variable": "imgBrokenListList",
+        "nodes": [
+          "I8201:25894;1370:18029"
+        ]
+      },
+      {
+        "frame": "8201:26237",
+        "variable": "imgBrokenListList",
+        "nodes": [
+          "I8201:26291;1370:18029"
+        ]
+      },
+      {
+        "frame": "8201:26563",
+        "variable": "imgBrokenListList",
+        "nodes": [
+          "I8201:26587;1370:18029"
+        ]
+      },
+      {
+        "frame": "8201:27806",
+        "variable": "imgBrokenListList",
+        "nodes": [
+          "I8201:27846;1370:18029"
+        ]
+      }
+    ],
+    "sha256": "19871572b41d25d096d49d85ba3c068afd7307aa696cd4f019cce91d5c1ecb0b"
+  },
+  "cnbc.png": {
+    "url": "https://www.figma.com/api/mcp/asset/811fff14-8eb6-4566-83a6-a9bd21b0fffc/9a3c4.png",
+    "frames": [
+      {
+        "frame": "8201:25863",
+        "variable": "imgSize20Px",
+        "nodes": [
+          "I8201:25865;6203:48578"
+        ]
+      },
+      {
+        "frame": "8201:26237",
+        "variable": "imgSize20Px",
+        "nodes": [
+          "8201:26246",
+          "I8201:26246;1467:9808"
+        ]
+      }
+    ],
+    "sha256": "be50da48fa078d2cdafcdebb78299c25fc76cb70d7f410976c2e87f542f7ea42"
+  },
+  "poolside-hat.png": {
+    "url": "https://www.figma.com/api/mcp/asset/811fff14-8eb6-4566-83a6-a9bd21b0fffc/71ef4.png",
+    "frames": [
+      {
+        "frame": "8201:25863",
+        "variable": "imgImage4",
+        "nodes": [
+          "I8201:25865;6203:48543"
+        ]
+      }
+    ],
+    "sha256": "76421c5bf26f9dc4869ba782f4c92e8a749806dfdef8fd9dc9bc68abdf2b5167"
+  },
+  "painting.png": {
+    "url": "https://www.figma.com/api/mcp/asset/811fff14-8eb6-4566-83a6-a9bd21b0fffc/c2ef0.png",
+    "frames": [
+      {
+        "frame": "8201:25863",
+        "variable": "imgImage",
+        "nodes": [
+          "8201:25874"
+        ]
+      }
+    ],
+    "sha256": "f80f2a0417308482c5524fcd5253ee4ad969171f4dda9fc031a036f87d17ff81"
+  },
+  "bbc.png": {
+    "url": "https://www.figma.com/api/mcp/asset/811fff14-8eb6-4566-83a6-a9bd21b0fffc/261cc.png",
+    "frames": [
+      {
+        "frame": "8201:25863",
+        "variable": "imgSize20Px2",
+        "nodes": [
+          "8201:25881",
+          "I8201:25881;1467:9808"
+        ]
+      },
+      {
+        "frame": "8201:26237",
+        "variable": "imgSize20Px2",
+        "nodes": [
+          "8201:26271",
+          "8201:26281"
+        ]
+      }
+    ],
+    "sha256": "58844b916fe81e6e923b37cef76d76acfe0443128431229ab6134fbb75570081"
+  },
+  "sports-car.png": {
+    "url": "https://www.figma.com/api/mcp/asset/811fff14-8eb6-4566-83a6-a9bd21b0fffc/9f236.png",
+    "frames": [
+      {
+        "frame": "8201:25863",
+        "variable": "imgImage1",
+        "nodes": [
+          "8201:25885"
+        ]
+      }
+    ],
+    "sha256": "945f998bf95a3f4f05938ff2318e4d5a6a0e6573e220818b3dee17110a938295"
+  },
+  "hands-and-flowers.png": {
+    "url": "https://www.figma.com/api/mcp/asset/811fff14-8eb6-4566-83a6-a9bd21b0fffc/99a23.png",
+    "frames": [
+      {
+        "frame": "8201:25863",
+        "variable": "imgImage5",
+        "nodes": [
+          "I8201:25889;6203:48543"
+        ]
+      }
+    ],
+    "sha256": "572d35b7bd298af01b222ec3dcf2f46b6db8b8f7500cfba66bded58befa13845"
+  },
+  "guardian.png": {
+    "url": "https://www.figma.com/api/mcp/asset/15658b94-d056-4809-8427-4b7974e25dfa/84c75.png",
+    "frames": [
+      {
+        "frame": "8201:26237",
+        "variable": "imgSize20Px1",
+        "nodes": [
+          "8201:26256"
+        ]
+      }
+    ],
+    "sha256": "27459eacc032f8b4d3fab276df8b3dffc8b0c8248abdde4ac7e3504c642af1f7"
+  },
+  "plane-moon.png": {
+    "url": "https://www.figma.com/api/mcp/asset/15658b94-d056-4809-8427-4b7974e25dfa/089df.png",
+    "frames": [
+      {
+        "frame": "8201:26237",
+        "variable": "imgImage",
+        "nodes": [
+          "8201:26261"
+        ]
+      }
+    ],
+    "sha256": "d3213ff59608be18b9e7ab43ded0681fec0b783a5c6d0b56f0a3afd82000c5ef"
+  },
+  "airline-passengers.png": {
+    "url": "https://www.figma.com/api/mcp/asset/15658b94-d056-4809-8427-4b7974e25dfa/b2cf9.png",
+    "frames": [
+      {
+        "frame": "8201:26237",
+        "variable": "imgImage1",
+        "nodes": [
+          "8201:26262"
+        ]
+      }
+    ],
+    "sha256": "d8499f6d5a467fdedfa932b67a19e98b6fa61138c37b995ce6a1e7a1e8df70e6"
+  },
+  "statue-of-liberty.png": {
+    "url": "https://www.figma.com/api/mcp/asset/15658b94-d056-4809-8427-4b7974e25dfa/42060.png",
+    "frames": [
+      {
+        "frame": "8201:26237",
+        "variable": "imgImage2",
+        "nodes": [
+          "8201:26263"
+        ]
+      }
+    ],
+    "sha256": "622d6a50d257bbe2592903957725f6264549305cd495644ae33172be35668534"
+  },
+  "plane-window.png": {
+    "url": "https://www.figma.com/api/mcp/asset/15658b94-d056-4809-8427-4b7974e25dfa/dee26.png",
+    "frames": [
+      {
+        "frame": "8201:26237",
+        "variable": "imgImage3",
+        "nodes": [
+          "8201:26264"
+        ]
+      }
+    ],
+    "sha256": "5b8ed1f3bce0cda6059bc942bb5a5190a2359cfd95bb54ea3f877d8672aee3e7"
+  },
+  "airline-cabin.png": {
+    "url": "https://www.figma.com/api/mcp/asset/15658b94-d056-4809-8427-4b7974e25dfa/d9ade.png",
+    "frames": [
+      {
+        "frame": "8201:26237",
+        "variable": "imgImage4",
+        "nodes": [
+          "8201:26265"
+        ]
+      }
+    ],
+    "sha256": "054c7ec953da9cdebb5bc3d2cdf10e4e09a533ccda9c34e249d5d5ed7a79c939"
+  },
+  "clock.png": {
+    "url": "https://www.figma.com/api/mcp/asset/15658b94-d056-4809-8427-4b7974e25dfa/121df.png",
+    "frames": [
+      {
+        "frame": "8201:26237",
+        "variable": "imgImages1",
+        "nodes": [
+          "I8201:26292;1346:14916;6239:9423"
+        ]
+      }
+    ],
+    "sha256": "3794010e3fe1bea623264c8853fef25ad07c84ae3e2727f858500c5311ae18ed"
+  },
+  "tesla.png": {
+    "url": "https://www.figma.com/api/mcp/asset/4927bd77-f094-4972-80c1-b36400b13164/5d45b.png",
+    "frames": [
+      {
+        "frame": "8201:26563",
+        "variable": "imgImage",
+        "nodes": [
+          "8201:26581"
+        ]
+      }
+    ],
+    "sha256": "8eb6429cbf5a846356afaf51c283392946d6bb6cfd660dec6f4a7056f58ff238"
+  },
+  "earth.png": {
+    "url": "https://www.figma.com/api/mcp/asset/4927bd77-f094-4972-80c1-b36400b13164/db3d5.png",
+    "frames": [
+      {
+        "frame": "8201:26563",
+        "variable": "imgImages1",
+        "nodes": [
+          "I8201:26588;1346:14917;6239:9423"
+        ]
+      }
+    ],
+    "sha256": "8313d1b1f84273def86846aa2595e76025dd08735681ddb69f13704f8c2c69f5"
+  },
+  "football-stadium.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/f353f.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgImage",
+        "nodes": [
+          "I8201:27850;6203:48611"
+        ]
+      }
+    ],
+    "sha256": "cef69a53940ae421abdbf0c8c1090f5d34c35b4de18143b4b67df942468a718d"
+  },
+  "football-supporters.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/2947f.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgImage1",
+        "nodes": [
+          "I8201:27851;6203:48611"
+        ]
+      }
+    ],
+    "sha256": "769abd6e3925393984293c8d821ae2a3982f5237fb525536737b31ee6e390746"
+  },
+  "premier-league.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/3bce7.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgSize44Px",
+        "nodes": [
+          "I8201:27811;1895:2702"
+        ]
+      }
+    ],
+    "sha256": "82eb1c450da943e79461076fc8debd4dd21c1f032e8c1ee164080285f99d60bc"
+  },
+  "mls.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/793c4.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgSize44Px1",
+        "nodes": [
+          "I8201:27812;1895:2702"
+        ]
+      }
+    ],
+    "sha256": "e420400dc27f61c0d97c97850c390e1b4cc423ac102c23eb9d25336acf40d147"
+  },
+  "mlb.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/3a479.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgSize44Px2",
+        "nodes": [
+          "I8201:27813;1895:2702"
+        ]
+      }
+    ],
+    "sha256": "27949e05a12382ef0f242703a18a675ad8c82cec884a20c966325832f5f781d0"
+  },
+  "bundesliga.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/c2ddc.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgSize44Px3",
+        "nodes": [
+          "I8201:27814;1895:2702"
+        ]
+      }
+    ],
+    "sha256": "3940e2e936a35acc67e56ce87ce9d10280f7e70d761e1f5e32b0f5b774ab939c"
+  },
+  "newcastle.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/85d9f.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgSize16Px",
+        "nodes": [
+          "8201:27820"
+        ]
+      }
+    ],
+    "sha256": "df3ddef7555b43950055148893414a7bd04d9de650ac0e222820d921c7e96ce5"
+  },
+  "tottenham.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/a595e.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgSize16Px1",
+        "nodes": [
+          "8201:27823"
+        ]
+      }
+    ],
+    "sha256": "6c5caafe47d5a00aea63ce90b6feaf06ee81614705b99740bb91ad3b31fe6a58"
+  },
+  "man-city.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/fea01.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgSize16Px2",
+        "nodes": [
+          "8201:27829"
+        ]
+      }
+    ],
+    "sha256": "87e03a40dae69ee42240938bca278299338ed25c55591f3e43a7b214d0240912"
+  },
+  "luton-town.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/44c3e.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgSize16Px3",
+        "nodes": [
+          "8201:27832"
+        ]
+      }
+    ],
+    "sha256": "00a3f8fe72191c3b69ec66bb6e8d1897d7e3ad0fb4bf0947e97a9bf125e0be1a"
+  },
+  "burnley.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/cd012.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgSize16Px4",
+        "nodes": [
+          "8201:27838"
+        ]
+      }
+    ],
+    "sha256": "9849a579f02eee0dd9d0ec27f2981a339d4146742098f1b11b38024156a2cc77"
+  },
+  "brighton.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/6b343.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgSize16Px5",
+        "nodes": [
+          "8201:27841"
+        ]
+      }
+    ],
+    "sha256": "9d71fe7b7537019e6a416b46ea95371581226bc841cffde20da0d3c2d016af4a"
+  },
+  "football.png": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/69333.png",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgImages2",
+        "nodes": [
+          "I8201:27845;1346:14918;6239:9423"
+        ]
+      }
+    ],
+    "sha256": "178a4f5007cd081aa094ff2aceeeef367b9f8cca838936caa6e740f4868cde7c"
+  },
+  "tuning.svg": {
+    "url": "https://www.figma.com/api/mcp/asset/2544c963-0a5e-4584-a715-8a6f16afff89/f4d7f.svg",
+    "frames": [
+      {
+        "frame": "8201:27806",
+        "variable": "imgLinearSettingsFineTuningTuning2",
+        "nodes": [
+          "I8201:27810;1895:2702;1871:13589;1370:18029"
+        ]
+      }
+    ],
+    "sha256": "16a45b37d70c9988e1f9fb455dcc19f89e542e4540c7e27770665be821014b83"
+  },
+  "roses.png": {
+    "url": "https://www.figma.com/api/mcp/asset/410f6add-13ac-4889-86fe-f0de9826e554/de099.png",
+    "frames": [
+      {
+        "frame": "8201:25769",
+        "variable": "imgImage1",
+        "nodes": [
+          "8201:25785"
+        ]
+      }
+    ],
+    "sha256": "40f9b713da8893dcbbaa9d430e832b6f1a168c33975eecaad5e1050b895cec42"
+  },
+  "bitcoin.png": {
+    "url": "https://www.figma.com/api/mcp/asset/410f6add-13ac-4889-86fe-f0de9826e554/033f5.png",
+    "frames": [
+      {
+        "frame": "8201:25769",
+        "variable": "imgImage2",
+        "nodes": [
+          "8201:25795"
+        ]
+      }
+    ],
+    "sha256": "2b227985df9e6bf543f6ec4299b80b2dd1d942d5a8a9199dd403b31d31673282"
+  },
+  "record-player.png": {
+    "url": "https://www.figma.com/api/mcp/asset/b82eed99-ded7-4c5a-bd90-12639f4d9e5f/4c80b.png",
+    "frames": [
+      {
+        "frame": "8201:27041",
+        "variable": "imgImage1",
+        "nodes": [
+          "8201:27058"
+        ]
+      }
+    ],
+    "sha256": "7858b7fdfe6fc0347fe072209c5149780260cdd0325255157738aae976946eed"
+  }
+}

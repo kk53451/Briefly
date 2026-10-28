@@ -1,0 +1,25 @@
+{
+  "screen": "onboarding-building-feed",
+  "route": "/onboarding?step=building&preview=true",
+  "actual": "onboarding-building-feed.png",
+  "capturedAt": "2026-10-27T13:17:38.423Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "<NOTE_WIFI_IPV4>:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "0b015e083018eaf327a4daf90a2c04e23e270a664ffc5ac3338daf3698597e27",
+  "raw": true,
+  "notes": [
+    "Fresh native screenshot; sample content; current preferences preserved.",
+    "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+  ]
+}

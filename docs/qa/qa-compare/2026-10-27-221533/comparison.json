@@ -1,0 +1,1827 @@
+{
+  "generatedAt": "2026-10-27T13:24:08.614Z",
+  "build": {
+    "builtAt": "2026-10-27T12:33:24.257Z",
+    "apk": "C:\\BrieflyReleaseEvidence\\navigation-latency-20261027\\final\\briefly-navigation-latency-release.apk",
+    "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+    "bytes": 53351866,
+    "sourceFingerprint": "8457fb7833d2b537f4df7c0b3ea66cf38676816e9bb32160a31d33b7a5889680",
+    "changed": [
+      "src/ui/ScreenSwap.tsx"
+    ],
+    "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+    "buildResult": "BUILD SUCCESSFUL in 40s",
+    "sourceCopyVerifiedAfterBuild": true,
+    "installed": {
+      "verifiedAt": "2026-10-27T12:33:31.659Z",
+      "packagePath": "/data/app/com.briefly.preview-i1lugD6N_CS7hEvv-mSBiQ==/base.apk",
+      "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+      "model": "SM-N960N",
+      "serial": "280858a469217ece",
+      "endpoint": "<NOTE_WIFI_IPV4>:5556",
+      "adbPort": 5038,
+      "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+      "density": "Physical density: 420",
+      "fontScale": "1.0"
+    }
+  },
+  "commit": "726395b91580550f4cefdc226f4a40851dc0f661",
+  "workingTree": "dirty; client is untracked; source file hashes verified",
+  "summary": {
+    "referenceStates": 30,
+    "captured": 30,
+    "reviewed": 30,
+    "differences": 8,
+    "noMajorIssue": 22,
+    "unverified": 0,
+    "findings": 8
+  },
+  "conditions": {
+    "platform": "Note9 native Android release",
+    "data": "local sample fixtures; current user selections retained",
+    "referenceLogicalSize": "375×812 (each PNG dimensions recorded separately)",
+    "actualPixels": "1080×2220",
+    "actualDpr": 2.625,
+    "actualLogicalSize": "411.43×845.71 dp",
+    "systemBars": "status63px / navigation126px; retained, not masked",
+    "alignment": "full uncropped images; common logical display scale; no pixel score",
+    "scope": "dark static visual comparison only; no new functional or performance verdict"
+  },
+  "screens": [
+    {
+      "mode": "dark",
+      "node_id": "8201:25514",
+      "screen": "article-detail",
+      "label_ko": "기사 상세",
+      "source": "screens/dark/8201-25514.png",
+      "file": "screens-named/dark/article-detail--dark--8201-25514.png",
+      "sha256": "4d313aad30c9aefe0ea70d7f7d704949e0ed47e9f13dc12198b6fb895ee36bf1",
+      "reference": "references/article-detail.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/article-detail.png",
+      "route": "/article",
+      "theme": "dark",
+      "capture": {
+        "screen": "article-detail",
+        "route": "/article",
+        "actual": "article-detail.png",
+        "capturedAt": "2026-10-27T13:16:33.921Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "42c34395de9089274129dffa3970c7b2f61f905d8a96bf486e465b7e3cc20804",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "영문 제목·본문을 한국어와 승인된 명조/Pretendard로 적응해 줄바꿈이 달라짐",
+        "Android 상태표시줄·하단 시스템 탐색 영역과 더 넓은 논리 화면 크기"
+      ],
+      "stateNotes": [
+        "/article 진입 직후 상단; CNN·발행일·명조 제목·본문·ChatGPT 이미지·하단 툴바 대응",
+        "본문·이미지 캡션은 저장된 샘플 데이터이며 실제 뉴스 내용 검증은 아님",
+        "정지 화면에서 하단 툴바 가림이나 이미지 누락은 관찰되지 않음"
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:25665",
+      "screen": "article-related-stories",
+      "label_ko": "기사 하단·관련 기사",
+      "source": "screens/dark/8201-25665.png",
+      "file": "screens-named/dark/article-related-stories--dark--8201-25665.png",
+      "sha256": "b96c4042b0af17ef4f2c69efe7a292ce5bfa1971bf23bdafd402184e877c1899",
+      "reference": "references/article-related-stories.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/article-related-stories-bottom.png",
+      "route": "/article?related=1",
+      "theme": "dark",
+      "capture": {
+        "screen": "article-related-stories",
+        "route": "/article?related=1",
+        "actual": "article-related-stories-bottom.png",
+        "capturedAt": "2026-10-27T13:21:35.806Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "702c936abef91d45fb358dd78207f5cea6c1f8a603bae7ea68ac145a0982ddf4",
+        "raw": true,
+        "notes": [
+          "Deep link /article?related=1 followed by 3 upward swipes inside the observed native scroll viewport to reach bottom.",
+          "Original initial-scroll capture preserved as article-related-stories.png."
+        ],
+        "initialCapture": {
+          "actual": "article-related-stories.png",
+          "capturedAt": "2026-10-27T13:16:39.866Z",
+          "pngSha256": "520f7eb20da0cb13b478be58b8a55e3e3d735414158d6cc557643d20fafdb4a1"
+        }
+      },
+      "mappingStatus": "대응",
+      "qaResult": "차이 있음",
+      "findings": [
+        {
+          "priority": "P3",
+          "region": "기사 마지막 본문과 짧은 마무리 문장 사이",
+          "expected": "원본은 긴 본문 다음에 짧은 마무리 문장이 이어지고 관련 기사 3개가 하단에 모인다.",
+          "observed": "수동으로 끝까지 스크롤한 실제 화면에서도 한국어 본문 뒤에 넓은 빈 공간이 남고, 그 뒤 짧은 마무리 문장이 표시된다. 관련 기사 3개와 툴바는 모두 보인다.",
+          "impact": "읽기 흐름이 느슨해지고 관련 기사까지 불필요한 세로 공간을 차지한다. 핵심 제어 가림은 없다.",
+          "suggestion": "영문 행 수를 기준으로 남긴 본문 최소 높이를 한국어 내용에 맞게 점검하고, 문단 간격을 일관되게 조정한다.",
+          "evidence": [
+            "references/article-related-stories.png",
+            "captures/article-related-stories-bottom.png"
+          ]
+        }
+      ],
+      "intentionalDifferences": [
+        "한국어 문장 길이와 Android 시스템 영역"
+      ],
+      "stateNotes": [
+        "/article?related=1 최초 캡처는 원본의 맨 아래 스크롤 상태에 도달하지 않아 보존했다. 비교에는 실제 화면을 수동으로 끝까지 스크롤한 article-related-stories-bottom.png를 사용함.",
+        "ArticleScreen은 최초 onContentSizeChange에서만 scrollToEnd를 호출한다. 이후 콘텐츠 크기 변화에 따른 위치 유지 동작은 이번 정지 비교만으로 통과 판정하지 않음."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:25769",
+      "screen": "feed-for-you",
+      "label_ko": "추천 피드",
+      "source": "screens/dark/8201-25769.png",
+      "file": "screens-named/dark/feed-for-you--dark--8201-25769.png",
+      "sha256": "969752fb47018ab667d6d413102d04e9d045733241fb0290274001ce80570e28",
+      "reference": "references/feed-for-you.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/feed-for-you.png",
+      "route": "/feed?tab=for-you",
+      "theme": "dark",
+      "capture": {
+        "screen": "feed-for-you",
+        "route": "/feed?tab=for-you",
+        "actual": "feed-for-you.png",
+        "capturedAt": "2026-10-27T13:16:45.893Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "aefd14f70dc8ceed532d3fb3979da2c99c375c3f7a41749f8be917dc4700b36e",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
+        "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
+        "중앙의 작은 카드, 카드 아래 이전·다음 화살표 및 여유 공간은 최신 사용자 승인 디자인이다. 정지 화면만으로 카드 모션을 판정하지 않는다."
+      ],
+      "stateNotes": [
+        "추천 탭 첫 비트코인 카드의 정지 상태. 원본은 카드가 회전·겹친 상태이므로 동일 제스처 순간으로 보지 않음.",
+        "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:25863",
+      "screen": "home-hot-grid",
+      "label_ko": "홈·인기 뉴스 그리드",
+      "source": "screens/dark/8201-25863.png",
+      "file": "screens-named/dark/home-hot-grid--dark--8201-25863.png",
+      "sha256": "d3e2f49a1e8546bb377f8bb288267235b79278a69943b89595b6f7c3c4a7ca93",
+      "reference": "references/home-hot-grid.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/home-hot-grid.png",
+      "route": "/?view=grid",
+      "theme": "dark",
+      "capture": {
+        "screen": "home-hot-grid",
+        "route": "/?view=grid",
+        "actual": "home-hot-grid.png",
+        "capturedAt": "2026-10-27T13:16:51.706Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "c3caa67b60263789d392d77dd5a7804cab54193a16f591d68b449556a7377f62",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "차이 있음",
+      "findings": [
+        {
+          "priority": "P3",
+          "region": "인기 뉴스의 두 열 카드 행",
+          "expected": "두 카드 행이 위아래 가로 카드와 같은 좌우 콘텐츠 경계에 맞춰진다.",
+          "observed": "Note9의 넓은 논리 화면에서 두 열 카드 행의 오른쪽 끝만 안쪽으로 들어가 오른쪽 여백이 왼쪽보다 커 보인다. 위아래 가로 카드는 오른쪽 경계까지 채운다. src/app/index.tsx의 gridCard 고정 width:164 설정과 일치한다.",
+          "impact": "카드 행의 정렬이 어긋나고 넓어진 화면을 활용하지 못해 제목이 더 좁게 줄바꿈된다.",
+          "suggestion": "두 열 행의 가용 폭을 균등 분배하되 기존 간격과 최소 카드 폭을 유지한다. 375dp 및 Note9 논리 폭에서 함께 비교한다.",
+          "evidence": [
+            "references/home-hot-grid.png",
+            "captures/home-hot-grid.png"
+          ]
+        }
+      ],
+      "intentionalDifferences": [
+        "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
+        "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
+        "카테고리 이모지 제거는 최신 사용자 승인 변경이다."
+      ],
+      "stateNotes": [
+        "인기 그리드 보기의 초기 위치. 상단 가로 카드·중간 두 열·하단 가로 카드 순서 일치.",
+        "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:26057",
+      "screen": "home-hot-featured",
+      "label_ko": "홈·인기 뉴스 대표 카드",
+      "source": "screens/dark/8201-26057.png",
+      "file": "screens-named/dark/home-hot-featured--dark--8201-26057.png",
+      "sha256": "f7e6307da96d097c9f282b253d933fb1ad8263d3308b273d6a22d1e2cbd5f37e",
+      "reference": "references/home-hot-featured.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/home-hot-featured.png",
+      "route": "/",
+      "theme": "dark",
+      "capture": {
+        "screen": "home-hot-featured",
+        "route": "/",
+        "actual": "home-hot-featured.png",
+        "capturedAt": "2026-10-27T13:16:57.724Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "21f69e94b10e1b678cac4d04ccc5aaada22c0864c1d70489096e85d0885a4414",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
+        "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
+        "카테고리 이모지 제거는 최신 사용자 승인 변경이다."
+      ],
+      "stateNotes": [
+        "인기 대표 카드, 가로 카드 목록 시작 위치. 핵심 카드·후속 기사·하단 탐색 가림 없음.",
+        "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:26237",
+      "screen": "home-recent-timeline",
+      "label_ko": "홈·최신 뉴스 타임라인",
+      "source": "screens/dark/8201-26237.png",
+      "file": "screens-named/dark/home-recent-timeline--dark--8201-26237.png",
+      "sha256": "8663e74f1f1c3dc88827c5df0263cccd74e59e6f9c073fbd0b34196171d6ec88",
+      "reference": "references/home-recent-timeline.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/home-recent-timeline.png",
+      "route": "/?view=recent",
+      "theme": "dark",
+      "capture": {
+        "screen": "home-recent-timeline",
+        "route": "/?view=recent",
+        "actual": "home-recent-timeline.png",
+        "capturedAt": "2026-10-27T13:17:03.661Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "b64afa4dfa7545c4a1e1348d96a8d33db1566eca322e482699665aec1b295c6d",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "차이 있음",
+      "findings": [
+        {
+          "priority": "P3",
+          "region": "첫 번째·세 번째 타임라인 기사 제목과 요약 사이",
+          "expected": "한국어 제목이 한 줄일 때도 제목과 요약이 자연스럽게 이어진다.",
+          "observed": "현재 한국어 제목은 한 줄인데 두 줄 높이가 남아 제목 아래 빈 줄처럼 보이는 간격이 생긴다. src/app/index.tsx의 타임라인 제목 height:48과 일치한다.",
+          "impact": "짧은 제목 아래 여백이 두드러져 기사 묶음이 덜 밀착돼 보인다. 본문 가림이나 진행 차단은 없다.",
+          "suggestion": "제목 영역을 실제 줄 수에 맞추고 타임라인 항목 간 간격으로 리듬을 유지하는 한국어 배치를 검토한다.",
+          "evidence": [
+            "references/home-recent-timeline.png",
+            "captures/home-recent-timeline.png"
+          ]
+        }
+      ],
+      "intentionalDifferences": [
+        "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
+        "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
+        "카테고리 이모지 제거는 최신 사용자 승인 변경이다."
+      ],
+      "stateNotes": [
+        "최신 탭 초기 위치. 타임라인 점·세로선·사진 목록·기사 순서 대응.",
+        "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:26303",
+      "screen": "onboarding-welcome",
+      "label_ko": "온보딩·시작",
+      "source": "screens/dark/8201-26303.png",
+      "file": "screens-named/dark/onboarding-welcome--dark--8201-26303.png",
+      "sha256": "a3d222b811b04409295d3177379c0070c7f3e43575626c592ed03e2c6b892f8d",
+      "reference": "references/onboarding-welcome.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/onboarding-welcome.png",
+      "route": "/welcome",
+      "theme": "dark",
+      "capture": {
+        "screen": "onboarding-welcome",
+        "route": "/welcome",
+        "actual": "onboarding-welcome.png",
+        "capturedAt": "2026-10-27T13:17:09.284Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "cb008de78ab604b4552015c42c3c9cd9c5c6a4d4e3cd696bc31015aa04364555",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 소개 문구와 명조 글꼴 적응, 기기 폭에 따른 타일 잘림 위치 차이.",
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+      ],
+      "stateNotes": [
+        "환영 화면 최초 진입. 언론사 타일, 소개 문구, 시작 버튼이 모두 보인다.",
+        "시작 버튼 이후 온보딩 진행 동작은 이번 정지 화면 검사에 포함하지 않았다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:26563",
+      "screen": "home-world",
+      "label_ko": "홈·세계 뉴스",
+      "source": "screens/dark/8201-26563.png",
+      "file": "screens-named/dark/home-world--dark--8201-26563.png",
+      "sha256": "42e2e44cc1500714d6310a54a0b8c0919c4c3d86b593a6cfb81ab2e496cf8074",
+      "reference": "references/home-world.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/home-world.png",
+      "route": "/?view=world",
+      "theme": "dark",
+      "capture": {
+        "screen": "home-world",
+        "route": "/?view=world",
+        "actual": "home-world.png",
+        "capturedAt": "2026-10-27T13:17:15.338Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "d630839d318278089ed56fa760682b1e37251ea2e832208d7cd28160f957333e",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "차이 있음",
+      "findings": [
+        {
+          "priority": "P3",
+          "region": "대표 기사 제목과 요약 사이",
+          "expected": "원본의 제목·요약 계층을 유지하면서 한국어 한 줄 제목 아래 불필요한 빈 줄을 줄인다.",
+          "observed": "한국어 제목은 한 줄로 표시되지만 요약은 두 줄 제목 공간 다음에서 시작해 빈 간격이 눈에 띈다. src/app/index.tsx의 제목 height:48 설정과 일치한다.",
+          "impact": "대표 이미지 아래 기사 정보의 연결감이 약해진다. 주요 뉴스와 하단 메뉴는 가리지 않는다.",
+          "suggestion": "고정 제목 높이 대신 내용 기반 높이를 사용하고 대표 기사와 주요 뉴스 사이 여백을 재확인한다.",
+          "evidence": [
+            "references/home-world.png",
+            "captures/home-world.png"
+          ]
+        }
+      ],
+      "intentionalDifferences": [
+        "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
+        "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
+        "카테고리 이모지 제거는 최신 사용자 승인 변경이다."
+      ],
+      "stateNotes": [
+        "세계 탭 초기 위치. 대표 이미지·기사·주요 뉴스 목록 대응.",
+        "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:26720",
+      "screen": "onboarding-interests",
+      "label_ko": "온보딩·관심 주제 선택",
+      "source": "screens/dark/8201-26720.png",
+      "file": "screens-named/dark/onboarding-interests--dark--8201-26720.png",
+      "sha256": "cb50fd68c9bf2cdf9a8b63d3f244b081f80d11584bec087adb2c6b8bdec3bea6",
+      "reference": "references/onboarding-interests.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/onboarding-interests.png",
+      "route": "/onboarding?step=interests",
+      "theme": "dark",
+      "capture": {
+        "screen": "onboarding-interests",
+        "route": "/onboarding?step=interests",
+        "actual": "onboarding-interests.png",
+        "capturedAt": "2026-10-27T13:17:21.129Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "388520597e2a7578673da07c63b4fcb2df137c20e73f17e14619487f54dd727d",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 제목·항목과 현재 선택 상태 차이.",
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+      ],
+      "stateNotes": [
+        "관심사 선택 화면 최초 위치. 비즈니스·엔터테인먼트가 선택된 현재 사용자 상태를 보존했다.",
+        "마지막 항목 일부는 고정 계속 버튼 위에서 스크롤 영역에 이어진다. 전체 리스트와 검색 동작은 별도 검증 대상이다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:26905",
+      "screen": "onboarding-publishers",
+      "label_ko": "온보딩·언론사 팔로우",
+      "source": "screens/dark/8201-26905.png",
+      "file": "screens-named/dark/onboarding-publishers--dark--8201-26905.png",
+      "sha256": "59dca71ae358fbfa15c13b4e58ab662d58ee5f2d21655baade13c419b4dde23c",
+      "reference": "references/onboarding-publishers.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/onboarding-publishers.png",
+      "route": "/onboarding?step=publishers",
+      "theme": "dark",
+      "capture": {
+        "screen": "onboarding-publishers",
+        "route": "/onboarding?step=publishers",
+        "actual": "onboarding-publishers.png",
+        "capturedAt": "2026-10-27T13:17:26.942Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "05fd3438eadaeaf2557be5f73accf7dda297c6f4af1786aab1665bbed8a95a4b",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 언론사명과 현재 선택 상태 차이. 더 넓은 실제 논리 폭에 맞춘 카드 크기 조정.",
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+      ],
+      "stateNotes": [
+        "언론사 3열 선택 화면 최초 위치. 현재 선택을 보존하여 원본과 체크 상태가 다르다.",
+        "9개 로고와 계속 버튼이 가려지지 않고 보인다. 실제 구독 서버 연결은 미검증이다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:27041",
+      "screen": "feed-following",
+      "label_ko": "팔로잉 피드",
+      "source": "screens/dark/8201-27041.png",
+      "file": "screens-named/dark/feed-following--dark--8201-27041.png",
+      "sha256": "98b810f4612a43b7b43dd81ef12e7557bfbf5f4f724667c3db76f69c85917436",
+      "reference": "references/feed-following.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/feed-following.png",
+      "route": "/feed?tab=following",
+      "theme": "dark",
+      "capture": {
+        "screen": "feed-following",
+        "route": "/feed?tab=following",
+        "actual": "feed-following.png",
+        "capturedAt": "2026-10-27T13:17:32.923Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "596c2d56c0f89eb6f8155ba91560360da3ea99bcc5c213855a8f225b1adb8764",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
+        "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
+        "중앙의 작은 카드, 카드 아래 이전·다음 화살표 및 여유 공간은 최신 사용자 승인 디자인이다. 정지 화면만으로 카드 모션을 판정하지 않는다."
+      ],
+      "stateNotes": [
+        "팔로잉 첫 크루앙빈 카드의 정지 상태. 읽기 버튼·아래 화살표·하단 탐색이 서로 겹치지 않음.",
+        "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:27137",
+      "screen": "onboarding-building-feed",
+      "label_ko": "온보딩·피드 생성 중",
+      "source": "screens/dark/8201-27137.png",
+      "file": "screens-named/dark/onboarding-building-feed--dark--8201-27137.png",
+      "sha256": "243531fecce27da0862bf16adbf04818ae6c47c62ed312dc34721377d2c96fd9",
+      "reference": "references/onboarding-building-feed.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/onboarding-building-feed.png",
+      "route": "/onboarding?step=building&preview=true",
+      "theme": "dark",
+      "capture": {
+        "screen": "onboarding-building-feed",
+        "route": "/onboarding?step=building&preview=true",
+        "actual": "onboarding-building-feed.png",
+        "capturedAt": "2026-10-27T13:17:38.423Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "0b015e083018eaf327a4daf90a2c04e23e270a664ffc5ac3338daf3698597e27",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 제목 및 Android 상단 안전 영역 차이. 비교를 위해 완료 이동을 정지한 preview 상태.",
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+      ],
+      "stateNotes": [
+        "/onboarding?step=building&preview=true 로 진입한 정지 비교 상태.",
+        "제목과 CNN·CNBC·CBS 로딩 모형을 확인했다. 실제 피드 생성 완료 및 애니메이션 품질을 판정하지 않았다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:27200",
+      "screen": "reading-preferences-sheet",
+      "label_ko": "읽기 설정 바텀시트",
+      "source": "screens/dark/8201-27200.png",
+      "file": "screens-named/dark/reading-preferences-sheet--dark--8201-27200.png",
+      "sha256": "7a51e39f1bee8348dc1da5adbd2e5e6dfc98361f82669b3dfa257fc763f74cc3",
+      "reference": "references/reading-preferences-sheet.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/reading-preferences-sheet.png",
+      "route": "/reading-settings",
+      "theme": "dark",
+      "capture": {
+        "screen": "reading-preferences-sheet",
+        "route": "/reading-settings",
+        "actual": "reading-preferences-sheet.png",
+        "capturedAt": "2026-10-27T13:17:44.497Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "12426c895360d223097146c9825a7a51b6fad82dca61adbb83fa540bcfcad874",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "Pretendard 및 한국어 레이블. 원본 제목20/기본 제목 끔 대신 사용자 제목24/기본 제목 켬 유지. 배경 홈의 카테고리 이모지 제거는 승인된 변경.",
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+      ],
+      "stateNotes": [
+        "읽기 설정 시트 열린 상태. 본문 16·줄 간격1.5·제목24·제목 간격1.8, 기본 본문/제목 크기 켜짐.",
+        "시트 아래 제어가 Android 내비게이션 영역 위에 모두 보인다. 설정값 변경·저장 동작은 이번 정지 화면 검사에 포함하지 않았다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:27518",
+      "screen": "sign-in",
+      "label_ko": "로그인",
+      "source": "screens/dark/8201-27518.png",
+      "file": "screens-named/dark/sign-in--dark--8201-27518.png",
+      "sha256": "ed9119bedd2ce564da6c046694c98ce8ef4851fc575d5386697cc3239e210f03",
+      "reference": "references/sign-in.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/sign-in.png",
+      "route": "/sign-in",
+      "theme": "dark",
+      "capture": {
+        "screen": "sign-in",
+        "route": "/sign-in",
+        "actual": "sign-in.png",
+        "capturedAt": "2026-10-27T13:17:50.216Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "bdab8bb111fac2fc52a85d30fb815b3bec17ae0e52419229c260982ba91960f4",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 안내·버튼·가입 문구와 글꼴 적응.",
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+      ],
+      "stateNotes": [
+        "로그인 초기 상태. 입력값 없음, 키보드 닫힘. 소셜 버튼·이메일·비밀번호·로그인·가입 링크가 노출된다.",
+        "실제 인증 및 외부 계정 연결은 미검증이다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:27659",
+      "screen": "topics-edit",
+      "label_ko": "주제 순서·표시 편집",
+      "source": "screens/dark/8201-27659.png",
+      "file": "screens-named/dark/topics-edit--dark--8201-27659.png",
+      "sha256": "bde63a00ebbec39f8b33fcff73f0eb5664421f4a1e9241b9752bbcd75a301ee0",
+      "reference": "references/topics-edit.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/topics-edit.png",
+      "route": "/topics",
+      "theme": "dark",
+      "capture": {
+        "screen": "topics-edit",
+        "route": "/topics",
+        "actual": "topics-edit.png",
+        "capturedAt": "2026-10-27T13:17:56.522Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "f380778e66524765927ef877ef50ffdfbb3cddea4a538c4f31d953bad9760501",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 항목과 저장된 주제 표시 상태 차이.",
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+      ],
+      "stateNotes": [
+        "주제 편집 초기 위치. 눈 아이콘의 표시/숨김 상태는 현재 사용자 설정을 유지했다.",
+        "주제 행과 우측 제어, 하단 탐색이 분리되어 보인다. 순서 변경 동작은 미검증이다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:27736",
+      "screen": "search-trending",
+      "label_ko": "검색·인기 검색어",
+      "source": "screens/dark/8201-27736.png",
+      "file": "screens-named/dark/search-trending--dark--8201-27736.png",
+      "sha256": "4fcb22ea4ff80a33e2cacc2f56beb14f7937cb8b2a2850818049d538485eb79d",
+      "reference": "references/search-trending.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/search-trending.png",
+      "route": "/search",
+      "theme": "dark",
+      "capture": {
+        "screen": "search-trending",
+        "route": "/search",
+        "actual": "search-trending.png",
+        "capturedAt": "2026-10-27T13:18:02.144Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "5f6d1fe871d1d9c916c1dd750f121fc95b86d2b5a8790d49e56391857f1925b1",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
+        "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다."
+      ],
+      "stateNotes": [
+        "검색어 없음, 키보드 닫힘, 인기 검색어 목록 시작 위치. 목록 구분선·행 순서 대응.",
+        "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:27806",
+      "screen": "home-sports",
+      "label_ko": "홈·스포츠",
+      "source": "screens/dark/8201-27806.png",
+      "file": "screens-named/dark/home-sports--dark--8201-27806.png",
+      "sha256": "f9d4cf1db9f74aa68604cef0a13242022ee587731e958d1dbd8e1e277f424550",
+      "reference": "references/home-sports.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/home-sports.png",
+      "route": "/?view=sports",
+      "theme": "dark",
+      "capture": {
+        "screen": "home-sports",
+        "route": "/?view=sports",
+        "actual": "home-sports.png",
+        "capturedAt": "2026-10-27T13:18:08.749Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "275fed5c8a1229340a7d21621d1a88c3a888263704b152d9836d8e8acc1c1134",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
+        "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
+        "카테고리 이모지 제거는 최신 사용자 승인 변경이다."
+      ],
+      "stateNotes": [
+        "스포츠 탭, EPL 선택, 경기 목록과 하이라이트 시작 위치. 스크롤 화면 밖 내용은 판정하지 않음.",
+        "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:27911",
+      "screen": "notifications-empty",
+      "label_ko": "알림·빈 상태",
+      "source": "screens/dark/8201-27911.png",
+      "file": "screens-named/dark/notifications-empty--dark--8201-27911.png",
+      "sha256": "e6228ffb31a8407840d84c8bad257d72f947617a7021b875d81b6db7b0d7bc1d",
+      "reference": "references/notifications-empty.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/notifications-empty.png",
+      "route": "/notifications",
+      "theme": "dark",
+      "capture": {
+        "screen": "notifications-empty",
+        "route": "/notifications",
+        "actual": "notifications-empty.png",
+        "capturedAt": "2026-10-27T13:18:14.461Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "543b460e14495578dc635ce728ac772154a961532d8cefff607aa64326881264",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 빈 상태 문구·관리 버튼.",
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+      ],
+      "stateNotes": [
+        "알림이 없는 초기 상태. 일러스트·빈 상태 문구·알림 관리 버튼이 보인다.",
+        "실제 알림 수신·푸시 허용·읽음 상태는 미검증이다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:28160",
+      "screen": "notification-preferences",
+      "label_ko": "언론사별 알림 설정",
+      "source": "screens/dark/8201-28160.png",
+      "file": "screens-named/dark/notification-preferences--dark--8201-28160.png",
+      "sha256": "1fe89cee371029063b195387eaed7f7cd4c405602d4d54a764e8841b9a4859ee",
+      "reference": "references/notification-preferences.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/notification-preferences.png",
+      "route": "/notification-settings",
+      "theme": "dark",
+      "capture": {
+        "screen": "notification-preferences",
+        "route": "/notification-settings",
+        "actual": "notification-preferences.png",
+        "capturedAt": "2026-10-27T13:18:20.528Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "80769f2c43417314299878e6a155f5920ee30e8f751246c346d03c37c9326267",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "차이 있음",
+      "findings": [
+        {
+          "priority": "P2",
+          "region": "알림 제목 아래 설명 문구",
+          "expected": "제품 다크 모드의 안내 문장은 배경에서 읽을 수 있는 대비를 가져야 한다.",
+          "observed": "“소식을 받을 언론사를 선택하세요”가 어두운 배경 위 검은색으로 표시되어 거의 읽히지 않는다. 원본 Figma의 영문 설명도 같은 저대비이므로, 새 재현 오류가 아닌 원본에서 이어진 가독성 문제다.",
+          "impact": "사용자가 언론사별 스위치의 목적을 설명하는 안내를 읽기 어렵다.",
+          "suggestion": "원본을 그대로 복제한 검은 글자 대신 승인된 다크 모드 보조 텍스트 색을 적용하고 대비를 검증한다.",
+          "evidence": [
+            "references/notification-preferences.png",
+            "captures/notification-preferences.png"
+          ],
+          "sourceInherited": true
+        }
+      ],
+      "intentionalDifferences": [
+        "한국어 언론사명과 현재 알림 스위치 상태 차이.",
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+      ],
+      "stateNotes": [
+        "언론사별 알림 설정 초기 위치. 모든 스위치가 꺼진 현재 사용자 상태를 보존했다.",
+        "9개 언론사 행이 보인다. 실제 푸시 연결·허용 상태는 미검증이다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:28298",
+      "screen": "article-audio-player",
+      "label_ko": "기사 오디오 플레이어",
+      "source": "screens/dark/8201-28298.png",
+      "file": "screens-named/dark/article-audio-player--dark--8201-28298.png",
+      "sha256": "f6ed43ad501b4f4bafd391d3001c3b0a20f5e0736e4619374273a44bedaf12ed",
+      "reference": "references/article-audio-player.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/article-audio-player.png",
+      "route": "/article-player",
+      "theme": "dark",
+      "capture": {
+        "screen": "article-audio-player",
+        "route": "/article-player",
+        "actual": "article-audio-player.png",
+        "capturedAt": "2026-10-27T13:18:26.355Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "90044ede0218b753ac956eb3538ab2684fba721cd62a288bfe7abe8249b3ae56",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "차이 있음",
+      "findings": [
+        {
+          "priority": "P3",
+          "region": "상단 CNN 배지",
+          "expected": "원본은 CNN 글자 뒤 빨간 배지를 원형으로 표시한다.",
+          "observed": "실제 오디오 화면은 빨간 사각형 CNN 배지를 표시한다. 같은 앱의 기사 읽기 화면에서는 원형 배지가 보인다.",
+          "impact": "핵심 조작에는 영향이 없으나 기사와 오디오 화면 사이 브랜드 배지 형태가 달라진다.",
+          "suggestion": "기사 오디오 상단 CNN 배지에도 읽기 화면과 같은 원형 클리핑을 적용한다.",
+          "evidence": [
+            "references/article-audio-player.png",
+            "captures/article-audio-player.png"
+          ]
+        }
+      ],
+      "intentionalDifferences": [
+        "한국어 대본의 행 수·줄바꿈 및 더 넓은 화면에 맞춘 높이",
+        "원본의 진행 핸들은 중간이지만 실제 화면은 00:25/10:25에 맞춰 시작 부근에 위치함"
+      ],
+      "stateNotes": [
+        "/article-player; 정지 상태의 재생 아이콘, 대본, 진행선, 이동 버튼 및 툴바가 모두 노출됨",
+        "소스에 새 콘텐츠 음원이 연결되지 않은 안내가 구현되어 있음. 이번 정지 캡처는 실제 재생을 검증하지 않음"
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:28371",
+      "screen": "comments-reply-keyboard",
+      "label_ko": "댓글·답글 입력·키보드",
+      "source": "screens/dark/8201-28371.png",
+      "file": "screens-named/dark/comments-reply-keyboard--dark--8201-28371.png",
+      "sha256": "9d6dccfbc05800400a53729e75bd625a533337853186d03c42a4f51d43c48da7",
+      "reference": "references/comments-reply-keyboard.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/comments-reply-keyboard.png",
+      "route": "/comments?issue=chatgpt&reply=sample-1",
+      "theme": "dark",
+      "capture": {
+        "screen": "comments-reply-keyboard",
+        "route": "/comments?issue=chatgpt&reply=sample-1",
+        "actual": "comments-reply-keyboard.png",
+        "capturedAt": "2026-10-27T13:18:37.898Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": true,
+        "pngSha256": "6d0a838f707a1ef5ca64c89b98c990d432a737d56659aa05d1af8e0946a1fdc2",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "원본 iOS 영문 키보드 대신 실제 Samsung 한글 키보드가 표시됨",
+        "원본의 Cool! 입력 대신 빈 초안을 보존해 전송 버튼이 비활성 상태임",
+        "좋아요 수·선택 상태는 현재 저장값을 보존함"
+      ],
+      "stateNotes": [
+        "/comments?issue=chatgpt&reply=sample-1; Jorge 답글 대상과 입력창·전송 버튼이 키보드 위에 완전히 노출됨",
+        "빈 초안 상태의 배치 확인. 텍스트 입력 후 활성 전송 상태·실제 전송은 이번 캡처에서 미검증",
+        "댓글 본문의 여백 차이는 comments-thread 발견 사항을 참고"
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:28477",
+      "screen": "comments-thread",
+      "label_ko": "댓글·답글 목록",
+      "source": "screens/dark/8201-28477.png",
+      "file": "screens-named/dark/comments-thread--dark--8201-28477.png",
+      "sha256": "f0a95eec02992c11e1560061479b505150f5edcc5e11f3a3b39da14404a26226",
+      "reference": "references/comments-thread.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/comments-thread.png",
+      "route": "/comments?issue=chatgpt",
+      "theme": "dark",
+      "capture": {
+        "screen": "comments-thread",
+        "route": "/comments?issue=chatgpt",
+        "actual": "comments-thread.png",
+        "capturedAt": "2026-10-27T13:18:44.646Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "24ca20d9e4ec7ec6d8b49ca07750d5b6b30fd1b58b3758bfeb5777f63677879b",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "차이 있음",
+      "findings": [
+        {
+          "priority": "P3",
+          "region": "최상위 댓글 본문과 반응 버튼 사이",
+          "expected": "원본은 댓글 본문 다음에 반응 버튼이 비교적 촘촘하게 이어진다.",
+          "observed": "실제 한국어 댓글 본문은 더 적은 줄로 끝나지만 반응 버튼 앞에 넓은 빈 공간이 남는다.",
+          "impact": "스크롤 영역의 정보 밀도가 낮아지고 첫 답글까지의 시각적 거리가 늘어난다. 내용이나 입력창이 가려지지는 않는다.",
+          "suggestion": "한국어 본문 높이를 기준으로 반응 버튼 간격을 점검하고, 고정 슬롯의 남는 공간이 필요하지 않다면 줄인다.",
+          "evidence": [
+            "references/comments-thread.png",
+            "captures/comments-thread.png"
+          ]
+        }
+      ],
+      "intentionalDifferences": [
+        "좋아요 2개·미선택 상태는 현재 저장 상태이며 원본 3개·선택 상태로 강제 변경하지 않음",
+        "한국어 본문 및 실제 Android 시스템 바"
+      ],
+      "stateNotes": [
+        "/comments?issue=chatgpt; 답글 계층·연결선·아바타·하단 입력창 대응",
+        "키보드 닫힘, 빈 초안; 댓글 게시·서버 연동은 검사하지 않음"
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:28654",
+      "screen": "podcast-episodes",
+      "label_ko": "팟캐스트 에피소드 목록",
+      "source": "screens/dark/8201-28654.png",
+      "file": "screens-named/dark/podcast-episodes--dark--8201-28654.png",
+      "sha256": "2ee825ca7d880358af77065110604c838fb2a79d2817f81ec5da261596b94a50",
+      "reference": "references/podcast-episodes.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/podcast-episodes.png",
+      "route": "/episodes?show=curiosity",
+      "theme": "dark",
+      "capture": {
+        "screen": "podcast-episodes",
+        "route": "/episodes?show=curiosity",
+        "actual": "podcast-episodes.png",
+        "capturedAt": "2026-10-27T13:18:50.488Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "c1e058c02bab20ff1657167928a3ad6a1d010f0177e1b4fcf7a5de90935920f4",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한글 제목 길이로 일부 제목이 한 줄이지만 2줄 제목 공간을 유지함",
+        "Android 시스템 영역 및 실제 논리 화면 폭"
+      ],
+      "stateNotes": [
+        "/episodes?show=curiosity; 원본의 지구 아이콘 제목·에피소드 순서·발행사/날짜·우측 커버·재생/댓글 행 대응",
+        "원본에도 프로그램 제목과 다른 커버의 샘플 에피소드가 포함되어 있어 이를 신규 데이터 결함으로 판단하지 않음"
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:28715",
+      "screen": "podcast-home",
+      "label_ko": "팟캐스트 홈",
+      "source": "screens/dark/8201-28715.png",
+      "file": "screens-named/dark/podcast-home--dark--8201-28715.png",
+      "sha256": "e86ef153f524e5707ed1471920bb49a5516dfd4b77672682f187fdf338987320",
+      "reference": "references/podcast-home.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/podcast-home.png",
+      "route": "/podcasts",
+      "theme": "dark",
+      "capture": {
+        "screen": "podcast-home",
+        "route": "/podcasts",
+        "actual": "podcast-home.png",
+        "capturedAt": "2026-10-27T13:18:56.573Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "b18d145054dcd72dac8e0ce6b9d42faebd5fe5aa333a26868fa57038f050d7da",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "프로그램·에피소드 제목과 보조 문구의 한국어 적응",
+        "Android 안전 영역과 더 넓은 화면으로 인한 섹션 배치 차이"
+      ],
+      "stateNotes": [
+        "/podcasts 상단; 추천 커버 행·계속 듣기 카드·새 에피소드·하단 탐색 대응",
+        "커버 이미지와 카드 표면이 표시되고 하단 재생·댓글 버튼이 읽힘",
+        "정지 화면의 시각 비교이며 탐색·오디오 재생 성능 판정은 아님"
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:28848",
+      "screen": "podcast-player",
+      "label_ko": "팟캐스트 플레이어",
+      "source": "screens/dark/8201-28848.png",
+      "file": "screens-named/dark/podcast-player--dark--8201-28848.png",
+      "sha256": "8dde7202855db9a7a0f4d03a36845fbfa29aa3c1abd436d63568563f5fb62a94",
+      "reference": "references/podcast-player.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/podcast-player.png",
+      "route": "/podcast-player",
+      "theme": "dark",
+      "capture": {
+        "screen": "podcast-player",
+        "route": "/podcast-player",
+        "actual": "podcast-player.png",
+        "capturedAt": "2026-10-27T13:19:02.415Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "2a5f88e89f742b8ca0fa6ee58bdd56e2ff8b381699351da7ab456119c5867c9f",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "차이 있음",
+      "findings": [
+        {
+          "priority": "P3",
+          "region": "커버 기반 블러 배경과 대본 표면",
+          "expected": "원본은 대본 오른쪽 청록색과 왼쪽 주황색 밝기가 강하게 나뉘는 커버 기반 배경이다.",
+          "observed": "실제 배경은 청록색 대비가 약하고 갈색·연두색 영역이 넓게 보여 대본 카드의 색감이 더 탁하다.",
+          "impact": "컨트롤 가림이나 흰 글자 식별 문제는 관찰되지 않지만 원본의 밝은 유리 표면 인상이 약해진다.",
+          "suggestion": "Android 블러 결과를 기준으로 커버 크롭 위치와 오버레이 농도를 원본에 대조해 보정한다. 플랫폼 차이를 이유로 전체 일치율로 판정하지 않는다.",
+          "evidence": [
+            "references/podcast-player.png",
+            "captures/podcast-player.png"
+          ]
+        }
+      ],
+      "intentionalDifferences": [
+        "한국어 대본 줄바꿈과 화면 높이에 따른 대본 영역",
+        "00:25/10:25 값에 맞춘 진행 핸들 위치; 원본의 중간 핸들 위치와 다름",
+        "실제 Android 시스템 바"
+      ],
+      "stateNotes": [
+        "/podcast-player; 셰익스피어 에피소드 커버·메타데이터·대본·하단 조작과 툴바 대응",
+        "실제 음원·대본 동기화·재생 기능은 미검증"
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:28928",
+      "screen": "podcast-home-mini-player-bottom",
+      "label_ko": "팟캐스트 홈·하단 미니 플레이어",
+      "source": "screens/dark/8201-28928.png",
+      "file": "screens-named/dark/podcast-home-mini-player-bottom--dark--8201-28928.png",
+      "sha256": "8bda021158e7c3400b24f669caf9b9b833a2ecc4ce408c56748b749215147470",
+      "reference": "references/podcast-home-mini-player-bottom.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/podcast-home-mini-player-bottom.png",
+      "route": "/podcasts?mini=1",
+      "theme": "dark",
+      "capture": {
+        "screen": "podcast-home-mini-player-bottom",
+        "route": "/podcasts?mini=1",
+        "actual": "podcast-home-mini-player-bottom.png",
+        "capturedAt": "2026-10-27T13:19:08.510Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "cec2110be94b9194dd8dbe020d27926b53392ff5383bb470ccd7fa7a1ee3318a",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "원본 일시정지 아이콘 대신 실제 정지 상태의 재생 아이콘이 표시됨",
+        "원본의 하단 홈 인디케이터 대신 Android 시스템 탐색 영역을 따로 확보함",
+        "현재 카드·제목의 한국어 줄바꿈"
+      ],
+      "stateNotes": [
+        "/podcasts?mini=1; 하단 탐색 아래 미니 플레이어와 OS 탐색 영역이 구분되고 서로 겹치지 않음",
+        "미니 커버·제목·10초 이동·재생 버튼 노출 확인. 실제 재생 유지나 펼침 모션은 미검증"
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:29141",
+      "screen": "playlist-player",
+      "label_ko": "재생목록·플레이어",
+      "source": "screens/dark/8201-29141.png",
+      "file": "screens-named/dark/playlist-player--dark--8201-29141.png",
+      "sha256": "9628587f798c96181d4c76aed6a8b9e4222b838caef10c281526a0de8275e50f",
+      "reference": "references/playlist-player.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/playlist-player.png",
+      "route": "/playlist",
+      "theme": "dark",
+      "capture": {
+        "screen": "playlist-player",
+        "route": "/playlist",
+        "actual": "playlist-player.png",
+        "capturedAt": "2026-10-27T13:19:14.418Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "c629804c16fc39994d11c8064203e66abfffc4931e453f9b8e6accb28e45a483",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 제목 길이와 현재 저장된 목록 상태",
+        "원본 00:25 대신 현재 00:00 재생 위치",
+        "Android 안전 영역과 시스템 탐색 바"
+      ],
+      "stateNotes": [
+        "/playlist; 선택 회차 카드·항목별 삭제/드래그 손잡이·진행선·재생 컨트롤·툴바 대응",
+        "캡처에서 항목 텍스트와 삭제/정렬 손잡이가 겹치지 않음",
+        "드래그 재정렬·삭제 영속성·오디오 재생은 이번 정지 비교로 판정하지 않음"
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:29207",
+      "screen": "podcast-discover",
+      "label_ko": "팟캐스트·새 프로그램 탐색",
+      "source": "screens/dark/8201-29207.png",
+      "file": "screens-named/dark/podcast-discover--dark--8201-29207.png",
+      "sha256": "c15e50a56d851b7694a21f4c1b0fef7b22c08563071e9005b9f409455bedf201",
+      "reference": "references/podcast-discover.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/podcast-discover.png",
+      "route": "/shows",
+      "theme": "dark",
+      "capture": {
+        "screen": "podcast-discover",
+        "route": "/shows",
+        "actual": "podcast-discover.png",
+        "capturedAt": "2026-10-27T13:19:21.063Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "2a0295223bd64b46b8e6d084da633cf5e76cc67c84865ec345aac784a5a120fd",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "더 넓은 실제 화면 폭에 맞춰 2열 커버가 커지고 마지막 행은 스크롤 아래로 이어짐",
+        "한글 프로그램명·Android 시스템 영역"
+      ],
+      "stateNotes": [
+        "/shows 상단; 프로그램 커버 2열 구조·순서·제목·상단 뒤로·하단 탐색 대응",
+        "현재 캡처에 큰 이미지 깨짐이나 제목·커버 겹침은 관찰되지 않음"
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:29502",
+      "screen": "profile-settings",
+      "label_ko": "프로필·설정",
+      "source": "screens/dark/8201-29502.png",
+      "file": "screens-named/dark/profile-settings--dark--8201-29502.png",
+      "sha256": "188d2b8995a9eb546875d4cec8ca3444b1bb926445b7832422a7881dc778a2e3",
+      "reference": "references/profile-settings.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/profile-settings.png",
+      "route": "/settings",
+      "theme": "dark",
+      "capture": {
+        "screen": "profile-settings",
+        "route": "/settings",
+        "actual": "profile-settings.png",
+        "capturedAt": "2026-10-27T13:19:27.866Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "90bb81d1a4fa47da69e42b7b05aadc004f6d716a3bbc09d4537300f46da2feec",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어·A 브랜드 체계, 원본 시스템 모드 대신 현재 다크 모드 선택 유지.",
+        "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+      ],
+      "stateNotes": [
+        "프로필 초기 위치. 사용자 다크 모드가 선택돼 원본의 시스템 선택 상태와 다르다.",
+        "프로필·일반 카드·설정 메뉴·하단 탐색의 겹침은 보이지 않는다. 실제 계정 서비스 연결은 미검증이다."
+      ],
+      "unverifiedReason": null
+    },
+    {
+      "mode": "dark",
+      "node_id": "8201:29605",
+      "screen": "podcast-show-detail",
+      "label_ko": "팟캐스트 프로그램 상세",
+      "source": "screens/dark/8201-29605.png",
+      "file": "screens-named/dark/podcast-show-detail--dark--8201-29605.png",
+      "sha256": "ee25b712c3d47d23804e77291f9d3c0f667b6030d76a0592a4bd0fe86fb77293",
+      "reference": "references/podcast-show-detail.png",
+      "referenceDimensions": {
+        "width": 375,
+        "height": 812,
+        "dpr": 1
+      },
+      "actual": "captures/podcast-show-detail.png",
+      "route": "/show?id=loudest",
+      "theme": "dark",
+      "capture": {
+        "screen": "podcast-show-detail",
+        "route": "/show?id=loudest",
+        "actual": "podcast-show-detail.png",
+        "capturedAt": "2026-10-27T13:19:34.246Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "<NOTE_WIFI_IPV4>:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "59e7f04746ad454622cf5c9295d5804fb8409f3bc7f3cf10d87031a594dade38",
+        "raw": true,
+        "notes": [
+          "Fresh native screenshot; sample content; current preferences preserved.",
+          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+        ]
+      },
+      "mappingStatus": "대응",
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 프로그램명이 짧아 원본보다 제목 폭이 작고 설명이 한 줄에 표시됨",
+        "Android 상태표시줄 및 하단 탐색 영역",
+        "더 넓은 실제 화면에서 다음 에피소드 일부가 하단에 보임"
+      ],
+      "stateNotes": [
+        "/show?id=loudest; 같은 커버·발행사·프로그램·최신 에피소드 버튼·커버 기반 배경·에피소드 행 확인",
+        "음원 미연결 안내 및 재생 기능은 정지 캡처로 통과 판정하지 않음"
+      ],
+      "unverifiedReason": null
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "screen": "onboarding-welcome",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 소개 문구와 명조 글꼴 적응, 기기 폭에 따른 타일 잘림 위치 차이.",
+      "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+    ],
+    "stateNotes": [
+      "환영 화면 최초 진입. 언론사 타일, 소개 문구, 시작 버튼이 모두 보인다.",
+      "시작 버튼 이후 온보딩 진행 동작은 이번 정지 화면 검사에 포함하지 않았다."
+    ],
+    "unverifiedReason": null
+  },
+  {
+    "screen": "onboarding-interests",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 제목·항목과 현재 선택 상태 차이.",
+      "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+    ],
+    "stateNotes": [
+      "관심사 선택 화면 최초 위치. 비즈니스·엔터테인먼트가 선택된 현재 사용자 상태를 보존했다.",
+      "마지막 항목 일부는 고정 계속 버튼 위에서 스크롤 영역에 이어진다. 전체 리스트와 검색 동작은 별도 검증 대상이다."
+    ],
+    "unverifiedReason": null
+  },
+  {
+    "screen": "onboarding-publishers",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 언론사명과 현재 선택 상태 차이. 더 넓은 실제 논리 폭에 맞춘 카드 크기 조정.",
+      "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+    ],
+    "stateNotes": [
+      "언론사 3열 선택 화면 최초 위치. 현재 선택을 보존하여 원본과 체크 상태가 다르다.",
+      "9개 로고와 계속 버튼이 가려지지 않고 보인다. 실제 구독 서버 연결은 미검증이다."
+    ],
+    "unverifiedReason": null
+  },
+  {
+    "screen": "onboarding-building-feed",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 제목 및 Android 상단 안전 영역 차이. 비교를 위해 완료 이동을 정지한 preview 상태.",
+      "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+    ],
+    "stateNotes": [
+      "/onboarding?step=building&preview=true 로 진입한 정지 비교 상태.",
+      "제목과 CNN·CNBC·CBS 로딩 모형을 확인했다. 실제 피드 생성 완료 및 애니메이션 품질을 판정하지 않았다."
+    ],
+    "unverifiedReason": null
+  },
+  {
+    "screen": "sign-in",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 안내·버튼·가입 문구와 글꼴 적응.",
+      "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+    ],
+    "stateNotes": [
+      "로그인 초기 상태. 입력값 없음, 키보드 닫힘. 소셜 버튼·이메일·비밀번호·로그인·가입 링크가 노출된다.",
+      "실제 인증 및 외부 계정 연결은 미검증이다."
+    ],
+    "unverifiedReason": null
+  },
+  {
+    "screen": "profile-settings",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어·A 브랜드 체계, 원본 시스템 모드 대신 현재 다크 모드 선택 유지.",
+      "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+    ],
+    "stateNotes": [
+      "프로필 초기 위치. 사용자 다크 모드가 선택돼 원본의 시스템 선택 상태와 다르다.",
+      "프로필·일반 카드·설정 메뉴·하단 탐색의 겹침은 보이지 않는다. 실제 계정 서비스 연결은 미검증이다."
+    ],
+    "unverifiedReason": null
+  },
+  {
+    "screen": "topics-edit",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 항목과 저장된 주제 표시 상태 차이.",
+      "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+    ],
+    "stateNotes": [
+      "주제 편집 초기 위치. 눈 아이콘의 표시/숨김 상태는 현재 사용자 설정을 유지했다.",
+      "주제 행과 우측 제어, 하단 탐색이 분리되어 보인다. 순서 변경 동작은 미검증이다."
+    ],
+    "unverifiedReason": null
+  },
+  {
+    "screen": "reading-preferences-sheet",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "Pretendard 및 한국어 레이블. 원본 제목20/기본 제목 끔 대신 사용자 제목24/기본 제목 켬 유지. 배경 홈의 카테고리 이모지 제거는 승인된 변경.",
+      "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+    ],
+    "stateNotes": [
+      "읽기 설정 시트 열린 상태. 본문 16·줄 간격1.5·제목24·제목 간격1.8, 기본 본문/제목 크기 켜짐.",
+      "시트 아래 제어가 Android 내비게이션 영역 위에 모두 보인다. 설정값 변경·저장 동작은 이번 정지 화면 검사에 포함하지 않았다."
+    ],
+    "unverifiedReason": null
+  },
+  {
+    "screen": "notifications-empty",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 빈 상태 문구·관리 버튼.",
+      "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+    ],
+    "stateNotes": [
+      "알림이 없는 초기 상태. 일러스트·빈 상태 문구·알림 관리 버튼이 보인다.",
+      "실제 알림 수신·푸시 허용·읽음 상태는 미검증이다."
+    ],
+    "unverifiedReason": null
+  },
+  {
+    "screen": "notification-preferences",
+    "mappingStatus": "대응",
+    "qaResult": "차이 있음",
+    "findings": [
+      {
+        "priority": "P2",
+        "region": "알림 제목 아래 설명 문구",
+        "expected": "제품 다크 모드의 안내 문장은 배경에서 읽을 수 있는 대비를 가져야 한다.",
+        "observed": "“소식을 받을 언론사를 선택하세요”가 어두운 배경 위 검은색으로 표시되어 거의 읽히지 않는다. 원본 Figma의 영문 설명도 같은 저대비이므로, 새 재현 오류가 아닌 원본에서 이어진 가독성 문제다.",
+        "impact": "사용자가 언론사별 스위치의 목적을 설명하는 안내를 읽기 어렵다.",
+        "suggestion": "원본을 그대로 복제한 검은 글자 대신 승인된 다크 모드 보조 텍스트 색을 적용하고 대비를 검증한다.",
+        "evidence": [
+          "captures/notification-preferences.png",
+          "docs/design/assets/news-podcast-ui-kit/screens/dark/8201-28160.png",
+          "client/src/app/notification-settings.tsx:12"
+        ],
+        "sourceInherited": true
+      }
+    ],
+    "intentionalDifferences": [
+      "한국어 언론사명과 현재 알림 스위치 상태 차이.",
+      "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이."
+    ],
+    "stateNotes": [
+      "언론사별 알림 설정 초기 위치. 모든 스위치가 꺼진 현재 사용자 상태를 보존했다.",
+      "9개 언론사 행이 보인다. 실제 푸시 연결·허용 상태는 미검증이다."
+    ],
+    "unverifiedReason": null
+  }
+]

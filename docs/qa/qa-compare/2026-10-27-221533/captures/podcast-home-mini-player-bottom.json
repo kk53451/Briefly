@@ -1,0 +1,25 @@
+{
+  "screen": "podcast-home-mini-player-bottom",
+  "route": "/podcasts?mini=1",
+  "actual": "podcast-home-mini-player-bottom.png",
+  "capturedAt": "2026-10-27T13:19:08.510Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "<NOTE_WIFI_IPV4>:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "cec2110be94b9194dd8dbe020d27926b53392ff5383bb470ccd7fa7a1ee3318a",
+  "raw": true,
+  "notes": [
+    "Fresh native screenshot; sample content; current preferences preserved.",
+    "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+  ]
+}

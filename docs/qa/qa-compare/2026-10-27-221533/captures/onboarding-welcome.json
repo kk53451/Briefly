@@ -1,0 +1,25 @@
+{
+  "screen": "onboarding-welcome",
+  "route": "/welcome",
+  "actual": "onboarding-welcome.png",
+  "capturedAt": "2026-10-27T13:17:09.284Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "<NOTE_WIFI_IPV4>:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "cb008de78ab604b4552015c42c3c9cd9c5c6a4d4e3cd696bc31015aa04364555",
+  "raw": true,
+  "notes": [
+    "Fresh native screenshot; sample content; current preferences preserved.",
+    "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+  ]
+}

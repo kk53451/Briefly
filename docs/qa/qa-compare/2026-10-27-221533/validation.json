@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-10-27T13:24:32.175Z",
+  "links": 130,
+  "images": 60,
+  "groups": 7,
+  "states": 30,
+  "summary": {
+    "referenceStates": 30,
+    "captured": 30,
+    "reviewed": 30,
+    "differences": 8,
+    "noMajorIssue": 22,
+    "unverified": 0,
+    "findings": 8
+  },
+  "priorities": {
+    "P1": 0,
+    "P2": 1,
+    "P3": 7
+  },
+  "result": "passed"
+}
