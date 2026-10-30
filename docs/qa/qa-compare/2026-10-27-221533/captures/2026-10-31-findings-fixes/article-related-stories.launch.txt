@@ -1,0 +1,7 @@
+Starting: Intent { act=android.intent.action.VIEW dat=briefly-preview:///article?related=1 pkg=com.briefly.preview }
+Status: ok
+LaunchState: COLD
+Activity: com.briefly.preview/.MainActivity
+TotalTime: 242
+WaitTime: 244
+Complete

@@ -1,0 +1,117 @@
+
+> briefly-client@0.1.0 export:web
+> expo export --platform web
+
+Using src/app as the root directory for Expo Router.
+Starting Metro Bundler
+
+Static rendering is enabled. Learn more: https://docs.expo.dev/router/web/static-rendering/
+| (node:472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+λ Bundled 21822ms node_modules\expo\node_modules\@expo\cli\node_modules\@expo\router-server\node\render.js (1598 modules)
+Web Bundled 22384ms node_modules\expo-router\entry.js (1560 modules)
+
+› web bundles (1):
+_expo/static/js/web/entry-8d7bc533ec7f73426deb2bf2924903b9.js (2.7MB)
+
+› Static routes (80):
+/feed (63KB)
+/show (99KB)
+/ (index) (77KB)
+/shows (58KB)
+/player (40KB)
+/search (60KB)
+/topics (113KB)
+/article (54KB)
+/edition (71KB)
+/sign-in (58KB)
+/welcome (52KB)
+/comments (100KB)
+/episodes (96KB)
+/playlist (98KB)
+/podcasts (90KB)
+/settings (82KB)
+/_sitemap (25KB)
+/+not-found (66KB)
+/onboarding (59KB)
+/issues/[id] (41KB)
+/issues/seat (85KB)
+/issues/city (85KB)
+/issues/music (85KB)
+/issues (57KB)
+/stories/[id] (42KB)
+/notifications (58KB)
+/stories/padel (50KB)
+/article-player (56KB)
+/motion-preview (58KB)
+/podcast-player (56KB)
+/stories/bitcoin (51KB)
+/reading-settings (66KB)
+/stories/khruangbin (51KB)
+/stories/joshua-tree (51KB)
+/stories/mexico-trade (51KB)
+/notification-settings (55KB)
+/stories/swapping-seats (51KB)
+/stories/meeting-locals (51KB)
+/stories/tesla-robotaxi (51KB)
+/stories/mercedes-union (50KB)
+/stories/sample-world-1 (51KB)
+/stories/sample-world-2 (51KB)
+/stories/sample-world-3 (51KB)
+/stories/sample-world-4 (51KB)
+/stories/sample-world-5 (51KB)
+/stories/sample-world-6 (51KB)
+/stories/sample-world-7 (51KB)
+/stories/eclipse-flights (51KB)
+/stories/sample-health-1 (51KB)
+/stories/sample-health-2 (51KB)
+/stories/sample-health-3 (51KB)
+/stories/sample-health-4 (51KB)
+/stories/sample-health-5 (51KB)
+/stories/sample-health-6 (51KB)
+/stories/sample-health-7 (51KB)
+/stories/sample-sports-1 (51KB)
+/stories/sample-sports-2 (51KB)
+/stories/sample-sports-3 (51KB)
+/stories/sample-sports-4 (51KB)
+/stories/sample-sports-5 (51KB)
+/stories/sample-sports-6 (51KB)
+/stories/los-angeles-arts (50KB)
+/stories/sample-science-1 (51KB)
+/stories/sample-science-2 (51KB)
+/stories/sample-science-3 (51KB)
+/stories/sample-science-4 (51KB)
+/stories/sample-science-5 (51KB)
+/stories/sample-science-6 (51KB)
+/stories/sample-science-7 (51KB)
+/stories/sample-culture-1 (51KB)
+/stories/sample-culture-2 (51KB)
+/stories/sample-culture-3 (51KB)
+/stories/sample-culture-4 (51KB)
+/stories/sample-business-1 (51KB)
+/stories/sample-business-2 (51KB)
+/stories/sample-business-3 (51KB)
+/stories/sample-business-4 (51KB)
+/stories/england-medication (51KB)
+/stories/preventing-dementia (50KB)
+/stories/electric-car-factory (51KB)
+
+Exported: dist

@@ -1,0 +1,259 @@
+{
+  "checkedAt": "2026-10-30T21:00:54.710Z",
+  "scope": "P2/P3 fixes and 14 affected native states; 16 previous full-audit states preserved, not recaptured on this build",
+  "summary": {
+    "referenceStates": 30,
+    "captured": 30,
+    "reviewed": 30,
+    "differences": 0,
+    "noMajorIssue": 30,
+    "unverified": 0,
+    "findings": 0,
+    "refreshed": 14,
+    "preserved": 16,
+    "resolved": 10
+  },
+  "currentBuildStates": 14,
+  "preservedBuildStates": 16,
+  "resolved": [
+    {
+      "screen": "article-related-stories",
+      "label_ko": "기사 하단·관련 기사",
+      "priority": "P3",
+      "region": "기사 마지막 본문과 마무리 문장 사이",
+      "expected": "긴 본문 다음에 짧은 마무리 문장이 자연스럽게 이어지고 관련 기사가 하단에 모인다.",
+      "observed": "같은 하단 스크롤 상태에서 한국어 본문이 끝난 뒤 넓은 빈 공간이 남고 그 아래 마무리 문장이 표시된다. 관련 기사3개와 툴바는 모두 노출된다. ArticleScreen의 scrollToRelated 본문 minHeight:216과 일치한다.",
+      "impact": "읽기 흐름이 느슨해지고 관련 기사까지 불필요한 세로 공간이 생긴다.",
+      "suggestion": "한국어 실제 본문 높이에 맞게 최소 높이를 점검하고 문단 간격으로 조정한다.",
+      "evidence": [
+        "references/article-related-stories.png",
+        "captures/2026-10-31-full-audit/article-related-stories-bottom.png"
+      ],
+      "status": "해결",
+      "resolvedAt": "2026-10-30T20:58:52.167Z",
+      "resolution": "이전 전수 재검 pair와 수정 후 pair를 직접 비교했다. 이전의 본문 뒤 넓은 빈 블록이 사라지고 마무리 문장이 통상 문단 간격으로 이어진다. 관련 기사 3개와 하단 툴바가 모두 보이며 새 겹침은 없다.",
+      "before": "captures/2026-10-31-full-audit/article-related-stories-bottom.png",
+      "after": "captures/2026-10-31-findings-fixes/article-related-stories-bottom.png",
+      "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+    },
+    {
+      "screen": "home-recent-timeline",
+      "label_ko": "홈·최신 뉴스 타임라인",
+      "priority": "P3",
+      "region": "최신 타임라인 첫 번째 한글 기사 제목과 요약 사이",
+      "expected": "한글 제목이 한 줄로 끝나면 요약이 불필요한 빈 줄 없이 자연스럽게 이어져야 한다.",
+      "observed": "새 Note9 캡처의 첫 번째 무역 기사 제목은 한 줄인데 요약 앞에 넓은 빈 간격이 남는다. client/src/app/index.tsx의 RecentNews 제목 height:48 설정과 일치한다. 원본 두 줄 영문 제목에는 같은 빈 줄이 드러나지 않는다.",
+      "impact": "짧은 제목과 요약의 연결감이 약해지고 타임라인 정보 밀도가 낮아진다. 본문이나 하단 메뉴 가림은 없다.",
+      "suggestion": "제목 높이를 실제 줄 수에 맞추고 타임라인 항목 간 여백과 제목/요약 간격을 분리해 조정한다.",
+      "evidence": [
+        "references/home-recent-timeline.png",
+        "captures/2026-10-31-full-audit/home-recent-timeline.png"
+      ],
+      "status": "해결",
+      "resolvedAt": "2026-10-30T20:58:47.454Z",
+      "resolution": "수정 후 Note9에서 첫 번째 미·중 무역 기사 제목이 한 줄로 끝나고 바로 아래 두 줄 요약이 이어진다. 이전의 두 번째 제목 줄 예약 공간은 보이지 않는다. 두 번째 두 줄 제목과 이미지, 세 번째 한 줄 제목과 본문도 겹치지 않는다.",
+      "before": "captures/2026-10-31-full-audit/home-recent-timeline.png",
+      "after": "captures/2026-10-31-findings-fixes/home-recent-timeline.png",
+      "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+    },
+    {
+      "screen": "home-world",
+      "label_ko": "홈·세계 뉴스",
+      "priority": "P3",
+      "region": "세계 대표 기사 한글 제목과 요약 사이",
+      "expected": "한 줄 제목과 요약이 내용 길이에 맞는 일정한 간격으로 이어져야 한다.",
+      "observed": "새 Note9 캡처에서 테슬라 한글 제목은 한 줄로 끝나지만 요약이 두 줄 제목 슬롯 다음에 시작해 빈 줄처럼 보이는 공간이 남는다. client/src/app/index.tsx의 WorldNews 제목 height:48 설정과 일치한다.",
+      "impact": "대표 이미지·제목·요약의 시각적 연결이 느슨하다. 주요 뉴스 목록과 하단 탐색은 가리지 않는다.",
+      "suggestion": "대표 기사 제목의 고정 높이를 내용 기반으로 조정하고 이미지/제목/요약의 간격을 재검토한다.",
+      "evidence": [
+        "references/home-world.png",
+        "captures/2026-10-31-full-audit/home-world.png"
+      ],
+      "status": "해결",
+      "resolvedAt": "2026-10-30T20:58:47.457Z",
+      "resolution": "테슬라 이미지 아래 한국어 제목이 한 줄로 표시되고 요약이 일정한 간격으로 이어진다. 두 줄 제목 슬롯 때문에 남던 빈 줄은 보이지 않는다. 주요 뉴스 제목과 세 개 목록, 후속 카드가 자연스럽게 이어진다.",
+      "before": "captures/2026-10-31-full-audit/home-world.png",
+      "after": "captures/2026-10-31-findings-fixes/home-world.png",
+      "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+    },
+    {
+      "screen": "onboarding-publishers",
+      "label_ko": "온보딩·언론사 팔로우",
+      "priority": "P3",
+      "region": "미선택 상태의 흰 WSJ 언론사 타일 우측 상단 체크박스",
+      "expected": "타일 배경색과 무관하게 체크 영역과 미선택 상태를 구분할 수 있어야 한다.",
+      "observed": "새 Note9 캡처에서 흰 WSJ 타일 위 미선택 체크박스의 외곽선이 거의 보이지 않는다. client/src/ui/CommunityParts.tsx의 KitCheckbox는 투명 배경에 kit.border(#FFFFFF1A)를 사용해 흰 이미지 위에서 경계가 사라진다. 선택된 흰 뉴욕타임스 타일의 파란 체크는 보인다.",
+      "impact": "어디가 선택 상태를 나타내는 영역인지 파악하기 어려우며 타일에 따라 미선택 표시의 가시성이 달라진다. 전체 카드 터치와 하단 진행은 가리지 않는다.",
+      "suggestion": "체크박스 뒤 고정 대비 표면이나 타일 배경과 구분되는 외곽선을 적용하되 기존 선택 상태와 카드 배치는 유지한다.",
+      "evidence": [
+        "references/onboarding-publishers.png",
+        "captures/2026-10-31-full-audit/onboarding-publishers.png"
+      ],
+      "status": "해결",
+      "resolvedAt": "2026-10-30T20:58:47.457Z",
+      "resolution": "WSJ 흰 타일 우측 상단에 어두운 미선택 사각 표면과 밝은 테두리가 선명하게 표시된다. 검정·빨강·파랑 타일의 미선택 상자도 분리되며 선택된 뉴욕타임스·가디언·BBC의 파란 체크와 구분된다.",
+      "before": "captures/2026-10-31-full-audit/onboarding-publishers.png",
+      "after": "captures/2026-10-31-findings-fixes/onboarding-publishers.png",
+      "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+    },
+    {
+      "screen": "notification-preferences",
+      "label_ko": "언론사별 알림 설정",
+      "priority": "P2",
+      "region": "알림 제목 아래 설명 문구",
+      "expected": "다크 모드의 설명 문장은 배경에서 읽을 수 있어야 한다.",
+      "observed": "새 Note9 캡처에서도 “소식을 받을 언론사를 선택하세요”가 검은 글자로 표시되어 어두운 배경과 거의 구분되지 않는다. notification-settings.tsx의 color:\"#000\"과 일치한다. 원본 영문 설명도 저대비여서 원본에서 이어진 제품 가독성 문제다.",
+      "impact": "언론사별 스위치 목적을 설명하는 안내를 읽기 어렵다.",
+      "suggestion": "승인된 다크 모드 보조 텍스트 색을 적용하고 실제 배경 대비를 확인한다.",
+      "evidence": [
+        "references/notification-preferences.png",
+        "captures/2026-10-31-full-audit/notification-preferences.png"
+      ],
+      "status": "해결",
+      "resolvedAt": "2026-10-30T20:58:47.457Z",
+      "resolution": "‘소식을 받을 언론사를 선택하세요’ 설명이 다크 배경 위 회색 보조 텍스트로 읽힌다. 원본의 검정 설명을 그대로 따르지 않고 제품 가독성을 보정했다. 제목·설명·첫 설정 카드가 겹치지 않는다.",
+      "before": "captures/2026-10-31-full-audit/notification-preferences.png",
+      "after": "captures/2026-10-31-findings-fixes/notification-preferences.png",
+      "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+    },
+    {
+      "screen": "article-audio-player",
+      "label_ko": "기사 오디오 플레이어",
+      "priority": "P3",
+      "region": "상단 CNN 배지 형태",
+      "expected": "원본 및 같은 앱의 기사 읽기 화면과 같이 CNN 배지를 원형으로 표시한다.",
+      "observed": "현재 실기기 오디오 화면의 CNN 배지는 빨간 정사각형이다. 바로 비교한 기사 읽기 화면에서는 원형이다. DesignAudioPlayer 헤더 Image에는 원형 클리핑이 없다.",
+      "impact": "핵심 제어 가림은 없으나 읽기/듣기 화면 사이 브랜드 배지 형태가 일관되지 않는다.",
+      "suggestion": "오디오 헤더 이미지에도 읽기 화면과 같은 원형 클리핑을 적용한다.",
+      "evidence": [
+        "references/article-audio-player.png",
+        "captures/2026-10-31-full-audit/article-audio-player.png"
+      ],
+      "status": "해결",
+      "resolvedAt": "2026-10-30T20:58:52.167Z",
+      "resolution": "이전 전수 재검의 빨간 정사각형 배지가 수정 후에는 원형으로 클리핑된다. 원본 및 기사 읽기 화면의 원형 배지와 형태가 일치하며 CNN 글자나 옆 언론사 이름이 잘리지 않는다.",
+      "before": "captures/2026-10-31-full-audit/article-audio-player.png",
+      "after": "captures/2026-10-31-findings-fixes/article-audio-player.png",
+      "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+    },
+    {
+      "screen": "comments-thread",
+      "label_ko": "댓글·답글 목록",
+      "priority": "P3",
+      "region": "댓글 본문과 반응 버튼 사이",
+      "expected": "원본처럼 댓글 본문 다음 반응 제어가 촘촘하게 이어진다.",
+      "observed": "한국어 최상위 댓글은 적은 줄로 끝나지만 좋아요/댓글 버튼 앞에 넓은 빈 공간이 남는다. 첫 답글 본문 아래에도 빈 공간이 보인다. comments.tsx의 깊이별 본문 minHeight:120/100과 일치한다.",
+      "impact": "목록 정보 밀도가 낮아지고 댓글과 반응/답글 사이 시각적 거리가 늘어난다. 내용/입력창 가림은 없다.",
+      "suggestion": "한국어 본문 줄 수와 반응 버튼 간격을 기준으로 고정 최소 높이를 조정한다.",
+      "evidence": [
+        "references/comments-thread.png",
+        "captures/2026-10-31-full-audit/comments-thread.png"
+      ],
+      "status": "해결",
+      "resolvedAt": "2026-10-30T20:58:52.167Z",
+      "resolution": "이전 전수 재검 pair와 직접 비교했다. 최상위 댓글 및 첫 답글의 본문 뒤 넓은 빈 공간이 줄고 공감·비공감/댓글 제어가 내용 다음에 이어진다. 두 번째 답글 본문과 반응도 보이며 계층선·들여쓰기가 유지된다.",
+      "before": "captures/2026-10-31-full-audit/comments-thread.png",
+      "after": "captures/2026-10-31-findings-fixes/comments-thread.png",
+      "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+    },
+    {
+      "screen": "podcast-episodes",
+      "label_ko": "팟캐스트 에피소드 목록",
+      "priority": "P3",
+      "region": "두 번째 에피소드의 한 줄 제목과 요약 사이",
+      "expected": "한 줄 한국어 제목 다음에 요약이 자연스럽게 이어진다.",
+      "observed": "두 번째 “수전 테 카후랑기 킹의 잊힐 뻔한 예술”은 한 줄로 끝나지만 다음 요약 앞에 빈 줄처럼 남는 공간이 보인다. EpisodeRow의 제목 height:48·lineHeight:24 고정과 일치한다.",
+      "impact": "짧은 제목에서 제목과 설명의 연결감이 약해지고 정보 묶음이 느슨해진다. 제어 가림은 없다.",
+      "suggestion": "EpisodeRow 제목 높이를 실제 줄 수에 맞추고 카드/목록 전체의 간격과 터치 영역은 별도로 유지한다.",
+      "evidence": [
+        "references/podcast-episodes.png",
+        "captures/2026-10-31-full-audit/podcast-episodes.png"
+      ],
+      "status": "해결",
+      "resolvedAt": "2026-10-30T20:59:15.527Z",
+      "resolution": "한 줄 수전 테 카후랑기 킹 제목 바로 다음에 요약이 이어진다. 두 줄 첫 제목도 요약 및 커버·재생/댓글 제어와 겹치지 않는다. 기존 카드 높이와 터치 영역은 유지했다.",
+      "before": "captures/2026-10-31-full-audit/podcast-episodes.png",
+      "after": "captures/2026-10-31-findings-fixes/podcast-episodes.png",
+      "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+    },
+    {
+      "screen": "podcast-player",
+      "label_ko": "팟캐스트 플레이어",
+      "priority": "P3",
+      "region": "커버 기반 블러 배경과 대본 표면",
+      "expected": "원본의 주황색 왼쪽·청록색 오른쪽 대비가 있는 커버 기반 배경을 유지한다.",
+      "observed": "새 Note9 캡처의 대본 배경은 갈색·연두색 영역이 넓고 오른쪽 청록색 대비가 약해 원본보다 탁하다. 대본과 제어는 읽히며 가림은 없다.",
+      "impact": "원본의 밝은 유리 표면과 색 분리 인상이 약해진다.",
+      "suggestion": "Android 결과를 기준으로 커버 크롭·블러와 오버레이 농도를 대조해 보정한다.",
+      "evidence": [
+        "references/podcast-player.png",
+        "captures/2026-10-31-full-audit/podcast-player.png"
+      ],
+      "status": "해결",
+      "resolvedAt": "2026-10-30T20:59:15.527Z",
+      "resolution": "이전 캡처의 갈색·연두 혼합이 줄고 대본 왼쪽 주황/오른쪽 청록 색 영역이 분리된다. 동일 에피소드 커버가 헤더·배경에 이어지며 대본과 제어가 보인다.",
+      "before": "captures/2026-10-31-full-audit/podcast-player.png",
+      "after": "captures/2026-10-31-findings-fixes/podcast-player.png",
+      "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+    },
+    {
+      "screen": "podcast-home-mini-player-bottom",
+      "label_ko": "팟캐스트 홈·하단 미니 플레이어",
+      "priority": "P3",
+      "region": "계속 듣기 카드의 한 줄 제목과 요약 사이",
+      "expected": "한 줄 한국어 제목 다음에 요약이 자연스럽게 이어진다.",
+      "observed": "“미국을 바꾼 1977년 전국 여성 회의”가 한 줄로 끝나지만 요약 앞에 두 번째 제목 줄 공간이 남는다. EpisodeRow의 제목 height:48·lineHeight:24 고정과 일치한다.",
+      "impact": "짧은 제목에서 제목과 설명의 연결감이 약해지고 정보 묶음이 느슨해진다. 제어 가림은 없다.",
+      "suggestion": "EpisodeRow 제목 높이를 실제 줄 수에 맞추고 카드/목록 전체의 간격과 터치 영역은 별도로 유지한다.",
+      "evidence": [
+        "references/podcast-home-mini-player-bottom.png",
+        "captures/2026-10-31-full-audit/podcast-home-mini-player-bottom.png"
+      ],
+      "status": "해결",
+      "resolvedAt": "2026-10-30T20:59:15.527Z",
+      "resolution": "미국을 바꾼 1977년 전국 여성 회의 제목 바로 아래 요약이 이어져 두 번째 제목 줄의 빈 슬롯이 사라졌다. 계속 듣기 카드 크기·제어와 하단 메뉴·미니 플레이어·Android 안전 영역은 유지된다.",
+      "before": "captures/2026-10-31-full-audit/podcast-home-mini-player-bottom.png",
+      "after": "captures/2026-10-31-findings-fixes/podcast-home-mini-player-bottom.png",
+      "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+    }
+  ],
+  "remainingPriorities": {
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+  },
+  "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+  "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
+  "sourceFilesVerified": 227,
+  "referenceHashesVerified": 30,
+  "newCaptureHashesVerified": 14,
+  "nativeCaptureFailures": [],
+  "productCodeChanges": [
+    "src/app/_layout.tsx",
+    "src/app/comments.tsx",
+    "src/app/index.tsx",
+    "src/app/notification-settings.tsx",
+    "src/app/onboarding.tsx",
+    "src/ui/ArticleScreen.tsx",
+    "src/ui/CommunityParts.tsx",
+    "src/ui/DesignAudioPlayer.tsx",
+    "src/ui/podcast.tsx"
+  ],
+  "reviewFiles": [
+    "review-home-contrast.json",
+    "review-reading.json",
+    "review-podcast.json"
+  ],
+  "checks": "updates/2026-10-31-findings-fixes/checks.json",
+  "unverified": [
+    "light",
+    "iOS",
+    "real server authentication",
+    "push delivery",
+    "server comment posting",
+    "new audio playback",
+    "motion quality",
+    "frame-time performance",
+    "latest-build recapture of the other 16 states"
+  ]
+}

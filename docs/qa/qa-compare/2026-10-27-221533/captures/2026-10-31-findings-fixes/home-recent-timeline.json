@@ -1,0 +1,24 @@
+{
+  "screen": "home-recent-timeline",
+  "route": "/?view=recent",
+  "actual": "home-recent-timeline.png",
+  "capturedAt": "2026-10-30T20:56:42.284Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "e790861c154bfe0fd2951f828ac4fae1a52e5fb416fa59414365e69bc3766a75",
+  "raw": true,
+  "notes": [
+    "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
+  ]
+}

@@ -1,0 +1,10 @@
+
+Running 3 tests using 1 worker
+
+(node:36020) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 test\browser\community.spec.ts:28:5 › onboarding selection persists and the bounded preparation state returns home (4.9s)
+  ok 2 test\browser\community.spec.ts:44:5 › drag handle supports keyboard reorder and eye / notification controls persist (2.0s)
+  ok 3 test\browser\community.spec.ts:61:5 › comments and replies preserve source structure and explicitly save only locally (1.8s)
+
+  3 passed (9.7s)

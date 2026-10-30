@@ -1,45 +1,47 @@
 {
   "generatedAt": "2026-10-27T13:24:08.614Z",
   "build": {
-    "builtAt": "2026-10-30T20:11:47.841Z",
-    "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-    "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-    "bytes": 53382886,
+    "builtAt": "2026-10-30T20:55:34.849Z",
+    "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+    "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+    "bytes": 53382818,
     "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-    "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-    "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+    "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+    "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
     "changed": [
-      "package-lock.json",
-      "src/app/index.tsx"
+      "src/app/_layout.tsx",
+      "src/app/comments.tsx",
+      "src/app/index.tsx",
+      "src/app/notification-settings.tsx",
+      "src/app/onboarding.tsx",
+      "src/ui/ArticleScreen.tsx",
+      "src/ui/CommunityParts.tsx",
+      "src/ui/DesignAudioPlayer.tsx",
+      "src/ui/podcast.tsx"
     ],
     "sourceCopyVerifiedAfterBuild": true,
     "filesVerified": 227,
     "installed": {
-      "verifiedAt": "2026-10-30T20:11:59.496Z",
-      "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-      "model": "SM-N960N",
-      "serial": "280858a469217ece",
-      "adbPort": 5038
-    },
-    "reverified": {
-      "at": "2026-10-30T20:29:53.414Z",
-      "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-      "sourceFiles": 227,
+      "verifiedAt": "2026-10-30T20:56:14.588Z",
+      "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
       "model": "SM-N960N",
       "serial": "280858a469217ece",
       "adbPort": 5038
     }
   },
   "commit": "7d2165363ece306d852464d5a564f4b0f453a5b7",
-  "workingTree": "M client/src/app/index.tsx\n?? client/test/browser/home-grid-width.spec.ts",
+  "workingTree": "M client/src/app/_layout.tsx\n M client/src/app/comments.tsx\n M client/src/app/index.tsx\n M client/src/app/notification-settings.tsx\n M client/src/app/onboarding.tsx\n M client/src/ui/ArticleScreen.tsx\n M client/src/ui/CommunityParts.tsx\n M client/src/ui/DesignAudioPlayer.tsx\n M client/src/ui/podcast.tsx\n M client/test/browser/article-design.spec.ts\n?? client/test/browser/home-grid-width.spec.ts",
   "summary": {
     "referenceStates": 30,
     "captured": 30,
     "reviewed": 30,
-    "differences": 10,
-    "noMajorIssue": 20,
+    "differences": 0,
+    "noMajorIssue": 30,
     "unverified": 0,
-    "findings": 10
+    "findings": 0,
+    "refreshed": 14,
+    "preserved": 16,
+    "resolved": 10
   },
   "conditions": {
     "platform": "Note9 native Android release",
@@ -50,10 +52,10 @@
     "actualLogicalSize": "411.43×845.71 dp",
     "systemBars": "status63px / navigation126px; retained, not masked",
     "alignment": "full uncropped images; common logical display scale; no pixel score",
-    "scope": "2026-10-31 fresh dark30 native static visual review; no app source changes, no new motion/performance/auth/push verdict",
-    "build": "all30 same verified APK",
-    "captureStartedAt": "2026-10-30T20:29:53.416Z",
-    "captureFinishedAt": "2026-10-30T20:33:52.501Z"
+    "scope": "P2/P3 fixes and 14 affected native states; 16 previous full-audit states preserved, not recaptured on this build",
+    "build": "14 current APK; 16 clearly labelled prior APK captures",
+    "captureStartedAt": "2026-10-30T20:56:14.590Z",
+    "captureFinishedAt": "2026-10-30T20:58:00.230Z"
   },
   "screens": [
     {
@@ -70,14 +72,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/article-detail.png",
+      "actual": "captures/2026-10-31-findings-fixes/article-detail.png",
       "route": "/article",
       "theme": "dark",
       "capture": {
         "screen": "article-detail",
         "route": "/article",
         "actual": "article-detail.png",
-        "capturedAt": "2026-10-30T20:30:00.157Z",
+        "capturedAt": "2026-10-30T20:56:21.447Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -91,10 +93,10 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "92dc5889f6941d826ef85cf6ecd48e568b379600ecc81007d6b1a558e188833c",
+        "pngSha256": "4ee2673df940439acb0341f89259c8a5f86a0c483bd791ac404df63adcf724cf",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
@@ -107,10 +109,9 @@
         "Android 상태/내비게이션 바·실제 키보드·안전 영역 차이와 사용자 저장 선택 상태를 보존했다."
       ],
       "stateNotes": [
-        "다크·로컬 샘플 데이터·2026-10-31 새 Note9 정지 캡처를 원본과 직접 비교했다.",
-        "기사 읽기 최초 위치. CNN 원형 배지·발행일·명조 제목·본문·ChatGPT 이미지·캡션·하단 툴바가 대응한다.",
-        "전체 이미지에서 툴바/본문 겹침이나 이미지 누락은 관찰되지 않는다.",
-        "이번 정지 검토는 모션·서버 연동·재생 기능·동적 성능 통과 판정이 아니다."
+        "수정 후 원본 왼쪽·Note9 오른쪽 전체 pair를 직접 확인했다. CNN 원형 배지·발행일·한국어 제목·도입부·대표 이미지·이미지 설명·이어지는 본문이 겹치지 않는다.",
+        "하단 댓글·듣기·읽기 설정·저장 툴바가 콘텐츠 및 Android 시스템 내비게이션과 분리되어 노출된다. 원본과 다른 한국어 줄 수와 Android 안전 영역은 승인/플랫폼 차이로 유지했다.",
+        "이 정지 상태의 회귀 재검이며 스크롤 동작·모션·재생 기능의 통과 판정은 아니다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -173,48 +174,129 @@
             "본문·이미지 캡션은 저장된 샘플 데이터이며 실제 뉴스 내용 검증은 아님",
             "정지 화면에서 하단 툴바 가림이나 이미지 누락은 관찰되지 않음"
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/article-detail.png",
+          "capture": {
+            "screen": "article-detail",
+            "route": "/article",
+            "actual": "article-detail.png",
+            "capturedAt": "2026-10-30T20:30:00.157Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "92dc5889f6941d826ef85cf6ecd48e568b379600ecc81007d6b1a558e188833c",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "주요 이상 없음",
+          "findings": [],
+          "stateNotes": [
+            "다크·로컬 샘플 데이터·2026-10-31 새 Note9 정지 캡처를 원본과 직접 비교했다.",
+            "기사 읽기 최초 위치. CNN 원형 배지·발행일·명조 제목·본문·ChatGPT 이미지·캡션·하단 툴바가 대응한다.",
+            "전체 이미지에서 툴바/본문 겹침이나 이미지 누락은 관찰되지 않는다.",
+            "이번 정지 검토는 모션·서버 연동·재생 기능·동적 성능 통과 판정이 아니다."
+          ],
+          "reviewedAt": "2026-10-30T20:34:55.665Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/article-detail.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:34:55.665Z",
+      "reviewedAt": "2026-10-30T20:58:52.167Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/article-detail.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/article-detail.png",
         "xmlError": null
+      },
+      "resolvedFindings": [],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 0
       }
     },
     {
@@ -231,14 +313,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/article-related-stories-bottom.png",
+      "actual": "captures/2026-10-31-findings-fixes/article-related-stories-bottom.png",
       "route": "/article?related=1",
       "theme": "dark",
       "capture": {
         "screen": "article-related-stories",
         "route": "/article?related=1",
         "actual": "article-related-stories-bottom.png",
-        "capturedAt": "2026-10-30T20:30:13.786Z",
+        "capturedAt": "2026-10-30T20:56:35.490Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -252,17 +334,17 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "215376d49b000050e2b664dfc542d418f59bc42ef9212e71f88721fd832da8a6",
+        "pngSha256": "f986656d407d0a4088e1e6664fd729ffaae46373b95f4f98d80b98b67642a075",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action.",
-          "Three upward swipes within observed article scroll viewport to match reference bottom state."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action.",
+          "Three upward swipes within observed article viewport to match reference bottom state."
         ],
         "initialCapture": {
           "screen": "article-related-stories",
           "route": "/article?related=1",
           "actual": "article-related-stories.png",
-          "capturedAt": "2026-10-30T20:30:07.149Z",
+          "capturedAt": "2026-10-30T20:56:28.636Z",
           "device": {
             "model": "SM-N960N",
             "serial": "280858a469217ece",
@@ -276,40 +358,26 @@
             "sdk": "29"
           },
           "keyboardVisible": false,
-          "pngSha256": "b8459a452b0eb41fb7652e27ad3d55e890473400c0ef4fbfd05b3a20824d8a3f",
+          "pngSha256": "9de8fef12aae0af55d0d21615fbc2a8eabbe48cde741d4b35975bc6c8a6e61ad",
           "raw": true,
           "notes": [
-            "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action.",
-            "Three upward swipes within observed article scroll viewport to match reference bottom state."
+            "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action.",
+            "Three upward swipes within observed article viewport to match reference bottom state."
           ]
         }
       },
       "mappingStatus": "대응",
-      "qaResult": "차이 있음",
-      "findings": [
-        {
-          "priority": "P3",
-          "region": "기사 마지막 본문과 마무리 문장 사이",
-          "expected": "긴 본문 다음에 짧은 마무리 문장이 자연스럽게 이어지고 관련 기사가 하단에 모인다.",
-          "observed": "같은 하단 스크롤 상태에서 한국어 본문이 끝난 뒤 넓은 빈 공간이 남고 그 아래 마무리 문장이 표시된다. 관련 기사3개와 툴바는 모두 노출된다. ArticleScreen의 scrollToRelated 본문 minHeight:216과 일치한다.",
-          "impact": "읽기 흐름이 느슨해지고 관련 기사까지 불필요한 세로 공간이 생긴다.",
-          "suggestion": "한국어 실제 본문 높이에 맞게 최소 높이를 점검하고 문단 간격으로 조정한다.",
-          "evidence": [
-            "references/article-related-stories.png",
-            "captures/2026-10-31-full-audit/article-related-stories-bottom.png"
-          ]
-        }
-      ],
+      "qaResult": "주요 이상 없음",
+      "findings": [],
       "intentionalDifferences": [
         "한국어 문장 길이와 Android 시스템 영역",
         "한국어 문구·한국어 글꼴 및 기기 폭에 따른 줄바꿈은 승인된 제품 적응이다.",
         "Android 상태/내비게이션 바·실제 키보드·안전 영역 차이와 사용자 저장 선택 상태를 보존했다."
       ],
       "stateNotes": [
-        "다크·로컬 샘플 데이터·2026-10-31 새 Note9 정지 캡처를 원본과 직접 비교했다.",
-        "관찰된 본문 스크롤 영역을 위로 세 번 스와이프한 맨 아래 상태. 관련 기사3개와 하단 툴바가 모두 보인다.",
-        "초기 캡처도 별도 보존. 원본과 같은 하단 상태에서 본문 뒤 남는 공간을 재확인했다.",
-        "이번 정지 검토는 모션·서버 연동·재생 기능·동적 성능 통과 판정이 아니다."
+        "실제 관련 기사 하단 스크롤 상태를 확인했다. 본문·마무리 문장·관련 기사 목록의 순서가 유지된다.",
+        "관련 기사 카드의 한국어 두 줄 제목 및 이미지가 잘리지 않고 Android 시스템 바 위 앱 툴바가 독립적으로 표시된다.",
+        "정지 화면 검토이므로 관련 기사 링크 동작이나 스크롤 성능을 판단하지 않았다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -389,48 +457,187 @@
             "/article?related=1 최초 캡처는 원본의 맨 아래 스크롤 상태에 도달하지 않아 보존했다. 비교에는 실제 화면을 수동으로 끝까지 스크롤한 article-related-stories-bottom.png를 사용함.",
             "ArticleScreen은 최초 onContentSizeChange에서만 scrollToEnd를 호출한다. 이후 콘텐츠 크기 변화에 따른 위치 유지 동작은 이번 정지 비교만으로 통과 판정하지 않음."
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/article-related-stories-bottom.png",
+          "capture": {
+            "screen": "article-related-stories",
+            "route": "/article?related=1",
+            "actual": "article-related-stories-bottom.png",
+            "capturedAt": "2026-10-30T20:30:13.786Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "215376d49b000050e2b664dfc542d418f59bc42ef9212e71f88721fd832da8a6",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action.",
+              "Three upward swipes within observed article scroll viewport to match reference bottom state."
+            ],
+            "initialCapture": {
+              "screen": "article-related-stories",
+              "route": "/article?related=1",
+              "actual": "article-related-stories.png",
+              "capturedAt": "2026-10-30T20:30:07.149Z",
+              "device": {
+                "model": "SM-N960N",
+                "serial": "280858a469217ece",
+                "endpoint": "192.168.219.102:5556",
+                "adbPort": 5038,
+                "pixelWidth": 1080,
+                "pixelHeight": 2220,
+                "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+                "density": "Physical density: 420",
+                "fontScale": "1.0",
+                "sdk": "29"
+              },
+              "keyboardVisible": false,
+              "pngSha256": "b8459a452b0eb41fb7652e27ad3d55e890473400c0ef4fbfd05b3a20824d8a3f",
+              "raw": true,
+              "notes": [
+                "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action.",
+                "Three upward swipes within observed article scroll viewport to match reference bottom state."
+              ]
+            }
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "차이 있음",
+          "findings": [
+            {
+              "priority": "P3",
+              "region": "기사 마지막 본문과 마무리 문장 사이",
+              "expected": "긴 본문 다음에 짧은 마무리 문장이 자연스럽게 이어지고 관련 기사가 하단에 모인다.",
+              "observed": "같은 하단 스크롤 상태에서 한국어 본문이 끝난 뒤 넓은 빈 공간이 남고 그 아래 마무리 문장이 표시된다. 관련 기사3개와 툴바는 모두 노출된다. ArticleScreen의 scrollToRelated 본문 minHeight:216과 일치한다.",
+              "impact": "읽기 흐름이 느슨해지고 관련 기사까지 불필요한 세로 공간이 생긴다.",
+              "suggestion": "한국어 실제 본문 높이에 맞게 최소 높이를 점검하고 문단 간격으로 조정한다.",
+              "evidence": [
+                "references/article-related-stories.png",
+                "captures/2026-10-31-full-audit/article-related-stories-bottom.png"
+              ]
+            }
+          ],
+          "stateNotes": [
+            "다크·로컬 샘플 데이터·2026-10-31 새 Note9 정지 캡처를 원본과 직접 비교했다.",
+            "관찰된 본문 스크롤 영역을 위로 세 번 스와이프한 맨 아래 상태. 관련 기사3개와 하단 툴바가 모두 보인다.",
+            "초기 캡처도 별도 보존. 원본과 같은 하단 상태에서 본문 뒤 남는 공간을 재확인했다.",
+            "이번 정지 검토는 모션·서버 연동·재생 기능·동적 성능 통과 판정이 아니다."
+          ],
+          "reviewedAt": "2026-10-30T20:34:55.665Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/article-related-stories.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:34:55.665Z",
+      "reviewedAt": "2026-10-30T20:58:52.167Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/article-related-stories.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/article-related-stories.png",
         "xmlError": null
+      },
+      "resolvedFindings": [
+        {
+          "priority": "P3",
+          "region": "기사 마지막 본문과 마무리 문장 사이",
+          "expected": "긴 본문 다음에 짧은 마무리 문장이 자연스럽게 이어지고 관련 기사가 하단에 모인다.",
+          "observed": "같은 하단 스크롤 상태에서 한국어 본문이 끝난 뒤 넓은 빈 공간이 남고 그 아래 마무리 문장이 표시된다. 관련 기사3개와 툴바는 모두 노출된다. ArticleScreen의 scrollToRelated 본문 minHeight:216과 일치한다.",
+          "impact": "읽기 흐름이 느슨해지고 관련 기사까지 불필요한 세로 공간이 생긴다.",
+          "suggestion": "한국어 실제 본문 높이에 맞게 최소 높이를 점검하고 문단 간격으로 조정한다.",
+          "evidence": [
+            "references/article-related-stories.png",
+            "captures/2026-10-31-full-audit/article-related-stories-bottom.png"
+          ],
+          "status": "해결",
+          "resolvedAt": "2026-10-30T20:58:52.167Z",
+          "resolution": "이전 전수 재검 pair와 수정 후 pair를 직접 비교했다. 이전의 본문 뒤 넓은 빈 블록이 사라지고 마무리 문장이 통상 문단 간격으로 이어진다. 관련 기사 3개와 하단 툴바가 모두 보이며 새 겹침은 없다.",
+          "before": "captures/2026-10-31-full-audit/article-related-stories-bottom.png",
+          "after": "captures/2026-10-31-findings-fixes/article-related-stories-bottom.png",
+          "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+        }
+      ],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 1
       }
     },
     {
@@ -593,6 +800,11 @@
         "captureHashVerified": true,
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/feed-for-you.png",
         "xmlError": null
+      },
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
       }
     },
     {
@@ -834,7 +1046,12 @@
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/home-hot-grid.png",
         "xmlError": null
       },
-      "reviewedAt": "2026-10-30T20:33:40.337Z"
+      "reviewedAt": "2026-10-30T20:33:40.337Z",
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
+      }
     },
     {
       "mode": "dark",
@@ -1362,7 +1579,12 @@
           "sourceFrameTimestampsPreserved": true
         }
       ],
-      "reviewedAt": "2026-10-30T20:33:40.337Z"
+      "reviewedAt": "2026-10-30T20:33:40.337Z",
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
+      }
     },
     {
       "mode": "dark",
@@ -1378,14 +1600,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/home-recent-timeline.png",
+      "actual": "captures/2026-10-31-findings-fixes/home-recent-timeline.png",
       "route": "/?view=recent",
       "theme": "dark",
       "capture": {
         "screen": "home-recent-timeline",
         "route": "/?view=recent",
         "actual": "home-recent-timeline.png",
-        "capturedAt": "2026-10-30T20:30:41.610Z",
+        "capturedAt": "2026-10-30T20:56:42.284Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -1399,28 +1621,15 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "718dff2aadad5cac6a32c0cd68c268ac93cfdd442119489d4ad11a8f6fbb1fcc",
+        "pngSha256": "e790861c154bfe0fd2951f828ac4fae1a52e5fb416fa59414365e69bc3766a75",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
-      "qaResult": "차이 있음",
-      "findings": [
-        {
-          "priority": "P3",
-          "region": "최신 타임라인 첫 번째 한글 기사 제목과 요약 사이",
-          "expected": "한글 제목이 한 줄로 끝나면 요약이 불필요한 빈 줄 없이 자연스럽게 이어져야 한다.",
-          "observed": "새 Note9 캡처의 첫 번째 무역 기사 제목은 한 줄인데 요약 앞에 넓은 빈 간격이 남는다. client/src/app/index.tsx의 RecentNews 제목 height:48 설정과 일치한다. 원본 두 줄 영문 제목에는 같은 빈 줄이 드러나지 않는다.",
-          "impact": "짧은 제목과 요약의 연결감이 약해지고 타임라인 정보 밀도가 낮아진다. 본문이나 하단 메뉴 가림은 없다.",
-          "suggestion": "제목 높이를 실제 줄 수에 맞추고 타임라인 항목 간 여백과 제목/요약 간격을 분리해 조정한다.",
-          "evidence": [
-            "references/home-recent-timeline.png",
-            "captures/2026-10-31-full-audit/home-recent-timeline.png"
-          ]
-        }
-      ],
+      "qaResult": "주요 이상 없음",
+      "findings": [],
       "intentionalDifferences": [
         "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
         "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
@@ -1429,9 +1638,9 @@
         "카테고리 이모지 제거·고정 탭 순서·선택 밑줄·추가 기사 목록은 승인된 차이다."
       ],
       "stateNotes": [
-        "최신 탭 초기 위치. 타임라인3개 항목과 사진 행·후속 기사 시작이 보인다. 한 줄 제목 아래 고정 빈 공간을 관찰했다.",
-        "원본 왼쪽·현재 Note9 오른쪽 pair 전체를 직접 검토했다. 로컬 편집 데이터이며 동적 기능/서버 연결 통과 판정은 아니다.",
-        "캡처 시각 2026-10-30T20:30:41.610Z; 실제 라우트 /?view=recent"
+        "원본 왼쪽·수정 후 Note9 오른쪽 전체 pair를 직접 검토했다.",
+        "최신 밑줄 선택, 고정 주제 행, 타임라인, 하단 네비게이션과 Android 시스템 바가 노출된다. 새 가림이나 안전 영역 침범은 보이지 않는다.",
+        "한국어 콘텐츠·추가 뉴스·카테고리 이모지 제거·승인된 내비게이션 크기는 유지된다. 정지 화면 검토이며 스크롤·모션 통과 판정은 아니다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -1506,48 +1715,160 @@
             "최신 탭 초기 위치. 타임라인 점·세로선·사진 목록·기사 순서 대응.",
             "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/home-recent-timeline.png",
+          "capture": {
+            "screen": "home-recent-timeline",
+            "route": "/?view=recent",
+            "actual": "home-recent-timeline.png",
+            "capturedAt": "2026-10-30T20:30:41.610Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "718dff2aadad5cac6a32c0cd68c268ac93cfdd442119489d4ad11a8f6fbb1fcc",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "차이 있음",
+          "findings": [
+            {
+              "priority": "P3",
+              "region": "최신 타임라인 첫 번째 한글 기사 제목과 요약 사이",
+              "expected": "한글 제목이 한 줄로 끝나면 요약이 불필요한 빈 줄 없이 자연스럽게 이어져야 한다.",
+              "observed": "새 Note9 캡처의 첫 번째 무역 기사 제목은 한 줄인데 요약 앞에 넓은 빈 간격이 남는다. client/src/app/index.tsx의 RecentNews 제목 height:48 설정과 일치한다. 원본 두 줄 영문 제목에는 같은 빈 줄이 드러나지 않는다.",
+              "impact": "짧은 제목과 요약의 연결감이 약해지고 타임라인 정보 밀도가 낮아진다. 본문이나 하단 메뉴 가림은 없다.",
+              "suggestion": "제목 높이를 실제 줄 수에 맞추고 타임라인 항목 간 여백과 제목/요약 간격을 분리해 조정한다.",
+              "evidence": [
+                "references/home-recent-timeline.png",
+                "captures/2026-10-31-full-audit/home-recent-timeline.png"
+              ]
+            }
+          ],
+          "stateNotes": [
+            "최신 탭 초기 위치. 타임라인3개 항목과 사진 행·후속 기사 시작이 보인다. 한 줄 제목 아래 고정 빈 공간을 관찰했다.",
+            "원본 왼쪽·현재 Note9 오른쪽 pair 전체를 직접 검토했다. 로컬 편집 데이터이며 동적 기능/서버 연결 통과 판정은 아니다.",
+            "캡처 시각 2026-10-30T20:30:41.610Z; 실제 라우트 /?view=recent"
+          ],
+          "reviewedAt": "2026-10-30T20:33:40.337Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/home-recent-timeline.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:33:40.337Z",
+      "reviewedAt": "2026-10-30T20:58:47.454Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/home-recent-timeline.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/home-recent-timeline.png",
         "xmlError": null
+      },
+      "resolvedFindings": [
+        {
+          "priority": "P3",
+          "region": "최신 타임라인 첫 번째 한글 기사 제목과 요약 사이",
+          "expected": "한글 제목이 한 줄로 끝나면 요약이 불필요한 빈 줄 없이 자연스럽게 이어져야 한다.",
+          "observed": "새 Note9 캡처의 첫 번째 무역 기사 제목은 한 줄인데 요약 앞에 넓은 빈 간격이 남는다. client/src/app/index.tsx의 RecentNews 제목 height:48 설정과 일치한다. 원본 두 줄 영문 제목에는 같은 빈 줄이 드러나지 않는다.",
+          "impact": "짧은 제목과 요약의 연결감이 약해지고 타임라인 정보 밀도가 낮아진다. 본문이나 하단 메뉴 가림은 없다.",
+          "suggestion": "제목 높이를 실제 줄 수에 맞추고 타임라인 항목 간 여백과 제목/요약 간격을 분리해 조정한다.",
+          "evidence": [
+            "references/home-recent-timeline.png",
+            "captures/2026-10-31-full-audit/home-recent-timeline.png"
+          ],
+          "status": "해결",
+          "resolvedAt": "2026-10-30T20:58:47.454Z",
+          "resolution": "수정 후 Note9에서 첫 번째 미·중 무역 기사 제목이 한 줄로 끝나고 바로 아래 두 줄 요약이 이어진다. 이전의 두 번째 제목 줄 예약 공간은 보이지 않는다. 두 번째 두 줄 제목과 이미지, 세 번째 한 줄 제목과 본문도 겹치지 않는다.",
+          "before": "captures/2026-10-31-full-audit/home-recent-timeline.png",
+          "after": "captures/2026-10-31-findings-fixes/home-recent-timeline.png",
+          "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+        }
+      ],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 1
       }
     },
     {
@@ -1876,7 +2197,12 @@
         "bytes": 2090532,
         "encoding": "H.264, CRF24, faststart; 720x1480 native recording dimensions retained; raw video preserved on C:."
       },
-      "reviewedAt": "2026-10-30T20:33:40.334Z"
+      "reviewedAt": "2026-10-30T20:33:40.334Z",
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
+      }
     },
     {
       "mode": "dark",
@@ -1892,14 +2218,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/home-world.png",
+      "actual": "captures/2026-10-31-findings-fixes/home-world.png",
       "route": "/?view=world",
       "theme": "dark",
       "capture": {
         "screen": "home-world",
         "route": "/?view=world",
         "actual": "home-world.png",
-        "capturedAt": "2026-10-30T20:31:04.587Z",
+        "capturedAt": "2026-10-30T20:56:49.585Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -1913,28 +2239,15 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "57d948c8b7bac78535557a878a92eba9be8cca6dcc0211b443c299036e3f14b4",
+        "pngSha256": "c58a691041c8988bd9a98c1c4d954b8d57982a9524d67f1f1e4e02e3d5fbb5d4",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
-      "qaResult": "차이 있음",
-      "findings": [
-        {
-          "priority": "P3",
-          "region": "세계 대표 기사 한글 제목과 요약 사이",
-          "expected": "한 줄 제목과 요약이 내용 길이에 맞는 일정한 간격으로 이어져야 한다.",
-          "observed": "새 Note9 캡처에서 테슬라 한글 제목은 한 줄로 끝나지만 요약이 두 줄 제목 슬롯 다음에 시작해 빈 줄처럼 보이는 공간이 남는다. client/src/app/index.tsx의 WorldNews 제목 height:48 설정과 일치한다.",
-          "impact": "대표 이미지·제목·요약의 시각적 연결이 느슨하다. 주요 뉴스 목록과 하단 탐색은 가리지 않는다.",
-          "suggestion": "대표 기사 제목의 고정 높이를 내용 기반으로 조정하고 이미지/제목/요약의 간격을 재검토한다.",
-          "evidence": [
-            "references/home-world.png",
-            "captures/2026-10-31-full-audit/home-world.png"
-          ]
-        }
-      ],
+      "qaResult": "주요 이상 없음",
+      "findings": [],
       "intentionalDifferences": [
         "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
         "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
@@ -1943,9 +2256,9 @@
         "카테고리 이모지 제거·고정 탭 순서·선택 밑줄·추가 기사 목록은 승인된 차이다."
       ],
       "stateNotes": [
-        "세계 탭 초기 위치. CNN 테슬라 대표 이미지·한글 제목·요약·주요 뉴스3개 노출. 제목과 요약 사이 빈 공간을 관찰했다.",
-        "원본 왼쪽·현재 Note9 오른쪽 pair 전체를 직접 검토했다. 로컬 편집 데이터이며 동적 기능/서버 연결 통과 판정은 아니다.",
-        "캡처 시각 2026-10-30T20:31:04.587Z; 실제 라우트 /?view=world"
+        "원본 왼쪽·수정 후 Note9 오른쪽 전체 pair를 직접 검토했다.",
+        "세계 선택 밑줄·대표 이미지·제목·요약·주요 뉴스·하단 내비게이션과 Android 안전 영역을 확인했다. 새 겹침이나 가림은 보이지 않는다.",
+        "한국어 길이에 따른 높이와 승인된 주제/내비게이션 배치는 제품 차이로 유지된다. 기능·성능은 이 정지 화면으로 판정하지 않았다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -2020,48 +2333,160 @@
             "세계 탭 초기 위치. 대표 이미지·기사·주요 뉴스 목록 대응.",
             "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/home-world.png",
+          "capture": {
+            "screen": "home-world",
+            "route": "/?view=world",
+            "actual": "home-world.png",
+            "capturedAt": "2026-10-30T20:31:04.587Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "57d948c8b7bac78535557a878a92eba9be8cca6dcc0211b443c299036e3f14b4",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "차이 있음",
+          "findings": [
+            {
+              "priority": "P3",
+              "region": "세계 대표 기사 한글 제목과 요약 사이",
+              "expected": "한 줄 제목과 요약이 내용 길이에 맞는 일정한 간격으로 이어져야 한다.",
+              "observed": "새 Note9 캡처에서 테슬라 한글 제목은 한 줄로 끝나지만 요약이 두 줄 제목 슬롯 다음에 시작해 빈 줄처럼 보이는 공간이 남는다. client/src/app/index.tsx의 WorldNews 제목 height:48 설정과 일치한다.",
+              "impact": "대표 이미지·제목·요약의 시각적 연결이 느슨하다. 주요 뉴스 목록과 하단 탐색은 가리지 않는다.",
+              "suggestion": "대표 기사 제목의 고정 높이를 내용 기반으로 조정하고 이미지/제목/요약의 간격을 재검토한다.",
+              "evidence": [
+                "references/home-world.png",
+                "captures/2026-10-31-full-audit/home-world.png"
+              ]
+            }
+          ],
+          "stateNotes": [
+            "세계 탭 초기 위치. CNN 테슬라 대표 이미지·한글 제목·요약·주요 뉴스3개 노출. 제목과 요약 사이 빈 공간을 관찰했다.",
+            "원본 왼쪽·현재 Note9 오른쪽 pair 전체를 직접 검토했다. 로컬 편집 데이터이며 동적 기능/서버 연결 통과 판정은 아니다.",
+            "캡처 시각 2026-10-30T20:31:04.587Z; 실제 라우트 /?view=world"
+          ],
+          "reviewedAt": "2026-10-30T20:33:40.338Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/home-world.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:33:40.338Z",
+      "reviewedAt": "2026-10-30T20:58:47.457Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/home-world.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/home-world.png",
         "xmlError": null
+      },
+      "resolvedFindings": [
+        {
+          "priority": "P3",
+          "region": "세계 대표 기사 한글 제목과 요약 사이",
+          "expected": "한 줄 제목과 요약이 내용 길이에 맞는 일정한 간격으로 이어져야 한다.",
+          "observed": "새 Note9 캡처에서 테슬라 한글 제목은 한 줄로 끝나지만 요약이 두 줄 제목 슬롯 다음에 시작해 빈 줄처럼 보이는 공간이 남는다. client/src/app/index.tsx의 WorldNews 제목 height:48 설정과 일치한다.",
+          "impact": "대표 이미지·제목·요약의 시각적 연결이 느슨하다. 주요 뉴스 목록과 하단 탐색은 가리지 않는다.",
+          "suggestion": "대표 기사 제목의 고정 높이를 내용 기반으로 조정하고 이미지/제목/요약의 간격을 재검토한다.",
+          "evidence": [
+            "references/home-world.png",
+            "captures/2026-10-31-full-audit/home-world.png"
+          ],
+          "status": "해결",
+          "resolvedAt": "2026-10-30T20:58:47.457Z",
+          "resolution": "테슬라 이미지 아래 한국어 제목이 한 줄로 표시되고 요약이 일정한 간격으로 이어진다. 두 줄 제목 슬롯 때문에 남던 빈 줄은 보이지 않는다. 주요 뉴스 제목과 세 개 목록, 후속 카드가 자연스럽게 이어진다.",
+          "before": "captures/2026-10-31-full-audit/home-world.png",
+          "after": "captures/2026-10-31-findings-fixes/home-world.png",
+          "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+        }
+      ],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 1
       }
     },
     {
@@ -2293,7 +2718,12 @@
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/onboarding-interests.png",
         "xmlError": null
       },
-      "reviewedAt": "2026-10-30T20:33:40.336Z"
+      "reviewedAt": "2026-10-30T20:33:40.336Z",
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
+      }
     },
     {
       "mode": "dark",
@@ -2309,14 +2739,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/onboarding-publishers.png",
+      "actual": "captures/2026-10-31-findings-fixes/onboarding-publishers.png",
       "route": "/onboarding?step=publishers",
       "theme": "dark",
       "capture": {
         "screen": "onboarding-publishers",
         "route": "/onboarding?step=publishers",
         "actual": "onboarding-publishers.png",
-        "capturedAt": "2026-10-30T20:31:18.538Z",
+        "capturedAt": "2026-10-30T20:56:56.232Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -2330,28 +2760,15 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "57ea34ad0cb070934c656868df0e56444f16c5e168bdb4b7f6d8731cebd77e95",
+        "pngSha256": "0aeffbbff871df4d3dff0f711f3a26b96e8925ee7a2c88a534274c6c95e5deb0",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
-      "qaResult": "차이 있음",
-      "findings": [
-        {
-          "priority": "P3",
-          "region": "미선택 상태의 흰 WSJ 언론사 타일 우측 상단 체크박스",
-          "expected": "타일 배경색과 무관하게 체크 영역과 미선택 상태를 구분할 수 있어야 한다.",
-          "observed": "새 Note9 캡처에서 흰 WSJ 타일 위 미선택 체크박스의 외곽선이 거의 보이지 않는다. client/src/ui/CommunityParts.tsx의 KitCheckbox는 투명 배경에 kit.border(#FFFFFF1A)를 사용해 흰 이미지 위에서 경계가 사라진다. 선택된 흰 뉴욕타임스 타일의 파란 체크는 보인다.",
-          "impact": "어디가 선택 상태를 나타내는 영역인지 파악하기 어려우며 타일에 따라 미선택 표시의 가시성이 달라진다. 전체 카드 터치와 하단 진행은 가리지 않는다.",
-          "suggestion": "체크박스 뒤 고정 대비 표면이나 타일 배경과 구분되는 외곽선을 적용하되 기존 선택 상태와 카드 배치는 유지한다.",
-          "evidence": [
-            "references/onboarding-publishers.png",
-            "captures/2026-10-31-full-audit/onboarding-publishers.png"
-          ]
-        }
-      ],
+      "qaResult": "주요 이상 없음",
+      "findings": [],
       "intentionalDifferences": [
         "한국어 언론사명과 현재 선택 상태 차이. 더 넓은 실제 논리 폭에 맞춘 카드 크기 조정.",
         "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이.",
@@ -2359,9 +2776,9 @@
         "한글 언론사명·현재 체크 상태·기기 가용 폭에 따른3열 타일 크기 차이를 구분했다."
       ],
       "stateNotes": [
-        "검색어 없음·9개 언론사3열·현재 선택 유지. 뉴욕타임스/가디언/BBC 체크 상태이며 계속 버튼까지 노출된다.",
-        "원본 왼쪽·현재 Note9 오른쪽 pair 전체를 직접 검토했다. 로컬 편집 데이터이며 동적 기능/서버 연결 통과 판정은 아니다.",
-        "캡처 시각 2026-10-30T20:31:18.538Z; 실제 라우트 /onboarding?step=publishers"
+        "원본 왼쪽·수정 후 Note9 오른쪽 전체 pair를 직접 검토했다.",
+        "3열 언론사 타일 9개와 이름, 검색, 뒤로가기, 하단 계속 버튼이 모두 노출된다. 체크박스가 로고 핵심 글자나 제어를 가리지 않고 Android 하단 시스템 바와 버튼은 분리된다.",
+        "원본과 다른 기존 선택 상태는 유지된 사용자 설정으로 구분했다. 새 선택 동작의 기능 검증은 수행하지 않았다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -2423,48 +2840,160 @@
             "언론사 3열 선택 화면 최초 위치. 현재 선택을 보존하여 원본과 체크 상태가 다르다.",
             "9개 로고와 계속 버튼이 가려지지 않고 보인다. 실제 구독 서버 연결은 미검증이다."
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/onboarding-publishers.png",
+          "capture": {
+            "screen": "onboarding-publishers",
+            "route": "/onboarding?step=publishers",
+            "actual": "onboarding-publishers.png",
+            "capturedAt": "2026-10-30T20:31:18.538Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "57ea34ad0cb070934c656868df0e56444f16c5e168bdb4b7f6d8731cebd77e95",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "차이 있음",
+          "findings": [
+            {
+              "priority": "P3",
+              "region": "미선택 상태의 흰 WSJ 언론사 타일 우측 상단 체크박스",
+              "expected": "타일 배경색과 무관하게 체크 영역과 미선택 상태를 구분할 수 있어야 한다.",
+              "observed": "새 Note9 캡처에서 흰 WSJ 타일 위 미선택 체크박스의 외곽선이 거의 보이지 않는다. client/src/ui/CommunityParts.tsx의 KitCheckbox는 투명 배경에 kit.border(#FFFFFF1A)를 사용해 흰 이미지 위에서 경계가 사라진다. 선택된 흰 뉴욕타임스 타일의 파란 체크는 보인다.",
+              "impact": "어디가 선택 상태를 나타내는 영역인지 파악하기 어려우며 타일에 따라 미선택 표시의 가시성이 달라진다. 전체 카드 터치와 하단 진행은 가리지 않는다.",
+              "suggestion": "체크박스 뒤 고정 대비 표면이나 타일 배경과 구분되는 외곽선을 적용하되 기존 선택 상태와 카드 배치는 유지한다.",
+              "evidence": [
+                "references/onboarding-publishers.png",
+                "captures/2026-10-31-full-audit/onboarding-publishers.png"
+              ]
+            }
+          ],
+          "stateNotes": [
+            "검색어 없음·9개 언론사3열·현재 선택 유지. 뉴욕타임스/가디언/BBC 체크 상태이며 계속 버튼까지 노출된다.",
+            "원본 왼쪽·현재 Note9 오른쪽 pair 전체를 직접 검토했다. 로컬 편집 데이터이며 동적 기능/서버 연결 통과 판정은 아니다.",
+            "캡처 시각 2026-10-30T20:31:18.538Z; 실제 라우트 /onboarding?step=publishers"
+          ],
+          "reviewedAt": "2026-10-30T20:33:40.336Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/onboarding-publishers.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:33:40.336Z",
+      "reviewedAt": "2026-10-30T20:58:47.457Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/onboarding-publishers.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/onboarding-publishers.png",
         "xmlError": null
+      },
+      "resolvedFindings": [
+        {
+          "priority": "P3",
+          "region": "미선택 상태의 흰 WSJ 언론사 타일 우측 상단 체크박스",
+          "expected": "타일 배경색과 무관하게 체크 영역과 미선택 상태를 구분할 수 있어야 한다.",
+          "observed": "새 Note9 캡처에서 흰 WSJ 타일 위 미선택 체크박스의 외곽선이 거의 보이지 않는다. client/src/ui/CommunityParts.tsx의 KitCheckbox는 투명 배경에 kit.border(#FFFFFF1A)를 사용해 흰 이미지 위에서 경계가 사라진다. 선택된 흰 뉴욕타임스 타일의 파란 체크는 보인다.",
+          "impact": "어디가 선택 상태를 나타내는 영역인지 파악하기 어려우며 타일에 따라 미선택 표시의 가시성이 달라진다. 전체 카드 터치와 하단 진행은 가리지 않는다.",
+          "suggestion": "체크박스 뒤 고정 대비 표면이나 타일 배경과 구분되는 외곽선을 적용하되 기존 선택 상태와 카드 배치는 유지한다.",
+          "evidence": [
+            "references/onboarding-publishers.png",
+            "captures/2026-10-31-full-audit/onboarding-publishers.png"
+          ],
+          "status": "해결",
+          "resolvedAt": "2026-10-30T20:58:47.457Z",
+          "resolution": "WSJ 흰 타일 우측 상단에 어두운 미선택 사각 표면과 밝은 테두리가 선명하게 표시된다. 검정·빨강·파랑 타일의 미선택 상자도 분리되며 선택된 뉴욕타임스·가디언·BBC의 파란 체크와 구분된다.",
+          "before": "captures/2026-10-31-full-audit/onboarding-publishers.png",
+          "after": "captures/2026-10-31-findings-fixes/onboarding-publishers.png",
+          "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+        }
+      ],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 1
       }
     },
     {
@@ -2627,6 +3156,11 @@
         "captureHashVerified": true,
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/feed-following.png",
         "xmlError": null
+      },
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
       }
     },
     {
@@ -3780,7 +4314,12 @@
           "xmlError": ""
         }
       },
-      "reviewedAt": "2026-10-30T20:33:40.336Z"
+      "reviewedAt": "2026-10-30T20:33:40.336Z",
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
+      }
     },
     {
       "mode": "dark",
@@ -3940,6 +4479,11 @@
         "captureHashVerified": true,
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/reading-preferences-sheet.png",
         "xmlError": null
+      },
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
       }
     },
     {
@@ -4501,7 +5045,12 @@
         "rootCauseWorkRemoved": true,
         "allJankEliminated": false
       },
-      "reviewedAt": "2026-10-30T20:33:40.336Z"
+      "reviewedAt": "2026-10-30T20:33:40.336Z",
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
+      }
     },
     {
       "mode": "dark",
@@ -4661,6 +5210,11 @@
         "captureHashVerified": true,
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/topics-edit.png",
         "xmlError": null
+      },
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
       }
     },
     {
@@ -4820,6 +5374,11 @@
         "captureHashVerified": true,
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/search-trending.png",
         "xmlError": null
+      },
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
       }
     },
     {
@@ -4980,6 +5539,11 @@
         "captureHashVerified": true,
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/home-sports.png",
         "xmlError": null
+      },
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
       }
     },
     {
@@ -5138,6 +5702,11 @@
         "captureHashVerified": true,
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/notifications-empty.png",
         "xmlError": null
+      },
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
       }
     },
     {
@@ -5154,14 +5723,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/notification-preferences.png",
+      "actual": "captures/2026-10-31-findings-fixes/notification-preferences.png",
       "route": "/notification-settings",
       "theme": "dark",
       "capture": {
         "screen": "notification-preferences",
         "route": "/notification-settings",
         "actual": "notification-preferences.png",
-        "capturedAt": "2026-10-30T20:32:28.027Z",
+        "capturedAt": "2026-10-30T20:57:02.945Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -5175,28 +5744,15 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "f6bba89e4471f358ffeddd4274585cfeeb4fcd706e536a333d164797bf6e8556",
+        "pngSha256": "c78d0722bab8ba27238bf17805799407b8b365f96141c76813b4da9a2e5c91ef",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
-      "qaResult": "차이 있음",
-      "findings": [
-        {
-          "priority": "P2",
-          "region": "알림 제목 아래 설명 문구",
-          "expected": "다크 모드의 설명 문장은 배경에서 읽을 수 있어야 한다.",
-          "observed": "새 Note9 캡처에서도 “소식을 받을 언론사를 선택하세요”가 검은 글자로 표시되어 어두운 배경과 거의 구분되지 않는다. notification-settings.tsx의 color:\"#000\"과 일치한다. 원본 영문 설명도 저대비여서 원본에서 이어진 제품 가독성 문제다.",
-          "impact": "언론사별 스위치 목적을 설명하는 안내를 읽기 어렵다.",
-          "suggestion": "승인된 다크 모드 보조 텍스트 색을 적용하고 실제 배경 대비를 확인한다.",
-          "evidence": [
-            "references/notification-preferences.png",
-            "captures/2026-10-31-full-audit/notification-preferences.png"
-          ]
-        }
-      ],
+      "qaResult": "주요 이상 없음",
+      "findings": [],
       "intentionalDifferences": [
         "한국어 언론사명과 현재 알림 스위치 상태 차이.",
         "Android 상태·내비게이션 바 및 safe area, 실제 논리411.43×845.71과 원본375×812의 차이.",
@@ -5204,8 +5760,9 @@
         "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
       ],
       "stateNotes": [
-        "언론사9개 행과 스위치 노출. 전부 꺼진 사용자 설정은 원본의 일부 켜짐과 상태 차이다.",
-        "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+        "원본 왼쪽·수정 후 Note9 오른쪽 전체 pair를 직접 검토했다.",
+        "9개 언론사 설정 카드와 스위치가 표시되며 마지막 BBC 카드까지 Android 시스템 바 위에 노출된다. 새 가림이나 안전 영역 침범은 보이지 않는다.",
+        "모두 꺼짐 상태의 정지 검토이며 알림 전송이나 서버 저장은 검증하지 않았다. 대비 수치를 별도로 측정한 결과는 아니다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -5281,48 +5838,159 @@
             "언론사별 알림 설정 초기 위치. 모든 스위치가 꺼진 현재 사용자 상태를 보존했다.",
             "9개 언론사 행이 보인다. 실제 푸시 연결·허용 상태는 미검증이다."
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/notification-preferences.png",
+          "capture": {
+            "screen": "notification-preferences",
+            "route": "/notification-settings",
+            "actual": "notification-preferences.png",
+            "capturedAt": "2026-10-30T20:32:28.027Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "f6bba89e4471f358ffeddd4274585cfeeb4fcd706e536a333d164797bf6e8556",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "차이 있음",
+          "findings": [
+            {
+              "priority": "P2",
+              "region": "알림 제목 아래 설명 문구",
+              "expected": "다크 모드의 설명 문장은 배경에서 읽을 수 있어야 한다.",
+              "observed": "새 Note9 캡처에서도 “소식을 받을 언론사를 선택하세요”가 검은 글자로 표시되어 어두운 배경과 거의 구분되지 않는다. notification-settings.tsx의 color:\"#000\"과 일치한다. 원본 영문 설명도 저대비여서 원본에서 이어진 제품 가독성 문제다.",
+              "impact": "언론사별 스위치 목적을 설명하는 안내를 읽기 어렵다.",
+              "suggestion": "승인된 다크 모드 보조 텍스트 색을 적용하고 실제 배경 대비를 확인한다.",
+              "evidence": [
+                "references/notification-preferences.png",
+                "captures/2026-10-31-full-audit/notification-preferences.png"
+              ]
+            }
+          ],
+          "stateNotes": [
+            "언론사9개 행과 스위치 노출. 전부 꺼진 사용자 설정은 원본의 일부 켜짐과 상태 차이다.",
+            "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+          ],
+          "reviewedAt": "2026-10-30T20:35:28.564Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/notification-preferences.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:35:28.564Z",
+      "reviewedAt": "2026-10-30T20:58:47.457Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/notification-preferences.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/notification-preferences.png",
         "xmlError": null
+      },
+      "resolvedFindings": [
+        {
+          "priority": "P2",
+          "region": "알림 제목 아래 설명 문구",
+          "expected": "다크 모드의 설명 문장은 배경에서 읽을 수 있어야 한다.",
+          "observed": "새 Note9 캡처에서도 “소식을 받을 언론사를 선택하세요”가 검은 글자로 표시되어 어두운 배경과 거의 구분되지 않는다. notification-settings.tsx의 color:\"#000\"과 일치한다. 원본 영문 설명도 저대비여서 원본에서 이어진 제품 가독성 문제다.",
+          "impact": "언론사별 스위치 목적을 설명하는 안내를 읽기 어렵다.",
+          "suggestion": "승인된 다크 모드 보조 텍스트 색을 적용하고 실제 배경 대비를 확인한다.",
+          "evidence": [
+            "references/notification-preferences.png",
+            "captures/2026-10-31-full-audit/notification-preferences.png"
+          ],
+          "status": "해결",
+          "resolvedAt": "2026-10-30T20:58:47.457Z",
+          "resolution": "‘소식을 받을 언론사를 선택하세요’ 설명이 다크 배경 위 회색 보조 텍스트로 읽힌다. 원본의 검정 설명을 그대로 따르지 않고 제품 가독성을 보정했다. 제목·설명·첫 설정 카드가 겹치지 않는다.",
+          "before": "captures/2026-10-31-full-audit/notification-preferences.png",
+          "after": "captures/2026-10-31-findings-fixes/notification-preferences.png",
+          "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+        }
+      ],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 1
       }
     },
     {
@@ -5339,14 +6007,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/article-audio-player.png",
+      "actual": "captures/2026-10-31-findings-fixes/article-audio-player.png",
       "route": "/article-player",
       "theme": "dark",
       "capture": {
         "screen": "article-audio-player",
         "route": "/article-player",
         "actual": "article-audio-player.png",
-        "capturedAt": "2026-10-30T20:32:35.065Z",
+        "capturedAt": "2026-10-30T20:57:09.800Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -5360,28 +6028,15 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "82be19a64f9be6aff1b86947bbf2add3235fb141069c778a3cbf721742c588fd",
+        "pngSha256": "1edb9fc7a961cf765eb7e20c8285d96b6bb76c149494cb22152045fddf9c2770",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
-      "qaResult": "차이 있음",
-      "findings": [
-        {
-          "priority": "P3",
-          "region": "상단 CNN 배지 형태",
-          "expected": "원본 및 같은 앱의 기사 읽기 화면과 같이 CNN 배지를 원형으로 표시한다.",
-          "observed": "현재 실기기 오디오 화면의 CNN 배지는 빨간 정사각형이다. 바로 비교한 기사 읽기 화면에서는 원형이다. DesignAudioPlayer 헤더 Image에는 원형 클리핑이 없다.",
-          "impact": "핵심 제어 가림은 없으나 읽기/듣기 화면 사이 브랜드 배지 형태가 일관되지 않는다.",
-          "suggestion": "오디오 헤더 이미지에도 읽기 화면과 같은 원형 클리핑을 적용한다.",
-          "evidence": [
-            "references/article-audio-player.png",
-            "captures/2026-10-31-full-audit/article-audio-player.png"
-          ]
-        }
-      ],
+      "qaResult": "주요 이상 없음",
+      "findings": [],
       "intentionalDifferences": [
         "한국어 대본의 행 수·줄바꿈 및 더 넓은 화면에 맞춘 높이",
         "원본의 진행 핸들은 중간이지만 실제 화면은 00:25/10:25에 맞춰 시작 부근에 위치함",
@@ -5389,10 +6044,8 @@
         "Android 상태/내비게이션 바·실제 키보드·안전 영역 차이와 사용자 저장 선택 상태를 보존했다."
       ],
       "stateNotes": [
-        "다크·로컬 샘플 데이터·2026-10-31 새 Note9 정지 캡처를 원본과 직접 비교했다.",
-        "오디오 플레이어 정지 상태. CNN 헤더·커버·제목·대본·진행선·이동/재생 제어·툴바가 노출된다.",
-        "진행 손잡이의 원본/실기기 위치는 서로 다른 정지 재생 위치이므로 배치 결함으로 단정하지 않았다. 실제 재생/시간 동기화는 미검증이다.",
-        "이번 정지 검토는 모션·서버 연동·재생 기능·동적 성능 통과 판정이 아니다."
+        "기사 커버·제목·대본 표면·진행선·시간·재생 제어·하단 툴바가 겹치지 않는다. 대본의 아래 문구 감쇠는 기존 표시를 유지한다.",
+        "Android 시스템 내비게이션은 앱 툴바 아래에 분리되어 있다. 정지 이미지로 재생·탐색 기능이나 전환 품질을 판정하지 않았다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -5467,48 +6120,161 @@
             "/article-player; 정지 상태의 재생 아이콘, 대본, 진행선, 이동 버튼 및 툴바가 모두 노출됨",
             "소스에 새 콘텐츠 음원이 연결되지 않은 안내가 구현되어 있음. 이번 정지 캡처는 실제 재생을 검증하지 않음"
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/article-audio-player.png",
+          "capture": {
+            "screen": "article-audio-player",
+            "route": "/article-player",
+            "actual": "article-audio-player.png",
+            "capturedAt": "2026-10-30T20:32:35.065Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "82be19a64f9be6aff1b86947bbf2add3235fb141069c778a3cbf721742c588fd",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "차이 있음",
+          "findings": [
+            {
+              "priority": "P3",
+              "region": "상단 CNN 배지 형태",
+              "expected": "원본 및 같은 앱의 기사 읽기 화면과 같이 CNN 배지를 원형으로 표시한다.",
+              "observed": "현재 실기기 오디오 화면의 CNN 배지는 빨간 정사각형이다. 바로 비교한 기사 읽기 화면에서는 원형이다. DesignAudioPlayer 헤더 Image에는 원형 클리핑이 없다.",
+              "impact": "핵심 제어 가림은 없으나 읽기/듣기 화면 사이 브랜드 배지 형태가 일관되지 않는다.",
+              "suggestion": "오디오 헤더 이미지에도 읽기 화면과 같은 원형 클리핑을 적용한다.",
+              "evidence": [
+                "references/article-audio-player.png",
+                "captures/2026-10-31-full-audit/article-audio-player.png"
+              ]
+            }
+          ],
+          "stateNotes": [
+            "다크·로컬 샘플 데이터·2026-10-31 새 Note9 정지 캡처를 원본과 직접 비교했다.",
+            "오디오 플레이어 정지 상태. CNN 헤더·커버·제목·대본·진행선·이동/재생 제어·툴바가 노출된다.",
+            "진행 손잡이의 원본/실기기 위치는 서로 다른 정지 재생 위치이므로 배치 결함으로 단정하지 않았다. 실제 재생/시간 동기화는 미검증이다.",
+            "이번 정지 검토는 모션·서버 연동·재생 기능·동적 성능 통과 판정이 아니다."
+          ],
+          "reviewedAt": "2026-10-30T20:34:55.665Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/article-audio-player.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:34:55.665Z",
+      "reviewedAt": "2026-10-30T20:58:52.167Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/article-audio-player.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/article-audio-player.png",
         "xmlError": null
+      },
+      "resolvedFindings": [
+        {
+          "priority": "P3",
+          "region": "상단 CNN 배지 형태",
+          "expected": "원본 및 같은 앱의 기사 읽기 화면과 같이 CNN 배지를 원형으로 표시한다.",
+          "observed": "현재 실기기 오디오 화면의 CNN 배지는 빨간 정사각형이다. 바로 비교한 기사 읽기 화면에서는 원형이다. DesignAudioPlayer 헤더 Image에는 원형 클리핑이 없다.",
+          "impact": "핵심 제어 가림은 없으나 읽기/듣기 화면 사이 브랜드 배지 형태가 일관되지 않는다.",
+          "suggestion": "오디오 헤더 이미지에도 읽기 화면과 같은 원형 클리핑을 적용한다.",
+          "evidence": [
+            "references/article-audio-player.png",
+            "captures/2026-10-31-full-audit/article-audio-player.png"
+          ],
+          "status": "해결",
+          "resolvedAt": "2026-10-30T20:58:52.167Z",
+          "resolution": "이전 전수 재검의 빨간 정사각형 배지가 수정 후에는 원형으로 클리핑된다. 원본 및 기사 읽기 화면의 원형 배지와 형태가 일치하며 CNN 글자나 옆 언론사 이름이 잘리지 않는다.",
+          "before": "captures/2026-10-31-full-audit/article-audio-player.png",
+          "after": "captures/2026-10-31-findings-fixes/article-audio-player.png",
+          "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+        }
+      ],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 1
       }
     },
     {
@@ -5525,14 +6291,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/comments-reply-keyboard.png",
+      "actual": "captures/2026-10-31-findings-fixes/comments-reply-keyboard.png",
       "route": "/comments?issue=chatgpt&reply=sample-1",
       "theme": "dark",
       "capture": {
         "screen": "comments-reply-keyboard",
         "route": "/comments?issue=chatgpt&reply=sample-1",
         "actual": "comments-reply-keyboard.png",
-        "capturedAt": "2026-10-30T20:32:47.988Z",
+        "capturedAt": "2026-10-30T20:57:16.464Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -5546,10 +6312,10 @@
           "sdk": "29"
         },
         "keyboardVisible": true,
-        "pngSha256": "3a8732c62a51134970d04029bf8f848c99b1f8921bce09cda56c023bf55219ce",
+        "pngSha256": "abb80dda3531c2b70f8d4de2d7aa70f100b9d31a3b738dd2121f787b1d139514",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
@@ -5563,11 +6329,10 @@
         "Android 상태/내비게이션 바·실제 키보드·안전 영역 차이와 사용자 저장 선택 상태를 보존했다."
       ],
       "stateNotes": [
-        "다크·로컬 샘플 데이터·2026-10-31 새 Note9 정지 캡처를 원본과 직접 비교했다.",
-        "Jorge 답글 대상, 빈 입력값, 실제 Android 한국어 키보드가 열린 상태다. 입력창·답글 대상·전송 제어가 키보드 위에 완전히 보인다.",
-        "원본은 Cool! 초안이 있어 활성 전송 상태이고 실제는 빈 초안으로 비활성 상태다. 입력 후 활성 상태·게시 기능은 이번 정지 캡처로 판정하지 않는다.",
-        "배경 댓글의 여백 문제는 comments-thread에 단일 기록했다.",
-        "이번 정지 검토는 모션·서버 연동·재생 기능·동적 성능 통과 판정이 아니다."
+        "수정 후 전체 pair를 직접 확인했다. 실제 Note9 한국어 키보드가 열린 상태에서 'Jorge님에게 답글' 안내와 입력창 전체가 키보드 위에 표시된다.",
+        "빈 입력창의 캐럿과 흐린 전송 버튼이 보이며 키보드가 입력창이나 답글 대상을 가리지 않는다. 댓글 목록은 키보드/입력 영역 위에서 잘리는 정상 스크롤 상태다.",
+        "상단 뒤로가기와 Android 시스템 키보드 하단 제어가 표시된다. 원본의 영문 키보드·입력된 Cool! 문구와 다른 로컬 빈 입력 상태는 제품 오류로 판단하지 않았다.",
+        "키보드 표시 상태의 시각적 회귀만 확인했으며 입력 전송이나 서버 게시를 수행하지 않았다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -5630,48 +6395,130 @@
             "빈 초안 상태의 배치 확인. 텍스트 입력 후 활성 전송 상태·실제 전송은 이번 캡처에서 미검증",
             "댓글 본문의 여백 차이는 comments-thread 발견 사항을 참고"
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/comments-reply-keyboard.png",
+          "capture": {
+            "screen": "comments-reply-keyboard",
+            "route": "/comments?issue=chatgpt&reply=sample-1",
+            "actual": "comments-reply-keyboard.png",
+            "capturedAt": "2026-10-30T20:32:47.988Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": true,
+            "pngSha256": "3a8732c62a51134970d04029bf8f848c99b1f8921bce09cda56c023bf55219ce",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "주요 이상 없음",
+          "findings": [],
+          "stateNotes": [
+            "다크·로컬 샘플 데이터·2026-10-31 새 Note9 정지 캡처를 원본과 직접 비교했다.",
+            "Jorge 답글 대상, 빈 입력값, 실제 Android 한국어 키보드가 열린 상태다. 입력창·답글 대상·전송 제어가 키보드 위에 완전히 보인다.",
+            "원본은 Cool! 초안이 있어 활성 전송 상태이고 실제는 빈 초안으로 비활성 상태다. 입력 후 활성 상태·게시 기능은 이번 정지 캡처로 판정하지 않는다.",
+            "배경 댓글의 여백 문제는 comments-thread에 단일 기록했다.",
+            "이번 정지 검토는 모션·서버 연동·재생 기능·동적 성능 통과 판정이 아니다."
+          ],
+          "reviewedAt": "2026-10-30T20:34:55.665Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/comments-reply-keyboard.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:34:55.665Z",
+      "reviewedAt": "2026-10-30T20:58:52.167Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/comments-reply-keyboard.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/comments-reply-keyboard.png",
         "xmlError": null
+      },
+      "resolvedFindings": [],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 0
       }
     },
     {
@@ -5688,14 +6535,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/comments-thread.png",
+      "actual": "captures/2026-10-31-findings-fixes/comments-thread.png",
       "route": "/comments?issue=chatgpt",
       "theme": "dark",
       "capture": {
         "screen": "comments-thread",
         "route": "/comments?issue=chatgpt",
         "actual": "comments-thread.png",
-        "capturedAt": "2026-10-30T20:32:55.846Z",
+        "capturedAt": "2026-10-30T20:57:24.024Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -5709,28 +6556,15 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "a9720272dbf515902433030ec4b234f6f3f522bb4af94335356bc2cd1000298e",
+        "pngSha256": "090e092e762881363ca2e535a764624a30689ce6753b51439713ff386218a608",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
-      "qaResult": "차이 있음",
-      "findings": [
-        {
-          "priority": "P3",
-          "region": "댓글 본문과 반응 버튼 사이",
-          "expected": "원본처럼 댓글 본문 다음 반응 제어가 촘촘하게 이어진다.",
-          "observed": "한국어 최상위 댓글은 적은 줄로 끝나지만 좋아요/댓글 버튼 앞에 넓은 빈 공간이 남는다. 첫 답글 본문 아래에도 빈 공간이 보인다. comments.tsx의 깊이별 본문 minHeight:120/100과 일치한다.",
-          "impact": "목록 정보 밀도가 낮아지고 댓글과 반응/답글 사이 시각적 거리가 늘어난다. 내용/입력창 가림은 없다.",
-          "suggestion": "한국어 본문 줄 수와 반응 버튼 간격을 기준으로 고정 최소 높이를 조정한다.",
-          "evidence": [
-            "references/comments-thread.png",
-            "captures/2026-10-31-full-audit/comments-thread.png"
-          ]
-        }
-      ],
+      "qaResult": "주요 이상 없음",
+      "findings": [],
       "intentionalDifferences": [
         "좋아요 2개·미선택 상태는 현재 저장 상태이며 원본 3개·선택 상태로 강제 변경하지 않음",
         "한국어 본문 및 실제 Android 시스템 바",
@@ -5738,10 +6572,9 @@
         "Android 상태/내비게이션 바·실제 키보드·안전 영역 차이와 사용자 저장 선택 상태를 보존했다."
       ],
       "stateNotes": [
-        "다크·로컬 샘플 데이터·2026-10-31 새 Note9 정지 캡처를 원본과 직접 비교했다.",
-        "댓글 초기 위치. Jorge 최상위 댓글과 답글 계층·연결선·아바타·하단 입력창이 노출된다.",
-        "현재 반응 선택/개수는 사용자 로컬 상태다. 댓글 게시·반응 서버 연결은 미검증이다.",
-        "이번 정지 검토는 모션·서버 연동·재생 기능·동적 성능 통과 판정이 아니다."
+        "댓글 제목·작성자·본문·반응·답글 순서가 유지되고 서로 겹치지 않는다.",
+        "키보드 닫힌 상태의 하단 댓글 입력창과 프로필 이미지가 목록 및 Android 시스템 바와 분리되어 표시된다.",
+        "좋아요 수는 로컬 기존 상태이며 실제 반응 서버나 댓글 게시 검증은 수행하지 않았다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -5816,48 +6649,161 @@
             "/comments?issue=chatgpt; 답글 계층·연결선·아바타·하단 입력창 대응",
             "키보드 닫힘, 빈 초안; 댓글 게시·서버 연동은 검사하지 않음"
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/comments-thread.png",
+          "capture": {
+            "screen": "comments-thread",
+            "route": "/comments?issue=chatgpt",
+            "actual": "comments-thread.png",
+            "capturedAt": "2026-10-30T20:32:55.846Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "a9720272dbf515902433030ec4b234f6f3f522bb4af94335356bc2cd1000298e",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "차이 있음",
+          "findings": [
+            {
+              "priority": "P3",
+              "region": "댓글 본문과 반응 버튼 사이",
+              "expected": "원본처럼 댓글 본문 다음 반응 제어가 촘촘하게 이어진다.",
+              "observed": "한국어 최상위 댓글은 적은 줄로 끝나지만 좋아요/댓글 버튼 앞에 넓은 빈 공간이 남는다. 첫 답글 본문 아래에도 빈 공간이 보인다. comments.tsx의 깊이별 본문 minHeight:120/100과 일치한다.",
+              "impact": "목록 정보 밀도가 낮아지고 댓글과 반응/답글 사이 시각적 거리가 늘어난다. 내용/입력창 가림은 없다.",
+              "suggestion": "한국어 본문 줄 수와 반응 버튼 간격을 기준으로 고정 최소 높이를 조정한다.",
+              "evidence": [
+                "references/comments-thread.png",
+                "captures/2026-10-31-full-audit/comments-thread.png"
+              ]
+            }
+          ],
+          "stateNotes": [
+            "다크·로컬 샘플 데이터·2026-10-31 새 Note9 정지 캡처를 원본과 직접 비교했다.",
+            "댓글 초기 위치. Jorge 최상위 댓글과 답글 계층·연결선·아바타·하단 입력창이 노출된다.",
+            "현재 반응 선택/개수는 사용자 로컬 상태다. 댓글 게시·반응 서버 연결은 미검증이다.",
+            "이번 정지 검토는 모션·서버 연동·재생 기능·동적 성능 통과 판정이 아니다."
+          ],
+          "reviewedAt": "2026-10-30T20:34:55.665Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/comments-thread.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:34:55.665Z",
+      "reviewedAt": "2026-10-30T20:58:52.167Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/comments-thread.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/comments-thread.png",
         "xmlError": null
+      },
+      "resolvedFindings": [
+        {
+          "priority": "P3",
+          "region": "댓글 본문과 반응 버튼 사이",
+          "expected": "원본처럼 댓글 본문 다음 반응 제어가 촘촘하게 이어진다.",
+          "observed": "한국어 최상위 댓글은 적은 줄로 끝나지만 좋아요/댓글 버튼 앞에 넓은 빈 공간이 남는다. 첫 답글 본문 아래에도 빈 공간이 보인다. comments.tsx의 깊이별 본문 minHeight:120/100과 일치한다.",
+          "impact": "목록 정보 밀도가 낮아지고 댓글과 반응/답글 사이 시각적 거리가 늘어난다. 내용/입력창 가림은 없다.",
+          "suggestion": "한국어 본문 줄 수와 반응 버튼 간격을 기준으로 고정 최소 높이를 조정한다.",
+          "evidence": [
+            "references/comments-thread.png",
+            "captures/2026-10-31-full-audit/comments-thread.png"
+          ],
+          "status": "해결",
+          "resolvedAt": "2026-10-30T20:58:52.167Z",
+          "resolution": "이전 전수 재검 pair와 직접 비교했다. 최상위 댓글 및 첫 답글의 본문 뒤 넓은 빈 공간이 줄고 공감·비공감/댓글 제어가 내용 다음에 이어진다. 두 번째 답글 본문과 반응도 보이며 계층선·들여쓰기가 유지된다.",
+          "before": "captures/2026-10-31-full-audit/comments-thread.png",
+          "after": "captures/2026-10-31-findings-fixes/comments-thread.png",
+          "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+        }
+      ],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 1
       }
     },
     {
@@ -5874,14 +6820,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/podcast-episodes.png",
+      "actual": "captures/2026-10-31-findings-fixes/podcast-episodes.png",
       "route": "/episodes?show=curiosity",
       "theme": "dark",
       "capture": {
         "screen": "podcast-episodes",
         "route": "/episodes?show=curiosity",
         "actual": "podcast-episodes.png",
-        "capturedAt": "2026-10-30T20:33:02.668Z",
+        "capturedAt": "2026-10-30T20:57:30.816Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -5895,28 +6841,15 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "30dc99f700b24bad9c69d0ca52f776c68b594e7b7acb9d93f4c2cca6e653fde2",
+        "pngSha256": "0f92135916c7eb674c255ff06992685a1d64a2d615b97c2e4a7c7da1ae423a98",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
-      "qaResult": "차이 있음",
-      "findings": [
-        {
-          "priority": "P3",
-          "region": "두 번째 에피소드의 한 줄 제목과 요약 사이",
-          "expected": "한 줄 한국어 제목 다음에 요약이 자연스럽게 이어진다.",
-          "observed": "두 번째 “수전 테 카후랑기 킹의 잊힐 뻔한 예술”은 한 줄로 끝나지만 다음 요약 앞에 빈 줄처럼 남는 공간이 보인다. EpisodeRow의 제목 height:48·lineHeight:24 고정과 일치한다.",
-          "impact": "짧은 제목에서 제목과 설명의 연결감이 약해지고 정보 묶음이 느슨해진다. 제어 가림은 없다.",
-          "suggestion": "EpisodeRow 제목 높이를 실제 줄 수에 맞추고 카드/목록 전체의 간격과 터치 영역은 별도로 유지한다.",
-          "evidence": [
-            "references/podcast-episodes.png",
-            "captures/2026-10-31-full-audit/podcast-episodes.png"
-          ]
-        }
-      ],
+      "qaResult": "주요 이상 없음",
+      "findings": [],
       "intentionalDifferences": [
         "한글 제목 길이로 일부 제목이 한 줄이지만 2줄 제목 공간을 유지함",
         "Android 시스템 영역 및 실제 논리 화면 폭",
@@ -5924,8 +6857,8 @@
         "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
       ],
       "stateNotes": [
-        "프로그램 제목·3개 샘플 에피소드·발행사·날짜·우측 커버·재생/댓글 행이 보인다. 원본 자체에도 해당 프로그램과 다른 커버의 예시가 있다.",
-        "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+        "curiosity 프로그램의 에피소드 목록 초기 위치. 첫 두 줄 제목·두 번째 한 줄 제목과 세 번째 항목까지 노출.",
+        "원본 왼쪽·새 Note9 오른쪽 전체 pair 직접 시각 검토. 정지 상태 판정이며 실제 음원 재생·모션 성능 검증이 아니다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -5987,48 +6920,159 @@
             "/episodes?show=curiosity; 원본의 지구 아이콘 제목·에피소드 순서·발행사/날짜·우측 커버·재생/댓글 행 대응",
             "원본에도 프로그램 제목과 다른 커버의 샘플 에피소드가 포함되어 있어 이를 신규 데이터 결함으로 판단하지 않음"
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/podcast-episodes.png",
+          "capture": {
+            "screen": "podcast-episodes",
+            "route": "/episodes?show=curiosity",
+            "actual": "podcast-episodes.png",
+            "capturedAt": "2026-10-30T20:33:02.668Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "30dc99f700b24bad9c69d0ca52f776c68b594e7b7acb9d93f4c2cca6e653fde2",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "차이 있음",
+          "findings": [
+            {
+              "priority": "P3",
+              "region": "두 번째 에피소드의 한 줄 제목과 요약 사이",
+              "expected": "한 줄 한국어 제목 다음에 요약이 자연스럽게 이어진다.",
+              "observed": "두 번째 “수전 테 카후랑기 킹의 잊힐 뻔한 예술”은 한 줄로 끝나지만 다음 요약 앞에 빈 줄처럼 남는 공간이 보인다. EpisodeRow의 제목 height:48·lineHeight:24 고정과 일치한다.",
+              "impact": "짧은 제목에서 제목과 설명의 연결감이 약해지고 정보 묶음이 느슨해진다. 제어 가림은 없다.",
+              "suggestion": "EpisodeRow 제목 높이를 실제 줄 수에 맞추고 카드/목록 전체의 간격과 터치 영역은 별도로 유지한다.",
+              "evidence": [
+                "references/podcast-episodes.png",
+                "captures/2026-10-31-full-audit/podcast-episodes.png"
+              ]
+            }
+          ],
+          "stateNotes": [
+            "프로그램 제목·3개 샘플 에피소드·발행사·날짜·우측 커버·재생/댓글 행이 보인다. 원본 자체에도 해당 프로그램과 다른 커버의 예시가 있다.",
+            "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+          ],
+          "reviewedAt": "2026-10-30T20:35:28.564Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/podcast-episodes.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:35:28.564Z",
+      "reviewedAt": "2026-10-30T20:59:15.527Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/podcast-episodes.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/podcast-episodes.png",
         "xmlError": null
+      },
+      "resolvedFindings": [
+        {
+          "priority": "P3",
+          "region": "두 번째 에피소드의 한 줄 제목과 요약 사이",
+          "expected": "한 줄 한국어 제목 다음에 요약이 자연스럽게 이어진다.",
+          "observed": "두 번째 “수전 테 카후랑기 킹의 잊힐 뻔한 예술”은 한 줄로 끝나지만 다음 요약 앞에 빈 줄처럼 남는 공간이 보인다. EpisodeRow의 제목 height:48·lineHeight:24 고정과 일치한다.",
+          "impact": "짧은 제목에서 제목과 설명의 연결감이 약해지고 정보 묶음이 느슨해진다. 제어 가림은 없다.",
+          "suggestion": "EpisodeRow 제목 높이를 실제 줄 수에 맞추고 카드/목록 전체의 간격과 터치 영역은 별도로 유지한다.",
+          "evidence": [
+            "references/podcast-episodes.png",
+            "captures/2026-10-31-full-audit/podcast-episodes.png"
+          ],
+          "status": "해결",
+          "resolvedAt": "2026-10-30T20:59:15.527Z",
+          "resolution": "한 줄 수전 테 카후랑기 킹 제목 바로 다음에 요약이 이어진다. 두 줄 첫 제목도 요약 및 커버·재생/댓글 제어와 겹치지 않는다. 기존 카드 높이와 터치 영역은 유지했다.",
+          "before": "captures/2026-10-31-full-audit/podcast-episodes.png",
+          "after": "captures/2026-10-31-findings-fixes/podcast-episodes.png",
+          "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+        }
+      ],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 1
       }
     },
     {
@@ -6045,14 +7089,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/podcast-home.png",
+      "actual": "captures/2026-10-31-findings-fixes/podcast-home.png",
       "route": "/podcasts",
       "theme": "dark",
       "capture": {
         "screen": "podcast-home",
         "route": "/podcasts",
         "actual": "podcast-home.png",
-        "capturedAt": "2026-10-30T20:33:09.790Z",
+        "capturedAt": "2026-10-30T20:57:37.978Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -6066,10 +7110,10 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "9c43602d2e6295db813e418b82c7f00b3081b58dc53f046a197526ea0f0b37cd",
+        "pngSha256": "ed5554ff91f42bc3dbd0caa6b6ab0c0398c9a39e7e7d34116fb073f137c3cae5",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
@@ -6082,8 +7126,8 @@
         "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
       ],
       "stateNotes": [
-        "상단 검색·추천 커버 행·계속 듣기 카드·새 에피소드·하단 탐색이 노출된다. 제목과 요약 및 재생/댓글 제어가 겹치지 않는다.",
-        "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+        "추천 프로그램·계속 듣기 두 줄 제목·새 에피소드와 하단 탐색 노출. 제목/요약/커버/제어 간 새 겹침 없음.",
+        "원본 왼쪽·새 Note9 오른쪽 전체 pair 직접 시각 검토. 정지 상태 판정이며 실제 음원 재생·모션 성능 검증이 아니다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -6146,48 +7190,127 @@
             "커버 이미지와 카드 표면이 표시되고 하단 재생·댓글 버튼이 읽힘",
             "정지 화면의 시각 비교이며 탐색·오디오 재생 성능 판정은 아님"
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/podcast-home.png",
+          "capture": {
+            "screen": "podcast-home",
+            "route": "/podcasts",
+            "actual": "podcast-home.png",
+            "capturedAt": "2026-10-30T20:33:09.790Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "9c43602d2e6295db813e418b82c7f00b3081b58dc53f046a197526ea0f0b37cd",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "주요 이상 없음",
+          "findings": [],
+          "stateNotes": [
+            "상단 검색·추천 커버 행·계속 듣기 카드·새 에피소드·하단 탐색이 노출된다. 제목과 요약 및 재생/댓글 제어가 겹치지 않는다.",
+            "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+          ],
+          "reviewedAt": "2026-10-30T20:35:28.563Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/podcast-home.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:35:28.563Z",
+      "reviewedAt": "2026-10-30T20:59:15.527Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/podcast-home.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/podcast-home.png",
         "xmlError": null
+      },
+      "resolvedFindings": [],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 0
       }
     },
     {
@@ -6204,14 +7327,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/podcast-player.png",
+      "actual": "captures/2026-10-31-findings-fixes/podcast-player.png",
       "route": "/podcast-player",
       "theme": "dark",
       "capture": {
         "screen": "podcast-player",
         "route": "/podcast-player",
         "actual": "podcast-player.png",
-        "capturedAt": "2026-10-30T20:33:16.538Z",
+        "capturedAt": "2026-10-30T20:57:45.189Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -6225,28 +7348,15 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "fcf1b8443b494b2bd4f60971a337c5f74c30cda10513d84334f69ee5649e2240",
+        "pngSha256": "491b5cbf680462a42a4fae9f5c7aa7a7965f3b38823a37dfb03d88cb52bdf09e",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
-      "qaResult": "차이 있음",
-      "findings": [
-        {
-          "priority": "P3",
-          "region": "커버 기반 블러 배경과 대본 표면",
-          "expected": "원본의 주황색 왼쪽·청록색 오른쪽 대비가 있는 커버 기반 배경을 유지한다.",
-          "observed": "새 Note9 캡처의 대본 배경은 갈색·연두색 영역이 넓고 오른쪽 청록색 대비가 약해 원본보다 탁하다. 대본과 제어는 읽히며 가림은 없다.",
-          "impact": "원본의 밝은 유리 표면과 색 분리 인상이 약해진다.",
-          "suggestion": "Android 결과를 기준으로 커버 크롭·블러와 오버레이 농도를 대조해 보정한다.",
-          "evidence": [
-            "references/podcast-player.png",
-            "captures/2026-10-31-full-audit/podcast-player.png"
-          ]
-        }
-      ],
+      "qaResult": "주요 이상 없음",
+      "findings": [],
       "intentionalDifferences": [
         "한국어 대본 줄바꿈과 화면 높이에 따른 대본 영역",
         "00:25/10:25 값에 맞춘 진행 핸들 위치; 원본의 중간 핸들 위치와 다름",
@@ -6255,8 +7365,8 @@
         "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
       ],
       "stateNotes": [
-        "셰익스피어 에피소드·커버·날짜·대본·진행선·재생 제어·기사 툴바 대응. 재생 위치 예시는 00:25이며 실제 재생 확인은 아니다.",
-        "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+        "기본 shakespeare 에피소드·정지·25초. 대본·탐색·재생 제어·하단 툴바 및 Android 시스템 바 노출.",
+        "원본 왼쪽·새 Note9 오른쪽 전체 pair 직접 시각 검토. 정지 상태 판정이며 실제 음원 재생·모션 성능 검증이 아니다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -6331,48 +7441,159 @@
             "/podcast-player; 셰익스피어 에피소드 커버·메타데이터·대본·하단 조작과 툴바 대응",
             "실제 음원·대본 동기화·재생 기능은 미검증"
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/podcast-player.png",
+          "capture": {
+            "screen": "podcast-player",
+            "route": "/podcast-player",
+            "actual": "podcast-player.png",
+            "capturedAt": "2026-10-30T20:33:16.538Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "fcf1b8443b494b2bd4f60971a337c5f74c30cda10513d84334f69ee5649e2240",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "차이 있음",
+          "findings": [
+            {
+              "priority": "P3",
+              "region": "커버 기반 블러 배경과 대본 표면",
+              "expected": "원본의 주황색 왼쪽·청록색 오른쪽 대비가 있는 커버 기반 배경을 유지한다.",
+              "observed": "새 Note9 캡처의 대본 배경은 갈색·연두색 영역이 넓고 오른쪽 청록색 대비가 약해 원본보다 탁하다. 대본과 제어는 읽히며 가림은 없다.",
+              "impact": "원본의 밝은 유리 표면과 색 분리 인상이 약해진다.",
+              "suggestion": "Android 결과를 기준으로 커버 크롭·블러와 오버레이 농도를 대조해 보정한다.",
+              "evidence": [
+                "references/podcast-player.png",
+                "captures/2026-10-31-full-audit/podcast-player.png"
+              ]
+            }
+          ],
+          "stateNotes": [
+            "셰익스피어 에피소드·커버·날짜·대본·진행선·재생 제어·기사 툴바 대응. 재생 위치 예시는 00:25이며 실제 재생 확인은 아니다.",
+            "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+          ],
+          "reviewedAt": "2026-10-30T20:35:28.564Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/podcast-player.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:35:28.564Z",
+      "reviewedAt": "2026-10-30T20:59:15.527Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/podcast-player.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/podcast-player.png",
         "xmlError": null
+      },
+      "resolvedFindings": [
+        {
+          "priority": "P3",
+          "region": "커버 기반 블러 배경과 대본 표면",
+          "expected": "원본의 주황색 왼쪽·청록색 오른쪽 대비가 있는 커버 기반 배경을 유지한다.",
+          "observed": "새 Note9 캡처의 대본 배경은 갈색·연두색 영역이 넓고 오른쪽 청록색 대비가 약해 원본보다 탁하다. 대본과 제어는 읽히며 가림은 없다.",
+          "impact": "원본의 밝은 유리 표면과 색 분리 인상이 약해진다.",
+          "suggestion": "Android 결과를 기준으로 커버 크롭·블러와 오버레이 농도를 대조해 보정한다.",
+          "evidence": [
+            "references/podcast-player.png",
+            "captures/2026-10-31-full-audit/podcast-player.png"
+          ],
+          "status": "해결",
+          "resolvedAt": "2026-10-30T20:59:15.527Z",
+          "resolution": "이전 캡처의 갈색·연두 혼합이 줄고 대본 왼쪽 주황/오른쪽 청록 색 영역이 분리된다. 동일 에피소드 커버가 헤더·배경에 이어지며 대본과 제어가 보인다.",
+          "before": "captures/2026-10-31-full-audit/podcast-player.png",
+          "after": "captures/2026-10-31-findings-fixes/podcast-player.png",
+          "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+        }
+      ],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 1
       }
     },
     {
@@ -6389,14 +7610,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/podcast-home-mini-player-bottom.png",
+      "actual": "captures/2026-10-31-findings-fixes/podcast-home-mini-player-bottom.png",
       "route": "/podcasts?mini=1",
       "theme": "dark",
       "capture": {
         "screen": "podcast-home-mini-player-bottom",
         "route": "/podcasts?mini=1",
         "actual": "podcast-home-mini-player-bottom.png",
-        "capturedAt": "2026-10-30T20:33:23.637Z",
+        "capturedAt": "2026-10-30T20:57:52.637Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -6410,28 +7631,15 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "31220102f2e05092a5c3efe3ac403ae7730c2c085ffc513ef8f65879b49eb4f4",
+        "pngSha256": "e14d20f5e21123ad78f25588ca36407ce47dfad8b6a62fb945af8bbca329d61c",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
-      "qaResult": "차이 있음",
-      "findings": [
-        {
-          "priority": "P3",
-          "region": "계속 듣기 카드의 한 줄 제목과 요약 사이",
-          "expected": "한 줄 한국어 제목 다음에 요약이 자연스럽게 이어진다.",
-          "observed": "“미국을 바꾼 1977년 전국 여성 회의”가 한 줄로 끝나지만 요약 앞에 두 번째 제목 줄 공간이 남는다. EpisodeRow의 제목 height:48·lineHeight:24 고정과 일치한다.",
-          "impact": "짧은 제목에서 제목과 설명의 연결감이 약해지고 정보 묶음이 느슨해진다. 제어 가림은 없다.",
-          "suggestion": "EpisodeRow 제목 높이를 실제 줄 수에 맞추고 카드/목록 전체의 간격과 터치 영역은 별도로 유지한다.",
-          "evidence": [
-            "references/podcast-home-mini-player-bottom.png",
-            "captures/2026-10-31-full-audit/podcast-home-mini-player-bottom.png"
-          ]
-        }
-      ],
+      "qaResult": "주요 이상 없음",
+      "findings": [],
       "intentionalDifferences": [
         "원본 일시정지 아이콘 대신 실제 정지 상태의 재생 아이콘이 표시됨",
         "원본의 하단 홈 인디케이터 대신 Android 시스템 탐색 영역을 따로 확보함",
@@ -6440,8 +7648,8 @@
         "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
       ],
       "stateNotes": [
-        "하단 미니 플레이어가 열린 초기 상태. 앱 탐색·미니 플레이어·Android 시스템 탐색 영역이 구분된다. 정지 아이콘과 원본의 재생 중 아이콘은 상태 차이다.",
-        "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+        "mini=1 초기 위치. 계속 듣기는 여성 회의, 미니 플레이어는 shakespeare 에피소드로 원래 상태를 유지.",
+        "원본 왼쪽·새 Note9 오른쪽 전체 pair 직접 시각 검토. 정지 상태 판정이며 실제 음원 재생·모션 성능 검증이 아니다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -6503,48 +7711,159 @@
             "/podcasts?mini=1; 하단 탐색 아래 미니 플레이어와 OS 탐색 영역이 구분되고 서로 겹치지 않음",
             "미니 커버·제목·10초 이동·재생 버튼 노출 확인. 실제 재생 유지나 펼침 모션은 미검증"
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/podcast-home-mini-player-bottom.png",
+          "capture": {
+            "screen": "podcast-home-mini-player-bottom",
+            "route": "/podcasts?mini=1",
+            "actual": "podcast-home-mini-player-bottom.png",
+            "capturedAt": "2026-10-30T20:33:23.637Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "31220102f2e05092a5c3efe3ac403ae7730c2c085ffc513ef8f65879b49eb4f4",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "차이 있음",
+          "findings": [
+            {
+              "priority": "P3",
+              "region": "계속 듣기 카드의 한 줄 제목과 요약 사이",
+              "expected": "한 줄 한국어 제목 다음에 요약이 자연스럽게 이어진다.",
+              "observed": "“미국을 바꾼 1977년 전국 여성 회의”가 한 줄로 끝나지만 요약 앞에 두 번째 제목 줄 공간이 남는다. EpisodeRow의 제목 height:48·lineHeight:24 고정과 일치한다.",
+              "impact": "짧은 제목에서 제목과 설명의 연결감이 약해지고 정보 묶음이 느슨해진다. 제어 가림은 없다.",
+              "suggestion": "EpisodeRow 제목 높이를 실제 줄 수에 맞추고 카드/목록 전체의 간격과 터치 영역은 별도로 유지한다.",
+              "evidence": [
+                "references/podcast-home-mini-player-bottom.png",
+                "captures/2026-10-31-full-audit/podcast-home-mini-player-bottom.png"
+              ]
+            }
+          ],
+          "stateNotes": [
+            "하단 미니 플레이어가 열린 초기 상태. 앱 탐색·미니 플레이어·Android 시스템 탐색 영역이 구분된다. 정지 아이콘과 원본의 재생 중 아이콘은 상태 차이다.",
+            "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+          ],
+          "reviewedAt": "2026-10-30T20:35:28.564Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/podcast-home-mini-player-bottom.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:35:28.564Z",
+      "reviewedAt": "2026-10-30T20:59:15.527Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/podcast-home-mini-player-bottom.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/podcast-home-mini-player-bottom.png",
         "xmlError": null
+      },
+      "resolvedFindings": [
+        {
+          "priority": "P3",
+          "region": "계속 듣기 카드의 한 줄 제목과 요약 사이",
+          "expected": "한 줄 한국어 제목 다음에 요약이 자연스럽게 이어진다.",
+          "observed": "“미국을 바꾼 1977년 전국 여성 회의”가 한 줄로 끝나지만 요약 앞에 두 번째 제목 줄 공간이 남는다. EpisodeRow의 제목 height:48·lineHeight:24 고정과 일치한다.",
+          "impact": "짧은 제목에서 제목과 설명의 연결감이 약해지고 정보 묶음이 느슨해진다. 제어 가림은 없다.",
+          "suggestion": "EpisodeRow 제목 높이를 실제 줄 수에 맞추고 카드/목록 전체의 간격과 터치 영역은 별도로 유지한다.",
+          "evidence": [
+            "references/podcast-home-mini-player-bottom.png",
+            "captures/2026-10-31-full-audit/podcast-home-mini-player-bottom.png"
+          ],
+          "status": "해결",
+          "resolvedAt": "2026-10-30T20:59:15.527Z",
+          "resolution": "미국을 바꾼 1977년 전국 여성 회의 제목 바로 아래 요약이 이어져 두 번째 제목 줄의 빈 슬롯이 사라졌다. 계속 듣기 카드 크기·제어와 하단 메뉴·미니 플레이어·Android 안전 영역은 유지된다.",
+          "before": "captures/2026-10-31-full-audit/podcast-home-mini-player-bottom.png",
+          "after": "captures/2026-10-31-findings-fixes/podcast-home-mini-player-bottom.png",
+          "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e"
+        }
+      ],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 1
       }
     },
     {
@@ -6705,6 +8024,11 @@
         "captureHashVerified": true,
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/playlist-player.png",
         "xmlError": null
+      },
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
       }
     },
     {
@@ -6863,6 +8187,11 @@
         "captureHashVerified": true,
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/podcast-discover.png",
         "xmlError": null
+      },
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
       }
     },
     {
@@ -7023,6 +8352,11 @@
         "captureHashVerified": true,
         "reviewEvidence": "updates/2026-10-31-full-audit/pairs/profile-settings.png",
         "xmlError": null
+      },
+      "latestFixReview": {
+        "recaptured": false,
+        "reason": "No targeted finding or shared component impact; prior full-audit evidence preserved",
+        "captureBuildSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f"
       }
     },
     {
@@ -7039,14 +8373,14 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/2026-10-31-full-audit/podcast-show-detail.png",
+      "actual": "captures/2026-10-31-findings-fixes/podcast-show-detail.png",
       "route": "/show?id=loudest",
       "theme": "dark",
       "capture": {
         "screen": "podcast-show-detail",
         "route": "/show?id=loudest",
         "actual": "podcast-show-detail.png",
-        "capturedAt": "2026-10-30T20:33:52.349Z",
+        "capturedAt": "2026-10-30T20:58:00.055Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
@@ -7060,10 +8394,10 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "ce209559b2b88628d9ae5317d5501462cff0a273646870f3cda148d09890eddc",
+        "pngSha256": "271aae00691adb01e7b67126be1ed77d9b74197506fd3c9d1dde18e4607a8716",
         "raw": true,
         "notes": [
-          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+          "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
         ]
       },
       "mappingStatus": "대응",
@@ -7077,8 +8411,8 @@
         "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
       ],
       "stateNotes": [
-        "같은 프로그램 커버·발행사·한국어 제목·최신 에피소드 버튼·커버 기반 배경과 첫 에피소드 대응.",
-        "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+        "loudest 프로그램 상세 초기 위치. 상단 커버·프로그램명·최신 에피소드 버튼·설명과 아래 첫 에피소드 두 줄 제목·요약·제어 노출. 공통 EpisodeRow 변경 후 새 잘림/겹침 없음.",
+        "원본 왼쪽·새 Note9 오른쪽 전체 pair 직접 시각 검토. 정지 상태 판정이며 실제 음원 재생·모션 성능 검증이 아니다."
       ],
       "unverifiedReason": null,
       "previousCaptures": [
@@ -7140,52 +8474,131 @@
             "/show?id=loudest; 같은 커버·발행사·프로그램·최신 에피소드 버튼·커버 기반 배경·에피소드 행 확인",
             "음원 미연결 안내 및 재생 기능은 정지 캡처로 통과 판정하지 않음"
           ]
+        },
+        {
+          "actual": "captures/2026-10-31-full-audit/podcast-show-detail.png",
+          "capture": {
+            "screen": "podcast-show-detail",
+            "route": "/show?id=loudest",
+            "actual": "podcast-show-detail.png",
+            "capturedAt": "2026-10-30T20:33:52.349Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.102:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "ce209559b2b88628d9ae5317d5501462cff0a273646870f3cda148d09890eddc",
+            "raw": true,
+            "notes": [
+              "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+            ]
+          },
+          "captureBuild": {
+            "builtAt": "2026-10-30T20:11:47.841Z",
+            "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+            "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+            "bytes": 53382886,
+            "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+            "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+            "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+            "changed": [
+              "package-lock.json",
+              "src/app/index.tsx"
+            ],
+            "sourceCopyVerifiedAfterBuild": true,
+            "filesVerified": 227,
+            "installed": {
+              "verifiedAt": "2026-10-30T20:11:59.496Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            },
+            "reverified": {
+              "at": "2026-10-30T20:29:53.414Z",
+              "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+              "sourceFiles": 227,
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "adbPort": 5038
+            }
+          },
+          "qaResult": "주요 이상 없음",
+          "findings": [],
+          "stateNotes": [
+            "같은 프로그램 커버·발행사·한국어 제목·최신 에피소드 버튼·커버 기반 배경과 첫 에피소드 대응.",
+            "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+          ],
+          "reviewedAt": "2026-10-30T20:35:28.564Z",
+          "validation": {
+            "kind": "fresh native static visual review",
+            "scope": "this screenshot only",
+            "sourceHashFiles": 227,
+            "installedApkHashVerified": true,
+            "referenceHashVerified": true,
+            "captureHashVerified": true,
+            "reviewEvidence": "updates/2026-10-31-full-audit/pairs/podcast-show-detail.png",
+            "xmlError": null
+          }
         }
       ],
       "captureBuild": {
-        "builtAt": "2026-10-30T20:11:47.841Z",
-        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
-        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-        "bytes": 53382886,
+        "builtAt": "2026-10-30T20:55:34.849Z",
+        "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+        "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "bytes": 53382818,
         "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
-        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
-        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+        "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
         "changed": [
-          "package-lock.json",
-          "src/app/index.tsx"
+          "src/app/_layout.tsx",
+          "src/app/comments.tsx",
+          "src/app/index.tsx",
+          "src/app/notification-settings.tsx",
+          "src/app/onboarding.tsx",
+          "src/ui/ArticleScreen.tsx",
+          "src/ui/CommunityParts.tsx",
+          "src/ui/DesignAudioPlayer.tsx",
+          "src/ui/podcast.tsx"
         ],
         "sourceCopyVerifiedAfterBuild": true,
         "filesVerified": 227,
         "installed": {
-          "verifiedAt": "2026-10-30T20:11:59.496Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "model": "SM-N960N",
-          "serial": "280858a469217ece",
-          "adbPort": 5038
-        },
-        "reverified": {
-          "at": "2026-10-30T20:29:53.414Z",
-          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
-          "sourceFiles": 227,
+          "verifiedAt": "2026-10-30T20:56:14.588Z",
+          "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
           "model": "SM-N960N",
           "serial": "280858a469217ece",
           "adbPort": 5038
         }
       },
-      "reviewedAt": "2026-10-30T20:35:28.564Z",
+      "reviewedAt": "2026-10-30T20:59:15.527Z",
       "validation": {
-        "kind": "fresh native static visual review",
+        "kind": "native post-fix static visual review",
         "scope": "this screenshot only",
         "sourceHashFiles": 227,
         "installedApkHashVerified": true,
         "referenceHashVerified": true,
         "captureHashVerified": true,
-        "reviewEvidence": "updates/2026-10-31-full-audit/pairs/podcast-show-detail.png",
+        "reviewEvidence": "updates/2026-10-31-findings-fixes/pairs/podcast-show-detail.png",
         "xmlError": null
+      },
+      "resolvedFindings": [],
+      "latestFixReview": {
+        "recaptured": true,
+        "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+        "resolved": 0
       }
     }
   ],
-  "updatedAt": "2026-10-30T20:36:58.277Z",
+  "updatedAt": "2026-10-30T21:00:54.710Z",
   "updates": [
     {
       "updatedAt": "2026-10-28T07:30:09.611Z",
@@ -7372,6 +8785,12 @@
       "scope": "all30",
       "description": "동일 Note9 설치본으로 다크30상태 전수 재검 및 HTML 메타데이터 정리",
       "evidence": "updates/2026-10-31-full-audit/audit.json"
+    },
+    {
+      "at": "2026-10-30T21:00:54.710Z",
+      "scope": "P2/P3 10 findings; 14 affected states",
+      "description": "승인 변경을 유지한 시각 결함 수정 및 Note9 재검. 나머지16상태는 이전 전수재검 증거 보존.",
+      "evidence": "updates/2026-10-31-findings-fixes/audit.json"
     }
   ],
   "initialSummary": {
@@ -7421,6 +8840,93 @@
         "findings": 7
       },
       "source": "updates/2026-10-31-full-audit/previous-comparison.json"
+    },
+    {
+      "at": "2026-10-30T20:36:58.277Z",
+      "build": {
+        "builtAt": "2026-10-30T20:11:47.841Z",
+        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+        "bytes": 53382886,
+        "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "changed": [
+          "package-lock.json",
+          "src/app/index.tsx"
+        ],
+        "sourceCopyVerifiedAfterBuild": true,
+        "filesVerified": 227,
+        "installed": {
+          "verifiedAt": "2026-10-30T20:11:59.496Z",
+          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "adbPort": 5038
+        },
+        "reverified": {
+          "at": "2026-10-30T20:29:53.414Z",
+          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+          "sourceFiles": 227,
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "adbPort": 5038
+        }
+      },
+      "summary": {
+        "referenceStates": 30,
+        "captured": 30,
+        "reviewed": 30,
+        "differences": 10,
+        "noMajorIssue": 20,
+        "unverified": 0,
+        "findings": 10
+      },
+      "source": "updates/2026-10-31-findings-fixes/previous-comparison.json"
     }
-  ]
+  ],
+  "latestFixReview": {
+    "at": "2026-10-30T21:00:54.710Z",
+    "summary": {
+      "referenceStates": 30,
+      "captured": 30,
+      "reviewed": 30,
+      "differences": 0,
+      "noMajorIssue": 30,
+      "unverified": 0,
+      "findings": 0,
+      "refreshed": 14,
+      "preserved": 16,
+      "resolved": 10
+    },
+    "apkSha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+    "refreshedScreens": [
+      "home-recent-timeline",
+      "home-world",
+      "onboarding-publishers",
+      "notification-preferences",
+      "article-detail",
+      "article-related-stories",
+      "article-audio-player",
+      "comments-thread",
+      "comments-reply-keyboard",
+      "podcast-player",
+      "podcast-episodes",
+      "podcast-home-mini-player-bottom",
+      "podcast-home",
+      "podcast-show-detail"
+    ],
+    "checks": "updates/2026-10-31-findings-fixes/checks.json",
+    "unverified": [
+      "light",
+      "iOS",
+      "real server authentication",
+      "push delivery",
+      "server comment posting",
+      "new audio playback",
+      "motion quality",
+      "frame-time performance",
+      "latest-build recapture of the other 16 states"
+    ]
+  }
 }

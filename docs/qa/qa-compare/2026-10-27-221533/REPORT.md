@@ -1,3 +1,109 @@
+# Note9 P2·P3 수정 재검 · 2026-10-31
+
+전수 재검에서 발견한 **P2 1건·P3 9건 해결**. 수정·공통 영향 **14상태를 새로 촬영하고 직접 비교**했다. 나머지16상태는 수정 전 전수 재검 캡처·판정을 보존한다. 이번 빌드의30상태 전수 통과를 의미하지 않는다. 잔여 발견 P2 0건·P3 0건.
+
+[기존 비교 HTML](index.html), [검증 근거](updates/2026-10-31-findings-fixes/audit.json), [검사 결과](updates/2026-10-31-findings-fixes/checks.json), [새 캡처](captures/2026-10-31-findings-fixes/manifest.json).
+
+## 변경과 해결 근거
+
+### 해결 · P3 · 기사 하단·관련 기사
+
+- 영역: 기사 마지막 본문과 마무리 문장 사이
+- 재검: 이전 전수 재검 pair와 수정 후 pair를 직접 비교했다. 이전의 본문 뒤 넓은 빈 블록이 사라지고 마무리 문장이 통상 문단 간격으로 이어진다. 관련 기사 3개와 하단 툴바가 모두 보이며 새 겹침은 없다.
+- 근거: [수정 전](captures/2026-10-31-full-audit/article-related-stories-bottom.png), [수정 후](captures/2026-10-31-findings-fixes/article-related-stories-bottom.png)
+
+### 해결 · P3 · 홈·최신 뉴스 타임라인
+
+- 영역: 최신 타임라인 첫 번째 한글 기사 제목과 요약 사이
+- 재검: 수정 후 Note9에서 첫 번째 미·중 무역 기사 제목이 한 줄로 끝나고 바로 아래 두 줄 요약이 이어진다. 이전의 두 번째 제목 줄 예약 공간은 보이지 않는다. 두 번째 두 줄 제목과 이미지, 세 번째 한 줄 제목과 본문도 겹치지 않는다.
+- 근거: [수정 전](captures/2026-10-31-full-audit/home-recent-timeline.png), [수정 후](captures/2026-10-31-findings-fixes/home-recent-timeline.png)
+
+### 해결 · P3 · 홈·세계 뉴스
+
+- 영역: 세계 대표 기사 한글 제목과 요약 사이
+- 재검: 테슬라 이미지 아래 한국어 제목이 한 줄로 표시되고 요약이 일정한 간격으로 이어진다. 두 줄 제목 슬롯 때문에 남던 빈 줄은 보이지 않는다. 주요 뉴스 제목과 세 개 목록, 후속 카드가 자연스럽게 이어진다.
+- 근거: [수정 전](captures/2026-10-31-full-audit/home-world.png), [수정 후](captures/2026-10-31-findings-fixes/home-world.png)
+
+### 해결 · P3 · 온보딩·언론사 팔로우
+
+- 영역: 미선택 상태의 흰 WSJ 언론사 타일 우측 상단 체크박스
+- 재검: WSJ 흰 타일 우측 상단에 어두운 미선택 사각 표면과 밝은 테두리가 선명하게 표시된다. 검정·빨강·파랑 타일의 미선택 상자도 분리되며 선택된 뉴욕타임스·가디언·BBC의 파란 체크와 구분된다.
+- 근거: [수정 전](captures/2026-10-31-full-audit/onboarding-publishers.png), [수정 후](captures/2026-10-31-findings-fixes/onboarding-publishers.png)
+
+### 해결 · P2 · 언론사별 알림 설정
+
+- 영역: 알림 제목 아래 설명 문구
+- 재검: ‘소식을 받을 언론사를 선택하세요’ 설명이 다크 배경 위 회색 보조 텍스트로 읽힌다. 원본의 검정 설명을 그대로 따르지 않고 제품 가독성을 보정했다. 제목·설명·첫 설정 카드가 겹치지 않는다.
+- 근거: [수정 전](captures/2026-10-31-full-audit/notification-preferences.png), [수정 후](captures/2026-10-31-findings-fixes/notification-preferences.png)
+
+### 해결 · P3 · 기사 오디오 플레이어
+
+- 영역: 상단 CNN 배지 형태
+- 재검: 이전 전수 재검의 빨간 정사각형 배지가 수정 후에는 원형으로 클리핑된다. 원본 및 기사 읽기 화면의 원형 배지와 형태가 일치하며 CNN 글자나 옆 언론사 이름이 잘리지 않는다.
+- 근거: [수정 전](captures/2026-10-31-full-audit/article-audio-player.png), [수정 후](captures/2026-10-31-findings-fixes/article-audio-player.png)
+
+### 해결 · P3 · 댓글·답글 목록
+
+- 영역: 댓글 본문과 반응 버튼 사이
+- 재검: 이전 전수 재검 pair와 직접 비교했다. 최상위 댓글 및 첫 답글의 본문 뒤 넓은 빈 공간이 줄고 공감·비공감/댓글 제어가 내용 다음에 이어진다. 두 번째 답글 본문과 반응도 보이며 계층선·들여쓰기가 유지된다.
+- 근거: [수정 전](captures/2026-10-31-full-audit/comments-thread.png), [수정 후](captures/2026-10-31-findings-fixes/comments-thread.png)
+
+### 해결 · P3 · 팟캐스트 에피소드 목록
+
+- 영역: 두 번째 에피소드의 한 줄 제목과 요약 사이
+- 재검: 한 줄 수전 테 카후랑기 킹 제목 바로 다음에 요약이 이어진다. 두 줄 첫 제목도 요약 및 커버·재생/댓글 제어와 겹치지 않는다. 기존 카드 높이와 터치 영역은 유지했다.
+- 근거: [수정 전](captures/2026-10-31-full-audit/podcast-episodes.png), [수정 후](captures/2026-10-31-findings-fixes/podcast-episodes.png)
+
+### 해결 · P3 · 팟캐스트 플레이어
+
+- 영역: 커버 기반 블러 배경과 대본 표면
+- 재검: 이전 캡처의 갈색·연두 혼합이 줄고 대본 왼쪽 주황/오른쪽 청록 색 영역이 분리된다. 동일 에피소드 커버가 헤더·배경에 이어지며 대본과 제어가 보인다.
+- 근거: [수정 전](captures/2026-10-31-full-audit/podcast-player.png), [수정 후](captures/2026-10-31-findings-fixes/podcast-player.png)
+
+### 해결 · P3 · 팟캐스트 홈·하단 미니 플레이어
+
+- 영역: 계속 듣기 카드의 한 줄 제목과 요약 사이
+- 재검: 미국을 바꾼 1977년 전국 여성 회의 제목 바로 아래 요약이 이어져 두 번째 제목 줄의 빈 슬롯이 사라졌다. 계속 듣기 카드 크기·제어와 하단 메뉴·미니 플레이어·Android 안전 영역은 유지된다.
+- 근거: [수정 전](captures/2026-10-31-full-audit/podcast-home-mini-player-bottom.png), [수정 후](captures/2026-10-31-findings-fixes/podcast-home-mini-player-bottom.png)
+
+## 설치본·검증
+
+APK SHA256 `91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e`. 소스227개·빌드 사본 해시 및 Note9 설치 해시 확인. 원본30개/새 캡처14개 해시 검증. 로컬 release 빌드 BUILD SUCCESSFUL in 1m 4s. 제품9파일과 기존 브라우저 검사1파일의 대기 조건을 수정했다.
+
+- lint·typecheck 통과, 단위12/12. 웹 export 및 arm64 release 빌드 통과.
+- 관련 브라우저18개 시나리오 통과. 첫 실행의 기사 오디오 검사는 승인된 이미지 준비 후 전환 중 CNN을 두 화면에서 탐색해 실패했다. 표시된 화면의 대본을 기다리도록 테스트만 수정한 후 해당 파일3개 시나리오 재검을 통과했다. 최초 실패 로그도 보존했다.
+- Note9 SM-N960N / serial280858a469217ece / ADB5038.1080×2220,density420,DPR2.625,글자배율1.0. 촬영 2026. 10. 31. 오전 5:56:14 ~ 2026. 10. 31. 오전 5:58:00 (Asia/Seoul).
+- 사용자 데이터·선택 유지. 관련 기사는 관찰한 스크롤 영역을 실제3회 스와이프해 하단을 맞췄고, 답글은 실제 Android 키보드를 열어 촬영했다. 게시하지 않았다. 크롭·마스킹·비율 강제 변환·픽셀 일치율 없음.
+
+## 유지한 승인 변경
+
+소개 제목·두 줄 로고 이동·관심 카드54dp·카테고리 이모지 제거·고정 주제와 밑줄·72dp 홈 탐색·추가 기사·인기 두 열 폭·피드 카드 크기와 하단 화살표·이전 카드 복귀 모션·WebP·이미지 준비 후 전환·로그인 원형 눌림·자동 홈 전환·Android 안전 영역을 유지했다. 이번 변경은 해당 흐름이나 공통 전환 엔진을 수정하지 않았다.
+
+## 미검증과 보존 상태
+
+라이트·iOS·실제 서버 인증/푸시/댓글 게시·새 음원 재생·모션 품질·프레임 성능은 이번 검증 범위 밖이다. 아래16상태는 이전 전수 재검 설치본 `c5913d1f74d3`의 보존 증거이며 새 설치본 검증으로 표시하지 않는다.
+
+- 추천 피드 · /feed?tab=for-you
+- 홈·인기 뉴스 그리드 · /?view=grid
+- 홈·인기 뉴스 대표 카드 · /
+- 온보딩·시작 · /welcome
+- 온보딩·관심 주제 선택 · /onboarding?step=interests
+- 팔로잉 피드 · /feed?tab=following
+- 온보딩·피드 생성 중 · /onboarding?step=building&preview=true
+- 읽기 설정 바텀시트 · /reading-settings
+- 로그인 · /sign-in
+- 주제 순서·표시 편집 · /topics
+- 검색·인기 검색어 · /search
+- 홈·스포츠 · /?view=sports
+- 알림·빈 상태 · /notifications
+- 재생목록·플레이어 · /playlist
+- 팟캐스트·새 프로그램 탐색 · /shows
+- 프로필·설정 · /settings
+
+---
+
+# 수정 전 전수 재검 및 과거 이력 보존
+
 # Note9 다크30개 상태 전수 재검 · 2026-10-31
 
 새 캡처 30/30, 직접 시각 검토 30/30. 차이 있음 10, 주요 이상 없음 20, 미검증 0. P1 0, P2 1, P3 9. 앱 코드 변경 없음.

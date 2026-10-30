@@ -1,0 +1,61 @@
+
+Running 15 tests using 1 worker
+
+(node:29884) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 test\browser\article-design.spec.ts:3:5 › 기사 저장은 새로고침 후 유지되고 같은 기사 댓글로 이동한다 (1.3s)
+  x   2 test\browser\article-design.spec.ts:14:5 › 기사 오디오는 해당 기사 문맥을 유지하고 없는 음원을 재생하지 않는다 (1.2s)
+(node:13080) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  3 test\browser\article-design.spec.ts:30:5 › 선택한 팟캐스트의 제목·시간·저장·댓글이 같은 에피소드를 가리킨다 (744ms)
+  ok  4 test\browser\home-category-slide.spec.ts:34:7 › category hot to recent slides opaque pages in order while the header stays fixed (1.3s)
+  ok  5 test\browser\home-category-slide.spec.ts:34:7 › category recent to hot slides opaque pages in order while the header stays fixed (1.3s)
+  ok  6 test\browser\home-category-slide.spec.ts:34:7 › category hot to world slides opaque pages in order while the header stays fixed (1.3s)
+  ok  7 test\browser\home-category-slide.spec.ts:59:5 › rapid category choices settle on the latest request with one interactive page (1.7s)
+  ok  8 test\browser\home-category-slide.spec.ts:78:5 › reduced motion changes categories immediately without off-center frames (1.3s)
+  ok  9 test\browser\home-category-slide.spec.ts:87:5 › category pages preserve vertical scrolling and their horizontal news strip (1.2s)
+  ok 10 test\browser\home-category-slide.spec.ts:110:7 › an active category slide settles safely after resize (1.7s)
+  ok 11 test\browser\home-category-slide.spec.ts:110:7 › an active category slide settles safely after live reduced motion (897ms)
+  ok 12 test\browser\home-grid-width.spec.ts:4:7 › popular grid fills 375dp with two equal cards and keeps article navigation (687ms)
+  ok 13 test\browser\home-grid-width.spec.ts:4:7 › popular grid fills 412dp with two equal cards and keeps article navigation (679ms)
+  ok 14 test\browser\podcasts.spec.ts:5:5 › podcast discovery preserves program identity and reports unavailable audio (1.1s)
+  ok 15 test\browser\podcasts.spec.ts:27:5 › playlist handle reorders and removal persists without playing unrelated audio (2.1s)
+
+
+  1) test\browser\article-design.spec.ts:14:5 › 기사 오디오는 해당 기사 문맥을 유지하고 없는 음원을 재생하지 않는다 ─────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('CNN', { exact: true })
+    Expected: visible
+    Error: strict mode violation: getByText('CNN', { exact: true }) resolved to 2 elements:
+        1) <div dir="auto" class="css-146c3p1">CNN</div> aka getByTestId('design-article-scroll').getByText('CNN')
+        2) <div dir="auto" class="css-146c3p1">CNN</div> aka getByTestId('screen-staged').getByText('CNN')
+
+    Call log:
+      - Expect "toBeVisible" getByText('CNN', { exact: true }) with timeout 5000ms
+      - waiting for getByText('CNN', { exact: true })
+
+
+      18 |   await page.getByRole("button", { name: "기사 듣기", exact: true }).click();
+      19 |   await expect(page).toHaveURL(/\/article-player$/);
+    > 20 |   await expect(page.getByText("CNN", { exact: true })).toBeVisible();
+         |                                                        ^
+      21 |   await expect(page.getByTestId("design-player-transcript")).toBeVisible();
+      22 |   await page.getByRole("button", { name: "재생", exact: true }).click();
+      23 |   await expect(page.getByRole("alert")).toContainText("오디오가 아직 연결되어 있지 않습니다");
+        at D:\Github\Briefly\client\test\browser\article-design.spec.ts:20:56
+
+    Error Context: test-results\article-design-기사-오디오는-해당-기사-문맥을-유지하고-없는-음원을-재생하지-않는다\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\article-design-기사-오디오는-해당-기사-문맥을-유지하고-없는-음원을-재생하지-않는다\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\article-design-기사-오디오는-해당-기사-문맥을-유지하고-없는-음원을-재생하지-않는다\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    test\browser\article-design.spec.ts:14:5 › 기사 오디오는 해당 기사 문맥을 유지하고 없는 음원을 재생하지 않는다 ──────────────
+  14 passed (21.4s)

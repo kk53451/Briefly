@@ -1,0 +1,86 @@
+
+> briefly-client@0.1.0 test
+> tsx --test test/*.test.ts
+
+TAP version 13
+# Subtest: audio belongs to the same edition/revision and exactly covers all issues
+ok 1 - audio belongs to the same edition/revision and exactly covers all issues
+  ---
+  duration_ms: 1.0213
+  type: 'test'
+  ...
+# Subtest: wrong revision, duplicate IDs, gaps, overlap and invalid times are rejected
+ok 2 - wrong revision, duplicate IDs, gaps, overlap and invalid times are rejected
+  ---
+  duration_ms: 0.9293
+  type: 'test'
+  ...
+# Subtest: seek boundaries select the matching issue, including the last sample
+ok 3 - seek boundaries select the matching issue, including the last sample
+  ---
+  duration_ms: 0.3478
+  type: 'test'
+  ...
+# Subtest: spoken text and committed audio cannot silently drift from reading content
+ok 4 - spoken text and committed audio cannot silently drift from reading content
+  ---
+  duration_ms: 6.8373
+  type: 'test'
+  ...
+# Subtest: feed arrows and swipes clamp at first and last card
+ok 5 - feed arrows and swipes clamp at first and last card
+  ---
+  duration_ms: 1.1476
+  type: 'test'
+  ...
+# Subtest: ten cards can be traversed in both directions without wrapping
+ok 6 - ten cards can be traversed in both directions without wrapping
+  ---
+  duration_ms: 1.8126
+  type: 'test'
+  ...
+# Subtest: intentional swipe distance or velocity chooses direction
+ok 7 - intentional swipe distance or velocity chooses direction
+  ---
+  duration_ms: 0.2396
+  type: 'test'
+  ...
+# Subtest: normal movement tracks 1:1 and edge resistance is continuous and bounded
+ok 8 - normal movement tracks 1:1 and edge resistance is continuous and bounded
+  ---
+  duration_ms: 1.6482
+  type: 'test'
+  ...
+# Subtest: regrabbing at either resisted edge preserves the current screen position
+ok 9 - regrabbing at either resisted edge preserves the current screen position
+  ---
+  duration_ms: 0.4747
+  type: 'test'
+  ...
+# Subtest: release uses screen-space velocity, while direction can override midpoint
+ok 10 - release uses screen-space velocity, while direction can override midpoint
+  ---
+  duration_ms: 0.3221
+  type: 'test'
+  ...
+# Subtest: stored playlist retains intentional empty state and rejects unknown or duplicate ids
+ok 11 - stored playlist retains intentional empty state and rejects unknown or duplicate ids
+  ---
+  duration_ms: 2.2301
+  type: 'test'
+  ...
+# Subtest: reorder moves one item and respects both boundaries without mutating input
+ok 12 - reorder moves one item and respects both boundaries without mutating input
+  ---
+  duration_ms: 0.6023
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 472.9178
