@@ -1,0 +1,24 @@
+{
+  "screen": "topics-edit",
+  "route": "/topics",
+  "actual": "topics-edit.png",
+  "capturedAt": "2026-10-30T20:32:01.159Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "7c8693e264ce5cf5bf9a6f0be534b5e9bfe02fa1d4878c191fffaff958ddf7e7",
+  "raw": true,
+  "notes": [
+    "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+  ]
+}

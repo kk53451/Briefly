@@ -1,0 +1,24 @@
+{
+  "screen": "comments-reply-keyboard",
+  "route": "/comments?issue=chatgpt&reply=sample-1",
+  "actual": "comments-reply-keyboard.png",
+  "capturedAt": "2026-10-30T20:32:47.988Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": true,
+  "pngSha256": "3a8732c62a51134970d04029bf8f848c99b1f8921bce09cda56c023bf55219ce",
+  "raw": true,
+  "notes": [
+    "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+  ]
+}

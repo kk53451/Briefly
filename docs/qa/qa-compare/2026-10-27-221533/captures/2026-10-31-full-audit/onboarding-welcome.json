@@ -1,0 +1,25 @@
+{
+  "screen": "onboarding-welcome",
+  "route": "/welcome",
+  "actual": "onboarding-welcome.png",
+  "capturedAt": "2026-10-30T20:30:56.855Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "e531ae4b4531a1f2b12df7ccea66bf887e902306e20b20581a4de5b41f84ee99",
+  "raw": true,
+  "notes": [
+    "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+  ],
+  "xmlError": ""
+}

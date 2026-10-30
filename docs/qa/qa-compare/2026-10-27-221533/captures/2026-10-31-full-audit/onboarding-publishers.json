@@ -1,0 +1,24 @@
+{
+  "screen": "onboarding-publishers",
+  "route": "/onboarding?step=publishers",
+  "actual": "onboarding-publishers.png",
+  "capturedAt": "2026-10-30T20:31:18.538Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "57ea34ad0cb070934c656868df0e56444f16c5e168bdb4b7f6d8731cebd77e95",
+  "raw": true,
+  "notes": [
+    "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+  ]
+}

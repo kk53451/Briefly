@@ -1,0 +1,24 @@
+{
+  "screen": "home-world",
+  "route": "/?view=world",
+  "actual": "home-world.png",
+  "capturedAt": "2026-10-30T20:31:04.587Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "57d948c8b7bac78535557a878a92eba9be8cca6dcc0211b443c299036e3f14b4",
+  "raw": true,
+  "notes": [
+    "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+  ]
+}

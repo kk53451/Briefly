@@ -1,0 +1,24 @@
+{
+  "screen": "search-trending",
+  "route": "/search",
+  "actual": "search-trending.png",
+  "capturedAt": "2026-10-30T20:32:07.852Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "05b0d04ec2f02a0c8b0c8aa719848e354fb50a8f27a24d31ca9b6e8d7ebdfcd8",
+  "raw": true,
+  "notes": [
+    "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+  ]
+}

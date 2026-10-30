@@ -1,0 +1,50 @@
+{
+  "screen": "article-related-stories",
+  "route": "/article?related=1",
+  "actual": "article-related-stories-bottom.png",
+  "capturedAt": "2026-10-30T20:30:13.786Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "215376d49b000050e2b664dfc542d418f59bc42ef9212e71f88721fd832da8a6",
+  "raw": true,
+  "notes": [
+    "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action.",
+    "Three upward swipes within observed article scroll viewport to match reference bottom state."
+  ],
+  "initialCapture": {
+    "screen": "article-related-stories",
+    "route": "/article?related=1",
+    "actual": "article-related-stories.png",
+    "capturedAt": "2026-10-30T20:30:07.149Z",
+    "device": {
+      "model": "SM-N960N",
+      "serial": "280858a469217ece",
+      "endpoint": "192.168.219.102:5556",
+      "adbPort": 5038,
+      "pixelWidth": 1080,
+      "pixelHeight": 2220,
+      "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+      "density": "Physical density: 420",
+      "fontScale": "1.0",
+      "sdk": "29"
+    },
+    "keyboardVisible": false,
+    "pngSha256": "b8459a452b0eb41fb7652e27ad3d55e890473400c0ef4fbfd05b3a20824d8a3f",
+    "raw": true,
+    "notes": [
+      "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action.",
+      "Three upward swipes within observed article scroll viewport to match reference bottom state."
+    ]
+  }
+}

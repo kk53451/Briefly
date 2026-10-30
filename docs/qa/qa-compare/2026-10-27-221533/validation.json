@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-10-30T20:12:18.429Z",
-  "links": 178,
+  "checkedAt": "2026-10-30T20:36:58.454Z",
+  "links": 271,
   "images": 60,
   "groups": 7,
   "states": 30,
@@ -8,15 +8,15 @@
     "referenceStates": 30,
     "captured": 30,
     "reviewed": 30,
-    "differences": 7,
-    "noMajorIssue": 23,
+    "differences": 10,
+    "noMajorIssue": 20,
     "unverified": 0,
-    "findings": 7
+    "findings": 10
   },
   "priorities": {
     "P1": 0,
     "P2": 1,
-    "P3": 6
+    "P3": 9
   },
   "result": "passed"
 }

@@ -1,0 +1,24 @@
+{
+  "screen": "home-sports",
+  "route": "/?view=sports",
+  "actual": "home-sports.png",
+  "capturedAt": "2026-10-30T20:32:14.841Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "3a171e910170eb62bef5b5b7efdfc40e7bacbb783eda2ea8fff3addd26af13b7",
+  "raw": true,
+  "notes": [
+    "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+  ]
+}

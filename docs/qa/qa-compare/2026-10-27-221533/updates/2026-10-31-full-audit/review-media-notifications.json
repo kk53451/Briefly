@@ -1,0 +1,198 @@
+[
+  {
+    "screen": "podcast-home",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 문구·글꼴과 기존 샘플 콘텐츠는 승인된 제품 적응이다.",
+      "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
+    ],
+    "stateNotes": [
+      "상단 검색·추천 커버 행·계속 듣기 카드·새 에피소드·하단 탐색이 노출된다. 제목과 요약 및 재생/댓글 제어가 겹치지 않는다.",
+      "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+    ],
+    "unverifiedReason": null,
+    "reviewedAt": "2026-10-30T20:35:28.563Z"
+  },
+  {
+    "screen": "podcast-home-mini-player-bottom",
+    "mappingStatus": "대응",
+    "qaResult": "차이 있음",
+    "findings": [
+      {
+        "priority": "P3",
+        "region": "계속 듣기 카드의 한 줄 제목과 요약 사이",
+        "expected": "한 줄 한국어 제목 다음에 요약이 자연스럽게 이어진다.",
+        "observed": "“미국을 바꾼 1977년 전국 여성 회의”가 한 줄로 끝나지만 요약 앞에 두 번째 제목 줄 공간이 남는다. EpisodeRow의 제목 height:48·lineHeight:24 고정과 일치한다.",
+        "impact": "짧은 제목에서 제목과 설명의 연결감이 약해지고 정보 묶음이 느슨해진다. 제어 가림은 없다.",
+        "suggestion": "EpisodeRow 제목 높이를 실제 줄 수에 맞추고 카드/목록 전체의 간격과 터치 영역은 별도로 유지한다.",
+        "evidence": [
+          "references/podcast-home-mini-player-bottom.png",
+          "captures/2026-10-31-full-audit/podcast-home-mini-player-bottom.png"
+        ]
+      }
+    ],
+    "intentionalDifferences": [
+      "한국어 문구·글꼴과 기존 샘플 콘텐츠는 승인된 제품 적응이다.",
+      "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
+    ],
+    "stateNotes": [
+      "하단 미니 플레이어가 열린 초기 상태. 앱 탐색·미니 플레이어·Android 시스템 탐색 영역이 구분된다. 정지 아이콘과 원본의 재생 중 아이콘은 상태 차이다.",
+      "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+    ],
+    "unverifiedReason": null,
+    "reviewedAt": "2026-10-30T20:35:28.564Z"
+  },
+  {
+    "screen": "podcast-discover",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 문구·글꼴과 기존 샘플 콘텐츠는 승인된 제품 적응이다.",
+      "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
+    ],
+    "stateNotes": [
+      "프로그램 2열 커버와 상단 제목·뒤로·하단 탐색 대응. 화면 밖 목록은 판정하지 않았다.",
+      "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+    ],
+    "unverifiedReason": null,
+    "reviewedAt": "2026-10-30T20:35:28.564Z"
+  },
+  {
+    "screen": "podcast-show-detail",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 문구·글꼴과 기존 샘플 콘텐츠는 승인된 제품 적응이다.",
+      "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
+    ],
+    "stateNotes": [
+      "같은 프로그램 커버·발행사·한국어 제목·최신 에피소드 버튼·커버 기반 배경과 첫 에피소드 대응.",
+      "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+    ],
+    "unverifiedReason": null,
+    "reviewedAt": "2026-10-30T20:35:28.564Z"
+  },
+  {
+    "screen": "podcast-episodes",
+    "mappingStatus": "대응",
+    "qaResult": "차이 있음",
+    "findings": [
+      {
+        "priority": "P3",
+        "region": "두 번째 에피소드의 한 줄 제목과 요약 사이",
+        "expected": "한 줄 한국어 제목 다음에 요약이 자연스럽게 이어진다.",
+        "observed": "두 번째 “수전 테 카후랑기 킹의 잊힐 뻔한 예술”은 한 줄로 끝나지만 다음 요약 앞에 빈 줄처럼 남는 공간이 보인다. EpisodeRow의 제목 height:48·lineHeight:24 고정과 일치한다.",
+        "impact": "짧은 제목에서 제목과 설명의 연결감이 약해지고 정보 묶음이 느슨해진다. 제어 가림은 없다.",
+        "suggestion": "EpisodeRow 제목 높이를 실제 줄 수에 맞추고 카드/목록 전체의 간격과 터치 영역은 별도로 유지한다.",
+        "evidence": [
+          "references/podcast-episodes.png",
+          "captures/2026-10-31-full-audit/podcast-episodes.png"
+        ]
+      }
+    ],
+    "intentionalDifferences": [
+      "한국어 문구·글꼴과 기존 샘플 콘텐츠는 승인된 제품 적응이다.",
+      "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
+    ],
+    "stateNotes": [
+      "프로그램 제목·3개 샘플 에피소드·발행사·날짜·우측 커버·재생/댓글 행이 보인다. 원본 자체에도 해당 프로그램과 다른 커버의 예시가 있다.",
+      "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+    ],
+    "unverifiedReason": null,
+    "reviewedAt": "2026-10-30T20:35:28.564Z"
+  },
+  {
+    "screen": "podcast-player",
+    "mappingStatus": "대응",
+    "qaResult": "차이 있음",
+    "findings": [
+      {
+        "priority": "P3",
+        "region": "커버 기반 블러 배경과 대본 표면",
+        "expected": "원본의 주황색 왼쪽·청록색 오른쪽 대비가 있는 커버 기반 배경을 유지한다.",
+        "observed": "새 Note9 캡처의 대본 배경은 갈색·연두색 영역이 넓고 오른쪽 청록색 대비가 약해 원본보다 탁하다. 대본과 제어는 읽히며 가림은 없다.",
+        "impact": "원본의 밝은 유리 표면과 색 분리 인상이 약해진다.",
+        "suggestion": "Android 결과를 기준으로 커버 크롭·블러와 오버레이 농도를 대조해 보정한다.",
+        "evidence": [
+          "references/podcast-player.png",
+          "captures/2026-10-31-full-audit/podcast-player.png"
+        ]
+      }
+    ],
+    "intentionalDifferences": [
+      "한국어 문구·글꼴과 기존 샘플 콘텐츠는 승인된 제품 적응이다.",
+      "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
+    ],
+    "stateNotes": [
+      "셰익스피어 에피소드·커버·날짜·대본·진행선·재생 제어·기사 툴바 대응. 재생 위치 예시는 00:25이며 실제 재생 확인은 아니다.",
+      "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+    ],
+    "unverifiedReason": null,
+    "reviewedAt": "2026-10-30T20:35:28.564Z"
+  },
+  {
+    "screen": "playlist-player",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 문구·글꼴과 기존 샘플 콘텐츠는 승인된 제품 적응이다.",
+      "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
+    ],
+    "stateNotes": [
+      "선택 회차와 목록6개·삭제/드래그 제어·진행선·재생 제어·툴바 대응. 초기00:00은 원본00:25와 다른 정지 상태이며 결함으로 판단하지 않았다.",
+      "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+    ],
+    "unverifiedReason": null,
+    "reviewedAt": "2026-10-30T20:35:28.564Z"
+  },
+  {
+    "screen": "notifications-empty",
+    "mappingStatus": "대응",
+    "qaResult": "주요 이상 없음",
+    "findings": [],
+    "intentionalDifferences": [
+      "한국어 문구·글꼴과 기존 샘플 콘텐츠는 승인된 제품 적응이다.",
+      "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
+    ],
+    "stateNotes": [
+      "빈 알림 상태. 일러스트·문구·알림 관리 버튼과 비활성 모두 읽기 제어가 보인다.",
+      "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+    ],
+    "unverifiedReason": null,
+    "reviewedAt": "2026-10-30T20:35:28.564Z"
+  },
+  {
+    "screen": "notification-preferences",
+    "mappingStatus": "대응",
+    "qaResult": "차이 있음",
+    "findings": [
+      {
+        "priority": "P2",
+        "region": "알림 제목 아래 설명 문구",
+        "expected": "다크 모드의 설명 문장은 배경에서 읽을 수 있어야 한다.",
+        "observed": "새 Note9 캡처에서도 “소식을 받을 언론사를 선택하세요”가 검은 글자로 표시되어 어두운 배경과 거의 구분되지 않는다. notification-settings.tsx의 color:\"#000\"과 일치한다. 원본 영문 설명도 저대비여서 원본에서 이어진 제품 가독성 문제다.",
+        "impact": "언론사별 스위치 목적을 설명하는 안내를 읽기 어렵다.",
+        "suggestion": "승인된 다크 모드 보조 텍스트 색을 적용하고 실제 배경 대비를 확인한다.",
+        "evidence": [
+          "references/notification-preferences.png",
+          "captures/2026-10-31-full-audit/notification-preferences.png"
+        ]
+      }
+    ],
+    "intentionalDifferences": [
+      "한국어 문구·글꼴과 기존 샘플 콘텐츠는 승인된 제품 적응이다.",
+      "Note9 Android 상태·탐색 바와 안전 영역, 논리 폭 차이를 원본 iOS 프레임과 구분한다."
+    ],
+    "stateNotes": [
+      "언론사9개 행과 스위치 노출. 전부 꺼진 사용자 설정은 원본의 일부 켜짐과 상태 차이다.",
+      "최신 Note9 다크 정지 캡처와 원본을 직접 대조했다. 실제 오디오·서버 푸시·삭제/재정렬·동적 성능은 미검증이다."
+    ],
+    "unverifiedReason": null,
+    "reviewedAt": "2026-10-30T20:35:28.564Z"
+  }
+]
