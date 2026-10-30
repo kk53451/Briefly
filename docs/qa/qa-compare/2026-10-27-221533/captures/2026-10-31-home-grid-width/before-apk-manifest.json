@@ -1,0 +1,24 @@
+{
+  "builtAt": "2026-10-28T15:44:54.368Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\home-category-fixtures-20261029/briefly-home-category-fixtures-release.apk",
+  "sha256": "926e6126401131c39e2135c98fa6dcd0dda94555f66a26218d44c4c9584764c8",
+  "bytes": 53382886,
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 1m 12s",
+  "sourceFingerprint": "b97db1e589220af68e5c6c202ac850e9e1b674cae23eff328ef88158a377ccdf",
+  "changed": [
+    "src/app/index.tsx",
+    "src/data/feed-catalog.ts"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "filesVerified": 227,
+  "installed": {
+    "verifiedAt": "2026-10-28T15:45:03.800Z",
+    "sha256": "926e6126401131c39e2135c98fa6dcd0dda94555f66a26218d44c4c9584764c8",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  },
+  "baselineVerifiedAt": "2026-10-30T20:08:05.732Z",
+  "installedSha256": "926e6126401131c39e2135c98fa6dcd0dda94555f66a26218d44c4c9584764c8"
+}

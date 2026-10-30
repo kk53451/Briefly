@@ -31,10 +31,10 @@
     "referenceStates": 30,
     "captured": 30,
     "reviewed": 30,
-    "differences": 8,
-    "noMajorIssue": 22,
+    "differences": 7,
+    "noMajorIssue": 23,
     "unverified": 0,
-    "findings": 8
+    "findings": 7
   },
   "conditions": {
     "platform": "Note9 native Android release",
@@ -246,18 +246,18 @@
         "height": 812,
         "dpr": 1
       },
-      "actual": "captures/home-hot-grid.png",
+      "actual": "captures/2026-10-31-home-grid-width/home-hot-grid.png",
       "route": "/?view=grid",
       "theme": "dark",
       "capture": {
         "screen": "home-hot-grid",
         "route": "/?view=grid",
         "actual": "home-hot-grid.png",
-        "capturedAt": "2026-10-27T13:16:51.706Z",
+        "capturedAt": "2026-10-30T20:12:06.785Z",
         "device": {
           "model": "SM-N960N",
           "serial": "280858a469217ece",
-          "endpoint": "192.168.219.101:5556",
+          "endpoint": "192.168.219.102:5556",
           "adbPort": 5038,
           "pixelWidth": 1080,
           "pixelHeight": 2220,
@@ -267,16 +267,75 @@
           "sdk": "29"
         },
         "keyboardVisible": false,
-        "pngSha256": "c3caa67b60263789d392d77dd5a7804cab54193a16f591d68b449556a7377f62",
+        "pngSha256": "0bb4880c26e41e0985de0734910af47916e5db253af7874f1804d468aea3cb01",
         "raw": true,
         "notes": [
-          "Fresh native screenshot; sample content; current preferences preserved.",
-          "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+          "Two equal-width CNN/BBC cards fill the same horizontal boundaries as full-width cards. Only grid card width changed."
         ]
       },
       "mappingStatus": "대응",
-      "qaResult": "차이 있음",
-      "findings": [
+      "qaResult": "주요 이상 없음",
+      "findings": [],
+      "intentionalDifferences": [
+        "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
+        "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
+        "카테고리 이모지 제거는 최신 사용자 승인 변경이다."
+      ],
+      "stateNotes": [
+        "인기 그리드 보기의 초기 위치. 상단 가로 카드·중간 두 열·하단 가로 카드 순서 일치.",
+        "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다.",
+        "2026-10-31 사용자 요청: CNN/BBC 두 카드만 나란히 유지하며 폭을 균등 분배한다. width164 제거·flex1/minWidth0 적용. 위아래 카드와 좌우 경계 일치, 높이270dp·간격12dp·다른 제어/안전 영역 위치 유지."
+      ],
+      "unverifiedReason": null,
+      "previousCaptures": [
+        {
+          "actual": "captures/home-hot-grid.png",
+          "capture": {
+            "screen": "home-hot-grid",
+            "route": "/?view=grid",
+            "actual": "home-hot-grid.png",
+            "capturedAt": "2026-10-27T13:16:51.706Z",
+            "device": {
+              "model": "SM-N960N",
+              "serial": "280858a469217ece",
+              "endpoint": "192.168.219.101:5556",
+              "adbPort": 5038,
+              "pixelWidth": 1080,
+              "pixelHeight": 2220,
+              "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+              "density": "Physical density: 420",
+              "fontScale": "1.0",
+              "sdk": "29"
+            },
+            "keyboardVisible": false,
+            "pngSha256": "c3caa67b60263789d392d77dd5a7804cab54193a16f591d68b449556a7377f62",
+            "raw": true,
+            "notes": [
+              "Fresh native screenshot; sample content; current preferences preserved.",
+              "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+            ]
+          },
+          "findings": [
+            {
+              "priority": "P3",
+              "region": "인기 뉴스의 두 열 카드 행",
+              "expected": "두 카드 행이 위아래 가로 카드와 같은 좌우 콘텐츠 경계에 맞춰진다.",
+              "observed": "Note9의 넓은 논리 화면에서 두 열 카드 행의 오른쪽 끝만 안쪽으로 들어가 오른쪽 여백이 왼쪽보다 커 보인다. 위아래 가로 카드는 오른쪽 경계까지 채운다. src/app/index.tsx의 gridCard 고정 width:164 설정과 일치한다.",
+              "impact": "카드 행의 정렬이 어긋나고 넓어진 화면을 활용하지 못해 제목이 더 좁게 줄바꿈된다.",
+              "suggestion": "두 열 행의 가용 폭을 균등 분배하되 기존 간격과 최소 카드 폭을 유지한다. 375dp 및 Note9 논리 폭에서 함께 비교한다.",
+              "evidence": [
+                "references/home-hot-grid.png",
+                "captures/home-hot-grid.png"
+              ]
+            }
+          ],
+          "stateNotes": [
+            "인기 그리드 보기의 초기 위치. 상단 가로 카드·중간 두 열·하단 가로 카드 순서 일치.",
+            "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
+          ]
+        }
+      ],
+      "resolvedFindings": [
         {
           "priority": "P3",
           "region": "인기 뉴스의 두 열 카드 행",
@@ -287,19 +346,55 @@
           "evidence": [
             "references/home-hot-grid.png",
             "captures/home-hot-grid.png"
-          ]
+          ],
+          "resolvedAt": "2026-10-30T20:12:18.325Z",
+          "resolution": "Fixed164dp width replaced with equal flex columns. Note9 edges and geometry verified.",
+          "resolutionEvidence": "captures/2026-10-31-home-grid-width/layout-verification.json"
         }
       ],
-      "intentionalDifferences": [
-        "한국어 문구·Pretendard/한국어 명조·A 표기와 로컬 샘플 데이터는 승인된 제품 적응으로 분리한다.",
-        "Note9의 Android 상태표시줄·3버튼 내비게이션·안전 영역 및 논리 화면 폭 차이는 원본 iOS 프레임과 구분한다.",
-        "카테고리 이모지 제거는 최신 사용자 승인 변경이다."
-      ],
-      "stateNotes": [
-        "인기 그리드 보기의 초기 위치. 상단 가로 카드·중간 두 열·하단 가로 카드 순서 일치.",
-        "현재 캡처 쌍의 정적 구조·표면·텍스트만 검토했다. 제스처·성능·서버 연동 통과 판정이 아니다."
-      ],
-      "unverifiedReason": null
+      "captureBuild": {
+        "builtAt": "2026-10-30T20:11:47.841Z",
+        "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+        "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+        "bytes": 53382886,
+        "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+        "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+        "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+        "changed": [
+          "package-lock.json",
+          "src/app/index.tsx"
+        ],
+        "sourceCopyVerifiedAfterBuild": true,
+        "filesVerified": 227,
+        "installed": {
+          "verifiedAt": "2026-10-30T20:11:59.496Z",
+          "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "adbPort": 5038
+        }
+      },
+      "validation": {
+        "checkedAt": "2026-10-30T20:12:18.260Z",
+        "lint": "passed",
+        "typecheck": "passed",
+        "webExportRoutes": 80,
+        "browserScenarios": 2,
+        "browserWidthsDp": [
+          375,
+          412
+        ],
+        "browserResult": "passed",
+        "sourceFilesMatched": 227,
+        "productFilesChanged": [
+          "src/app/index.tsx"
+        ],
+        "preexistingLockfileDifference": "Peer/development metadata; existing package versions unchanged.",
+        "installedApkHashVerified": true,
+        "nativeLayoutEvidence": "captures/2026-10-31-home-grid-width/layout-verification.json",
+        "scope": "Only CNN/BBC grid card width; two equal columns, same outer edges as full-width cards, height270dp and gap12dp unchanged.",
+        "performance": "No new frame-time benchmark."
+      }
     },
     {
       "mode": "dark",
@@ -3962,7 +4057,7 @@
       "unverifiedReason": null
     }
   ],
-  "updatedAt": "2026-10-28T15:45:34.320Z",
+  "updatedAt": "2026-10-30T20:12:18.326Z",
   "updates": [
     {
       "updatedAt": "2026-10-28T07:30:09.611Z",
@@ -4136,6 +4231,22 @@
       "video": "captures/2026-10-29-home-category-fixtures/note9-home-tabs.mp4",
       "build": "updates/2026-10-29-home-category-fixtures/apk-manifest.json",
       "verification": "updates/2026-10-29-home-category-fixtures/verification.json"
+    },
+    {
+      "at": "2026-10-30T20:12:18.326Z",
+      "screen": "home-hot-grid",
+      "description": "인기 CNN/BBC 두 열 카드 폭 균등 분배, 오른쪽 잔여 여백 해소",
+      "build": "updates/2026-10-31-home-grid-width/apk-manifest.json",
+      "verification": "updates/2026-10-31-home-grid-width/verification.json"
     }
-  ]
+  ],
+  "initialSummary": {
+    "referenceStates": 30,
+    "captured": 30,
+    "reviewed": 30,
+    "differences": 8,
+    "noMajorIssue": 22,
+    "unverified": 0,
+    "findings": 8
+  }
 }

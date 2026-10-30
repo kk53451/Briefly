@@ -292,3 +292,11 @@ APK SHA-256: 9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8. 2
 - [샘플]/Briefly 샘플 표시를 제거하고 제목·요약·이미지를 다양화했다. 실제 보도 수집이 아닌 로컬 가상 편집 fixture이며 상세 라우트가 연결된다.
 - lint/typecheck·브라우저21건 통과. 모든8개 카테고리의 고유 기사8개·스크롤·마지막 기사 상세 진입 검증. [검증](updates/2026-10-29-home-category-fixtures/verification.json).
 - BUILD SUCCESSFUL in 1m 12s 및 설치APK SHA256 926e6126401131c39e2135c98fa6dcd0dda94555f66a26218d44c4c9584764c8 일치. [Note9 영상](captures/2026-10-29-home-category-fixtures/note9-home-tabs.mp4), [스크롤 캡처](captures/2026-10-29-home-category-fixtures/science-after-scroll.png). 이전 캡처·영상과 다른29개 비교 기록 및 최초 P2/P3 집계 보존. 프레임시간 재계측 없음.
+
+
+## 인기 그리드 두 열 폭 균등 보정 · 2026-10-31
+
+- CNN·BBC 카드의 width164/flexShrink1을 flex1/minWidth0으로 변경했다. 카드2개가 가용 폭을 균등 분배하며 위아래 가로 카드의 좌우 경계와 일치한다. 높이270dp·간격12dp 유지. 제품 수정 파일은 client/src/app/index.tsx 한 개다.
+- lint/typecheck·웹80경로·브라우저2건(375dp/412dp 정렬·간격·높이·상세 진입) 통과. BUILD SUCCESSFUL in 2m 14s. 소스/빌드227개 해시 및 설치 APK SHA256 c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f 일치. [검증](updates/2026-10-31-home-grid-width/verification.json), [설치본](updates/2026-10-31-home-grid-width/apk-manifest.json). 기존 lockfile의 peer/dev 메타데이터 차이는 유지했고 패키지 버전은 바꾸지 않았다.
+- [새 Note9 캡처](captures/2026-10-31-home-grid-width/home-hot-grid.png), [수정 직전](captures/2026-10-31-home-grid-width/before-home-hot-grid.png), [이전 캡처](captures/home-hot-grid.png), [배치 검증](captures/2026-10-31-home-grid-width/layout-verification.json). 헤더/탭/위아래 카드/하단 탐색 위치 일치. 다른29개 화면 기록·원본·기존 캡처는 보존했다.
+- 기존 P3 두 열 카드 정렬 문제1건 해결. 현재 남은 사항 P2 1건/P3 6건. 최초 P2 1건/P3 7건은 이력으로 보존한다. 신규 성능 계측과 iOS 검증은 수행하지 않았다.

@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "screen": "home-hot-grid",
+      "route": "/?view=grid",
+      "actual": "home-hot-grid.png",
+      "capturedAt": "2026-10-30T20:12:06.785Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "0bb4880c26e41e0985de0734910af47916e5db253af7874f1804d468aea3cb01",
+      "raw": true,
+      "notes": [
+        "Two equal-width CNN/BBC cards fill the same horizontal boundaries as full-width cards. Only grid card width changed."
+      ]
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-10-30T20:12:18.260Z",
+  "lint": "passed",
+  "typecheck": "passed",
+  "webExportRoutes": 80,
+  "browserScenarios": 2,
+  "browserWidthsDp": [
+    375,
+    412
+  ],
+  "browserResult": "passed",
+  "sourceFilesMatched": 227,
+  "productFilesChanged": [
+    "src/app/index.tsx"
+  ],
+  "preexistingLockfileDifference": "Peer/development metadata; existing package versions unchanged.",
+  "installedApkHashVerified": true,
+  "nativeLayoutEvidence": "captures/2026-10-31-home-grid-width/layout-verification.json",
+  "scope": "Only CNN/BBC grid card width; two equal columns, same outer edges as full-width cards, height270dp and gap12dp unchanged.",
+  "performance": "No new frame-time benchmark."
+}
