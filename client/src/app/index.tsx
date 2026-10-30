@@ -149,7 +149,7 @@ const styles = StyleSheet.create({
   publisherName: { fontSize: 12, lineHeight: 16, flex: 1 }, meta: { fontSize: 12, lineHeight: 16 },
   heroSummary: { fontSize: 14, lineHeight: 20, color: "rgba(255,255,255,0.7)", height: 64, marginTop: 4 },
   compact: { padding: 12, borderRadius: 16, backgroundColor: "#262626", gap: 12 }, compactContent: { flexDirection: "row", gap: 12, alignItems: "flex-start" }, thumbnail: { width: 72, height: 72, borderRadius: 8 },
-  grid: { paddingTop: 12, paddingHorizontal: 16, gap: 12 }, gridRow: { flexDirection: "row", gap: 12 }, gridCard: { width: 164, flexShrink: 1, height: 270, backgroundColor: "#262626", borderRadius: 16, padding: 12, gap: 12 }, gridImage: { width: "100%", height: 106, borderRadius: 8 },
+  grid: { paddingTop: 12, paddingHorizontal: 16, gap: 12 }, gridRow: { flexDirection: "row", gap: 12 }, gridCard: { flex: 1, minWidth: 0, height: 270, backgroundColor: "#262626", borderRadius: 16, padding: 12, gap: 12 }, gridImage: { width: "100%", height: 106, borderRadius: 8 },
   timeline: { marginLeft: 23, borderLeftWidth: 1, borderLeftColor: "rgba(255,255,255,0.1)", paddingBottom: 16, gap: 16 },
   timelineItem: { paddingTop: 16 }, timelineDot: { position: "absolute", left: -5, top: 22, width: 8, height: 8, borderRadius: 4, backgroundColor: "#73D13D" },
   timelineSummary: { fontSize: 14, lineHeight: 20, marginHorizontal: 16, marginTop: 4 }, eclipseImages: { gap: 8, paddingLeft: 16, marginTop: 12 },
