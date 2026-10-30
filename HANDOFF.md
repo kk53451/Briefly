@@ -2,6 +2,8 @@
 
 > **현재 작업을 이어갈 때는 [2026-10-31 최신 HANDOFF](docs/handoff/2026-10-31-ui-qa.md)를 먼저 읽으세요.** 이번 사용자 요청으로 `D:/Github/Briefly/client/`의 React Native / Expo 앱 작업을 계속했습니다. 아래의 별도 저장소 이전 계획·옛 설치본·디자인 시스템 기록은 과거 이력이며 현재 설치본 정보가 아닙니다.
 
+새 채팅을 시작할 때는 [복사용 시작 프롬프트](docs/handoff/2026-10-31-ui-qa.md#새-채팅용-시작-프롬프트)를 그대로 붙여 넣으면 됩니다.
+
 - 브랜치: `codex/briefly-brand-mobile-revision`, 원격: `origin` (`kk53451/Briefly`). 다른 작업을 포함한 모든 커밋 가능한 변경을 목적별로 정리했습니다. 기존 이력·원본 캡처·승인 변경은 보존했습니다.
 - [기존 비교 HTML](http://127.0.0.1:8780/qa/qa-compare/2026-10-27-221533/index.html#notification-preferences), [보고서](docs/qa/qa-compare/2026-10-27-221533/REPORT.md), [수정 재검 근거](docs/qa/qa-compare/2026-10-27-221533/updates/2026-10-31-findings-fixes/audit.json).
 - 인기 그리드 CNN/BBC 두 열의 폭을 균등하게 맞췄습니다. 이후 다크30상태 전수 재검에서 발견한 **P2 1건·P3 9건을 수정**했습니다. 수정·공통 영향 **14상태를 Note9에서 재촬영**했고 나머지16상태는 이전 전수 재검 증거로 명시해 보존했습니다. 새 설치본30상태 전수 통과를 뜻하지 않습니다.
