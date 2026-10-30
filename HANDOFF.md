@@ -1,4 +1,18 @@
-# Briefly 작업 인계 — 디자인 시스템 0.3
+# Briefly 작업 인계 — Note9 UI QA · 2026-10-31
+
+> **현재 작업을 이어갈 때는 [2026-10-31 최신 HANDOFF](docs/handoff/2026-10-31-ui-qa.md)를 먼저 읽으세요.** 이번 사용자 요청으로 `D:/Github/Briefly/client/`의 React Native / Expo 앱 작업을 계속했습니다. 아래의 별도 저장소 이전 계획·옛 설치본·디자인 시스템 기록은 과거 이력이며 현재 설치본 정보가 아닙니다.
+
+- 브랜치: `codex/briefly-brand-mobile-revision`, 원격: `origin` (`kk53451/Briefly`). 다른 작업을 포함한 모든 커밋 가능한 변경을 목적별로 정리했습니다. 기존 이력·원본 캡처·승인 변경은 보존했습니다.
+- [기존 비교 HTML](http://127.0.0.1:8780/qa/qa-compare/2026-10-27-221533/index.html#notification-preferences), [보고서](docs/qa/qa-compare/2026-10-27-221533/REPORT.md), [수정 재검 근거](docs/qa/qa-compare/2026-10-27-221533/updates/2026-10-31-findings-fixes/audit.json).
+- 인기 그리드 CNN/BBC 두 열의 폭을 균등하게 맞췄습니다. 이후 다크30상태 전수 재검에서 발견한 **P2 1건·P3 9건을 수정**했습니다. 수정·공통 영향 **14상태를 Note9에서 재촬영**했고 나머지16상태는 이전 전수 재검 증거로 명시해 보존했습니다. 새 설치본30상태 전수 통과를 뜻하지 않습니다.
+- 현재 APK: `C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk`. SHA256 `91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e`. 제품 소스 커밋 `6653b357c`, QA 증거 커밋 `c80a6a1c7`. 캡처 당시의 이전 커밋 표기는 촬영 이력으로 유지했습니다.
+- lint·typecheck, 단위12건, 관련 웹 시나리오18건, 웹 export, arm64 release 빌드와 Note9 설치·시각 재검을 확인했습니다. iOS·실서비스 인증/푸시/댓글 게시·새 음원 재생·모션 품질·프레임 성능은 이번 검증 범위 밖입니다.
+- Note9 **SM-N960N / serial `280858a469217ece`만** 사용합니다. 전용 ADB5038·Metro8781·웹8780, 연결 주소는 `client/.expo/note-device.json`에서 읽습니다. S9+·공유 ADB5037·다른 세션 프로세스는 변경하지 않습니다.
+- 다음 작업은 기존 HTML을 보며 사용자 피드백을 받는 것입니다. 새 요청 없이 다른 화면을 일괄 수정하거나 전체 캡처를 반복하지 않습니다. 승인된 카드 크기·하단 화살표·복귀 모션·카테고리 이모지 제거·이미지 준비 후 전환·WebP·Android 안전 영역을 유지합니다.
+
+---
+
+# 과거 인계 보존 — 디자인 시스템 0.3
 
 > **2026-10-29 원본 보존:** 기존 작업 브랜치의 미커밋 코드·UI·디자인 자료를 목적별 커밋으로 보존하는 Git 정리를 진행했습니다. 후속 마이그레이션 작업은 별도 저장소에서 이어갑니다. 현재 폴더의 환경 파일·가상환경·실험 원문·로컬 출력물은 유지하며 공개 커밋에서 제외합니다. [정리 기록](docs/maintenance/original-repository-cleanup-2026-10-29.md)과 [노트북 서버 계획](docs/plans/briefly-home-laptop-server-2026-10-28.md)을 기준으로 저장소 역할과 남은 구현을 구분하세요. 아래 내용은 기존 작업의 인계·검증 기록입니다.
 
