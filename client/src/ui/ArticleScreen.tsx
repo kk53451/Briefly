@@ -40,7 +40,7 @@ export function ArticleScreen({ article, related = [], scrollToRelated = false }
       <View style={styles.lead}><Copy style={body}>{article.paragraphs[0]}</Copy></View>
       <Image source={article.image} contentFit="cover" style={{ width: "100%", height: 217 }} />
       {article.caption && <View style={styles.caption}><Copy style={{ fontSize: 12, lineHeight: 16, color: "#ffffff80" }}>{article.caption}</Copy></View>}
-      {article.paragraphs.slice(1).map((text, i) => <View key={i} style={[styles.paragraph, scrollToRelated && i === 0 && { minHeight: 216 }]}><Copy style={body}>{text}</Copy></View>)}
+      {article.paragraphs.slice(1).map((text, i) => <View key={i} style={styles.paragraph}><Copy style={body}>{text}</Copy></View>)}
       {!!related.length && <View style={styles.related}><View style={{ backgroundColor: prefs.colors.surface, borderRadius: 16, overflow: "hidden" }}>{related.map((item, i) => <MotionPressable key={item.title} accessibilityRole="link" onPress={() => item.href ? router.push(item.href as "/article") : Alert.alert("기사 없음", "이 기사의 본문은 아직 제공되지 않습니다.")} style={[styles.relatedRow, i > 0 && { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: prefs.colors.border }]}><View style={{ flex: 1 }}><Copy weight={600} numberOfLines={3} style={{ fontSize: 16, lineHeight: 24 }}>{item.title}</Copy></View><Image source={item.image} style={{ width: 72, height: 72, borderRadius: 4 }} /></MotionPressable>)}</View></View>}
     </ScrollView>
     <ArticleToolbar onReading={() => setReading(true)} issue={article.id} audioHref={article.audioHref} />

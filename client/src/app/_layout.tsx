@@ -35,7 +35,7 @@ function Shell() {
   const navigation = ["/", "/search", "/feed", "/podcasts", "/shows", "/show", "/episodes", "/settings", "/topics", "/edition", "/issues"].includes(pathname);
   return (
     <View style={[styles.outer, { backgroundColor: colors.canvas }]}>
-    {backdrop && <View pointerEvents="none" style={[StyleSheet.absoluteFill, pathname === "/show" && { bottom: undefined, height: 436 + (Platform.OS === "web" ? 44 : insets.top) }]}><Image source={backdrop} contentFit="cover" blurRadius={50} style={StyleSheet.absoluteFill} /><View style={[StyleSheet.absoluteFill, { backgroundColor: "#00000033" }]} /></View>}
+    {backdrop && <View pointerEvents="none" style={[StyleSheet.absoluteFill, pathname === "/show" && { bottom: undefined, height: 436 + (Platform.OS === "web" ? 44 : insets.top) }]}><Image source={backdrop} contentFit="cover" blurRadius={pathname === "/podcast-player" && Platform.OS === "android" ? 12 : 50} style={StyleSheet.absoluteFill} /><View style={[StyleSheet.absoluteFill, { backgroundColor: "#00000033" }]} /></View>}
     <SafeAreaView
       style={[styles.outer, Platform.OS === "web" && { paddingTop: 44 }]}
       edges={["top", "left", "right"]}

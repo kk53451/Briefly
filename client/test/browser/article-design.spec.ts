@@ -17,8 +17,9 @@ test("기사 오디오는 해당 기사 문맥을 유지하고 없는 음원을 
   await page.goto("/article");
   await page.getByRole("button", { name: "기사 듣기", exact: true }).click();
   await expect(page).toHaveURL(/\/article-player$/);
-  await expect(page.getByText("CNN", { exact: true })).toBeVisible();
-  await expect(page.getByTestId("design-player-transcript")).toBeVisible();
+  const shownPlayer = page.getByTestId("screen-shown");
+  await expect(shownPlayer.getByTestId("design-player-transcript")).toBeVisible();
+  await expect(shownPlayer.getByText("CNN", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "재생", exact: true }).click();
   await expect(page.getByRole("alert")).toContainText("오디오가 아직 연결되어 있지 않습니다");
   await expect(page.getByRole("button", { name: "일시정지", exact: true })).toHaveCount(0);

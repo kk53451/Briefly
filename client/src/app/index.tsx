@@ -108,9 +108,9 @@ function GridNews() {
 function RecentNews() {
   const rows = categoryStories.recent;
   return <View style={styles.timeline}>
-    {rows.map((story, i) => <View key={story.id} style={[styles.timelineItem, { height: [160, 178, 180][i] ?? 160 }]}>
+    {rows.map((story, i) => <View key={story.id} style={styles.timelineItem}>
       <View style={styles.timelineDot} />
-      <Pressable accessibilityRole="link" accessibilityLabel={`${story.title} 읽기`} onPress={() => router.push(story.href)} style={{ paddingHorizontal: 16 }}><Publisher story={story} /><Copy weight={600} style={{ marginTop: 4, height: 48 }} numberOfLines={2}>{story.title}</Copy></Pressable>
+      <Pressable accessibilityRole="link" accessibilityLabel={`${story.title} 읽기`} onPress={() => router.push(story.href)} style={{ paddingHorizontal: 16 }}><Publisher story={story} /><Copy weight={600} style={{ marginTop: 4 }} numberOfLines={2}>{story.title}</Copy></Pressable>
       {i === 1 ? <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.eclipseImages}>{[image.planeMoon, image.airlinePassengers, image.statueOfLiberty, image.planeWindow, image.airlineCabin].map((source, index) => <Image key={index} source={source} style={{ width: 64, height: 64, borderRadius: 8 }} />)}</ScrollView> : <Copy numberOfLines={i === 0 ? 3 : 4} style={styles.timelineSummary}>{story.summary}</Copy>}
     </View>)}
   </View>;
@@ -118,7 +118,7 @@ function RecentNews() {
 function WorldNews() {
   return <View style={{ paddingTop: 11 }}>
     <Pressable accessibilityRole="link" accessibilityLabel={`${news.tesla.title} 읽기`} onPress={() => router.push(news.tesla.href)} style={styles.worldLead}>
-      <Publisher story={news.tesla} /><Image source={news.tesla.image} contentFit="cover" style={styles.worldImage} /><Copy weight={600} style={{ height: 48 }} numberOfLines={2}>{news.tesla.title}</Copy><Copy numberOfLines={3} style={styles.worldSummary}>{news.tesla.summary}</Copy>
+      <Publisher story={news.tesla} /><Image source={news.tesla.image} contentFit="cover" style={styles.worldImage} /><Copy weight={600} numberOfLines={2}>{news.tesla.title}</Copy><Copy numberOfLines={3} style={styles.worldSummary}>{news.tesla.summary}</Copy>
     </Pressable>
     <View style={{ marginTop: 12 }}><Copy weight={600} style={styles.sectionTitle}>주요 뉴스</Copy><View style={styles.headlines}>{headlineTitles.map((title, index) => <View key={title} style={[styles.headline, index > 0 && styles.divider]}><Copy style={{ marginRight: 7 }}>•</Copy><Copy weight={600} style={{ flex: 1 }}>{title}</Copy></View>)}</View></View>
     <View style={{ padding: 16, gap: 12 }}>{categoryStories.world.slice(1).map(story => <CompactCard key={story.id} story={story} />)}</View>
@@ -153,7 +153,7 @@ const styles = StyleSheet.create({
   timeline: { marginLeft: 23, borderLeftWidth: 1, borderLeftColor: "rgba(255,255,255,0.1)", paddingBottom: 16, gap: 16 },
   timelineItem: { paddingTop: 16 }, timelineDot: { position: "absolute", left: -5, top: 22, width: 8, height: 8, borderRadius: 4, backgroundColor: "#73D13D" },
   timelineSummary: { fontSize: 14, lineHeight: 20, marginHorizontal: 16, marginTop: 4 }, eclipseImages: { gap: 8, paddingLeft: 16, marginTop: 12 },
-  worldLead: { height: 324, paddingHorizontal: 16, paddingVertical: 8, gap: 8 }, worldImage: { width: "100%", height: 156, borderRadius: 8 }, worldSummary: { height: 60, fontSize: 14, lineHeight: 20, color: "rgba(255,255,255,0.5)" },
+  worldLead: { paddingHorizontal: 16, paddingVertical: 8, gap: 8 }, worldImage: { width: "100%", height: 156, borderRadius: 8 }, worldSummary: { fontSize: 14, lineHeight: 20, color: "rgba(255,255,255,0.5)" },
   sectionTitle: { height: 28, paddingHorizontal: 16, paddingVertical: 4, fontSize: 14, lineHeight: 20, color: "rgba(255,255,255,0.5)" },
   headlines: { marginHorizontal: 16, marginTop: 8, borderRadius: 16, backgroundColor: "#262626", overflow: "hidden" }, headline: { padding: 8, paddingLeft: 16, flexDirection: "row", minHeight: 64 }, divider: { borderTopWidth: 1, borderTopColor: "rgba(255,255,255,0.1)" },
   leagues: { height: 116, flexDirection: "row", paddingVertical: 8 }, league: { flex: 1, height: 100, borderRadius: 16, alignItems: "center", paddingTop: 12, gap: 12 }, tuning: { width: 44, height: 44, borderRadius: 22, backgroundColor: "#333", alignItems: "center", justifyContent: "center" }, leagueLabel: { fontSize: 14, lineHeight: 20 },

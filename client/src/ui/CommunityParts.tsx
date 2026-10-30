@@ -36,8 +36,8 @@ export function SearchField(props: TextInputProps) {
 export function KitButton({ children, onPress, disabled, style, label }: PropsWithChildren<{ onPress: () => void; disabled?: boolean; style?: ViewStyle; label?: string }>) {
   return <MotionPressable accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ disabled }} disabled={disabled} onPress={onPress} style={[communityStyles.button, { opacity: disabled ? 0.4 : 1 }, style]}>{typeof children === "string" ? <Copy weight={500} style={{ color: "#0F0F10", textAlign: "center" }}>{children}</Copy> : children}</MotionPressable>;
 }
-export function KitCheckbox({ checked }: { checked: boolean }) {
-  return <View style={{ width: 24, height: 24, padding: 2 }}><MotionChange changeKey={checked} distance={0} style={{ flex: 1, borderRadius: 7, borderWidth: checked ? 0 : 1.5, borderColor: kit.border, backgroundColor: checked ? kit.blue : "transparent", alignItems: "center", justifyContent: "center" }}>{checked && <Copy style={{ color: "#000", fontSize: 13, lineHeight: 18 }}>✓</Copy>}</MotionChange></View>;
+export function KitCheckbox({ checked, onImage = false }: { checked: boolean; onImage?: boolean }) {
+  return <View style={{ width: 24, height: 24, padding: 2 }}><MotionChange changeKey={checked} distance={0} style={{ flex: 1, borderRadius: 7, borderWidth: checked ? 0 : 1.5, borderColor: onImage ? kit.secondary : kit.border, backgroundColor: checked ? kit.blue : onImage ? kit.canvas : "transparent", alignItems: "center", justifyContent: "center" }}>{checked && <Copy style={{ color: "#000", fontSize: 13, lineHeight: 18 }}>✓</Copy>}</MotionChange></View>;
 }
 export function KitSwitch({ value, onChange, label, disabled, activeTrackColor = "#061178" }: { value: boolean; onChange: () => void; label: string; disabled?: boolean; activeTrackColor?: string }) {
   const reduceMotion = useMotionPolicy();
