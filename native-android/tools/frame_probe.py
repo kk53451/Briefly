@@ -64,6 +64,13 @@ def main():
             time.sleep(1)
             return subprocess.check_output(command, encoding="utf-8", timeout=30)
 
+    def send_input(gesture):
+        window = shell("dumpsys", "window")
+        focus = next((line for line in window.splitlines() if "mCurrentFocus=" in line), "")
+        if args.package + "/" not in focus:
+            raise RuntimeError(f"Foreground changed before {gesture[0]}; discard this measurement")
+        shell("input", *gesture)
+
     size = re.findall(r"(\d+)x(\d+)", shell("wm", "size"))[-1]
     width, height = map(int, size)
     args.output.mkdir(exist_ok=True, parents=True)
@@ -136,22 +143,22 @@ def main():
             def visible_content():
                 return {(n["text"],n["bounds"]) for n in ui() if n["text"]}
             before = visible_content()
-            shell("input",*gestures[0])
+            send_input(gestures[0])
             time.sleep(.8)
             after = visible_content()
             if not before or not after or before == after:
                 raise RuntimeError(f"{label} gesture did not change visible content")
-            shell("input",*gestures[1])
+            send_input(gestures[1])
             time.sleep(.8)
         if label == "tab-switch":
             first = tap_text(ui(), "피드")
-            shell("input", *first)
+            send_input(first)
             time.sleep(.65)
             feed = ui()
             if not any(n["text"] == "팔로잉" for n in feed):
                 raise RuntimeError("Feed tab was not opened")
             second = tap_text(feed, "홈")
-            shell("input", *second)
+            send_input(second)
             time.sleep(.65)
             if not any(n["text"] == "세계" for n in ui()):
                 raise RuntimeError("Home tab was not restored")
@@ -159,7 +166,7 @@ def main():
         if label in ("home-category","player-sheet"):
             initial = ui()
             first = tap_text(initial,"세계") if label=="home-category" else handle(initial,True)
-            shell("input",*first)
+            send_input(first)
             time.sleep(.8)
             changed = ui()
             labels = {n["text"] for n in changed}
@@ -168,7 +175,7 @@ def main():
             if label=="player-sheet" and not any("BRIEFLY · 024" in title for title in labels):
                 raise RuntimeError("Player failed to collapse onto reader")
             second = tap_text(changed,"최신") if label=="home-category" else handle(changed,False)
-            shell("input",*second)
+            send_input(second)
             time.sleep(.8)
             reverted = ui()
             if label=="home-category" and any(n["text"]=="주요 뉴스" for n in reverted):
@@ -202,7 +209,7 @@ def main():
             for number, gesture in enumerate(gestures):
                 if trial and layer:
                     before = presentation_times(shell("dumpsys", "SurfaceFlinger", "--latency", layer))
-                shell("input",*gesture)
+                send_input(gesture)
                 time.sleep(.65)
                 if trial and label == "tab-switch":
                     stats = shell("dumpsys", "gfxinfo", args.package, "framestats")
