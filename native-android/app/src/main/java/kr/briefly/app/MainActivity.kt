@@ -19,6 +19,7 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.SaveableStateHolder
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Alignment
@@ -27,8 +28,11 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.withTransform
+import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.*
 import androidx.compose.ui.unit.*
@@ -106,14 +110,15 @@ class MainActivity : ComponentActivity() {
         }
         setContent {
             val prefs = remember { getSharedPreferences("briefly", MODE_PRIVATE) }
-            val ready by
-                produceState(false) {
-                    kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
-                        importExpoState(this@MainActivity)
-                    }
-                    value = true
+            val catalog by
+                produceState<BrieflyCatalog?>(null) {
+                    value =
+                        kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                            importExpoState(this@MainActivity)
+                            BrieflyCatalog.load(assets)
+                        }
                 }
-            if (ready) {
+            catalog?.let { loaded ->
                 var mode by remember { mutableStateOf(prefs.getString("mode", "dark")) }
                 DisposableEffect(prefs) {
                     val listener =
@@ -131,12 +136,14 @@ class MainActivity : ComponentActivity() {
                         navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.BLACK),
                     )
                 }
-                BrieflyTheme(dark) {
-                    AppShell(
-                        incomingRoute(intent.data)
-                            ?: if (prefs.getBoolean("onboarded", false)) "/" else "/welcome",
-                        newLink,
-                    )
+                CompositionLocalProvider(LocalCatalog provides loaded) {
+                    BrieflyTheme(dark) {
+                        AppShell(
+                            incomingRoute(intent.data)
+                                ?: if (prefs.getBoolean("onboarded", false)) "/" else "/welcome",
+                            newLink,
+                        )
+                    }
                 }
             }
         }
@@ -212,8 +219,14 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
     var stack by rememberSaveable { mutableStateOf<List<String>>(arrayListOf(initial)) }
     val holder = rememberSaveableStateHolder()
     val route = stack.last()
+    val focusManager = LocalFocusManager.current
     fun change(next: List<String>) {
-        (stack - next.toSet()).forEach(holder::removeState)
+        if ((route == "/" && next.last() == "/feed") || (route == "/feed" && next.last() == "/")) {
+            focusManager.clearFocus()
+        }
+        (stack - next.toSet())
+            .filterNot { removed -> tabs.any { it.first == removed } }
+            .forEach(holder::removeState)
         stack = ArrayList(next)
     }
     val navigate: (String) -> Unit = { dest ->
@@ -254,28 +267,32 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
                 AudioFrame(route, navigate, back) {
                     Column {
                         Box(Modifier.weight(1f)) {
-                            holder.SaveableStateProvider(contentRoute) {
-                                when {
-                                    path in audioRoutes -> AudioScreen(contentRoute, navigate, back)
-                                    path == "/reading-settings" -> {
-                                        NewsScreen("/", navigate, back)
-                                        AccountScreen(contentRoute, navigate, back)
-                                    }
-                                    path in accountRoutes ->
-                                        AccountScreen(contentRoute, navigate, back)
-                                    path in newsRoutes ||
-                                        path.startsWith("/issues/") ||
-                                        path.startsWith("/stories/") ->
-                                        NewsScreen(contentRoute, navigate, back)
-                                    else ->
-                                        Column(Modifier.padding(24.dp)) {
-                                            Text("페이지를 찾을 수 없어요.")
-                                            TextButton(onClick = { navigate("/") }) {
-                                                Text("홈으로 돌아가기")
-                                            }
+                            if (contentRoute == "/" || contentRoute == "/feed") {
+                                NewsTabs(contentRoute, holder, navigate, back)
+                            } else
+                                holder.SaveableStateProvider(contentRoute) {
+                                    when {
+                                        path in audioRoutes ->
+                                            AudioScreen(contentRoute, navigate, back)
+                                        path == "/reading-settings" -> {
+                                            NewsScreen("/", navigate, back)
+                                            AccountScreen(contentRoute, navigate, back)
                                         }
+                                        path in accountRoutes ->
+                                            AccountScreen(contentRoute, navigate, back)
+                                        path in newsRoutes ||
+                                            path.startsWith("/issues/") ||
+                                            path.startsWith("/stories/") ->
+                                            NewsScreen(contentRoute, navigate, back)
+                                        else ->
+                                            Column(Modifier.padding(24.dp)) {
+                                                Text("페이지를 찾을 수 없어요.")
+                                                TextButton(onClick = { navigate("/") }) {
+                                                    Text("홈으로 돌아가기")
+                                                }
+                                            }
+                                    }
                                 }
-                            }
                             if (path in withNavigation && path != "/feed")
                                 NavigationCap(Modifier.align(Alignment.BottomCenter))
                         }
@@ -294,6 +311,43 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
                     .windowInsetsBottomHeight(WindowInsets.navigationBars)
             )
         }
+    }
+}
+
+/** Keep these two frequently crossed tabs composed; unplaced content receives no pointer input. */
+@Composable
+private fun NewsTabs(
+    selected: String,
+    holder: SaveableStateHolder,
+    navigate: (String) -> Unit,
+    back: () -> Unit,
+) {
+    val first = remember { selected }
+    var visitedBoth by remember { mutableStateOf(false) }
+    val showBoth = visitedBoth || first != selected
+    if (showBoth && !visitedBoth) SideEffect { visitedBoth = true }
+    val mounted = if (showBoth) listOf("/", "/feed") else listOf(first)
+    val latestNavigate = rememberUpdatedState(navigate)
+    val latestBack = rememberUpdatedState(back)
+    val onNavigate: (String) -> Unit = remember { { latestNavigate.value(it) } }
+    val onBack: () -> Unit = remember { { latestBack.value() } }
+
+    Layout(
+        modifier = Modifier.fillMaxSize(),
+        content = {
+            mounted.forEach { tab ->
+                key(tab) {
+                    val semantics =
+                        if (tab == selected) Modifier else Modifier.clearAndSetSemantics {}
+                    Box(semantics) {
+                        holder.SaveableStateProvider(tab) { NewsScreen(tab, onNavigate, onBack) }
+                    }
+                }
+            }
+        },
+    ) { children, constraints ->
+        val active = children[mounted.indexOf(selected)].measure(constraints)
+        layout(active.width, active.height) { active.placeRelative(0, 0) }
     }
 }
 

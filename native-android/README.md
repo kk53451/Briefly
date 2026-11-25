@@ -8,12 +8,13 @@ JDK 17, Android SDK Platform 36, Android SDK Build Tools를 설치한 환경에�
 
 ```powershell
 .\gradlew.bat :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug
-.\gradlew.bat :app:assembleBenchmark :app:assembleRelease
+.\gradlew.bat :app:assemblePreview :app:assembleBenchmark :app:assembleRelease
 ```
 
 | 빌드 | 용도 |
 | --- | --- |
 | debug | 기능 검증. 패키지 이름은 기존 Expo Android 앱과 같은 `com.briefly.preview`입니다. |
+| preview | 실기기 사용용. 기존 미리보기 앱 위에 업데이트할 수 있는 서명과 R8 최적화를 적용합니다. |
 | benchmark | 성능 측정. R8 최적화와 로컬 서명을 적용한 `com.briefly.preview.benchmark`를 별도로 설치합니다. |
 | release | 배포 서명이 필요한 최적화 APK를 생성합니다. |
 
@@ -45,4 +46,4 @@ python tools/frame_probe.py --port 5048 --serial emulator-5580 --output build/fr
 
 측정 도구는 예열 후 홈 스크롤, 피드 넘기기, 카테고리 전환, 미니 플레이어 드래그를 실행하고 `gfxinfo framestats` 원문과 요약 JSON을 기록합니다. `FrameCompleted − IntendedVsync`는 프레임 완료 지연을 나타냅니다. 표시 주기의 역수와 프레임 완료 지연은 서로 다른 값입니다. S25+에서 벤치마크 APK를 실행할 때는 실제 활성 디스플레이 모드와 프레임 간격 8.33ms를 결과에서 함께 확인합니다.
 
-[화면 비교 및 60Hz 측정 결과](qa/validation.md)
+[화면 비교 및 에뮬레이터 검증](qa/validation.md) · [Note9 연속 스와이프와 탭 전환 실측](qa/note9-interaction.md)

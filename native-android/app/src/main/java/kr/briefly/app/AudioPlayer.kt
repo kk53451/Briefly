@@ -23,7 +23,6 @@ import androidx.media3.session.*
 import java.util.Locale
 import java.util.concurrent.Executor
 import kotlinx.coroutines.delay
-import org.json.JSONObject
 
 private val artCache =
     object : android.util.LruCache<String, android.graphics.Bitmap>(8 * 1024 * 1024) {
@@ -164,14 +163,8 @@ internal fun EditionPlayer(
 ) {
     val context = LocalContext.current
 
-    val edition = remember {
-        JSONObject(context.assets.open("audio/edition.json").bufferedReader().use { it.readText() })
-    }
-    val manifest = remember {
-        JSONObject(
-            context.assets.open("audio/audio-manifest.json").bufferedReader().use { it.readText() }
-        )
-    }
+    val edition = LocalCatalog.current.edition
+    val manifest = LocalCatalog.current.manifest
     val segments = manifest.getJSONArray("segments")
     val issues = edition.getJSONArray("issues")
     val uri = Uri.parse(route)

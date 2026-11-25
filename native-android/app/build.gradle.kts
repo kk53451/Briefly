@@ -11,9 +11,10 @@ android {
         applicationId = "com.briefly.preview"
         minSdk = 26
         targetSdk = 36
-        versionCode = 2
-        versionName = "0.2.0"
-        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        versionCode = 3
+        versionName = "0.2.1"
+        testInstrumentationRunner = providers.gradleProperty("brieflyTestRunner")
+            .getOrElse("androidx.test.runner.AndroidJUnitRunner")
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
@@ -24,17 +25,18 @@ android {
     if (previewKey.isFile) signingConfigs.getByName("debug").storeFile = previewKey
     buildFeatures { compose = true }
     buildTypes {
-        create("benchmark") {
-            initWith(getByName("release"))
-            isMinifyEnabled = true
-            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
-            applicationIdSuffix = ".benchmark"
-            signingConfig = signingConfigs.getByName("debug")
-            matchingFallbacks += "release"
-        }
         release {
             isMinifyEnabled = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+        }
+        create("preview") {
+            initWith(getByName("release"))
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += "release"
+        }
+        create("benchmark") {
+            initWith(getByName("preview"))
+            applicationIdSuffix = ".benchmark"
         }
     }
 }

@@ -23,7 +23,6 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import org.json.JSONObject
 
 internal data class Show(
     val id: String,
@@ -39,7 +38,6 @@ internal val defaultPlaylist =
 
 @Composable
 fun AudioScreen(route: String, navigate: (String) -> Unit, back: () -> Unit) {
-    val context = androidx.compose.ui.platform.LocalContext.current
     val uri = Uri.parse(route)
     val path = uri.path
     if (path == "/player") {
@@ -50,37 +48,8 @@ fun AudioScreen(route: String, navigate: (String) -> Unit, back: () -> Unit) {
         AudioMotionPreview(navigate, back)
         return
     }
-    val (shows, episodes) =
-        remember {
-            val data =
-                JSONObject(
-                    context.assets.open("audio/catalog.json").bufferedReader().use { it.readText() }
-                )
-            val s = data.getJSONArray("shows")
-            val shows =
-                List(s.length()) {
-                    s.getJSONObject(it).run {
-                        Show(
-                            getString("id"),
-                            getString("title"),
-                            getString("cover"),
-                            getString("publisher"),
-                        )
-                    }
-                }
-            val e = data.getJSONArray("episodes")
-            shows to
-                List(e.length()) {
-                    e.getJSONObject(it).run {
-                        Episode(
-                            getString("id"),
-                            getString("title"),
-                            shows.first { it.id == getString("show") },
-                            getString("summary"),
-                        )
-                    }
-                }
-        }
+    val shows = LocalCatalog.current.shows
+    val episodes = LocalCatalog.current.episodes
     val id = uri.getQueryParameter("id")
     val showId =
         id ?: uri.getQueryParameter("show") ?: if (path == "/episodes") "curiosity" else "loudest"

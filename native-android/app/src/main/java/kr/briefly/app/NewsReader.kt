@@ -132,7 +132,7 @@ internal fun NewsReader(
             if (issue) Text("10월 24일 · 이슈 " + (issues.indexOf(content) + 1) + " / " + issues.size)
             else
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
-                    NewsPhoto(content.optString("logo", "cnn.png"), Modifier.size(20.dp))
+                    NewsThumbnail(content.optString("logo", "cnn.png"), 20.dp)
                     Text("  " + content.optString("publisher"), fontWeight = FontWeight.SemiBold)
                 }
             if (!issue)
@@ -220,7 +220,7 @@ internal fun NewsReader(
                             Modifier.weight(1f),
                             fontWeight = FontWeight.SemiBold,
                         )
-                        NewsPhoto(item.getString("image"), Modifier.size(72.dp))
+                        NewsThumbnail(item.getString("image"), 72.dp)
                     }
                 }
             }
@@ -363,7 +363,7 @@ internal fun NewsComments(uri: Uri, db: JSONObject, back: () -> Unit) {
                                 "milke" -> "memoji-facepalm.png"
                                 else -> "memoji-shushing.webp"
                             }
-                        NewsPhoto(avatar, Modifier.size(36.dp))
+                        NewsThumbnail(avatar, 36.dp)
                         Text(item.getString("author"), fontWeight = FontWeight.SemiBold)
                     }
                     Text(

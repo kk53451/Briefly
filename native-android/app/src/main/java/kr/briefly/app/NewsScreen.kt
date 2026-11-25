@@ -63,24 +63,56 @@ private val bitmaps =
     }
 
 @Composable
-internal fun NewsPhoto(name: String, modifier: Modifier) {
+internal fun NewsPhoto(name: String, modifier: Modifier, thumbnailEdge: Dp = Dp.Unspecified) {
     val assets = LocalContext.current.assets
-    val bitmap by
-        produceState(bitmaps.get(name), name) {
-            value =
-                bitmaps.get(name)
-                    ?: withContext(Dispatchers.IO) {
-                        assets
-                            .open("news/" + name)
-                            .use { BitmapFactory.decodeStream(it).asImageBitmap() }
-                            .also { bitmaps.put(name, it) }
-                    }
+    val edgePx =
+        with(LocalDensity.current) {
+            if (thumbnailEdge == Dp.Unspecified) 0 else thumbnailEdge.roundToPx().coerceAtLeast(1)
         }
+    val cacheKey = if (edgePx == 0) name else "$name:$edgePx"
+    val bitmap =
+        key(cacheKey) {
+                produceState(bitmaps.get(cacheKey)) {
+                    if (value == null)
+                        value =
+                            withContext(Dispatchers.IO) {
+                                val path = "news/$name"
+                                val options = BitmapFactory.Options().apply { inSampleSize = 1 }
+                                if (edgePx > 0) {
+                                    options.inJustDecodeBounds = true
+                                    assets.open(path).use {
+                                        BitmapFactory.decodeStream(it, null, options)
+                                    }
+                                    val shortEdge = minOf(options.outWidth, options.outHeight)
+                                    while (shortEdge / (options.inSampleSize * 2) >= edgePx) {
+                                        options.inSampleSize *= 2
+                                    }
+                                    options.inJustDecodeBounds = false
+                                }
+                                val decoded =
+                                    assets.open(path).use {
+                                        checkNotNull(
+                                            BitmapFactory.decodeStream(it, null, options)
+                                        ) {
+                                            "Invalid bundled image: $path"
+                                        }
+                                    }
+                                decoded.prepareToDraw()
+                                decoded.asImageBitmap().also { bitmaps.put(cacheKey, it) }
+                            }
+                }
+            }
+            .value
     Box(
         modifier.clip(RoundedCornerShape(8.dp)).background(MaterialTheme.colorScheme.surfaceVariant)
     ) {
         bitmap?.let { Image(it, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
     }
+}
+
+@Composable
+internal fun NewsThumbnail(name: String, size: Dp) {
+    NewsPhoto(name, Modifier.size(size), thumbnailEdge = size)
 }
 
 @Composable
@@ -95,19 +127,8 @@ internal fun NewsAction(text: String, action: () -> Unit) {
 
 @Composable
 fun NewsScreen(route: String, navigate: (String) -> Unit, back: () -> Unit) {
-    val context = LocalContext.current
-    val data by
-        produceState<JSONObject?>(null) {
-            value =
-                withContext(Dispatchers.IO) {
-                    context.assets.open("news/catalog.json").bufferedReader().use {
-                        JSONObject(it.readText())
-                    }
-                }
-        }
-    val db = data ?: return
-    val stories =
-        remember(db) { db.getJSONArray("stories").objects().associateBy { it.getString("id") } }
+    val db = LocalCatalog.current.news
+    val stories = LocalCatalog.current.stories
     val uri = remember(route) { Uri.parse(route) }
     val path = uri.path ?: "/"
     when (path) {
@@ -125,7 +146,7 @@ private fun NewsPublisher(story: JSONObject) {
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp),
     ) {
-        NewsPhoto(story.getString("logo"), Modifier.size(24.dp))
+        NewsThumbnail(story.getString("logo"), 24.dp)
         Text(story.getString("publisher"), fontSize = 12.sp, modifier = Modifier.weight(1f))
         Text(story.getString("time"), fontSize = 12.sp)
     }
@@ -161,7 +182,7 @@ private fun NewsCard(
                 maxLines = if (mode == "grid") 4 else 3,
                 overflow = TextOverflow.Ellipsis,
             )
-            if (mode == "compact") NewsPhoto(story.getString("image"), Modifier.size(72.dp))
+            if (mode == "compact") NewsThumbnail(story.getString("image"), 72.dp)
         }
         if (mode == "hero")
             Text(
@@ -363,7 +384,7 @@ private fun NewsHome(
                                                     "airline-cabin",
                                                 )
                                             ) {
-                                                NewsPhoto(it + ".webp", Modifier.size(64.dp))
+                                                NewsThumbnail(it + ".webp", 64.dp)
                                             }
                                         }
                                     else Text(row.getString("summary"), fontSize = 14.sp)
@@ -399,32 +420,42 @@ private fun NewsFeed(
             }
         }
         key(following) {
-            val rows = db.getJSONArray(if (following) "following" else "recommended").strings()
+            val rows =
+                remember(db, following) {
+                    db.getJSONArray(if (following) "following" else "recommended").strings()
+                }
             var index by rememberSaveable { mutableIntStateOf(0) }
             var position by remember { mutableFloatStateOf(index.toFloat()) }
+            val frontIndex by remember {
+                derivedStateOf { kotlin.math.floor(position).toInt().coerceIn(rows.indices) }
+            }
             var moving by remember { mutableStateOf(false) }
             var dragging by remember { mutableStateOf(false) }
+            var settleJob by remember { mutableStateOf<kotlinx.coroutines.Job?>(null) }
+            var dragOrigin by remember { mutableFloatStateOf(position) }
             val animationScope = rememberCoroutineScope()
-            fun settle(direction: Int) {
-                if (!moving) {
-                    val next = (index + direction).coerceIn(rows.indices)
-                    moving = true
+            fun settle(target: Int, cardsPerSecond: Float = 0f) {
+                settleJob?.cancel()
+                val next = target.coerceIn(rows.indices)
+                val distance = abs(next - position)
+                val duration =
+                    (1000f * distance / cardsPerSecond.coerceAtLeast(3.125f))
+                        .toInt()
+                        .coerceIn(80, 320)
+                index = next
+                moving = true
+                settleJob =
                     animationScope.launch {
                         animate(
                             position,
                             next.toFloat(),
                             animationSpec =
-                                tween(
-                                    if (next == index) 200 else 320,
-                                    easing = CubicBezierEasing(.215f, .61f, .355f, 1f),
-                                ),
+                                tween(duration, easing = CubicBezierEasing(.215f, .61f, .355f, 1f)),
                         ) { value, _ ->
                             position = value
                         }
-                        index = next
                         moving = false
                     }
-                }
             }
             BoxWithConstraints(
                 Modifier.fillMaxWidth().weight(1f),
@@ -450,78 +481,77 @@ private fun NewsFeed(
                     Modifier.fillMaxSize()
                         .draggable(
                             orientation = Orientation.Horizontal,
-                            enabled = !moving,
+                            startDragImmediately = moving,
                             state =
                                 rememberDraggableState { delta ->
                                     val atEdge =
-                                        (index == 0 && delta > 0 && position <= 0) ||
-                                            (index == rows.lastIndex &&
-                                                delta < 0 &&
-                                                position >= index)
+                                        (delta > 0 && position <= 0) ||
+                                            (delta < 0 && position >= rows.lastIndex)
                                     position =
                                         (position - delta * (if (atEdge) .2f else 1f) / travel)
-                                            .coerceIn(index - 1f, index + 1f)
+                                            .coerceIn(-.25f, rows.lastIndex + .25f)
                                 },
-                            onDragStarted = { dragging = true },
+                            onDragStarted = {
+                                settleJob?.cancel()
+                                moving = false
+                                dragOrigin = position
+                                dragging = true
+                            },
                             onDragStopped = { velocity ->
                                 dragging = false
-                                val distance = (position - index) * travel
-                                settle(
+                                val distance = (position - dragOrigin) * travel
+                                val direction =
                                     when {
+                                        abs(velocity) > speedThreshold ->
+                                            if (velocity < 0f) 1 else -1
                                         abs(distance) >= distanceThreshold ->
-                                            if (distance > 0) 1 else -1
-                                        abs(velocity) >= speedThreshold ->
-                                            if (velocity < 0) 1 else -1
+                                            if (distance > 0f) 1 else -1
                                         else -> 0
                                     }
-                                )
+                                val target = index + direction
+                                settle(target, abs(velocity) / travel)
                             },
                         ),
                     contentAlignment = Alignment.Center,
                 ) {
                     for (i in
-                        minOf(index + 1, rows.lastIndex) downTo
-                            maxOf(index - 1, 0)) key(rows[i]) {
+                        minOf(frontIndex + 1, rows.lastIndex) downTo maxOf(frontIndex - 1, 0)) key(
+                        rows[i]
+                    ) {
                         val story = stories.getValue(rows[i])
                         val active = i == index
                         Column(
                             Modifier.size(cardWidth, cardHeight)
                                 .then(if (active) Modifier else Modifier.clearAndSetSemantics {})
                                 .graphicsLayer {
-                                    // Rasterize each card once while its translation and rotation change.
+                                    // Rasterize each card once while its translation and rotation
+                                    // change.
                                     compositingStrategy = CompositingStrategy.Offscreen
-                                    val offset = position - index
-                                    val returning = offset < 0 && index > 0
-                                    val previous = i == index - 1
-                                    val turning = if (returning) previous else active
-                                    val progress =
-                                        if (returning) (1 + offset).coerceAtLeast(0f)
-                                        else abs(offset)
+                                    // Derive both cards from the same continuous coordinate, even
+                                    // when a second gesture changes the pending destination.
+                                    val front =
+                                        kotlin.math.floor(position).toInt().coerceIn(rows.indices)
+                                    val offset = position - front
+                                    val turning = i == front
                                     val turn =
-                                        (progress * travel / (size.width / 2f).coerceAtLeast(1f))
+                                        (abs(offset) * travel / (size.width / 2f).coerceAtLeast(1f))
                                             .coerceAtMost(1f)
-                                    val promotion =
-                                        if (returning) progress else (progress * 2).coerceAtMost(1f)
+                                    val promotion = (offset * 2f).coerceIn(0f, 1f)
                                     alpha =
-                                        if (
-                                            active ||
-                                                (returning && previous) ||
-                                                (i == index + 1 && offset > 0)
-                                        )
-                                            1f
-                                        else 0f
+                                        if (turning || (i == front + 1 && offset > 0f)) 1f else 0f
                                     translationX =
-                                        if (turning)
-                                            (if (returning) -progress else -offset) * travel
-                                        else if (previous) -travel else 0f
+                                        when {
+                                            turning -> -offset * travel
+                                            i < front ->
+                                                -travel // Keep the previous card outside the touch
+                                                        // area.
+                                            else -> 0f
+                                        }
                                     translationY =
                                         if (turning) -8.dp.toPx() * turn
                                         else 8.dp.toPx() * (1 - promotion)
                                     rotationZ =
-                                        if (turning)
-                                            -(if (returning || offset >= 0) 1 else -1) *
-                                                angle *
-                                                turn
+                                        if (turning) (if (offset < 0f) angle else -angle) * turn
                                         else 0f
                                     scaleX = if (turning) 1f else .9f + .1f * promotion
                                     scaleY = scaleX
@@ -567,14 +597,14 @@ private fun NewsFeed(
                 OutlinedIconButton(
                     modifier = Modifier.size(52.dp),
                     enabled = !moving && index > 0,
-                    onClick = { settle(-1) },
+                    onClick = { settle(index - 1) },
                 ) {
                     Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, "이전 카드")
                 }
                 OutlinedIconButton(
                     modifier = Modifier.size(52.dp),
                     enabled = !moving && index < rows.lastIndex,
-                    onClick = { settle(1) },
+                    onClick = { settle(index + 1) },
                 ) {
                     Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, "다음 카드")
                 }
@@ -701,7 +731,7 @@ private fun NewsSports(navigate: (String) -> Unit) {
                             .padding(12.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
-                        NewsPhoto(image, Modifier.size(44.dp))
+                        NewsThumbnail(image, 44.dp)
                         Text(label)
                     }
                 }
@@ -727,7 +757,7 @@ private fun NewsSports(navigate: (String) -> Unit) {
                         Text("오늘", fontSize = 12.sp)
                         match.forEach { (label, file) ->
                             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                NewsPhoto(file + ".png", Modifier.size(18.dp))
+                                NewsThumbnail(file + ".png", 18.dp)
                                 Text(label, fontSize = 14.sp)
                             }
                         }
