@@ -32,6 +32,9 @@ class RadioJourneyTest {
             ui.waitUntil(15_000) { ui.onAllNodesWithText("24시간 라디오").fetchSemanticsNodes().isNotEmpty() }
             ui.onNodeWithText("24시간 라디오").performClick()
             ui.waitUntil(15_000) { ui.onAllNodesWithText("하루 편성표").fetchSemanticsNodes().isNotEmpty() }
+            ui.onNodeWithText("내 신청곡").performClick()
+            ui.onNodeWithTag("radio-request-search").assertExists()
+            ui.onNodeWithContentDescription("뒤로").performClick()
             ui.waitUntil(15_000) { ui.onAllNodes(hasText("지금 방송 듣기") and isEnabled()).fetchSemanticsNodes().isNotEmpty() }
             ui.onNodeWithText("지금 방송 듣기").performClick()
             ui.waitUntil(15_000) { ui.onAllNodesWithText("일시정지").fetchSemanticsNodes().isNotEmpty() }
@@ -99,6 +102,10 @@ class RadioJourneyTest {
                 assertEquals(recording.id, ids.getString(0))
                 assertEquals(second.id, ids.getString(1))
                 ui.onNodeWithTag("radio-queue-1").performScrollTo().assert(hasText(second.title))
+                ui.onNodeWithContentDescription("채널 선택").performClick()
+                ui.onNodeWithText("문화").performClick()
+                ui.onNodeWithText("사회 신청 목록에", substring = true).assertDoesNotExist()
+                ui.onNodeWithTag("radio-request-search").assertExists()
             }
         } finally {
             requests.edit().putString(channel.id, original).commit()
