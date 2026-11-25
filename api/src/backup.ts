@@ -4,8 +4,9 @@ import { pathToFileURL } from 'node:url';
 import Database from 'better-sqlite3';
 import { openDatabase, type Db } from './db.js';
 
-const tables = ['user', 'session', 'news_cards', 'headlines', 'podcasts', 'bookmarks', 'jobs', 'publications'] as const;
 function counts(db: Db) {
+  const tables = ['user', 'session', 'news_cards', 'headlines', 'podcasts', 'bookmarks', 'jobs', 'publications'];
+  if (Number(db.pragma('user_version', { simple: true })) >= 2) tables.push('radio_programs');
   return Object.fromEntries(tables.map(table => [table, (db.prepare(`SELECT count(*) AS n FROM "${table}"`).get() as { n: number }).n]));
 }
 

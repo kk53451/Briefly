@@ -48,11 +48,11 @@ import json
 import logging
 import re
 import sys
-import time
 from datetime import datetime
 from pathlib import Path
 from typing import Dict, List, Optional
 
+from app.services.podcast_transcription import transcribe
 from dotenv import load_dotenv
 load_dotenv()
 
@@ -163,59 +163,6 @@ def load_source_articles_from_supabase(
     except Exception as e:
         logger.warning(f"  ⚠️ news_cards 조회 실패: {e} — source 없이 진행")
         return []
-
-
-# ──────────────────────────────────────────────
-# 전사
-# ──────────────────────────────────────────────
-
-def transcribe(path: Path, model_size: str = "turbo") -> Dict:
-    """faster-whisper 로 MP3 → 한국어 전사. GPU 우선, 실패 시 CPU fallback."""
-    try:
-        from faster_whisper import WhisperModel
-    except ImportError:
-        logger.error(
-            "❌ faster-whisper 미설치. `pip install faster-whisper` 실행하세요."
-        )
-        sys.exit(1)
-
-    logger.info(f"🎙️ 전사 시작: {path.name} (model={model_size})")
-    t0 = time.time()
-
-    try:
-        model = WhisperModel(model_size, device="cuda", compute_type="float16")
-        device_used = "cuda/float16"
-    except Exception as e_cuda:
-        logger.warning(f"  CUDA 로딩 실패({e_cuda.__class__.__name__}) → CPU fallback")
-        model = WhisperModel(model_size, device="cpu", compute_type="int8")
-        device_used = "cpu/int8"
-    load_time = time.time() - t0
-    logger.info(f"  모델 로드: {load_time:.1f}초 ({device_used})")
-
-    t0 = time.time()
-    segments, info = model.transcribe(
-        str(path),
-        language="ko",
-        beam_size=5,
-        word_timestamps=False,
-    )
-    full = [seg.text.strip() for seg in segments]
-    text = "\n".join(full)
-    transcribe_time = time.time() - t0
-
-    logger.info(
-        f"  전사 완료: {len(text)}자, 오디오 {info.duration:.1f}초 "
-        f"({info.duration/60:.1f}분), 전사 소요 {transcribe_time:.1f}초"
-    )
-
-    return {
-        "file": str(path),
-        "text": text,
-        "duration_sec": round(info.duration, 1),
-        "char_count": len(text),
-        "transcribe_sec": round(transcribe_time, 1),
-        "device": device_used,
-    }
 
 
 # ──────────────────────────────────────────────

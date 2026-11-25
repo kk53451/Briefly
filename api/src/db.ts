@@ -13,5 +13,6 @@ export function openDatabase(path: string) {
 
 export function migrateApp(db: Database.Database) {
   db.exec(readFileSync(new URL('../migrations/001-pilot.sql', import.meta.url), 'utf8'));
+  db.exec(readFileSync(new URL('../migrations/002-radio.sql', import.meta.url), 'utf8'));
 }
 export type Db = Database.Database;

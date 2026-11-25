@@ -40,6 +40,7 @@ import androidx.compose.ui.unit.*
 internal val audioRoutes =
     setOf(
         "/podcasts",
+        "/radio",
         "/shows",
         "/show",
         "/episodes",
@@ -86,6 +87,15 @@ internal fun incomingRoute(uri: Uri?): String? {
                 .filter { it.isNotEmpty() }
                 .joinToString("/")
     return path + (uri.encodedQuery?.let { "?$it" } ?: "")
+}
+
+private fun routeForIntent(intent: Intent): String? {
+    if (intent.action != Intent.ACTION_SEND || intent.type != "text/plain") return incomingRoute(intent.data)
+    val text = intent.getCharSequenceExtra(Intent.EXTRA_TEXT)?.take(2048)?.trim()?.toString().orEmpty()
+    if (text.isEmpty()) return null
+    val input = Regex("""https?://[^\s<>]+""", RegexOption.IGNORE_CASE)
+        .find(text)?.value?.trimEnd('.', ',', ')', ']') ?: text
+    return "/radio?request=" + Uri.encode(input)
 }
 
 class MainActivity : ComponentActivity() {
@@ -139,7 +149,7 @@ class MainActivity : ComponentActivity() {
                 CompositionLocalProvider(LocalCatalog provides loaded) {
                     BrieflyTheme(dark) {
                         AppShell(
-                            incomingRoute(intent.data)
+                            routeForIntent(intent)
                                 ?: if (prefs.getBoolean("onboarded", false)) "/" else "/welcome",
                             newLink,
                         )
@@ -152,7 +162,11 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
-        incomingRoute(intent.data)?.let { newLink = (newLink?.first ?: 0) + 1 to it }
+        routeForIntent(intent)?.let {
+            val sequence = (newLink?.first ?: 0) + 1
+            val destination = if (intent.action == Intent.ACTION_SEND) "$it&share=$sequence" else it
+            newLink = sequence to destination
+        }
     }
 }
 

@@ -32,6 +32,16 @@ JDK 17, Android SDK Platform 36, Android SDK Build Tools를 설치한 환경에�
 
 기존 `briefly-preview://` 딥링크를 지원합니다. 예를 들어 `briefly-preview:///issues/music`은 024회의 음악 이슈를 엽니다. 앱에 포함된 024회 녹음은 오프라인 재생, 구간 이동, 화면 꺼짐·백그라운드 재생, 미디어 키를 지원합니다. 외부 프로그램 음원과 인증·푸시·댓글 게시 서비스의 연결 상태는 기존 미리보기와 같습니다.
 
+## 24시간 라디오
+
+팟캐스트 탭에서 **24시간 라디오**를 열거나 `briefly-preview:///radio`로 진입합니다. 채널을 선택해 한국 시각 기준 하루 전체 편성을 살펴본 뒤 들을 수 있습니다. 방송은 화면을 꺼도 계속됩니다. 채널에서 나갔다 다시 청취하면 현재 방송 지점에 합류합니다.
+
+곡명·가수 검색, 유튜브 링크 붙여넣기, Android 공유 메뉴로 신청할 수 있습니다. 확인된 영상 ID는 같은 녹음의 독립 음원에 연결됩니다. 신청곡은 해당 기기와 채널의 다음 음악 순서에만 들어가며, 다음 말 코너는 처음부터 시작합니다.
+
+기본 빌드에는 문화·사회 채널의 024회 편집 샘플과 개발용 간주가 포함됩니다. 운영 채널에는 `-PbrieflyRadioFeedUrl=https://<API 호스트>/v1/radio`를 지정해 APK를 빌드합니다. 앱은 마지막으로 읽은 유효한 편성을 보관합니다. 운영팀은 권리를 확인한 기본 플레이리스트와 신청 가능한 녹음을 카탈로그에서 관리합니다. [라디오 생성·검수·발행](../api/README.md) · [내장 카탈로그](app/src/main/assets/radio/catalog.json)
+
+신청 동작은 `Monkeys Spinning Monkeys` 또는 제작자가 연결한 `https://youtu.be/2eZVbrO6Z1M`으로 확인할 수 있습니다. Kevin MacLeod의 원본 MP3를 작곡가 사이트에서 제공받아 변경 없이 포함했습니다. ISRC는 `USUAN1400011`이며 앱의 **음원 정보**에도 저작자와 이용 조건이 표시됩니다. [원본 음원](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 ## 기기 검증
 
 측정에 사용할 기기의 ADB 서버 포트와 시리얼을 명시합니다. 에뮬레이터 측정에는 이 작업 전용 서버와 AVD를 사용했습니다. Note9 연결은 기존 [기기 운영 지침](../client/AGENTS.md)을 따릅니다.

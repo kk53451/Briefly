@@ -506,6 +506,7 @@ async def _generate_podcast_async(
     instructions_version: str = "v2",
     time_slot: Optional[str] = None,
     briefing_date: Optional[str] = None,
+    instructions: Optional[str] = None,
 ) -> Optional[str]:
     """
     NotebookLM으로 통합 브리핑 팟캐스트를 생성합니다 (async 내부).
@@ -536,7 +537,7 @@ async def _generate_podcast_async(
         from app.utils.date import get_briefing_slot
         time_slot = get_briefing_slot()
 
-    instructions = _build_instructions(
+    instructions = instructions or _build_instructions(
         time_slot=time_slot,
         version=instructions_version,
         briefing_date=briefing_date,

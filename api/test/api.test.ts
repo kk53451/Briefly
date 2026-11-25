@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { after, before, test } from 'node:test';
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { readConfig } from '../src/config.js';
@@ -11,7 +11,16 @@ import { seedFixture } from '../src/seed.js';
 import { backupAndVerify } from '../src/backup.js';
 
 const dir = mkdtempSync(join(tmpdir(), 'briefly-api-'));
-const config = readConfig({ BETTER_AUTH_URL: 'http://localhost:3000', BETTER_AUTH_SECRET: 'test-auth-secret-unique-12345678901234567890', RUNNER_TOKEN: 'test-runner-secret-unique-12345678901234567890', AUDIO_ORIGINS: 'https://audio.example.invalid' });
+const radioCatalog = {
+  channels: [{ id: 'culture', title: '문화', defaultTrackIds: ['theme'], programs: [
+    { id: 'archive', title: '기존 코너', uri: 'asset:///audio/edition-024.mp3', startMs: 0, durationMs: 1000 },
+  ] }],
+  tracks: [{ id: 'theme', title: '시그널', artist: 'Briefly', version: '원곡', uri: 'asset:///radio/theme.mp3',
+    durationMs: 1000, credit: 'Briefly', sourceUrl: '', licenseUrl: '', requestAllowed: false, youtubeIds: [] }],
+};
+const radioPath = join(dir, 'catalog.json');
+writeFileSync(radioPath, JSON.stringify(radioCatalog));
+const config = readConfig({ BETTER_AUTH_URL: 'http://localhost:3000', BETTER_AUTH_SECRET: 'test-auth-secret-unique-12345678901234567890', RUNNER_TOKEN: 'test-runner-secret-unique-12345678901234567890', AUDIO_ORIGINS: 'https://audio.example.invalid', RADIO_CATALOG_PATH: radioPath });
 const db = openDatabase(join(dir, 'test.sqlite'));
 const auth = await createAuth(db, config);
 migrateApp(db);
@@ -148,14 +157,87 @@ test('integrated podcast metadata/audio/version atomicity, allowlisted URL and r
   assert.ok(recent.items.some((items: string[]) => items.includes('금리')));
 });
 
+test('radio rotates only approved channel recordings and preserves its feed on failed or stale publications', async () => {
+  const sha256 = 'a'.repeat(64);
+  const body = { channel: 'culture', date: '2026-10-29', slot: 'AM', format: 'news',
+    publication_id: 'radio-test', title: '문화 뉴스', duration_ms: 30000, version: 1,
+    audio_url: `https://audio.example.invalid/media/${sha256}.mp3`,
+    qc: { decoded: true, broadcast_ready: true, source_fidelity: 4, sha256 } };
+  const post = (value: unknown) => request('/internal/publications/radio', { method: 'POST', internal: true, body: value });
+  const feed = async () => (await request('/v1/radio')).json();
+  assert.deepEqual(await feed(), radioCatalog);
+  assert.equal((await request('/internal/publications/radio', { method: 'POST', body })).status, 401);
+  assert.equal((await post({ ...body, channel: 'missing' })).status, 400);
+  assert.equal((await post({ ...body, qc: { ...body.qc, broadcast_ready: false } })).status, 400);
+  assert.equal((await post({ ...body, qc: { ...body.qc, source_fidelity: 3 } })).status, 400);
+  for (const duration_ms of [999, 86_400_001]) {
+    assert.equal((await post({ ...body, duration_ms })).status, 400);
+  }
+  assert.equal((await post({ ...body, audio_url: 'https://audio.example.invalid/music.mp3' })).status, 400);
+  assert.deepEqual(await feed(), radioCatalog);
+  const first = await post(body);
+  assert.equal(first.status, 200);
+  assert.deepEqual(await (await post(body)).json(), await first.json());
+  assert.equal((await post({ ...body, title: 'changed' })).status, 409);
+  const approved = await feed();
+  assert.deepEqual(approved.channels[0].programs, [
+    { id: 'culture-2026-10-29-AM-news', title: body.title, uri: body.audio_url, startMs: 0, durationMs: 30000 },
+  ]);
+  assert.deepEqual(approved.tracks, radioCatalog.tracks);
+  assert.equal((await post({ ...body, publication_id: 'older', date: '2026-10-28', title: '이전 뉴스' })).status, 200);
+  assert.deepEqual(await feed(), approved);
+  assert.equal((await post({ ...body, publication_id: 'review', version: 2, qc: { ...body.qc, decoded: false } })).status, 400);
+  assert.deepEqual(await feed(), approved);
+  assert.equal((await post({ ...body, publication_id: 'opinion', format: 'opinion', title: '문화 오피니언' })).status, 200);
+  assert.equal((await feed()).channels[0].programs.length, 2);
+});
+
+test('radio refuses malformed catalogs before serving or publishing', async () => {
+  const fixturePath = join(dir, 'invalid-radio.json');
+  const testApp = createApp(db, auth, { ...config, RADIO_CATALOG_PATH: fixturePath });
+  const channel = radioCatalog.channels[0]!, track = radioCatalog.tracks[0]!, clip = channel.programs[0]!;
+  const invalid = [
+    { channels: [] }, { tracks: [] },
+    { channels: [channel, channel] }, { tracks: [track, track] },
+    { channels: [{ ...channel, defaultTrackIds: ['missing'] }] }, { channels: [{ ...channel, defaultTrackIds: [] }] },
+    { channels: [{ ...channel, id: 'bad:id' }] }, { channels: [{ ...channel, programs: [] }] },
+    { channels: [{ ...channel, programs: [clip, clip] }] },
+    { tracks: [{ ...track, youtubeIds: ['wrong'] }] },
+    { tracks: [{ ...track, youtubeIds: ['01234567890'] }, { ...track, id: 'two', youtubeIds: ['01234567890'] }] },
+    ...['file:///private.mp3', 'http://insecure.example/x', 'asset:///', 'asset:///%2e%2e/outside',
+      'https:example.org', 'https://example.org/bad uri'].map(uri => ({ tracks: [{ ...track, uri }] })),
+    ...[999, 86_400_001].map(durationMs => ({ channels: [{ ...channel, programs: [{ ...clip, durationMs }] }] })),
+  ];
+  for (const mutation of invalid) {
+    writeFileSync(fixturePath, JSON.stringify({ ...radioCatalog, ...mutation }));
+    const response = await testApp.request('/v1/radio');
+    assert.equal(response.status, 503, JSON.stringify(mutation));
+    assert.deepEqual(await response.json(), { error: 'radio_catalog_unavailable' });
+  }
+});
+
 test('consistent online backup restored separately, duplicate backup rejected and seed nonempty guard', async () => {
   const path = join(dir, 'restored.sqlite');
   const report = await backupAndVerify(db, path);
   assert.equal(report.integrity, 'ok');
   assert.equal(report.restored_query_match, true);
   assert.equal(report.counts.news_cards, 61);
+  assert.equal(report.counts.radio_programs, 3);
   await assert.rejects(backupAndVerify(db, path), /new path/);
   await assert.rejects(seedFixture(db, auth, config), /empty/);
+});
+
+test('standalone backup verifies a v1 deployment without migrating its schema', async () => {
+  const legacy = openDatabase(join(dir, 'legacy.sqlite'));
+  try {
+    await createAuth(legacy, config);
+    legacy.exec(readFileSync(new URL('../migrations/001-pilot.sql', import.meta.url), 'utf8'));
+    const backup = await backupAndVerify(legacy, join(dir, 'restored-legacy.sqlite'));
+    assert.equal(backup.integrity, 'ok');
+    assert.equal(backup.counts.news_cards, 0);
+    assert.ok(!Object.hasOwn(backup.counts, 'radio_programs'));
+    assert.equal(legacy.pragma('user_version', { simple: true }), 1);
+  } finally { legacy.close(); }
 });
 
 test('production config rejects unsafe URLs, placeholders and shared secrets', () => {

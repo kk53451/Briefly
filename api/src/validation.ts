@@ -40,6 +40,50 @@ export const podcastPublication = publication.extend({
   covered_keywords: z.array(z.array(z.string().min(1).max(100)).max(30)).max(100).default([]),
   duration_sec: z.number().int().min(1).max(86400).nullable().default(null),
 });
+const radioDuration = z.number().int().min(1000).max(86_400_000);
+const radioText = z.string().refine(value => value.trim().length > 0);
+const radioUri = z.string().refine(value => {
+  if (/[\s\\]/u.test(value)) return false;
+  try {
+    const decoded = decodeURIComponent(value);
+    if (value.startsWith('asset:///')) {
+      return !/[?#\\]/u.test(decoded) &&
+        decoded.slice('asset:///'.length).split('/').every(part => part && part !== '.' && part !== '..');
+    }
+    const url = new URL(value);
+    return /^https:\/\/[^/]/.test(value) && Boolean(url.hostname) && !url.username && !url.password;
+  } catch {
+    return false;
+  }
+});
+const radioClip = z.object({
+  id: radioText, title: radioText, uri: radioUri, startMs: z.number().int().nonnegative().optional(),
+  durationMs: radioDuration,
+});
+const radioChannel = z.object({
+  id: radioText.refine(id => !id.includes(':')), title: radioText,
+  programs: z.array(radioClip).min(1).refine(items => new Set(items.map(item => item.id)).size === items.length),
+  defaultTrackIds: z.array(radioText).min(1),
+});
+const radioTrack = radioClip.extend({ artist: radioText, version: radioText, credit: radioText, sourceUrl: z.string(),
+  licenseUrl: z.string(), requestAllowed: z.boolean(), youtubeIds: z.array(z.string().regex(/^[a-zA-Z0-9_-]{11}$/)) });
+export const radioCatalog = z.object({ channels: z.array(radioChannel).min(1), tracks: z.array(radioTrack).min(1) })
+  .refine(catalog => {
+    const trackIds = new Set(catalog.tracks.map(track => track.id));
+    const youtubeIds = catalog.tracks.flatMap(track => track.youtubeIds);
+    return trackIds.size === catalog.tracks.length && new Set(youtubeIds).size === youtubeIds.length &&
+      new Set(catalog.channels.map(channel => channel.id)).size === catalog.channels.length &&
+      catalog.channels.every(channel => channel.defaultTrackIds.every(id => trackIds.has(id)));
+  }, 'Radio channel, track or recording references are invalid');
+export const radioPublication = publication.extend({
+  channel: z.string().regex(/^[a-z][a-z0-9_-]{0,39}$/),
+  format: z.enum(['news', 'opinion']),
+  title: short.refine(value => value.trim().length > 0), audio_url: radioUri, duration_ms: radioDuration,
+  qc: z.object({
+    decoded: z.literal(true), broadcast_ready: z.literal(true),
+    source_fidelity: z.number().int().min(4).max(5), sha256: z.string().regex(/^[0-9a-f]{64}$/),
+  }),
+});
 export const enqueue = z.object({ kind: z.literal('scheduled_batch'), date: day, slot });
 export const claim = z.object({ runner_id: short });
 export const complete = claim.extend({

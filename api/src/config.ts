@@ -9,6 +9,7 @@ const configSchema = z.object({
   RUNNER_TOKEN: z.string().min(32).refine(v => !v.startsWith('replace-'), 'Set an independent random runner token'),
   TRUSTED_ORIGINS: z.string().default(''),
   AUDIO_ORIGINS: z.string().default(''),
+  RADIO_CATALOG_PATH: z.string().min(1).optional(),
   GOOGLE_CLIENT_ID: z.string().optional(), GOOGLE_CLIENT_SECRET: z.string().optional(),
   KAKAO_CLIENT_ID: z.string().optional(), KAKAO_CLIENT_SECRET: z.string().optional(),
 });

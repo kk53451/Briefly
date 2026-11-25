@@ -40,6 +40,10 @@ internal val defaultPlaylist =
 fun AudioScreen(route: String, navigate: (String) -> Unit, back: () -> Unit) {
     val uri = Uri.parse(route)
     val path = uri.path
+    if (path == "/radio") {
+        RadioScreen(uri, back)
+        return
+    }
     if (path == "/player") {
         EditionPlayer(route, navigate, audioController(back))
         return
@@ -207,6 +211,23 @@ fun AudioScreen(route: String, navigate: (String) -> Unit, back: () -> Unit) {
                         Icon(painterResource(R.drawable.audio_bell), "알림", Modifier.size(22.dp))
                     }
                 }
+                if (query.isBlank()) {
+                    Row(
+                        Modifier.padding(horizontal = 16.dp, vertical = 4.dp).fillMaxWidth()
+                            .clip(RoundedCornerShape(16.dp))
+                            .background(MaterialTheme.colorScheme.surface)
+                            .clickable { navigate("/radio") }
+                            .padding(horizontal = 16.dp, vertical = 14.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Column(Modifier.weight(1f)) {
+                            Text("24시간 라디오", style = MaterialTheme.typography.titleSmall)
+                            Text("채널 듣기 · 오늘의 편성표", style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                        Text("›", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
                 AudioHeading(if (query.isBlank()) "추천 프로그램" else "프로그램 검색 결과") {
                     navigate("/shows")
                 }
@@ -243,7 +264,7 @@ fun AudioScreen(route: String, navigate: (String) -> Unit, back: () -> Unit) {
 }
 
 @Composable
-private fun AudioHeader(title: String, back: () -> Unit, earth: Boolean = false) {
+internal fun AudioHeader(title: String, back: () -> Unit, earth: Boolean = false) {
     Box(Modifier.fillMaxWidth().height(60.dp)) {
         Row(
             Modifier.align(Alignment.Center),

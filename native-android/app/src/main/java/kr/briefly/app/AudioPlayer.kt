@@ -172,6 +172,8 @@ internal fun EditionPlayer(
     var applied by rememberSaveable(route) { mutableStateOf(false) }
     LaunchedEffect(player, route) {
         val active = player ?: return@LaunchedEffect
+        if (active.currentMediaItem?.mediaId?.startsWith("radio:") == true && !leaveRadio(active))
+            return@LaunchedEffect
         context
             .getSharedPreferences("audio", Context.MODE_PRIVATE)
             .edit()

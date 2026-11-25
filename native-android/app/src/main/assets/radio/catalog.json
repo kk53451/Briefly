@@ -1,0 +1,34 @@
+{
+  "channels": [
+    {
+      "id": "culture", "title": "문화",
+      "programs": [
+        {"id":"music","title":"음악이 공간의 분위기가 되는 순간 (024회)","uri":"asset:///audio/edition-024.mp3","startMs":51185,"durationMs":41491}
+      ],
+      "defaultTrackIds": ["night-interlude"]
+    },
+    {
+      "id": "society", "title": "사회",
+      "programs": [
+        {"id":"seat","title":"여행 · 자리 하나를 바꾸는 일 (024회)","uri":"asset:///audio/edition-024.mp3","startMs":0,"durationMs":51185},
+        {"id":"city","title":"도시의 빈 공간에는 어떤 내일이 들어올까 (024회)","uri":"asset:///audio/edition-024.mp3","startMs":92676,"durationMs":43286}
+      ],
+      "defaultTrackIds": ["night-interlude"]
+    }
+  ],
+  "tracks": [
+    {
+      "id":"night-interlude","title":"밤의 간주","artist":"Briefly","version":"오리지널",
+      "uri":"asset:///radio/night-interlude.mp3","durationMs":24000,"credit":"Briefly · 미리듣기용 오리지널 연주",
+      "sourceUrl":"","licenseUrl":"","requestAllowed":true,"youtubeIds":[]
+    },
+    {
+      "id":"USUAN1400011","title":"Monkeys Spinning Monkeys","artist":"Kevin MacLeod","version":"오리지널 · 2014",
+      "uri":"asset:///radio/monkeys-spinning-monkeys.mp3","durationMs":125074,
+      "credit":"Monkeys Spinning Monkeys — Kevin MacLeod (incompetech.com), CC BY 4.0. 원본 녹음.",
+      "sourceUrl":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+      "licenseUrl":"https://creativecommons.org/licenses/by/4.0/","requestAllowed":true,
+      "youtubeIds":["2eZVbrO6Z1M"]
+    }
+  ]
+}

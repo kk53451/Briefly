@@ -3,6 +3,7 @@ import { cors } from 'hono/cors';
 import { bodyLimit } from 'hono/body-limit';
 import { HTTPException } from 'hono/http-exception';
 import { createHash, timingSafeEqual } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
 import { z, ZodError } from 'zod';
 import type { Config } from './config.js';
 import type { Auth } from './auth.js';
@@ -89,6 +90,32 @@ export function createApp(db: Db, auth: Auth, config: Config) {
   app.get('/v1/news', c => c.json(readList('news_cards', c.req.query())));
   app.get('/v1/headlines', c => c.json(readList('headlines', c.req.query())));
   app.get('/v1/podcasts', c => c.json(readList('podcasts', c.req.query())));
+  const catalogPath = config.RADIO_CATALOG_PATH ??
+    new URL('../../native-android/app/src/main/assets/radio/catalog.json', import.meta.url);
+  async function readRadioCatalog() {
+    try {
+      return schema.radioCatalog.parse(JSON.parse(await readFile(catalogPath, 'utf8')));
+    } catch {
+      throw new HTTPException(503, { message: 'radio_catalog_unavailable' });
+    }
+  }
+  app.get('/v1/radio', async c => {
+    const catalog = await readRadioCatalog();
+    // Retain the latest approved AM/PM edition of each format independently.
+    const programs = db.prepare(`SELECT channel,date,slot,format,title,audio_url,duration_ms FROM (
+      SELECT *, row_number() OVER (PARTITION BY channel,slot,format ORDER BY date DESC) AS newest
+      FROM radio_programs WHERE duration_ms BETWEEN 1000 AND 86400000) WHERE newest=1 ORDER BY slot,format`).all() as {
+        channel: string; date: string; slot: string; format: string; title: string; audio_url: string; duration_ms: number;
+      }[];
+    for (const channel of catalog.channels) {
+      const approved = programs.filter(p => p.channel === channel.id);
+      if (approved.length) channel.programs = approved.map(p => ({
+        id: [p.channel, p.date, p.slot, p.format].join('-'), title: p.title,
+        uri: p.audio_url, startMs: 0, durationMs: p.duration_ms,
+      }));
+    }
+    return c.json(catalog);
+  });
   app.get('/v1/search', c => {
     const q = z.string().trim().min(1).max(100).parse(c.req.query('q'));
     return c.json(readList('news_cards', c.req.query(), q));
@@ -197,7 +224,7 @@ export function createApp(db: Db, auth: Auth, config: Config) {
     return c.json({ job: decodeRow(job) });
   });
 
-  function publish(kind: 'feed' | 'podcast', target: string, value: { publication_id: string; version: number }, write: () => void) {
+  function publish(kind: 'feed' | 'podcast' | 'radio', target: string, value: { publication_id: string; version: number }, write: () => void) {
     const hash = createHash('sha256').update(canonical(value)).digest('hex');
     return db.transaction(() => {
       const receipt = db.prepare('SELECT * FROM publications WHERE publication_id=?').get(value.publication_id) as Receipt | undefined;
@@ -243,6 +270,26 @@ export function createApp(db: Db, auth: Auth, config: Config) {
       db.prepare(`INSERT INTO podcasts(id,date,slot,script,audio_url,title,covered_keywords,duration_sec,version,created_at) VALUES(?,?,?,?,?,?,?,?,?,?)
         ON CONFLICT(date,slot) DO UPDATE SET script=excluded.script,audio_url=excluded.audio_url,title=excluded.title,covered_keywords=excluded.covered_keywords,duration_sec=excluded.duration_sec,version=excluded.version,created_at=excluded.created_at`)
         .run(target, value.date, value.slot, value.script, value.audio_url, value.title, JSON.stringify(value.covered_keywords), value.duration_sec, value.version, new Date().toISOString());
+    });
+    return c.json(receipt);
+  });
+  internal.post('/publications/radio', async c => {
+    const value = schema.radioPublication.parse(await c.req.json());
+    const url = new URL(value.audio_url);
+    if (url.protocol !== 'https:' || !config.audioOrigins.includes(url.origin) || url.username || url.password ||
+      !url.pathname.endsWith('/' + value.qc.sha256 + '.mp3')) {
+      throw new HTTPException(400, { message: 'invalid_radio_audio' });
+    }
+    const catalog = await readRadioCatalog();
+    if (!catalog.channels.some(channel => channel.id === value.channel)) {
+      throw new HTTPException(400, { message: 'unknown_radio_channel' });
+    }
+    const target = [value.channel, value.date, value.slot, value.format].join(':');
+    const receipt = publish('radio', target, value, () => {
+      db.prepare(`INSERT INTO radio_programs(channel,date,slot,format,title,audio_url,duration_ms)
+        VALUES(?,?,?,?,?,?,?) ON CONFLICT(channel,date,slot,format) DO UPDATE SET
+        title=excluded.title,audio_url=excluded.audio_url,duration_ms=excluded.duration_ms`)
+        .run(value.channel, value.date, value.slot, value.format, value.title, value.audio_url, value.duration_ms);
     });
     return c.json(receipt);
   });

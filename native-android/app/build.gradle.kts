@@ -13,6 +13,7 @@ android {
         targetSdk = 36
         versionCode = 3
         versionName = "0.2.1"
+        resValue("string", "radio_feed_url", providers.gradleProperty("brieflyRadioFeedUrl").getOrElse(""))
         testInstrumentationRunner = providers.gradleProperty("brieflyTestRunner")
             .getOrElse("androidx.test.runner.AndroidJUnitRunner")
     }

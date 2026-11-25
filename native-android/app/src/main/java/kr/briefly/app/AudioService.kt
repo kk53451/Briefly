@@ -1,15 +1,25 @@
 package kr.briefly.app
 
+import android.app.PendingIntent
+import android.content.Intent
+import android.net.Uri
+import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import androidx.media3.common.*
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.session.MediaSession
 import androidx.media3.session.MediaSessionService
+import androidx.media3.session.SessionCommand
+import androidx.media3.session.SessionError
+import androidx.media3.session.SessionResult
+import com.google.common.util.concurrent.Futures
+import com.google.common.util.concurrent.ListenableFuture
 
 class AudioService : MediaSessionService() {
     private lateinit var player: ExoPlayer
     private lateinit var session: MediaSession
+    private lateinit var radio: RadioPlayback
     private val handler = Handler(Looper.getMainLooper())
     private val prefs by lazy { getSharedPreferences("audio", MODE_PRIVATE) }
     private val chapters by lazy {
@@ -39,9 +49,10 @@ class AudioService : MediaSessionService() {
         }
 
     private fun save() {
+        val item = player.currentMediaItem ?: return
+        if (item.mediaId != "024") return
         val position = player.currentPosition
         prefs.edit().putLong("position", position).apply()
-        val item = player.currentMediaItem ?: return
         val title = chapters.lastOrNull { it.first <= position }?.second ?: return
         if (item.mediaMetadata.title != title) {
             val metadata =
@@ -53,6 +64,32 @@ class AudioService : MediaSessionService() {
                     .build()
             player.replaceMediaItem(0, item.buildUpon().setMediaMetadata(metadata).build())
         }
+    }
+
+    private fun openEdition() {
+        radio.clear()
+        player.pause()
+        player.setMediaItem(
+            MediaItem.Builder()
+                .setMediaId("024")
+                .setUri("asset:///audio/edition-024.mp3")
+                .setMediaMetadata(
+                    MediaMetadata.Builder().setTitle("오늘을 다시 읽다").setArtist("Briefly · 024").build()
+                )
+                .build(),
+            prefs.getLong("position", 0),
+        )
+        player.prepare()
+    }
+
+    private fun openPlayerIntent(path: String): PendingIntent {
+        val open = Intent(Intent.ACTION_VIEW, Uri.parse("briefly-preview:///$path"))
+            .setClass(this, MainActivity::class.java)
+            .addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP)
+        return PendingIntent.getActivity(
+            this, 24, open,
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+        )
     }
 
     @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
@@ -67,17 +104,9 @@ class AudioService : MediaSessionService() {
             true,
         )
         player.setHandleAudioBecomingNoisy(true)
-        player.setMediaItem(
-            MediaItem.Builder()
-                .setMediaId("024")
-                .setUri("asset:///audio/edition-024.mp3")
-                .setMediaMetadata(
-                    MediaMetadata.Builder().setTitle("오늘을 다시 읽다").setArtist("Briefly · 024").build()
-                )
-                .build(),
-            prefs.getLong("position", 0),
-        )
-        player.prepare()
+        radio = RadioPlayback(this, player)
+        player.addListener(radio)
+        openEdition()
         player.addListener(
             object : Player.Listener {
                 override fun onEvents(player: Player, events: Player.Events) {
@@ -87,30 +116,15 @@ class AudioService : MediaSessionService() {
                     ) {
                         handler.removeCallbacks(checkpoint)
                         save()
-                        if (player.isPlaying) handler.postDelayed(checkpoint, 5000)
+                        if (player.isPlaying && player.currentMediaItem?.mediaId == "024")
+                            handler.postDelayed(checkpoint, 5000)
                     }
                 }
             }
         )
-        val open =
-            android.content
-                .Intent(
-                    android.content.Intent.ACTION_VIEW,
-                    android.net.Uri.parse("briefly-preview:///player"),
-                )
-                .setClass(this, MainActivity::class.java)
-                .addFlags(android.content.Intent.FLAG_ACTIVITY_SINGLE_TOP)
-        val pending =
-            android.app.PendingIntent.getActivity(
-                this,
-                24,
-                open,
-                android.app.PendingIntent.FLAG_IMMUTABLE or
-                    android.app.PendingIntent.FLAG_UPDATE_CURRENT,
-            )
         session =
             MediaSession.Builder(this, player)
-                .setSessionActivity(pending)
+                .setSessionActivity(openPlayerIntent("player"))
                 .setCallback(
                     object : MediaSession.Callback {
                         override fun onConnect(
@@ -122,7 +136,15 @@ class AudioService : MediaSessionService() {
                             }
                             val base = super.onConnect(session, controller)
                             return MediaSession.ConnectionResult.AcceptedResultBuilder(session)
-                                .setAvailableSessionCommands(base.availableSessionCommands)
+                                .setAvailableSessionCommands(
+                                    base.availableSessionCommands.buildUpon().apply {
+                                        if (controller.uid == applicationInfo.uid) {
+                                            add(RadioCommands.tune)
+                                            add(RadioCommands.request)
+                                            add(RadioCommands.leave)
+                                        }
+                                    }.build()
+                                )
                                 .setAvailablePlayerCommands(
                                     base.availablePlayerCommands
                                         .buildUpon()
@@ -131,6 +153,43 @@ class AudioService : MediaSessionService() {
                                         .build()
                                 )
                                 .build()
+                        }
+
+                        override fun onCustomCommand(
+                            session: MediaSession,
+                            controller: MediaSession.ControllerInfo,
+                            customCommand: SessionCommand,
+                            args: Bundle,
+                        ): ListenableFuture<SessionResult> {
+                            if (controller.uid != applicationInfo.uid)
+                                return Futures.immediateFuture(SessionResult(SessionError.ERROR_PERMISSION_DENIED))
+                            val channelId = args.getString("channel")
+                            val ok = when (customCommand) {
+                                RadioCommands.tune -> {
+                                    save()
+                                    val tuned = channelId != null && radio.tune(channelId)
+                                    if (tuned) {
+                                        val path = "radio?channel=" + Uri.encode(channelId) + "&resume=1"
+                                        session.setSessionActivity(openPlayerIntent(path))
+                                    }
+                                    tuned
+                                }
+                                RadioCommands.request -> {
+                                    val trackId = args.getString("track")
+                                    channelId != null && trackId != null && radio.request(channelId, trackId)
+                                }
+                                RadioCommands.leave -> {
+                                    if (player.currentMediaItem?.mediaId != "024") {
+                                        openEdition()
+                                        session.setSessionActivity(openPlayerIntent("player"))
+                                    }
+                                    true
+                                }
+                                else -> return super.onCustomCommand(session, controller, customCommand, args)
+                            }
+                            return Futures.immediateFuture(SessionResult(
+                                if (ok) SessionResult.RESULT_SUCCESS else SessionError.ERROR_BAD_VALUE
+                            ))
                         }
                     }
                 )
@@ -142,6 +201,7 @@ class AudioService : MediaSessionService() {
     override fun onDestroy() {
         handler.removeCallbacks(checkpoint)
         save()
+        radio.clear()
         session.release()
         player.release()
         super.onDestroy()

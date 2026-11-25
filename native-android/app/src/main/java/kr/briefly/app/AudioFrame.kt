@@ -36,7 +36,21 @@ fun AudioFrame(
     val expanded = path == "/player"
     val eligible = expanded || path == "/edition" || path.startsWith("/issues/")
     val prefs = LocalContext.current.getSharedPreferences("audio", Context.MODE_PRIVATE)
-    val visible = eligible && (expanded || preview || prefs.getBoolean("opened", false))
+    val showEdition = eligible && (expanded || preview || prefs.getBoolean("opened", false))
+    val player = if (showEdition) audioController(back) else null
+    var radioActive by remember(player) {
+        mutableStateOf(player?.currentMediaItem?.mediaId?.startsWith("radio:") == true)
+    }
+    DisposableEffect(player) {
+        val listener = object : androidx.media3.common.Player.Listener {
+            override fun onMediaItemTransition(item: androidx.media3.common.MediaItem?, reason: Int) {
+                radioActive = item?.mediaId?.startsWith("radio:") == true
+            }
+        }
+        player?.addListener(listener)
+        onDispose { player?.removeListener(listener) }
+    }
+    val visible = showEdition && (expanded || !radioActive)
     BoxWithConstraints(Modifier.fillMaxSize().clipToBounds()) {
         val mini = 96.dp.coerceAtMost(maxHeight)
         Box(
@@ -47,7 +61,6 @@ fun AudioFrame(
             content()
         }
         if (!visible) return@BoxWithConstraints
-        val player = audioController(back)
         val distance = with(LocalDensity.current) { (maxHeight - mini).toPx() }.coerceAtLeast(1f)
         val scope = rememberCoroutineScope()
         var progress by remember { mutableFloatStateOf(if (expanded) 1f else 0f) }
