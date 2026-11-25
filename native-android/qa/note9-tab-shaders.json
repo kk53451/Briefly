@@ -1,0 +1,1627 @@
+{
+  "device": "Galaxy Note9 SM-N960N",
+  "display_hz": 60,
+  "measurement": {
+    "flush": "HWUI RenderThread flush commands wall time in milliseconds.",
+    "main": "Main thread Choreographer#doFrame wall time in milliseconds. Samples may overlap RenderThread work.",
+    "input_order": "Forward runs start at Home and alternate Feed, Home. Reverse runs start at Feed and alternate Home, Feed.",
+    "warm": "All warm cohorts start each run in a new app process, complete an unmeasured Feed/Home pair, then record five Feed/Home pairs of ordinary taps. Existing app data and caches are retained. Five runs give 50 measured transitions per cohort.",
+    "cold": "Each cold run freshly installs the same isolated QA package ID with its matching APK and profile. Each press holds the same point for 64 ms. cold_control and cold_fix record four Feed/Home pairs starting at Home. cold_forward_layer_candidate records two pairs starting at Home.",
+    "state_ms": "running = scheduled on CPU; runnable = ready and off CPU; S = interruptible sleep; D = uninterruptible sleep; D|K = uninterruptible sleep with wake-kill flag. Absent states have zero measured duration.",
+    "p95": "Nearest rank across transitions. Each transition contributes its longest observed interval for that metric.",
+    "reverse": "Reverse runs open Feed via deep link after fresh install and record two Home/Feed pairs of 64 ms stationary presses."
+  },
+  "historical": {
+    "transitions": 10,
+    "trace_buffer_entries_lost": 0,
+    "transition": 4,
+    "target": "Home",
+    "flush_starts": "After touch down, before touch up",
+    "max_main_do_frame_ms": 95.677,
+    "flush_ms": 92.455,
+    "shader_callbacks": [
+      {
+        "operation": "load",
+        "begin_after_flush_start_ms": 9.614,
+        "duration_ms": 0.043
+      },
+      {
+        "operation": "store",
+        "begin_after_flush_start_ms": 91.628,
+        "duration_ms": 0.231
+      }
+    ],
+    "load_end_to_store_start_ms": 81.971,
+    "render_thread_state_ms": null,
+    "scheduler_note": "Historical trace did not record scheduler events."
+  },
+  "warm_baseline": {
+    "summary": {
+      "transitions": 50,
+      "flush_samples": 57,
+      "max_flush_ms": 11.025,
+      "max_main_do_frame_ms": 22.814,
+      "shader_cache_callbacks": {
+        "load": 4,
+        "store": 0
+      },
+      "p95_per_tap_max_flush_ms": 9.229,
+      "p95_per_tap_max_main_do_frame_ms": 17.766
+    },
+    "runs": [
+      {
+        "run": 1,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 11,
+        "max_flush_ms": 11.025,
+        "max_main_do_frame_ms": 22.814,
+        "shader_cache_callbacks": {
+          "load": 1,
+          "store": 0
+        }
+      },
+      {
+        "run": 2,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 10,
+        "max_flush_ms": 9.229,
+        "max_main_do_frame_ms": 17.541,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        }
+      },
+      {
+        "run": 3,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 13,
+        "max_flush_ms": 9.022,
+        "max_main_do_frame_ms": 16.033,
+        "shader_cache_callbacks": {
+          "load": 1,
+          "store": 0
+        }
+      },
+      {
+        "run": 4,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 11,
+        "max_flush_ms": 10.192,
+        "max_main_do_frame_ms": 17.766,
+        "shader_cache_callbacks": {
+          "load": 1,
+          "store": 0
+        }
+      },
+      {
+        "run": 5,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 12,
+        "max_flush_ms": 7.817,
+        "max_main_do_frame_ms": 17.457,
+        "shader_cache_callbacks": {
+          "load": 1,
+          "store": 0
+        }
+      }
+    ]
+  },
+  "cold_control": {
+    "summary": {
+      "transitions": 32,
+      "flush_samples": 64,
+      "max_flush_ms": 42.838,
+      "max_main_do_frame_ms": 17.087,
+      "shader_cache_callbacks": {
+        "load": 8,
+        "store": 8
+      },
+      "median_first_press_flush_ms": 41.363
+    },
+    "runs": [
+      {
+        "run": 1,
+        "transitions": 8,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 16,
+        "max_flush_ms": 42.838,
+        "max_main_do_frame_ms": 17.087,
+        "shader_cache_callbacks": {
+          "load": 2,
+          "store": 2
+        },
+        "first_press_on_home": {
+          "flush_ms": 42.838,
+          "render_thread_state_ms": {
+            "running": 41.419,
+            "S": 0.015,
+            "runnable": 0.887,
+            "D": 0.517
+          },
+          "shader_callbacks": [
+            {
+              "operation": "load",
+              "begin_after_flush_start_ms": 1.736,
+              "duration_ms": 0.018
+            },
+            {
+              "operation": "store",
+              "begin_after_flush_start_ms": 42.278,
+              "duration_ms": 0.02
+            }
+          ],
+          "observed_blocked_callers": [
+            "do_page_fault"
+          ],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_feed_after_release": {
+          "flush_ms": 11.846,
+          "shader_cache_callbacks": {
+            "load": 1,
+            "store": 1
+          }
+        }
+      },
+      {
+        "run": 2,
+        "transitions": 8,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 16,
+        "max_flush_ms": 42.189,
+        "max_main_do_frame_ms": 15.639,
+        "shader_cache_callbacks": {
+          "load": 2,
+          "store": 2
+        },
+        "first_press_on_home": {
+          "flush_ms": 42.189,
+          "render_thread_state_ms": {
+            "running": 42.062,
+            "S": 0.027,
+            "runnable": 0.076,
+            "D": 0.024
+          },
+          "shader_callbacks": [
+            {
+              "operation": "load",
+              "begin_after_flush_start_ms": 1.573,
+              "duration_ms": 0.015
+            },
+            {
+              "operation": "store",
+              "begin_after_flush_start_ms": 41.649,
+              "duration_ms": 0.02
+            }
+          ],
+          "observed_blocked_callers": [
+            "do_page_fault"
+          ],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_feed_after_release": {
+          "flush_ms": 11.949,
+          "shader_cache_callbacks": {
+            "load": 1,
+            "store": 1
+          }
+        }
+      },
+      {
+        "run": 3,
+        "transitions": 8,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 16,
+        "max_flush_ms": 40.537,
+        "max_main_do_frame_ms": 14.623,
+        "shader_cache_callbacks": {
+          "load": 2,
+          "store": 2
+        },
+        "first_press_on_home": {
+          "flush_ms": 40.537,
+          "render_thread_state_ms": {
+            "running": 40.537
+          },
+          "shader_callbacks": [
+            {
+              "operation": "load",
+              "begin_after_flush_start_ms": 1.512,
+              "duration_ms": 0.015
+            },
+            {
+              "operation": "store",
+              "begin_after_flush_start_ms": 39.983,
+              "duration_ms": 0.022
+            }
+          ],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_feed_after_release": {
+          "flush_ms": 12.92,
+          "shader_cache_callbacks": {
+            "load": 1,
+            "store": 1
+          }
+        }
+      },
+      {
+        "run": 4,
+        "transitions": 8,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 16,
+        "max_flush_ms": 39.215,
+        "max_main_do_frame_ms": 13.345,
+        "shader_cache_callbacks": {
+          "load": 2,
+          "store": 2
+        },
+        "first_press_on_home": {
+          "flush_ms": 39.215,
+          "render_thread_state_ms": {
+            "running": 39.16,
+            "runnable": 0.033,
+            "D": 0.022
+          },
+          "shader_callbacks": [
+            {
+              "operation": "load",
+              "begin_after_flush_start_ms": 1.331,
+              "duration_ms": 0.011
+            },
+            {
+              "operation": "store",
+              "begin_after_flush_start_ms": 38.757,
+              "duration_ms": 0.019
+            }
+          ],
+          "observed_blocked_callers": [
+            "do_page_fault"
+          ],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_feed_after_release": {
+          "flush_ms": 11.289,
+          "shader_cache_callbacks": {
+            "load": 1,
+            "store": 1
+          }
+        }
+      }
+    ]
+  },
+  "cold_fix": {
+    "summary": {
+      "transitions": 32,
+      "flush_samples": 64,
+      "max_flush_ms": 32.679,
+      "max_main_do_frame_ms": 30.316,
+      "shader_cache_callbacks": {
+        "load": 4,
+        "store": 4
+      },
+      "median_first_press_flush_ms": 2.134
+    },
+    "runs": [
+      {
+        "run": 1,
+        "transitions": 8,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 16,
+        "max_flush_ms": 25.017,
+        "max_main_do_frame_ms": 30.316,
+        "shader_cache_callbacks": {
+          "load": 1,
+          "store": 1
+        },
+        "first_press_on_home": {
+          "flush_ms": 3.303,
+          "render_thread_state_ms": {
+            "running": 3.303
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_feed_after_release": {
+          "flush_ms": 25.017,
+          "shader_cache_callbacks": {
+            "load": 1,
+            "store": 1
+          }
+        }
+      },
+      {
+        "run": 2,
+        "transitions": 8,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 16,
+        "max_flush_ms": 26.374,
+        "max_main_do_frame_ms": 19.809,
+        "shader_cache_callbacks": {
+          "load": 1,
+          "store": 1
+        },
+        "first_press_on_home": {
+          "flush_ms": 2.846,
+          "render_thread_state_ms": {
+            "running": 2.846
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_feed_after_release": {
+          "flush_ms": 26.374,
+          "shader_cache_callbacks": {
+            "load": 1,
+            "store": 1
+          }
+        }
+      },
+      {
+        "run": 3,
+        "transitions": 8,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 16,
+        "max_flush_ms": 21.848,
+        "max_main_do_frame_ms": 20.694,
+        "shader_cache_callbacks": {
+          "load": 1,
+          "store": 1
+        },
+        "first_press_on_home": {
+          "flush_ms": 1.422,
+          "render_thread_state_ms": {
+            "running": 1.422
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_feed_after_release": {
+          "flush_ms": 21.848,
+          "shader_cache_callbacks": {
+            "load": 1,
+            "store": 1
+          }
+        }
+      },
+      {
+        "run": 4,
+        "transitions": 8,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 16,
+        "max_flush_ms": 32.679,
+        "max_main_do_frame_ms": 20.013,
+        "shader_cache_callbacks": {
+          "load": 1,
+          "store": 1
+        },
+        "first_press_on_home": {
+          "flush_ms": 1.421,
+          "render_thread_state_ms": {
+            "running": 1.421
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_feed_after_release": {
+          "flush_ms": 32.679,
+          "shader_cache_callbacks": {
+            "load": 1,
+            "store": 1
+          }
+        }
+      }
+    ]
+  },
+  "warm_isolated_candidate": {
+    "summary": {
+      "transitions": 50,
+      "flush_samples": 60,
+      "p95_per_tap_max_flush_ms": 7.846,
+      "max_flush_ms": 8.858,
+      "p95_per_tap_max_main_do_frame_ms": 26.36,
+      "max_main_do_frame_ms": 28.927,
+      "shader_cache_callbacks": {
+        "load": 0,
+        "store": 0
+      }
+    },
+    "runs": [
+      {
+        "run": 1,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 13,
+        "max_flush_ms": 6.488,
+        "max_main_do_frame_ms": 26.36,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          2.279,
+          6.488,
+          1.539,
+          5.605,
+          1.403,
+          5.729,
+          1.353,
+          1.606,
+          4.994,
+          6.059
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          26.36,
+          10.893,
+          22.269,
+          14.695,
+          8.569,
+          9.301,
+          7.309,
+          3.792,
+          11.993,
+          12.994
+        ]
+      },
+      {
+        "run": 2,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 12,
+        "max_flush_ms": 8.136,
+        "max_main_do_frame_ms": 28.927,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          1.178,
+          6.322,
+          0.92,
+          4.821,
+          2.79,
+          5.403,
+          2.28,
+          6.358,
+          2.007,
+          8.136
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          28.927,
+          16.416,
+          7.277,
+          14.656,
+          10.786,
+          10.517,
+          8.159,
+          11.108,
+          8.897,
+          10.547
+        ]
+      },
+      {
+        "run": 3,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 12,
+        "max_flush_ms": 8.858,
+        "max_main_do_frame_ms": 26.006,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          1.479,
+          4.441,
+          2.295,
+          6.714,
+          3.169,
+          6.779,
+          2.272,
+          6.445,
+          2.224,
+          8.858
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          26.006,
+          7.503,
+          9.998,
+          9.354,
+          12.678,
+          9.02,
+          11.848,
+          11.135,
+          13.427,
+          14.267
+        ]
+      },
+      {
+        "run": 4,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 11,
+        "max_flush_ms": 7.846,
+        "max_main_do_frame_ms": 25.858,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          2.614,
+          4.595,
+          2.586,
+          7.846,
+          1.656,
+          5.662,
+          2.051,
+          5.175,
+          6.969,
+          4.791
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          25.858,
+          13.231,
+          11.477,
+          12.026,
+          9.545,
+          24.665,
+          13.021,
+          23.88,
+          17.248,
+          4.521
+        ]
+      },
+      {
+        "run": 5,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 12,
+        "max_flush_ms": 7.619,
+        "max_main_do_frame_ms": 28.682,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          1.195,
+          7.619,
+          1.183,
+          4.571,
+          3.03,
+          6.665,
+          2.506,
+          4.99,
+          6.711,
+          7.195
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          28.682,
+          11.789,
+          7.096,
+          12.281,
+          11.883,
+          7.379,
+          9.265,
+          15.741,
+          19.42,
+          10.976
+        ]
+      }
+    ]
+  },
+  "cold_reverse_control": {
+    "summary": {
+      "transitions": 12,
+      "flush_samples": 24,
+      "p95_per_tap_max_flush_ms": 68.419,
+      "max_flush_ms": 68.419,
+      "p95_per_tap_max_main_do_frame_ms": 34.207,
+      "max_main_do_frame_ms": 34.207,
+      "shader_cache_callbacks": {
+        "load": 9,
+        "store": 9
+      },
+      "median_first_press_flush_ms": 54.395
+    },
+    "runs": [
+      {
+        "run": 1,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 40.825,
+        "max_main_do_frame_ms": 10.795,
+        "shader_cache_callbacks": {
+          "load": 3,
+          "store": 3
+        },
+        "first_press_on_feed": {
+          "flush_ms": 40.825,
+          "render_thread_state_ms": {
+            "running": 40.663,
+            "runnable": 0.162
+          },
+          "shader_callbacks": [
+            {
+              "operation": "load",
+              "begin_after_flush_start_ms": 0.75,
+              "duration_ms": 0.015
+            },
+            {
+              "operation": "store",
+              "begin_after_flush_start_ms": 40.311,
+              "duration_ms": 0.018
+            }
+          ],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_home_after_release": {
+          "flush_ms": 38.786,
+          "shader_cache_callbacks": {
+            "load": 2,
+            "store": 2
+          }
+        }
+      },
+      {
+        "run": 2,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 54.395,
+        "max_main_do_frame_ms": 13.318,
+        "shader_cache_callbacks": {
+          "load": 3,
+          "store": 3
+        },
+        "first_press_on_feed": {
+          "flush_ms": 54.395,
+          "render_thread_state_ms": {
+            "running": 52.795,
+            "runnable": 1.555,
+            "S": 0.045
+          },
+          "shader_callbacks": [
+            {
+              "operation": "load",
+              "begin_after_flush_start_ms": 0.997,
+              "duration_ms": 0.024
+            },
+            {
+              "operation": "store",
+              "begin_after_flush_start_ms": 53.922,
+              "duration_ms": 0.022
+            }
+          ],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_home_after_release": {
+          "flush_ms": 34.686,
+          "shader_cache_callbacks": {
+            "load": 2,
+            "store": 2
+          }
+        }
+      },
+      {
+        "run": 3,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 68.419,
+        "max_main_do_frame_ms": 34.207,
+        "shader_cache_callbacks": {
+          "load": 3,
+          "store": 3
+        },
+        "first_press_on_feed": {
+          "flush_ms": 68.419,
+          "render_thread_state_ms": {
+            "running": 67.805,
+            "runnable": 0.411,
+            "D": 0.051,
+            "D|K": 0.152
+          },
+          "shader_callbacks": [
+            {
+              "operation": "load",
+              "begin_after_flush_start_ms": 2.017,
+              "duration_ms": 0.043
+            },
+            {
+              "operation": "store",
+              "begin_after_flush_start_ms": 67.728,
+              "duration_ms": 0.027
+            }
+          ],
+          "observed_blocked_callers": [
+            "SyS_munmap",
+            "do_page_fault"
+          ],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_home_after_release": {
+          "flush_ms": 32.594,
+          "shader_cache_callbacks": {
+            "load": 2,
+            "store": 2
+          }
+        }
+      }
+    ]
+  },
+  "cold_reverse_candidate": {
+    "summary": {
+      "transitions": 12,
+      "flush_samples": 24,
+      "p95_per_tap_max_flush_ms": 53.429,
+      "max_flush_ms": 53.429,
+      "p95_per_tap_max_main_do_frame_ms": 35.814,
+      "max_main_do_frame_ms": 35.814,
+      "shader_cache_callbacks": {
+        "load": 6,
+        "store": 6
+      },
+      "median_first_press_flush_ms": 1.519
+    },
+    "runs": [
+      {
+        "run": 1,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 46.415,
+        "max_main_do_frame_ms": 16.85,
+        "shader_cache_callbacks": {
+          "load": 2,
+          "store": 2
+        },
+        "first_press_on_feed": {
+          "flush_ms": 1.9,
+          "render_thread_state_ms": {
+            "running": 1.9
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_home_after_release": {
+          "flush_ms": 46.415,
+          "shader_cache_callbacks": {
+            "load": 2,
+            "store": 2
+          }
+        }
+      },
+      {
+        "run": 2,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 53.429,
+        "max_main_do_frame_ms": 14.218,
+        "shader_cache_callbacks": {
+          "load": 2,
+          "store": 2
+        },
+        "first_press_on_feed": {
+          "flush_ms": 1.056,
+          "render_thread_state_ms": {
+            "running": 1.056
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_home_after_release": {
+          "flush_ms": 53.429,
+          "shader_cache_callbacks": {
+            "load": 2,
+            "store": 2
+          }
+        }
+      },
+      {
+        "run": 3,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 42.311,
+        "max_main_do_frame_ms": 35.814,
+        "shader_cache_callbacks": {
+          "load": 2,
+          "store": 2
+        },
+        "first_press_on_feed": {
+          "flush_ms": 1.519,
+          "render_thread_state_ms": {
+            "running": 1.519
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_home_after_release": {
+          "flush_ms": 42.311,
+          "shader_cache_callbacks": {
+            "load": 2,
+            "store": 2
+          }
+        }
+      }
+    ]
+  },
+  "warm_integrated_candidate": {
+    "summary": {
+      "transitions": 50,
+      "flush_samples": 56,
+      "p95_per_tap_max_flush_ms": 9.311,
+      "max_flush_ms": 26.157,
+      "p95_per_tap_max_main_do_frame_ms": 24.396,
+      "max_main_do_frame_ms": 27.426,
+      "shader_cache_callbacks": {
+        "load": 0,
+        "store": 0
+      }
+    },
+    "runs": [
+      {
+        "run": 1,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 10,
+        "max_flush_ms": 6.921,
+        "max_main_do_frame_ms": 23.375,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          2.025,
+          6.18,
+          1.828,
+          5.055,
+          1.448,
+          4.318,
+          1.881,
+          6.921,
+          3.004,
+          6.755
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          23.375,
+          11.444,
+          8.945,
+          3.982,
+          10.062,
+          8.47,
+          13.903,
+          13.744,
+          12.792,
+          11.079
+        ]
+      },
+      {
+        "run": 2,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 11,
+        "max_flush_ms": 26.157,
+        "max_main_do_frame_ms": 27.426,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          1.82,
+          6.48,
+          2.029,
+          9.257,
+          1.412,
+          26.157,
+          2.524,
+          7.168,
+          1.681,
+          4.716
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          24.611,
+          10.27,
+          3.793,
+          4.969,
+          3.508,
+          27.426,
+          12.09,
+          9.366,
+          9.792,
+          6.365
+        ]
+      },
+      {
+        "run": 3,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 12,
+        "max_flush_ms": 11.438,
+        "max_main_do_frame_ms": 24.396,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          2.119,
+          11.438,
+          2.387,
+          5.292,
+          3.05,
+          5.279,
+          3.157,
+          5.002,
+          5.765,
+          7.281
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          24.396,
+          14.776,
+          12.865,
+          7.102,
+          12.401,
+          11.808,
+          11.962,
+          7.461,
+          14.694,
+          11.564
+        ]
+      },
+      {
+        "run": 4,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 11,
+        "max_flush_ms": 9.311,
+        "max_main_do_frame_ms": 16.828,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          1.613,
+          9.311,
+          2.188,
+          5.599,
+          2.296,
+          6.803,
+          2.442,
+          6.276,
+          3.612,
+          6.742
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          14.889,
+          4.631,
+          5.009,
+          16.828,
+          11.187,
+          13.01,
+          15.84,
+          14.451,
+          11.169,
+          13.514
+        ]
+      },
+      {
+        "run": 5,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 12,
+        "max_flush_ms": 6.563,
+        "max_main_do_frame_ms": 20.769,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          1.779,
+          5.461,
+          2.357,
+          6.563,
+          2.646,
+          4.94,
+          3.111,
+          6.459,
+          2.714,
+          4.499
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          20.769,
+          8.22,
+          7.769,
+          13.424,
+          12.087,
+          10.457,
+          11.632,
+          5.538,
+          11.902,
+          19.473
+        ]
+      }
+    ]
+  },
+  "cold_reverse_layer_candidate": {
+    "summary": {
+      "transitions": 12,
+      "flush_samples": 24,
+      "p95_per_tap_max_flush_ms": 70.401,
+      "max_flush_ms": 70.401,
+      "p95_per_tap_max_main_do_frame_ms": 10.025,
+      "max_main_do_frame_ms": 10.025,
+      "shader_cache_callbacks": {
+        "load": 6,
+        "store": 6
+      },
+      "median_first_press_flush_ms": 0.685
+    },
+    "runs": [
+      {
+        "run": 1,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 52.054,
+        "max_main_do_frame_ms": 7.567,
+        "shader_cache_callbacks": {
+          "load": 2,
+          "store": 2
+        },
+        "first_press_on_feed": {
+          "flush_ms": 0.685,
+          "render_thread_state_ms": {
+            "running": 0.685
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_home_after_release": {
+          "flush_ms": 52.054,
+          "shader_cache_callbacks": {
+            "load": 2,
+            "store": 2
+          }
+        }
+      },
+      {
+        "run": 2,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 42.792,
+        "max_main_do_frame_ms": 9.415,
+        "shader_cache_callbacks": {
+          "load": 2,
+          "store": 2
+        },
+        "first_press_on_feed": {
+          "flush_ms": 0.775,
+          "render_thread_state_ms": {
+            "running": 0.775
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_home_after_release": {
+          "flush_ms": 42.792,
+          "shader_cache_callbacks": {
+            "load": 2,
+            "store": 2
+          }
+        }
+      },
+      {
+        "run": 3,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 70.401,
+        "max_main_do_frame_ms": 10.025,
+        "shader_cache_callbacks": {
+          "load": 2,
+          "store": 2
+        },
+        "first_press_on_feed": {
+          "flush_ms": 0.684,
+          "render_thread_state_ms": {
+            "running": 0.684
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_home_after_release": {
+          "flush_ms": 70.401,
+          "shader_cache_callbacks": {
+            "load": 2,
+            "store": 2
+          }
+        }
+      }
+    ]
+  },
+  "cold_forward_layer_candidate": {
+    "summary": {
+      "transitions": 12,
+      "flush_samples": 24,
+      "p95_per_tap_max_flush_ms": 28.034,
+      "max_flush_ms": 28.034,
+      "p95_per_tap_max_main_do_frame_ms": 19.02,
+      "max_main_do_frame_ms": 19.02,
+      "shader_cache_callbacks": {
+        "load": 3,
+        "store": 3
+      },
+      "median_first_press_flush_ms": 2.377
+    },
+    "runs": [
+      {
+        "run": 1,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 28.034,
+        "max_main_do_frame_ms": 10.387,
+        "shader_cache_callbacks": {
+          "load": 1,
+          "store": 1
+        },
+        "first_press_on_home": {
+          "flush_ms": 2.605,
+          "render_thread_state_ms": {
+            "running": 2.605
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_feed_after_release": {
+          "flush_ms": 28.034,
+          "shader_cache_callbacks": {
+            "load": 1,
+            "store": 1
+          }
+        }
+      },
+      {
+        "run": 2,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 18.713,
+        "max_main_do_frame_ms": 19.02,
+        "shader_cache_callbacks": {
+          "load": 1,
+          "store": 1
+        },
+        "first_press_on_home": {
+          "flush_ms": 2.268,
+          "render_thread_state_ms": {
+            "running": 2.268
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_feed_after_release": {
+          "flush_ms": 18.713,
+          "shader_cache_callbacks": {
+            "load": 1,
+            "store": 1
+          }
+        }
+      },
+      {
+        "run": 3,
+        "transitions": 4,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 8,
+        "max_flush_ms": 21.546,
+        "max_main_do_frame_ms": 11.633,
+        "shader_cache_callbacks": {
+          "load": 1,
+          "store": 1
+        },
+        "first_press_on_home": {
+          "flush_ms": 2.377,
+          "render_thread_state_ms": {
+            "running": 2.377
+          },
+          "shader_callbacks": [],
+          "observed_blocked_callers": [],
+          "in_flush_app_mali_fence_creations": 0
+        },
+        "first_feed_after_release": {
+          "flush_ms": 21.546,
+          "shader_cache_callbacks": {
+            "load": 1,
+            "store": 1
+          }
+        }
+      }
+    ]
+  },
+  "warm_installed_candidate": {
+    "summary": {
+      "transitions": 50,
+      "flush_samples": 57,
+      "p95_per_tap_max_flush_ms": 7.962,
+      "max_flush_ms": 9.271,
+      "p95_per_tap_max_main_do_frame_ms": 23.063,
+      "max_main_do_frame_ms": 25.711,
+      "shader_cache_callbacks": {
+        "load": 0,
+        "store": 0
+      }
+    },
+    "runs": [
+      {
+        "run": 1,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 11,
+        "max_flush_ms": 6.231,
+        "max_main_do_frame_ms": 10.956,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          2.887,
+          5.345,
+          2.376,
+          3.54,
+          1.176,
+          4.101,
+          0.733,
+          6.231,
+          2.144,
+          5.892
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          5.634,
+          10.956,
+          8.269,
+          6.22,
+          3.531,
+          3.485,
+          2.571,
+          8.312,
+          9.808,
+          5.863
+        ]
+      },
+      {
+        "run": 2,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 11,
+        "max_flush_ms": 7.962,
+        "max_main_do_frame_ms": 13.454,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          1.176,
+          5.218,
+          2.032,
+          6.342,
+          2.481,
+          7.962,
+          2.432,
+          3.919,
+          1.983,
+          7.05
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          11.506,
+          7.311,
+          7.229,
+          8.783,
+          9.127,
+          10.179,
+          9.609,
+          12.994,
+          13.454,
+          10.705
+        ]
+      },
+      {
+        "run": 3,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 11,
+        "max_flush_ms": 8.541,
+        "max_main_do_frame_ms": 25.185,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          1.185,
+          5.15,
+          2.612,
+          8.541,
+          2.723,
+          6.707,
+          5.94,
+          6.342,
+          1.924,
+          6.511
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          9.447,
+          7.775,
+          12.076,
+          9.38,
+          10.049,
+          9.238,
+          8.935,
+          25.185,
+          11.978,
+          12.458
+        ]
+      },
+      {
+        "run": 4,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 12,
+        "max_flush_ms": 7.5,
+        "max_main_do_frame_ms": 14.581,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          2.155,
+          5.027,
+          2.552,
+          6.764,
+          1.91,
+          5.641,
+          2.089,
+          7.125,
+          1.229,
+          7.5
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          8.251,
+          12.07,
+          10.802,
+          10.407,
+          14.581,
+          8.978,
+          8.27,
+          8.868,
+          9.317,
+          11.448
+        ]
+      },
+      {
+        "run": 5,
+        "transitions": 10,
+        "trace_buffer_entries_lost": 0,
+        "flush_samples": 12,
+        "max_flush_ms": 9.271,
+        "max_main_do_frame_ms": 25.711,
+        "shader_cache_callbacks": {
+          "load": 0,
+          "store": 0
+        },
+        "per_tap_max_flush_ms": [
+          1.215,
+          6.012,
+          2.502,
+          9.271,
+          4.856,
+          5.549,
+          2.131,
+          6.462,
+          2.887,
+          5.374
+        ],
+        "per_tap_max_main_do_frame_ms": [
+          3.714,
+          4.18,
+          8.306,
+          11.226,
+          8.654,
+          25.711,
+          9.318,
+          23.063,
+          8.368,
+          12.16
+        ]
+      }
+    ]
+  },
+  "cohorts": {
+    "warm_baseline": "Installed 0.2.2 control. Rounded, translucent tab press feedback.",
+    "cold_control": "Freshly installed control. First press from Home.",
+    "cold_fix": "Fresh initial fix. Icon and label brightness change on press; pressed-state read in composition. First press from Home.",
+    "warm_isolated_candidate": "Initial fix with pressed-state read in composition, isolated branch build.",
+    "cold_reverse_control": "Fresh control. First press from Feed.",
+    "cold_reverse_candidate": "Fresh initial fix with pressed-state read in composition. First press from Feed.",
+    "warm_integrated_candidate": "Provisional integrated build of the initial fix with pressed-state read in composition.",
+    "cold_reverse_layer_candidate": "Fresh shipping design with pressed-state alpha read in the icon and label graphics layer. First press from Feed.",
+    "cold_forward_layer_candidate": "Fresh shipping design with pressed-state alpha read in the icon and label graphics layer. First press from Home.",
+    "warm_installed_candidate": "Installed integrated shipping APK with pressed-state alpha read in the icon and label graphics layer (SHA-256 prefix 7f015388)."
+  },
+  "installed_package_verification": {
+    "package": "com.briefly.preview",
+    "version_name": "0.2.3",
+    "version_code": 5,
+    "apk_sha256": "7f015388411d3b377bd68759cb429a6a24db43afc873890e856b4a60967ea4e5",
+    "android_10_profile_sha256": "711351a47d77105d9148b469e4302865f9ebcc57098af2f601e5e5af6be9e7a6",
+    "art_compilation": "speed-profile (install-dm)",
+    "foreground_activity": "kr.briefly.app.MainActivity"
+  },
+  "installed_display_measurements": {
+    "pixelcopy_description": "Five repeated transitions per direction after warmup, elapsed from touch up until PixelCopy first matched the destination content; upper bounds in milliseconds.",
+    "pixelcopy_ms": {
+      "feed": [
+        71,
+        32,
+        32,
+        39,
+        66
+      ],
+      "home": [
+        37,
+        39,
+        43,
+        39,
+        61
+      ]
+    },
+    "hwui_description": "Separate eight Home-Feed round trips, after one warm-up round trip. Flags-zero CSV rows may cover fewer frames than the platform counters.",
+    "hwui": {
+      "platform_rendered_frames": 17,
+      "platform_janky_frames": 16,
+      "platform_missed_frame_deadlines": 15,
+      "platform_frame_time_p95_bucket_ms": 36,
+      "platform_frame_time_p99_bucket_ms": 36,
+      "frames": 16,
+      "p50_ms": 24.01,
+      "p95_ms": 38.23,
+      "p99_ms": 38.23,
+      "presentation_intervals": 1,
+      "tab_switch_hwui_timings": [
+        {
+          "trial": 1,
+          "destination": "feed",
+          "frame_count": 1,
+          "first_observed_frame_ms": 20.83,
+          "longest_observed_frame_ms": 20.83
+        },
+        {
+          "trial": 1,
+          "destination": "home",
+          "frame_count": 1,
+          "first_observed_frame_ms": 28.94,
+          "longest_observed_frame_ms": 28.94
+        },
+        {
+          "trial": 2,
+          "destination": "feed",
+          "frame_count": 1,
+          "first_observed_frame_ms": 20.15,
+          "longest_observed_frame_ms": 20.15
+        },
+        {
+          "trial": 2,
+          "destination": "home",
+          "frame_count": 1,
+          "first_observed_frame_ms": 28.22,
+          "longest_observed_frame_ms": 28.22
+        },
+        {
+          "trial": 3,
+          "destination": "feed",
+          "frame_count": 2,
+          "first_observed_frame_ms": 18.92,
+          "longest_observed_frame_ms": 22.42
+        },
+        {
+          "trial": 3,
+          "destination": "home",
+          "frame_count": 0,
+          "first_observed_frame_ms": null,
+          "longest_observed_frame_ms": null
+        },
+        {
+          "trial": 4,
+          "destination": "feed",
+          "frame_count": 1,
+          "first_observed_frame_ms": 21.79,
+          "longest_observed_frame_ms": 21.79
+        },
+        {
+          "trial": 4,
+          "destination": "home",
+          "frame_count": 1,
+          "first_observed_frame_ms": 24.95,
+          "longest_observed_frame_ms": 24.95
+        },
+        {
+          "trial": 5,
+          "destination": "feed",
+          "frame_count": 1,
+          "first_observed_frame_ms": 21.4,
+          "longest_observed_frame_ms": 21.4
+        },
+        {
+          "trial": 5,
+          "destination": "home",
+          "frame_count": 1,
+          "first_observed_frame_ms": 29.83,
+          "longest_observed_frame_ms": 29.83
+        },
+        {
+          "trial": 6,
+          "destination": "feed",
+          "frame_count": 1,
+          "first_observed_frame_ms": 20.75,
+          "longest_observed_frame_ms": 20.75
+        },
+        {
+          "trial": 6,
+          "destination": "home",
+          "frame_count": 1,
+          "first_observed_frame_ms": 24.97,
+          "longest_observed_frame_ms": 24.97
+        },
+        {
+          "trial": 7,
+          "destination": "feed",
+          "frame_count": 1,
+          "first_observed_frame_ms": 23.61,
+          "longest_observed_frame_ms": 23.61
+        },
+        {
+          "trial": 7,
+          "destination": "home",
+          "frame_count": 1,
+          "first_observed_frame_ms": 38.23,
+          "longest_observed_frame_ms": 38.23
+        },
+        {
+          "trial": 8,
+          "destination": "feed",
+          "frame_count": 1,
+          "first_observed_frame_ms": 24.41,
+          "longest_observed_frame_ms": 24.41
+        },
+        {
+          "trial": 8,
+          "destination": "home",
+          "frame_count": 1,
+          "first_observed_frame_ms": 32.36,
+          "longest_observed_frame_ms": 32.36
+        }
+      ]
+    }
+  }
+}
