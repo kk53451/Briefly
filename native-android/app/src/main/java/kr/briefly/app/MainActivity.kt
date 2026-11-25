@@ -4,6 +4,7 @@ import android.content.Intent
 import android.content.SharedPreferences
 import android.net.Uri
 import android.os.Bundle
+import android.view.ViewTreeObserver
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.BackHandler
@@ -13,6 +14,11 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.focusGroup
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsFocusedAsState
+import androidx.compose.foundation.interaction.collectIsHoveredAsState
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.selection.selectable
@@ -25,11 +31,18 @@ import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.focus.focusProperties
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.withTransform
-import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -265,34 +278,34 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
         ) {
             Box(Modifier.weight(1f).imePadding()) {
                 AudioFrame(route, navigate, back) {
+                    if (contentRoute == "/" || contentRoute == "/feed") {
+                        NewsTabs(contentRoute, holder, navigate, back)
+                        return@AudioFrame
+                    }
                     Column {
                         Box(Modifier.weight(1f)) {
-                            if (contentRoute == "/" || contentRoute == "/feed") {
-                                NewsTabs(contentRoute, holder, navigate, back)
-                            } else
-                                holder.SaveableStateProvider(contentRoute) {
-                                    when {
-                                        path in audioRoutes ->
-                                            AudioScreen(contentRoute, navigate, back)
-                                        path == "/reading-settings" -> {
-                                            NewsScreen("/", navigate, back)
-                                            AccountScreen(contentRoute, navigate, back)
-                                        }
-                                        path in accountRoutes ->
-                                            AccountScreen(contentRoute, navigate, back)
-                                        path in newsRoutes ||
-                                            path.startsWith("/issues/") ||
-                                            path.startsWith("/stories/") ->
-                                            NewsScreen(contentRoute, navigate, back)
-                                        else ->
-                                            Column(Modifier.padding(24.dp)) {
-                                                Text("페이지를 찾을 수 없어요.")
-                                                TextButton(onClick = { navigate("/") }) {
-                                                    Text("홈으로 돌아가기")
-                                                }
-                                            }
+                            holder.SaveableStateProvider(contentRoute) {
+                                when {
+                                    path in audioRoutes -> AudioScreen(contentRoute, navigate, back)
+                                    path == "/reading-settings" -> {
+                                        NewsScreen("/", navigate, back)
+                                        AccountScreen(contentRoute, navigate, back)
                                     }
+                                    path in accountRoutes ->
+                                        AccountScreen(contentRoute, navigate, back)
+                                    path in newsRoutes ||
+                                        path.startsWith("/issues/") ||
+                                        path.startsWith("/stories/") ->
+                                        NewsScreen(contentRoute, navigate, back)
+                                    else ->
+                                        Column(Modifier.padding(24.dp)) {
+                                            Text("페이지를 찾을 수 없어요.")
+                                            TextButton(onClick = { navigate("/") }) {
+                                                Text("홈으로 돌아가기")
+                                            }
+                                        }
                                 }
+                            }
                             if (path in withNavigation && path != "/feed")
                                 NavigationCap(Modifier.align(Alignment.BottomCenter))
                         }
@@ -314,7 +327,7 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
     }
 }
 
-/** Keep these two frequently crossed tabs composed; unplaced content receives no pointer input. */
+/** Keep each visited tab at its own viewport size and retain its drawing layer between visits. */
 @Composable
 private fun NewsTabs(
     selected: String,
@@ -323,31 +336,74 @@ private fun NewsTabs(
     back: () -> Unit,
 ) {
     val first = remember { selected }
-    var visitedBoth by remember { mutableStateOf(false) }
-    val showBoth = visitedBoth || first != selected
-    if (showBoth && !visitedBoth) SideEffect { visitedBoth = true }
+    var bothPrepared by remember { mutableStateOf(false) }
+    val showBoth = bothPrepared || first != selected
+    if (showBoth && !bothPrepared) SideEffect { bothPrepared = true }
+    val inputObserver =
+        if (showBoth) Modifier
+        else {
+            val view = LocalView.current
+            var touching by remember { mutableStateOf(false) }
+            val prepare =
+                remember(view) {
+                    Runnable {
+                        if (!touching && view.isShown && view.hasWindowFocus()) bothPrepared = true
+                    }
+                }
+            fun waitForQuiet() {
+                view.removeCallbacks(prepare)
+                if (!touching) view.postDelayed(prepare, 350L)
+            }
+            DisposableEffect(view) {
+                // Every draw during loading, a fling or animation postpones the other tab's first
+                // layout.
+                val observer = view.viewTreeObserver
+                val listener = ViewTreeObserver.OnDrawListener { waitForQuiet() }
+                observer.addOnDrawListener(listener)
+                onDispose {
+                    if (observer.isAlive) observer.removeOnDrawListener(listener)
+                    view.removeCallbacks(prepare)
+                }
+            }
+            Modifier.pointerInput(view) {
+                awaitPointerEventScope {
+                    while (true) {
+                        val held =
+                            awaitPointerEvent(PointerEventPass.Initial).changes.any { it.pressed }
+                        if (held != touching) {
+                            touching = held
+                            waitForQuiet()
+                        }
+                    }
+                }
+            }
+        }
     val mounted = if (showBoth) listOf("/", "/feed") else listOf(first)
     val latestNavigate = rememberUpdatedState(navigate)
     val latestBack = rememberUpdatedState(back)
     val onNavigate: (String) -> Unit = remember { { latestNavigate.value(it) } }
     val onBack: () -> Unit = remember { { latestBack.value() } }
 
-    Layout(
-        modifier = Modifier.fillMaxSize(),
-        content = {
-            mounted.forEach { tab ->
-                key(tab) {
-                    val semantics =
-                        if (tab == selected) Modifier else Modifier.clearAndSetSemantics {}
-                    Box(semantics) {
+    Box(Modifier.fillMaxSize().clipToBounds().then(inputObserver)) {
+        mounted.forEach { tab ->
+            key(tab) {
+                val active = tab == selected
+                val semantics = if (active) Modifier else Modifier.clearAndSetSemantics {}
+                Column(
+                    Modifier.fillMaxSize()
+                        .graphicsLayer { translationX = if (active) 0f else size.width * 2 }
+                        .then(semantics)
+                        .focusProperties { onEnter = { if (!active) cancelFocusChange() } }
+                        .focusGroup()
+                ) {
+                    Box(Modifier.weight(1f).fillMaxWidth().clipToBounds()) {
                         holder.SaveableStateProvider(tab) { NewsScreen(tab, onNavigate, onBack) }
+                        if (tab == "/") NavigationCap(Modifier.align(Alignment.BottomCenter))
                     }
+                    BottomTabs(tab, onNavigate)
                 }
             }
-        },
-    ) { children, constraints ->
-        val active = children[mounted.indexOf(selected)].measure(constraints)
-        layout(active.width, active.height) { active.placeRelative(0, 0) }
+        }
     }
 }
 
@@ -393,10 +449,34 @@ private fun BottomTabs(path: String, navigate: (String) -> Unit) {
                     (dest == "/podcasts" &&
                         path in setOf("/edition", "/shows", "/episodes", "/show"))
             val alpha = if (selected) 1f else 0.56f
+            val interactions = remember { MutableInteractionSource() }
+            val pressed = interactions.collectIsPressedAsState()
+            val focused = interactions.collectIsFocusedAsState()
+            val hovered = interactions.collectIsHoveredAsState()
             Column(
                 Modifier.weight(1f)
                     .height(if (path == "/") 72.dp else 58.dp)
-                    .selectable(selected, role = Role.Tab) { navigate(dest) }
+                    .selectable(
+                        selected = selected,
+                        role = Role.Tab,
+                        interactionSource = interactions,
+                        indication = null,
+                        onClick = { navigate(dest) },
+                    )
+                    .drawBehind {
+                        val opacity =
+                            when {
+                                pressed.value || focused.value -> .16f
+                                hovered.value -> .08f
+                                else -> 0f
+                            }
+                        if (opacity > 0f) {
+                            drawRoundRect(
+                                Color.White.copy(alpha = opacity),
+                                cornerRadius = CornerRadius(12.dp.toPx()),
+                            )
+                        }
+                    }
                     .padding(top = 10.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
