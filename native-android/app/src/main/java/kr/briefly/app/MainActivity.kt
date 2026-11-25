@@ -36,6 +36,7 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.focus.focusProperties
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.withTransform
 import androidx.compose.ui.graphics.graphicsLayer
@@ -466,11 +467,6 @@ private fun BottomTabs(path: String, navigate: (String) -> Unit) {
             val pressed = interactions.collectIsPressedAsState()
             val focused = interactions.collectIsFocusedAsState()
             val hovered = interactions.collectIsHoveredAsState()
-            val alpha = when {
-                pressed.value -> if (selected) .72f else 1f
-                selected -> 1f
-                else -> .56f
-            }
             Column(
                 Modifier.weight(1f)
                     .height(if (path == "/") 72.dp else 58.dp)
@@ -495,6 +491,14 @@ private fun BottomTabs(path: String, navigate: (String) -> Unit) {
                             )
                         }
                     }
+                    .graphicsLayer {
+                        compositingStrategy = CompositingStrategy.ModulateAlpha
+                        alpha = when {
+                            pressed.value -> if (selected) .72f else 1f
+                            selected -> 1f
+                            else -> .56f
+                        }
+                    }
                     .padding(top = 10.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
@@ -502,11 +506,10 @@ private fun BottomTabs(path: String, navigate: (String) -> Unit) {
                     painterResource(icons[index]),
                     null,
                     Modifier.size(24.dp).clip(CircleShape),
-                    alpha = alpha,
                 )
                 Text(
                     label,
-                    color = Color.White.copy(alpha = alpha),
+                    color = Color.White,
                     style = MaterialTheme.typography.labelSmall,
                 )
             }
