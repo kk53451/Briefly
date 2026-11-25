@@ -11,8 +11,8 @@ android {
         applicationId = "com.briefly.preview"
         minSdk = 26
         targetSdk = 36
-        versionCode = 4
-        versionName = "0.2.2"
+        versionCode = 5
+        versionName = "0.2.3"
         resValue("string", "radio_feed_url", providers.gradleProperty("brieflyRadioFeedUrl").getOrElse(""))
         testInstrumentationRunner = providers.gradleProperty("brieflyTestRunner")
             .getOrElse("androidx.test.runner.AndroidJUnitRunner")

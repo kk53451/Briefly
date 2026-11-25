@@ -462,11 +462,15 @@ internal fun BottomTabs(path: String, navigate: (String) -> Unit) {
                 dest == path ||
                     (dest == "/podcasts" &&
                         path in setOf("/edition", "/shows", "/episodes", "/show"))
-            val alpha = if (selected) 1f else 0.56f
             val interactions = remember { MutableInteractionSource() }
             val pressed = interactions.collectIsPressedAsState()
             val focused = interactions.collectIsFocusedAsState()
             val hovered = interactions.collectIsHoveredAsState()
+            val alpha = when {
+                pressed.value -> if (selected) .72f else 1f
+                selected -> 1f
+                else -> .56f
+            }
             Column(
                 Modifier.weight(1f)
                     .height(if (path == "/") 72.dp else 58.dp)
@@ -480,7 +484,7 @@ internal fun BottomTabs(path: String, navigate: (String) -> Unit) {
                     .drawBehind {
                         val opacity =
                             when {
-                                pressed.value || focused.value -> .16f
+                                focused.value -> .16f
                                 hovered.value -> .08f
                                 else -> 0f
                             }
