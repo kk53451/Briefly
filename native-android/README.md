@@ -44,3 +44,5 @@ python tools/frame_probe.py --port 5048 --serial emulator-5580 --output build/fr
 ```
 
 측정 도구는 예열 후 홈 스크롤, 피드 넘기기, 카테고리 전환, 미니 플레이어 드래그를 실행하고 `gfxinfo framestats` 원문과 요약 JSON을 기록합니다. `FrameCompleted − IntendedVsync`는 프레임 완료 지연을 나타냅니다. 표시 주기의 역수와 프레임 완료 지연은 서로 다른 값입니다. S25+에서 벤치마크 APK를 실행할 때는 실제 활성 디스플레이 모드와 프레임 간격 8.33ms를 결과에서 함께 확인합니다.
+
+[화면 비교 및 60Hz 측정 결과](qa/validation.md)
