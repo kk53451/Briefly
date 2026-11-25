@@ -1,0 +1,51 @@
+{
+  "measurement": {
+    "device": "Galaxy Note9 (60 Hz)",
+    "scenario": "Warm alternating Home and Feed taps, five independently captured batches of ten transitions per build.",
+    "frame_selection": "Group main-thread Choreographer#doFrame slices by gaps over 250 ms from the preceding frame end. Select the longest wall-time frame in each group.",
+    "record_view_draw_ms": "Sum of main-thread Record View#draw() wall-time slices fully contained in that frame, zero if absent.",
+    "main_thread_on_cpu_ms": "Time scheduled running on any CPU during the same main-thread frame, reconstructed from sched_switch and wake events in non-overwritten traces.",
+    "percentile": "Nearest-rank p95 across 50 selected frames, calculated independently for each metric."
+  },
+  "builds": {
+    "baseline_0_2_2": {
+      "traces": 5,
+      "transitions": 50,
+      "ui_frame_ms": {
+        "p95": 17.766
+      },
+      "record_view_draw_ms": {
+        "p95": 1.966
+      },
+      "main_thread_on_cpu_ms": {
+        "p95": 11.17
+      }
+    },
+    "first_adjustment": {
+      "traces": 5,
+      "transitions": 50,
+      "ui_frame_ms": {
+        "p95": 26.36
+      },
+      "record_view_draw_ms": {
+        "p95": 12.014
+      },
+      "main_thread_on_cpu_ms": {
+        "p95": 20.732
+      }
+    },
+    "installed_0_2_3": {
+      "traces": 5,
+      "transitions": 50,
+      "ui_frame_ms": {
+        "p95": 23.063
+      },
+      "record_view_draw_ms": {
+        "p95": 0.132
+      },
+      "main_thread_on_cpu_ms": {
+        "p95": 9.328
+      }
+    }
+  }
+}

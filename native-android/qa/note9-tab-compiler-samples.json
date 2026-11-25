@@ -1,0 +1,56 @@
+{
+  "scenario": "First FEED press from HOME in freshly installed profileable R8 control on Galaxy Note9 (SM-N960N), using original translucent rounded press indicator. One 64 ms held tap. Separate capture from shipping measurements.",
+  "method": "atrace with gfx/view/input/sched/freq/idle/sync and simpleperf record --app <qa-package> -e cpu-clock -f 500 --clockid boottime --call-graph fp. Input timestamp and render-thread markers correlated in the device boot clock. Sampling overhead can change wall time.",
+  "flush_ms": 66.303,
+  "scheduler_state_ms": {
+    "running": 64.633,
+    "runnable": 1.062,
+    "D|K": 0.067,
+    "D": 0.541
+  },
+  "shader_callbacks": [
+    {
+      "name": "ShaderCache::load",
+      "offset_ms": 2.822,
+      "duration_ms": 0.026
+    },
+    {
+      "name": "ShaderCache::store",
+      "offset_ms": 65.117,
+      "duration_ms": 0.343
+    }
+  ],
+  "sample_window_ms_after_flush_start": [
+    2.848,
+    65.117
+  ],
+  "window_definition": "End of the load trace marker through start of the store trace marker, on the RenderThread of the QA process. Only CPU-clock samples inside that interval are counted. Counts exclude other threads, off-CPU intervals, other intervals of this frame and the subsequent FEED frame.",
+  "render_thread_samples": 28,
+  "leaf_image_sample_counts": {
+    "[kernel.kallsyms]": 4,
+    "/apex/com.android.runtime/lib64/bionic/libc.so": 3,
+    "/vendor/lib64/egl/libGLES_mali.so": 21
+  },
+  "samples_with_mali_driver_anywhere_in_stack": 25,
+  "representative_symbolized_stacks": [
+    {
+      "ms_after_load_end": 5.87,
+      "functions_innermost_first": [
+        "SkSL::Compiler::scanCFG(SkSL::FunctionDefinition&)",
+        "SkSL::Compiler::optimize(SkSL::Program&)",
+        "SkSL::Compiler::toGLSL(SkSL::Program&, SkSL::OutputStream&)",
+        "SkSL::Compiler::toGLSL(SkSL::Program&, SkSL::String*)",
+        "GrGLProgramBuilder::CreateProgram(GrRenderTarget*, GrSurfaceOrigin, GrPrimitiveProcessor const&, GrTextureProxy const* const*, GrPipeline const&, GrProgramDesc*, GrGLGpu*)"
+      ]
+    },
+    {
+      "ms_after_load_end": 62.217,
+      "functions_innermost_first": [
+        "android::uirenderer::skiapipeline::ShaderCache::store(SkData const&, SkData const&)",
+        "GrGLProgramBuilder::storeShaderInCache(SkSL::Program::Inputs const&, unsigned int, GrGLSLSet const&)",
+        "GrGLProgramBuilder::CreateProgram(GrRenderTarget*, GrSurfaceOrigin, GrPrimitiveProcessor const&, GrTextureProxy const* const*, GrPipeline const&, GrProgramDesc*, GrGLGpu*)"
+      ]
+    }
+  ],
+  "driver_symbol_note": "Most sampled Mali addresses are symbol-stripped. Driver image membership identifies CPU-side driver execution. Specific proprietary functions cannot be named from these samples."
+}
