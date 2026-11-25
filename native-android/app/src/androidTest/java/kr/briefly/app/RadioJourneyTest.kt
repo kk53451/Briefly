@@ -9,6 +9,9 @@ import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
+import java.time.ZoneId
+import java.time.ZonedDateTime
+import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -18,7 +21,7 @@ class RadioJourneyTest {
     @get:Rule val ui = createEmptyComposeRule()
 
     @Test
-    fun podcastEntryOpensScheduleAndChecksSharedRequest() {
+    fun browseStationsAndScheduleWithoutInterruptingTheCurrentStation() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val intent = Intent(context, MainActivity::class.java)
             .setData(Uri.parse("briefly-preview:///podcasts"))
@@ -29,6 +32,22 @@ class RadioJourneyTest {
             ui.waitUntil(15_000) { ui.onAllNodesWithText("24시간 라디오").fetchSemanticsNodes().isNotEmpty() }
             ui.onNodeWithText("24시간 라디오").performClick()
             ui.waitUntil(15_000) { ui.onAllNodesWithText("하루 편성표").fetchSemanticsNodes().isNotEmpty() }
+            ui.waitUntil(15_000) { ui.onAllNodes(hasText("지금 방송 듣기") and isEnabled()).fetchSemanticsNodes().isNotEmpty() }
+            ui.onNodeWithText("지금 방송 듣기").performClick()
+            ui.waitUntil(15_000) { ui.onAllNodesWithText("일시정지").fetchSemanticsNodes().isNotEmpty() }
+            ui.onNodeWithText("채널 선택").performClick()
+            ui.onNodeWithText("문화").assertExists()
+            ui.onNodeWithText("사회").performClick()
+            ui.onNodeWithText("지금 방송 듣기").assertExists()
+            ui.onNodeWithText("채널 선택").performClick()
+            ui.onNodeWithText("문화").performClick()
+            ui.onNodeWithText("일시정지").assertExists()
+            ui.onNodeWithText("채널 나가기").performClick()
+
+            val otherHour = (ZonedDateTime.now(ZoneId.of("Asia/Seoul")).hour + 12) % 24
+            ui.onNodeWithTag("radio-schedule-hours").performScrollTo().performScrollToIndex(otherHour)
+            ui.onNodeWithText("${otherHour}시").performClick().assertIsSelected()
+            ui.onNodeWithText("지금").performScrollTo().performClick().assertIsSelected()
             ui.onNodeWithText("한국 시간", substring = true).assertExists()
             val url = "https://youtu.be/AbC123xxXyZ"
             instrumentation.runOnMainSync {
@@ -48,15 +67,16 @@ class RadioJourneyTest {
     }
 
     @Test
-    fun licensedYoutubeShareAddsExactRecordingToChosenChannel() {
+    fun licensedYoutubeShareAndTitleSearchPopulateTheSelectedStationsQueueInOrder() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val catalog = RadioCatalog.load(context)
-        val channel = catalog.channels.first { it.id == "culture" }
+        val channel = catalog.channels.first { it.id == "society" }
         val url = "https://youtu.be/2eZVbrO6Z1M"
         val recording = catalog.match(url).single()
         val requests = context.getSharedPreferences("radio-requests", Context.MODE_PRIVATE)
         val original = requests.getString(channel.id, null)
         try {
+            requests.edit().remove(channel.id).commit()
             val intent = Intent(context, MainActivity::class.java).apply {
                 action = Intent.ACTION_SEND
                 type = "text/plain"
@@ -64,13 +84,21 @@ class RadioJourneyTest {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             }
             ActivityScenario.launch<MainActivity>(intent).use {
-                ui.waitUntil(15_000) { ui.onAllNodesWithText(channel.title).fetchSemanticsNodes().isNotEmpty() }
+                ui.waitUntil(15_000) { ui.onAllNodesWithContentDescription("채널 선택").fetchSemanticsNodes().isNotEmpty() }
+                ui.onNodeWithContentDescription("채널 선택").performClick()
                 ui.onNodeWithText(channel.title).performClick()
                 ui.waitUntil(15_000) { ui.onAllNodesWithText("신청하기").filter(isEnabled()).fetchSemanticsNodes().isNotEmpty() }
                 ui.onNodeWithText("신청하기").performScrollTo().performClick()
                 ui.waitUntil(15_000) { ui.onAllNodesWithText("신청 목록에", substring = true).fetchSemanticsNodes().isNotEmpty() }
+                ui.onNodeWithTag("radio-queue-0").performScrollTo().assert(hasText(recording.title))
+                val second = catalog.tracks.first { it.requestAllowed && it.id != recording.id }
+                ui.onNodeWithTag("radio-request-search").performScrollTo().performTextReplacement(second.title)
+                ui.onNodeWithText("신청하기").performScrollTo().performClick()
+                ui.waitUntil(15_000) { org.json.JSONArray(requests.getString(channel.id, "[]")).length() == 2 }
                 val ids = org.json.JSONArray(requests.getString(channel.id, "[]"))
-                org.junit.Assert.assertEquals(recording.id, ids.getString(ids.length() - 1))
+                assertEquals(recording.id, ids.getString(0))
+                assertEquals(second.id, ids.getString(1))
+                ui.onNodeWithTag("radio-queue-1").performScrollTo().assert(hasText(second.title))
             }
         } finally {
             requests.edit().putString(channel.id, original).commit()

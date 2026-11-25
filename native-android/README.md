@@ -36,6 +36,8 @@ JDK 17, Android SDK Platform 36, Android SDK Build Tools를 설치한 환경에�
 
 팟캐스트 탭에서 **24시간 라디오**를 열거나 `briefly-preview:///radio`로 진입합니다. 채널을 선택해 한국 시각 기준 하루 전체 편성을 살펴본 뒤 들을 수 있습니다. 방송은 화면을 꺼도 계속됩니다. 채널에서 나갔다 다시 청취하면 현재 방송 지점에 합류합니다.
 
+**채널 선택**에서 다른 채널의 방송과 편성을 둘러볼 수 있습니다. **지금 방송 듣기**를 누르면 그 채널로 전환합니다. 편성표에서 시간대를 고르거나 **지금**을 눌러 방송 중인 코너로 돌아올 수 있습니다. **내 신청곡**에서 선택한 채널의 대기열을 재생 순서대로 확인합니다. [Figma 채널 홈](https://www.figma.com/design/D0l6pgIQRqw9YkdiHLkplv/?node-id=8201-29605) · [채널 선택](https://www.figma.com/design/D0l6pgIQRqw9YkdiHLkplv/?node-id=8201-29207) · [편성표](https://www.figma.com/design/D0l6pgIQRqw9YkdiHLkplv/?node-id=8201-26237) · [신청곡](https://www.figma.com/design/D0l6pgIQRqw9YkdiHLkplv/?node-id=8201-29141)
+
 곡명·가수 검색, 유튜브 링크 붙여넣기, Android 공유 메뉴로 신청할 수 있습니다. 확인된 영상 ID는 같은 녹음의 독립 음원에 연결됩니다. 신청곡은 해당 기기와 채널의 다음 음악 순서에만 들어가며, 다음 말 코너는 처음부터 시작합니다.
 
 기본 빌드에는 문화·사회 채널의 024회 편집 샘플과 개발용 간주가 포함됩니다. 운영 채널에는 `-PbrieflyRadioFeedUrl=https://<API 호스트>/v1/radio`를 지정해 APK를 빌드합니다. 앱은 마지막으로 읽은 유효한 편성을 보관합니다. 운영팀은 권리를 확인한 기본 플레이리스트와 신청 가능한 녹음을 카탈로그에서 관리합니다. [라디오 생성·검수·발행](../api/README.md) · [내장 카탈로그](app/src/main/assets/radio/catalog.json)

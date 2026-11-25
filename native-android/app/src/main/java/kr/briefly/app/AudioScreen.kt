@@ -41,7 +41,7 @@ fun AudioScreen(route: String, navigate: (String) -> Unit, back: () -> Unit) {
     val uri = Uri.parse(route)
     val path = uri.path
     if (path == "/radio") {
-        RadioScreen(uri, back)
+        RadioScreen(uri, navigate, back)
         return
     }
     if (path == "/player") {

@@ -422,7 +422,7 @@ private fun NewsTabs(
 }
 
 @Composable
-private fun NavigationCap(modifier: Modifier) {
+internal fun NavigationCap(modifier: Modifier) {
     val edge = remember {
         Path().apply {
             moveTo(51.2f, 52.2f)
@@ -448,7 +448,7 @@ private fun NavigationCap(modifier: Modifier) {
 }
 
 @Composable
-private fun BottomTabs(path: String, navigate: (String) -> Unit) {
+internal fun BottomTabs(path: String, navigate: (String) -> Unit) {
     val icons =
         listOf(
             R.drawable.nav_home,

@@ -1,27 +1,37 @@
 package kr.briefly.app
 
 import android.net.Uri
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.text.KeyboardActions
-import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.media3.common.Player
 import androidx.media3.session.MediaController
 import java.time.Instant
@@ -34,9 +44,10 @@ import kotlinx.coroutines.withContext
 
 private val seoulZone = ZoneId.of("Asia/Seoul")
 private val scheduleTime = DateTimeFormatter.ofPattern("HH:mm:ss").withZone(seoulZone)
+private enum class RadioPage { Home, Channels, Requests }
 
 @Composable
-internal fun RadioScreen(uri: Uri, back: () -> Unit) {
+internal fun RadioScreen(uri: Uri, navigate: (String) -> Unit, back: () -> Unit) {
     val context = LocalContext.current.applicationContext
     val controller = audioController(back)
     val catalog by RadioCatalog.updates.collectAsState()
@@ -44,68 +55,100 @@ internal fun RadioScreen(uri: Uri, back: () -> Unit) {
         withContext(Dispatchers.IO) { RadioCatalog.load(context) }
         refreshRadioCatalog(context)
     }
+
     var playingId by remember(controller) { mutableStateOf(controller?.currentMediaItem?.mediaId) }
     var playingTitle by remember(controller) { mutableStateOf(controller?.mediaMetadata?.title?.toString()) }
+    var playing by remember(controller) {
+        mutableStateOf(controller?.playWhenReady == true && controller.playbackState != Player.STATE_ENDED)
+    }
     DisposableEffect(controller) {
         val listener = object : Player.Listener {
             override fun onEvents(player: Player, events: Player.Events) {
                 playingId = player.currentMediaItem?.mediaId
                 playingTitle = player.mediaMetadata.title?.toString()
+                playing = player.playWhenReady && player.playbackState != Player.STATE_ENDED
             }
         }
         controller?.addListener(listener)
         onDispose { controller?.removeListener(listener) }
     }
+
+    val sharedText = uri.getQueryParameter("request").orEmpty()
     val listeningId = playingId?.takeIf { it.startsWith("radio:") }?.split(':')?.getOrNull(1)
     var chosenId by rememberSaveable { mutableStateOf(uri.getQueryParameter("channel")) }
-    val stationData = catalog
-    val channel = stationData?.channels?.run {
-        find { it.id == chosenId } ?: find { it.id == listeningId } ?: firstOrNull()
+    var page by rememberSaveable { mutableStateOf(if (sharedText.isBlank()) RadioPage.Home else RadioPage.Requests) }
+    var returnPage by rememberSaveable { mutableStateOf(RadioPage.Home) }
+    val openChannels = { returnPage = page; page = RadioPage.Channels }
+    val closePage = {
+        when (page) {
+            RadioPage.Channels -> page = returnPage
+            RadioPage.Requests -> page = RadioPage.Home
+            RadioPage.Home -> back()
+        }
     }
-    LaunchedEffect(stationData) {
-        if (stationData != null && stationData.channels.none { it.id == chosenId }) chosenId = null
-    }
+    BackHandler(page != RadioPage.Home, closePage)
+    val holder = rememberSaveableStateHolder()
+    val data = catalog
+    val channel = data?.channels?.run { find { it.id == chosenId } ?: find { it.id == listeningId } ?: firstOrNull() }
+    var credit by remember { mutableStateOf<RadioTrack?>(null) }
     val scope = rememberCoroutineScope()
+
+    if (data == null || channel == null) {
+        Column(Modifier.fillMaxSize()) {
+            AudioHeader("24시간 라디오", closePage)
+            Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                if (data == null) CircularProgressIndicator() else Text("현재 편성된 채널이 없어요.")
+            }
+        }
+        return
+    }
     Column(Modifier.fillMaxSize()) {
-        AudioHeader("24시간 라디오", back)
-        if (stationData != null && listeningId != null && stationData.channels.none { it.id == listeningId }) {
+        if (listeningId != null && data.channels.none { it.id == listeningId }) {
             Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text("듣던 채널의 편성이 종료됐어요.", Modifier.weight(1f))
                 TextButton(onClick = { controller?.let { scope.launch { leaveRadio(it) } } }) { Text("청취 종료") }
             }
         }
-        if (stationData == null || channel == null) {
-            Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                if (stationData == null) CircularProgressIndicator() else Text("현재 편성된 채널이 없어요.")
+        Box(Modifier.weight(1f)) {
+            when (page) {
+                RadioPage.Home -> holder.SaveableStateProvider("home-" + channel.id) {
+                    RadioHome(channel, data, controller, channel.id == listeningId, playingId, playingTitle, playing,
+                        back, openChannels, { page = RadioPage.Requests }, { credit = it })
+                }
+                RadioPage.Channels -> RadioChannelChooser(data.channels, channel.id, onSelect = {
+                    chosenId = it.id
+                    page = returnPage
+                }, onBack = closePage)
+                RadioPage.Requests -> holder.SaveableStateProvider("requests") {
+                    RadioRequestScreen(data, channel, controller, sharedText, playingTitle.takeIf { channel.id == listeningId },
+                        closePage, openChannels, { credit = it })
+                }
             }
-            return@Column
+            if (page != RadioPage.Requests) NavigationCap(Modifier.align(Alignment.BottomCenter))
         }
-        LazyRow(
-            contentPadding = PaddingValues(horizontal = 16.dp),
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-        ) {
-            items(stationData.channels, key = { it.id }) { station ->
-                FilterChip(
-                    selected = station.id == channel.id,
-                    onClick = { chosenId = station.id },
-                    label = { Text(station.title) },
-                )
-            }
-        }
-        RadioChannelPanel(channel, stationData, controller, listeningId, playingId, playingTitle,
-            uri.getQueryParameter("request").orEmpty())
+        if (page != RadioPage.Requests) BottomTabs("/podcasts", navigate)
+    }
+
+    credit?.let { track ->
+        val links = LocalUriHandler.current
+        AlertDialog(onDismissRequest = { credit = null }, title = { Text(track.title) },
+            text = {
+                Column {
+                    Text(track.credit)
+                    if (track.sourceUrl.isNotEmpty()) TextButton(onClick = { links.openUri(track.sourceUrl) }) { Text("원본 음원") }
+                    if (track.licenseUrl.isNotEmpty()) TextButton(onClick = { links.openUri(track.licenseUrl) }) { Text("이용 조건") }
+                }
+            },
+            confirmButton = { TextButton(onClick = { credit = null }) { Text("닫기") } })
     }
 }
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
-private fun RadioChannelPanel(
-    channel: RadioChannel,
-    catalog: RadioCatalog,
-    controller: MediaController?,
-    listeningId: String?,
-    playingId: String?,
-    playingTitle: String?,
-    sharedText: String,
+private fun RadioHome(
+    channel: RadioChannel, catalog: RadioCatalog, controller: MediaController?, active: Boolean,
+    playingId: String?, playingTitle: String?, playing: Boolean, back: () -> Unit,
+    openChannels: () -> Unit, openRequests: () -> Unit, onCredit: (RadioTrack) -> Unit,
 ) {
     val now by produceState(System.currentTimeMillis(), channel) {
         while (true) {
@@ -117,178 +160,126 @@ private fun RadioChannelPanel(
         }
     }
     val live = channel.slots[channel.at(now).index]
-    val active = listeningId == channel.id
-    val playingClipId = if (active) playingId?.substringAfterLast(':') else live.id
-    val musicInfo = catalog.tracks.find { it.id == playingClipId || it.clip.id == playingClipId }
-    var credit by remember(channel.id) { mutableStateOf<RadioTrack?>(null) }
-    val scope = rememberCoroutineScope()
-    var notice by remember(channel.id) { mutableStateOf("") }
-    var showRequest by rememberSaveable { mutableStateOf(sharedText.isNotBlank()) }
+    val creditId = if (active) playingId?.substringAfterLast(':') else live.id
+    val track = catalog.tracks.find { it.id == creditId }
     val dateTime = Instant.ofEpochMilli(now).atZone(seoulZone)
     val day = dateTime.toLocalDate()
-    var chosenHour by rememberSaveable(day.toString()) { mutableIntStateOf(-1) }
-    val hour = if (chosenHour < 0) dateTime.hour else chosenHour
+    val midnight = day.atStartOfDay(seoulZone).toInstant().toEpochMilli()
+    var chosenHour by rememberSaveable(day.toEpochDay()) { mutableStateOf<Int?>(null) }
     val schedule = remember(channel, day) { channel.schedule(day) }
-    val hourStart = remember(day, hour) { day.atTime(hour, 0).atZone(seoulZone).toInstant().toEpochMilli() }
-    val airings = remember(schedule, hourStart) {
-        schedule.filter { it.startMs < hourStart + 3_600_000L && it.endMs > hourStart }
+    val hour = chosenHour
+    val hourStart = midnight + (hour ?: dateTime.hour) * 3_600_000L
+    val airings = remember(schedule, now, hour) {
+        if (hour == null) schedule.dropWhile { it.endMs <= now }
+        else schedule.filter { it.startMs < hourStart + 3_600_000L && it.endMs > hourStart }
     }
-    val listState = rememberLazyListState()
-    LaunchedEffect(channel.id, showRequest, hour) { listState.scrollToItem(0) }
-    LazyColumn(
-        state = listState,
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 24.dp),
-        verticalArrangement = Arrangement.spacedBy(8.dp),
-    ) {
-        item {
-            Surface(shape = RoundedCornerShape(16.dp), color = MaterialTheme.colorScheme.surface) {
-                Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Text("${channel.title} · 현재 편성", style = MaterialTheme.typography.labelMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    Text(live.title, style = MaterialTheme.typography.titleMedium)
-                    if (active) {
-                        if (playingTitle != null) Text("내 재생 · $playingTitle", style = MaterialTheme.typography.bodyMedium)
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            AudioToggle(controller)
-                            TextButton(onClick = {
-                                controller?.let { scope.launch {
-                                    if (!leaveRadio(it)) notice = "채널에서 나올 수 없어요. 다시 시도해 주세요."
-                                } }
-                            }) { Text("채널 나가기") }
+    val scope = rememberCoroutineScope()
+    var notice by remember(channel.id) { mutableStateOf("") }
+    val programList = rememberLazyListState()
+    fun selectHour(value: Int?) {
+        chosenHour = value
+        if (programList.firstVisibleItemIndex > 0) {
+            programList.requestScrollToItem(if (notice.isBlank()) 1 else 2)
+        }
+    }
+    LazyColumn(Modifier.fillMaxSize().testTag("radio-program-list"), state = programList,
+        contentPadding = PaddingValues(bottom = 48.dp)) {
+        item(key = "hero") {
+            RadioChannelHero(channel, if (active) playingTitle ?: live.title else live.title,
+                active, playing, controller != null,
+                onPlay = {
+                    controller?.let { player ->
+                        when {
+                            !active || player.playbackState == Player.STATE_ENDED -> scope.launch {
+                                if (!tuneRadio(player, channel.id)) notice = "방송을 시작할 수 없어요. 다시 시도해 주세요."
+                            }
+                            playing -> player.pause()
+                            else -> player.play()
                         }
-                    } else {
-                        Button(enabled = controller != null, onClick = {
-                            controller?.let { scope.launch {
-                                if (!tuneRadio(it, channel.id)) notice = "방송을 시작할 수 없어요. 다시 시도해 주세요."
-                            } }
-                        }) { Text("지금 방송 듣기") }
                     }
-                    if (musicInfo != null && musicInfo.credit.isNotBlank()) {
-                        TextButton(onClick = { credit = musicInfo }) { Text("${musicInfo.title} · 음원 정보") }
-                    }
-                }
-            }
+                },
+                onLeave = { controller?.let { scope.launch {
+                    if (!leaveRadio(it)) notice = "채널에서 나올 수 없어요. 다시 시도해 주세요."
+                } } },
+                onChannels = openChannels, onBack = back,
+                onCredit = track?.takeIf { it.credit.isNotBlank() }?.let { { onCredit(it) } },
+            )
         }
-        item {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                FilterChip(!showRequest, { showRequest = false; notice = "" }, { Text("하루 편성표") })
-                FilterChip(showRequest, { showRequest = true; notice = "" }, { Text("신청곡") })
-            }
+        if (notice.isNotBlank()) item(key = "notice") {
+            Text(notice, Modifier.padding(16.dp).semantics { liveRegion = LiveRegionMode.Polite })
         }
-        if (notice.isNotBlank()) item {
-            Text(notice, Modifier.semantics { liveRegion = LiveRegionMode.Polite },
-                style = MaterialTheme.typography.bodyMedium)
-        }
-        if (showRequest) {
-            item { RadioRequests(catalog, channel, controller, sharedText, onCredit = { credit = it }) }
-        } else {
-            item {
-                Text("${day.monthValue}월 ${day.dayOfMonth}일 · 한국 시간", style = MaterialTheme.typography.titleSmall)
-                val hours = rememberLazyListState(initialFirstVisibleItemIndex = (hour - 1).coerceAtLeast(0))
-                LazyRow(state = hours, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    items(24) { h -> FilterChip(hour == h, { chosenHour = h }, { Text("${h}시") }) }
-                }
-            }
-            items(airings, key = { it.startMs }) { airing ->
-                val onAir = now >= airing.startMs && now < airing.endMs
-                Row(
-                    Modifier.fillMaxWidth().padding(vertical = 6.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Column(Modifier.width(80.dp)) {
-                        Text(scheduleTime.format(Instant.ofEpochMilli(airing.startMs)),
-                            style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                        if (airing.startMs < hourStart) Text(
-                            if (hour == 0) "전날부터" else "이전 시간부터", style = MaterialTheme.typography.labelSmall,
+        stickyHeader(key = "schedule") {
+            Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background)) {
+                Row(Modifier.fillMaxWidth().padding(start = 16.dp, end = 6.dp, top = 6.dp),
+                    verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("하루 편성표", fontSize = 20.sp, lineHeight = 28.sp, fontWeight = FontWeight.Bold)
+                        Text("${day.monthValue}월 ${day.dayOfMonth}일 · 한국 시간", fontSize = 12.sp,
                             color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
-                    Text(airing.clip.title, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
-                    if (onAir) Text("방송 중", Modifier.padding(start = 8.dp), style = MaterialTheme.typography.labelSmall)
+                    TextButton(onClick = openRequests) {
+                        Text("내 신청곡", color = MaterialTheme.colorScheme.onBackground, fontWeight = FontWeight.SemiBold)
+                        Spacer(Modifier.width(4.dp))
+                        Text("›", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
                 }
-                HorizontalDivider()
+                val hourRail = rememberLazyListState(initialFirstVisibleItemIndex = (hour ?: dateTime.hour).coerceAtLeast(0))
+                Row(Modifier.fillMaxWidth().selectableGroup().padding(start = 8.dp, end = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically) {
+                    ScheduleHour("지금", hour == null) {
+                        selectHour(null)
+                        scope.launch { hourRail.scrollToItem(dateTime.hour) }
+                    }
+                    LazyRow(state = hourRail, modifier = Modifier.weight(1f).testTag("radio-schedule-hours")) {
+                        items(24, key = { it }) { h -> ScheduleHour("${h}시", hour == h) { selectHour(h) } }
+                    }
+                }
+                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
             }
         }
-    }
-    credit?.let { track ->
-        val links = LocalUriHandler.current
-        AlertDialog(
-            onDismissRequest = { credit = null },
-            title = { Text(track.title) },
-            text = {
-                Column {
-                    Text(track.credit)
-                    if (track.sourceUrl.isNotEmpty()) TextButton(onClick = { links.openUri(track.sourceUrl) }) { Text("원본 음원") }
-                    if (track.licenseUrl.isNotEmpty()) TextButton(onClick = { links.openUri(track.licenseUrl) }) { Text("이용 조건") }
-                }
-            },
-            confirmButton = { TextButton(onClick = { credit = null }) { Text("닫기") } },
-        )
+        items(airings, key = { it.startMs }, contentType = { "airing" }) { airing ->
+            val current = now >= airing.startMs && now < airing.endMs
+            TimelineRow(airing, channel.title, current, airing.startMs < midnight)
+        }
     }
 }
 
 @Composable
-private fun RadioRequests(
-    catalog: RadioCatalog, channel: RadioChannel, controller: MediaController?, shared: String,
-    onCredit: (RadioTrack) -> Unit,
-) {
-    var input by rememberSaveable(shared) { mutableStateOf(shared) }
-    var submitted by rememberSaveable(channel.id, shared) { mutableStateOf(false) }
-    var feedback by rememberSaveable(channel.id, shared) { mutableStateOf("") }
-    var adding by remember { mutableStateOf(false) }
-    val matches = remember(catalog, input) { if (input.isBlank()) emptyList() else catalog.match(input.trim()) }
-    val scope = rememberCoroutineScope()
-    val focus = LocalFocusManager.current
-    fun add(track: RadioTrack) {
-        val player = controller ?: return
-        if (adding) return
-        adding = true
-        scope.launch {
-            try {
-                if (queueRadioTrack(player, channel.id, track.id)) {
-                    feedback = "${channel.title} 신청 목록에 ‘${track.title}’(${track.version})을 넣었어요."
-                    input = ""
-                    submitted = false
-                } else feedback = "지금 이 버전을 추가할 수 없어요."
-            } finally { adding = false }
+private fun ScheduleHour(text: String, selected: Boolean, onClick: () -> Unit) {
+    Box(Modifier.heightIn(min = 44.dp).widthIn(min = 44.dp)
+        .selectable(selected, role = Role.Tab, onClick = onClick).padding(horizontal = 8.dp),
+        contentAlignment = Alignment.Center) {
+        Text(text, fontSize = 14.sp, fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal,
+            color = if (selected) MaterialTheme.colorScheme.onBackground else MaterialTheme.colorScheme.onSurfaceVariant)
+        if (selected) Spacer(Modifier.align(Alignment.BottomCenter).size(17.dp, 2.dp)
+            .clip(CircleShape).background(MaterialTheme.colorScheme.onBackground))
+    }
+}
+
+@Composable
+private fun TimelineRow(airing: RadioAiring, channelTitle: String, current: Boolean, previousDay: Boolean) {
+    val colors = MaterialTheme.colorScheme
+    val rail = colors.outlineVariant
+    val dot = if (current) Color(0xff77cc42) else colors.onSurfaceVariant
+    Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp).height(IntrinsicSize.Min)) {
+        Canvas(Modifier.width(12.dp).fillMaxHeight()) {
+            val x = size.width / 2
+            drawLine(rail, Offset(x, 0f), Offset(x, size.height), 1.dp.toPx())
+            drawCircle(dot, if (current) 4.dp.toPx() else 2.5.dp.toPx(), Offset(x, 21.dp.toPx()))
         }
-    }
-    fun submit() {
-        if (input.isBlank() || controller == null || adding) return
-        focus.clearFocus()
-        submitted = true
-        feedback = ""
-        val text = input.trim()
-        val exact = if (isRadioLink(text)) matches.singleOrNull() else
-            matches.filter { it.title.equals(text, ignoreCase = true) }.singleOrNull()
-        if (exact != null) add(exact)
-    }
-    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        OutlinedTextField(input, {
-            input = it; submitted = false; feedback = ""
-        }, Modifier.fillMaxWidth(), singleLine = true, label = { Text("곡명, 가수 또는 유튜브 링크") },
-            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Go),
-            keyboardActions = KeyboardActions(onGo = { submit() }))
-        Button(onClick = { submit() }, enabled = input.isNotBlank() && controller != null && !adding,
-            modifier = Modifier.align(Alignment.End)) { Text("신청하기") }
-        if (feedback.isNotBlank()) Text(feedback, Modifier.semantics { liveRegion = LiveRegionMode.Polite })
-        if (input.isNotBlank() && matches.isEmpty() && (submitted || isRadioLink(input.trim()))) {
-            Text("이 버전은 아직 재생할 수 없어요.", Modifier.semantics { liveRegion = LiveRegionMode.Polite })
-        } else if (input.isNotBlank()) {
-            matches.take(20).forEach { track ->
-                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                    Column(Modifier.weight(1f)) {
-                        Text(track.title, style = MaterialTheme.typography.titleSmall)
-                        Text("${track.artist} · ${track.version}", style = MaterialTheme.typography.bodySmall)
-                        if (track.credit.isNotBlank()) TextButton(onClick = { onCredit(track) }) { Text("음원 정보") }
-                    }
-                    OutlinedButton(onClick = { focus.clearFocus(); add(track) }, enabled = controller != null && !adding) {
-                        Text("추가")
-                    }
-                }
-                HorizontalDivider()
+        Column(Modifier.weight(1f).padding(start = 10.dp)) {
+            Row(Modifier.fillMaxWidth().padding(top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+                val kind = if (airing.clip.music) "음악" else "${channelTitle} 코너"
+                Text(if (current) "방송 중 · $kind" else kind, Modifier.weight(1f),
+                    fontSize = 12.sp, lineHeight = 18.sp, fontWeight = FontWeight.SemiBold,
+                    color = if (current) colors.onBackground else colors.onSurfaceVariant)
+                val time = scheduleTime.format(Instant.ofEpochMilli(airing.startMs))
+                Text(if (previousDay) "전날 $time" else time, fontSize = 12.sp, lineHeight = 18.sp,
+                    color = colors.onSurfaceVariant)
             }
-            if (matches.size > 20) Text("더 정확한 곡명이나 버전을 입력해 주세요.", style = MaterialTheme.typography.bodySmall)
+            Text(airing.clip.title, Modifier.padding(top = 3.dp, bottom = 12.dp),
+                fontSize = 16.sp, lineHeight = 23.sp, fontWeight = if (current) FontWeight.Bold else FontWeight.Medium)
+            HorizontalDivider(color = colors.outlineVariant)
         }
     }
 }

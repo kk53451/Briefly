@@ -1,6 +1,7 @@
 package kr.briefly.app
 
 import android.content.Context
+import android.content.SharedPreferences
 import android.os.Bundle
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
@@ -51,6 +52,14 @@ internal suspend fun queueRadioTrack(controller: MediaController, channelId: Str
 
 internal suspend fun leaveRadio(controller: MediaController) = controller.radioCommand(RadioCommands.leave)
 
+internal fun Context.radioRequestPreferences(): SharedPreferences =
+    getSharedPreferences("radio-requests", Context.MODE_PRIVATE)
+
+internal fun SharedPreferences.radioRequestIds(channelId: String): MutableList<String> {
+    val ids = JSONArray(getString(channelId, "[]"))
+    return MutableList(ids.length()) { ids.getString(it) }
+}
+
 internal fun RadioChannel.liveAtRollover(
     previous: RadioChannel, playedRequest: Boolean, nowMs: Long,
 ): RadioPosition? =
@@ -59,17 +68,12 @@ internal fun RadioChannel.liveAtRollover(
 /** The service owns the playout cursor, including while every activity is stopped. */
 @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
 internal class RadioPlayback(private val context: Context, private val player: ExoPlayer) : Player.Listener {
-    private val requests = context.getSharedPreferences("radio-requests", Context.MODE_PRIVATE)
+    private val requests = context.radioRequestPreferences()
     private var channel: RadioChannel? = null
     private var playedRequest = false
     private var consecutiveErrors = 0
     private var refreshJob: Job? = null
     private data class Slot(val channel: RadioChannel, val index: Int, val requestId: String?)
-
-    private fun queue(channelId: String): MutableList<String> {
-        val ids = JSONArray(requests.getString(channelId, "[]"))
-        return MutableList(ids.length()) { ids.getString(it) }
-    }
 
     private fun store(channelId: String, ids: List<String>) {
         requests.edit().putString(channelId, JSONArray(ids).toString()).apply()
@@ -105,7 +109,7 @@ internal class RadioPlayback(private val context: Context, private val player: E
         val requested =
             if (scheduled.slots[index].music) {
                 val tracks = catalog.tracks.filter { it.requestAllowed }.associateBy { it.id }
-                val ids = queue(channel.id)
+                val ids = requests.radioRequestIds(channel.id)
                 if (ids.retainAll(tracks.keys)) store(channel.id, ids)
                 ids.firstOrNull()?.let(tracks::get)
             } else null
@@ -177,7 +181,7 @@ internal class RadioPlayback(private val context: Context, private val player: E
         val fresh = RadioCatalog.load(context)
         if (fresh.channels.none { it.id == channelId } ||
             fresh.tracks.none { it.id == trackId && it.requestAllowed }) return false
-        val ids = queue(channelId)
+        val ids = requests.radioRequestIds(channelId)
         ids.add(trackId)
         store(channelId, ids)
         val active = channel ?: return true
@@ -203,7 +207,7 @@ internal class RadioPlayback(private val context: Context, private val player: E
         }
         channel = active
         slot.requestId?.let { id ->
-            val ids = queue(active.id)
+            val ids = requests.radioRequestIds(active.id)
             ids.remove(id)
             store(active.id, ids)
             if (RadioCatalog.load(context).tracks.any { it.id == id && it.requestAllowed }) playedRequest = true
