@@ -1,5 +1,7 @@
 # Briefly
 
+이 브랜치의 Kotlin/Compose Android 구현과 빌드·실기기 검증 방법은 [네이티브 Android 안내](native-android/README.md)에 있습니다.
+
 > **2026-10-29 원본 보존 정리:** 이 브랜치에는 저장소 분리 전의 코드·디자인·검증 기록을 보존합니다. 후속 마이그레이션은 별도 저장소에서 진행합니다. [Git 정리 범위와 검증](docs/maintenance/original-repository-cleanup-2026-10-29.md), [노트북 서버 계획](docs/plans/briefly-home-laptop-server-2026-10-28.md)을 참고하세요. 아래 설치 안내는 기존 구현 기준입니다.
 
 모바일·웹 통합을 위한 [Expo 기술 검증 클라이언트](client/README.md)가 `client/`에 추가되었습니다. 확정 디자인 0.3의 샘플 회차를 읽고 같은 구간의 실제 음성을 재생합니다. 아래 Python/Flutter 실행 안내는 기존 제품 기준입니다.

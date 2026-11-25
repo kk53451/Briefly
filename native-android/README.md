@@ -1,0 +1,46 @@
+# Briefly Android
+
+브리플리 디자인 0.3의 Kotlin Android 클라이언트입니다. Compose가 화면과 제스처를 렌더링하고 Media3 서비스가 024회 음원과 Android 미디어 컨트롤을 관리합니다. 디자인과 기능 비교의 기준은 같은 브랜치의 `client/`와 [기존 Note9 화면 기록](../docs/handoff/2026-10-31-ui-qa.md)입니다.
+
+## 빌드
+
+JDK 17, Android SDK Platform 36, Android SDK Build Tools를 설치한 환경에서 이 디렉터리를 작업 위치로 사용합니다.
+
+```powershell
+.\gradlew.bat :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug
+.\gradlew.bat :app:assembleBenchmark :app:assembleRelease
+```
+
+| 빌드 | 용도 |
+| --- | --- |
+| debug | 기능 검증. 패키지 이름은 기존 Expo Android 앱과 같은 `com.briefly.preview`입니다. |
+| benchmark | 성능 측정. R8 최적화와 로컬 서명을 적용한 `com.briefly.preview.benchmark`를 별도로 설치합니다. |
+| release | 배포 서명이 필요한 최적화 APK를 생성합니다. |
+
+기존 설치본을 업데이트하려면 원래의 서명 키가 필요합니다. 이 작업 폴더에서는 Expo 미리보기 키 `../client/android/app/debug.keystore`를 재사용합니다. 첫 시작에 기존 AsyncStorage 데이터베이스에서 화면·읽기 설정, 관심 주제, 저장 기사, 댓글, 재생목록 순서, 024회 재생 위치를 가져옵니다.
+
+## 화면과 데이터
+
+| 영역 | 주요 경로 |
+| --- | --- |
+| 첫 실행 및 계정 | `/welcome`, `/onboarding`, `/sign-in` |
+| 뉴스 | `/`, `/feed`, `/search`, `/article`, `/stories/{id}`, `/comments` |
+| 회차 및 듣기 | `/edition`, `/issues`, `/issues/{id}`, `/player`, `/motion-preview` |
+| 팟캐스트 | `/podcasts`, `/shows`, `/show`, `/episodes`, `/playlist`, `/article-player`, `/podcast-player` |
+| 설정 | `/settings`, `/topics`, `/reading-settings`, `/notifications`, `/notification-settings` |
+
+기존 `briefly-preview://` 딥링크를 지원합니다. 예를 들어 `briefly-preview:///issues/music`은 024회의 음악 이슈를 엽니다. 앱에 포함된 024회 녹음은 오프라인 재생, 구간 이동, 화면 꺼짐·백그라운드 재생, 미디어 키를 지원합니다. 외부 프로그램 음원과 인증·푸시·댓글 게시 서비스의 연결 상태는 기존 미리보기와 같습니다.
+
+## 기기 검증
+
+측정에 사용할 기기의 ADB 서버 포트와 시리얼을 명시합니다. 에뮬레이터 측정에는 이 작업 전용 서버와 AVD를 사용했습니다. Note9 연결은 기존 [기기 운영 지침](../client/AGENTS.md)을 따릅니다.
+
+```powershell
+adb -P 5048 -s emulator-5580 install -r app/build/outputs/apk/debug/app-debug.apk
+adb -P 5048 -s emulator-5580 install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+adb -P 5048 -s emulator-5580 shell am instrument -w com.briefly.preview.test/androidx.test.runner.AndroidJUnitRunner
+adb -P 5048 -s emulator-5580 install -r app/build/outputs/apk/benchmark/app-benchmark.apk
+python tools/frame_probe.py --port 5048 --serial emulator-5580 --output build/frame-results
+```
+
+측정 도구는 예열 후 홈 스크롤, 피드 넘기기, 카테고리 전환, 미니 플레이어 드래그를 실행하고 `gfxinfo framestats` 원문과 요약 JSON을 기록합니다. `FrameCompleted − IntendedVsync`는 프레임 완료 지연을 나타냅니다. 표시 주기의 역수와 프레임 완료 지연은 서로 다른 값입니다. S25+에서 벤치마크 APK를 실행할 때는 실제 활성 디스플레이 모드와 프레임 간격 8.33ms를 결과에서 함께 확인합니다.

@@ -1,0 +1,108 @@
+{
+  "shows": [
+    {
+      "id": "curiosity",
+      "publisher": "아이하트",
+      "cover": "stuff-you-should-know.webp",
+      "title": "알아두면 좋은 것들"
+    },
+    {
+      "id": "daily",
+      "publisher": "뉴욕타임스",
+      "cover": "the-daily.webp",
+      "title": "더 데일리"
+    },
+    {
+      "id": "loudest",
+      "publisher": "푸시킨 인더스트리스",
+      "cover": "loudest-girl-in-the-world.webp",
+      "title": "세상에서 가장 시끄러운 소녀"
+    },
+    {
+      "id": "rogan",
+      "publisher": "조 로건",
+      "cover": "joe-rogan-experience.png",
+      "title": "파워풀 JRE"
+    },
+    {
+      "id": "letters",
+      "publisher": "",
+      "cover": "dear-hank-and-john.png",
+      "title": "사랑을 담아, 자네사"
+    },
+    {
+      "id": "culture",
+      "publisher": "",
+      "cover": "h3-podcast.png",
+      "title": "사랑을 담아, 자네사"
+    },
+    {
+      "id": "office",
+      "publisher": "",
+      "cover": "office-ladies.webp",
+      "title": "오피스 레이디스"
+    },
+    {
+      "id": "heights",
+      "publisher": "",
+      "cover": "new-heights.webp",
+      "title": "뉴 하이츠"
+    },
+    {
+      "id": "american",
+      "publisher": "",
+      "cover": "this-american-life.png",
+      "title": "디스 아메리칸 라이프"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "mccartney",
+      "show": "loudest",
+      "summary": "이번 기고에서 슈퍼와이즈의 데이터·머신러닝 엔지니어 리오르 두라흘리가 새로운 엘레메타를 소개합니다…",
+      "title": "함께 들으면 좋은 이야기: 매카트니, 가사 속 인생"
+    },
+    {
+      "id": "susan",
+      "show": "loudest",
+      "summary": "이번 기고에서 슈퍼와이즈의 데이터·머신러닝 엔지니어 리오르 두라흘리가 새로운 엘레메타를 소개합니다…",
+      "title": "수전 테 카후랑기 킹의 잊힐 뻔한 예술"
+    },
+    {
+      "id": "shakespeare",
+      "show": "loudest",
+      "summary": "이번 기고에서 슈퍼와이즈의 데이터·머신러닝 엔지니어 리오르 두라흘리가 새로운 엘레메타를 소개합니다…",
+      "title": "윌이 있는 곳에서: 셰익스피어를 찾아서"
+    },
+    {
+      "id": "chelsea",
+      "show": "daily",
+      "summary": "이번 기고에서 슈퍼와이즈의 데이터·머신러닝 엔지니어 리오르 두라흘리가 새로운 엘레메타를 소개합니다…",
+      "title": "첼시 울프, 일상의 트랜스젠더·자폐인 BMX 올림피언"
+    },
+    {
+      "id": "katherine",
+      "show": "curiosity",
+      "summary": "이번 기고에서 슈퍼와이즈의 데이터·머신러닝 엔지니어 리오르 두라흘리가 새로운 엘레메타를 소개합니다…",
+      "title": "자폐와 함께 걷는 캐서린 메이"
+    },
+    {
+      "id": "ladyhawke",
+      "show": "curiosity",
+      "summary": "이번 기고에서 슈퍼와이즈의 데이터·머신러닝 엔지니어 리오르 두라흘리가 새로운 엘레메타를 소개합니다…",
+      "title": "구토가 무서운 레이디호크"
+    },
+    {
+      "id": "sweetheart",
+      "show": "curiosity",
+      "summary": "이번 기고에서 슈퍼와이즈의 데이터·머신러닝 엔지니어 리오르 두라흘리가 새로운 엘레메타를 소개합니다…",
+      "title": "9 – 사랑해, 자기야"
+    },
+    {
+      "id": "conference",
+      "show": "curiosity",
+      "summary": "1970년대 미국은 여성의 시대였습니다. 여성과 남성이 동등하다는 인식이 퍼졌고, 정부는 여성의 권리를 위한 회의를 열었습니다. 이에 맞선 반대 움직임은 미국 사회를 바꾸었습니다.",
+      "title": "미국을 바꾼 1977년 전국 여성 회의"
+    }
+  ]
+}

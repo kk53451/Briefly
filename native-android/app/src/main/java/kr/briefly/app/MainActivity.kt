@@ -1,0 +1,363 @@
+package kr.briefly.app
+
+import android.content.Intent
+import android.content.SharedPreferences
+import android.net.Uri
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.LocalActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.drawscope.withTransform
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.*
+import androidx.compose.ui.unit.*
+
+internal val audioRoutes =
+    setOf(
+        "/podcasts",
+        "/shows",
+        "/show",
+        "/episodes",
+        "/playlist",
+        "/podcast-player",
+        "/article-player",
+        "/player",
+        "/motion-preview",
+    )
+internal val accountRoutes =
+    setOf(
+        "/welcome",
+        "/sign-in",
+        "/onboarding",
+        "/settings",
+        "/reading-settings",
+        "/topics",
+        "/notifications",
+        "/notification-settings",
+    )
+internal val newsRoutes =
+    setOf("/", "/feed", "/article", "/search", "/comments", "/edition", "/issues")
+private val withNavigation =
+    setOf(
+        "/",
+        "/search",
+        "/feed",
+        "/podcasts",
+        "/shows",
+        "/show",
+        "/episodes",
+        "/settings",
+        "/topics",
+        "/edition",
+        "/issues",
+    )
+private val tabs = listOf("/" to "홈", "/feed" to "피드", "/podcasts" to "팟캐스트", "/settings" to "프로필")
+
+internal fun incomingRoute(uri: Uri?): String? {
+    if (uri?.scheme != "briefly-preview") return null
+    val path =
+        "/" +
+            listOfNotNull(uri.host, uri.encodedPath?.trim('/'))
+                .filter { it.isNotEmpty() }
+                .joinToString("/")
+    return path + (uri.encodedQuery?.let { "?$it" } ?: "")
+}
+
+class MainActivity : ComponentActivity() {
+    private var newLink by mutableStateOf<Pair<Int, String>?>(null)
+
+    @Suppress("DEPRECATION")
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        val display = windowManager.defaultDisplay
+        val current = display.mode
+        val target =
+            display.supportedModes
+                .filter {
+                    it.physicalWidth == current.physicalWidth &&
+                        it.physicalHeight == current.physicalHeight &&
+                        it.refreshRate <= 121f
+                }
+                .maxByOrNull { it.refreshRate }
+        if (target != null && target.refreshRate >= 119f) {
+            window.attributes = window.attributes.apply { preferredDisplayModeId = target.modeId }
+        }
+        setContent {
+            val prefs = remember { getSharedPreferences("briefly", MODE_PRIVATE) }
+            val ready by
+                produceState(false) {
+                    kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                        importExpoState(this@MainActivity)
+                    }
+                    value = true
+                }
+            if (ready) {
+                var mode by remember { mutableStateOf(prefs.getString("mode", "dark")) }
+                DisposableEffect(prefs) {
+                    val listener =
+                        SharedPreferences.OnSharedPreferenceChangeListener { p, key ->
+                            if (key == "mode") mode = p.getString(key, "dark")
+                        }
+                    prefs.registerOnSharedPreferenceChangeListener(listener)
+                    onDispose { prefs.unregisterOnSharedPreferenceChangeListener(listener) }
+                }
+                val dark = mode == "dark" || (mode == "system" && isSystemInDarkTheme())
+                SideEffect {
+                    enableEdgeToEdge(
+                        statusBarStyle =
+                            if (dark) SystemBarStyle.dark(0) else SystemBarStyle.light(0, 0),
+                        navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.BLACK),
+                    )
+                }
+                BrieflyTheme(dark) {
+                    AppShell(
+                        incomingRoute(intent.data)
+                            ?: if (prefs.getBoolean("onboarded", false)) "/" else "/welcome",
+                        newLink,
+                    )
+                }
+            }
+        }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        incomingRoute(intent.data)?.let { newLink = (newLink?.first ?: 0) + 1 to it }
+    }
+}
+
+@Composable
+private fun BrieflyTheme(dark: Boolean, content: @Composable () -> Unit) {
+    val canvas = if (dark) Color(0xff171717) else Color(0xfff5f5f5)
+    val surface = if (dark) Color(0xff262626) else Color.White
+    val ink = if (dark) Color.White else Color.Black
+    val muted = if (dark) Color(0xffbfbfbf) else Color(0xff595959)
+    val line = if (dark) Color(0xff434343) else Color(0xffd9d9d9)
+    val scheme =
+        (if (dark) darkColorScheme() else lightColorScheme()).copy(
+            primary = ink,
+            onPrimary = canvas,
+            secondary = muted,
+            onSecondary = canvas,
+            background = canvas,
+            onBackground = ink,
+            surface = surface,
+            onSurface = ink,
+            surfaceVariant = surface,
+            onSurfaceVariant = muted,
+            outline = line,
+            outlineVariant = line,
+            primaryContainer = surface,
+            onPrimaryContainer = ink,
+            surfaceContainer = surface,
+            surfaceContainerHigh = surface,
+            surfaceContainerHighest = surface,
+            surfaceTint = Color.Transparent,
+        )
+    val fonts =
+        FontFamily(
+            Font(R.font.pretendard_regular),
+            Font(R.font.pretendard_medium, FontWeight.Medium),
+            Font(R.font.pretendard_semibold, FontWeight.SemiBold),
+        )
+    fun style(size: Int, lineHeight: Int, weight: FontWeight = FontWeight.Normal) =
+        TextStyle(
+            fontFamily = fonts,
+            fontSize = size.sp,
+            lineHeight = lineHeight.sp,
+            fontWeight = weight,
+        )
+    val type =
+        Typography(
+            bodyLarge = style(16, 24),
+            bodyMedium = style(14, 20),
+            bodySmall = style(12, 16),
+            titleLarge = style(24, 32, FontWeight.Medium),
+            titleMedium = style(20, 32, FontWeight.SemiBold),
+            titleSmall = style(16, 24, FontWeight.Medium),
+            labelLarge = style(16, 24),
+            labelMedium = style(14, 20),
+            labelSmall = style(12, 16),
+        )
+    MaterialTheme(colorScheme = scheme, typography = type) {
+        ProvideTextStyle(type.bodyLarge, content)
+    }
+}
+
+@Composable
+private fun AppShell(initial: String, link: Pair<Int, String>?) {
+    var stack by rememberSaveable { mutableStateOf<List<String>>(arrayListOf(initial)) }
+    val holder = rememberSaveableStateHolder()
+    val route = stack.last()
+    fun change(next: List<String>) {
+        (stack - next.toSet()).forEach(holder::removeState)
+        stack = ArrayList(next)
+    }
+    val navigate: (String) -> Unit = { dest ->
+        if (route != dest) {
+            val tab = tabs.any { it.first == dest }
+            val samePage = dest.substringBefore('?') == route.substringBefore('?')
+            change(
+                when {
+                    tab -> if (dest == "/") listOf("/") else listOf("/", dest)
+                    samePage && !dest.startsWith("/onboarding") -> stack.dropLast(1) + dest
+                    else -> stack + dest
+                }
+            )
+        }
+    }
+    val activity = LocalActivity.current
+    val back: () -> Unit = {
+        if (stack.size > 1) change(stack.dropLast(1))
+        else if (route.substringBefore('?') !in setOf("/", "/welcome")) change(listOf("/"))
+        else activity?.finish()
+    }
+    BackHandler(stack.size > 1 || route.substringBefore('?') !in setOf("/", "/welcome"), back)
+    LaunchedEffect(link) { link?.second?.let(navigate) }
+    val contentRoute =
+        if (route.substringBefore('?') == "/player") stack.dropLast(1).lastOrNull() ?: "/edition"
+        else route
+    val path = contentRoute.substringBefore('?')
+    Surface(color = MaterialTheme.colorScheme.background, modifier = Modifier.fillMaxSize()) {
+        Column(
+            Modifier.fillMaxSize()
+                .windowInsetsPadding(
+                    WindowInsets.statusBars
+                        .union(WindowInsets.displayCutout)
+                        .only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal)
+                )
+        ) {
+            Box(Modifier.weight(1f).imePadding()) {
+                AudioFrame(route, navigate, back) {
+                    Column {
+                        Box(Modifier.weight(1f)) {
+                            holder.SaveableStateProvider(contentRoute) {
+                                when {
+                                    path in audioRoutes -> AudioScreen(contentRoute, navigate, back)
+                                    path == "/reading-settings" -> {
+                                        NewsScreen("/", navigate, back)
+                                        AccountScreen(contentRoute, navigate, back)
+                                    }
+                                    path in accountRoutes ->
+                                        AccountScreen(contentRoute, navigate, back)
+                                    path in newsRoutes ||
+                                        path.startsWith("/issues/") ||
+                                        path.startsWith("/stories/") ->
+                                        NewsScreen(contentRoute, navigate, back)
+                                    else ->
+                                        Column(Modifier.padding(24.dp)) {
+                                            Text("페이지를 찾을 수 없어요.")
+                                            TextButton(onClick = { navigate("/") }) {
+                                                Text("홈으로 돌아가기")
+                                            }
+                                        }
+                                }
+                            }
+                            if (path in withNavigation && path != "/feed")
+                                NavigationCap(Modifier.align(Alignment.BottomCenter))
+                        }
+                        if (path in withNavigation) BottomTabs(path, navigate)
+                        if (
+                            path == "/podcasts" &&
+                                Uri.parse(contentRoute).getQueryParameter("mini") == "1"
+                        )
+                            AudioPodcastMini(navigate)
+                    }
+                }
+            }
+            Spacer(
+                Modifier.fillMaxWidth()
+                    .background(Color.Black)
+                    .windowInsetsBottomHeight(WindowInsets.navigationBars)
+            )
+        }
+    }
+}
+
+@Composable
+private fun NavigationCap(modifier: Modifier) {
+    val edge = remember {
+        Path().apply {
+            moveTo(51.2f, 52.2f)
+            cubicTo(33.28f, 52.2f, 24.32f, 52.2f, 17.47f, 48.71f)
+            cubicTo(11.45f, 45.64f, 6.56f, 40.75f, 3.49f, 34.73f)
+            cubicTo(0f, 27.88f, 0f, 18.92f, 0f, 1f)
+            lineTo(0f, 52.2f)
+            close()
+        }
+    }
+    Canvas(modifier.fillMaxWidth().height(52.dp)) {
+        val scale = size.height / 52f
+        withTransform({ scale(scale, scale, androidx.compose.ui.geometry.Offset.Zero) }) {
+            drawPath(edge, Color.Black)
+        }
+        withTransform({
+            translate(size.width)
+            scale(-scale, scale, androidx.compose.ui.geometry.Offset.Zero)
+        }) {
+            drawPath(edge, Color.Black)
+        }
+    }
+}
+
+@Composable
+private fun BottomTabs(path: String, navigate: (String) -> Unit) {
+    val icons =
+        listOf(
+            R.drawable.nav_home,
+            R.drawable.nav_issues,
+            R.drawable.nav_listen,
+            R.drawable.nav_profile,
+        )
+    Row(Modifier.fillMaxWidth().background(Color.Black).padding(horizontal = 8.dp)) {
+        tabs.forEachIndexed { index, (dest, label) ->
+            val selected =
+                dest == path ||
+                    (dest == "/podcasts" &&
+                        path in setOf("/edition", "/shows", "/episodes", "/show"))
+            val alpha = if (selected) 1f else 0.56f
+            Column(
+                Modifier.weight(1f)
+                    .height(if (path == "/") 72.dp else 58.dp)
+                    .selectable(selected, role = Role.Tab) { navigate(dest) }
+                    .padding(top = 10.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
+                Image(
+                    painterResource(icons[index]),
+                    null,
+                    Modifier.size(24.dp).clip(CircleShape),
+                    alpha = alpha,
+                )
+                Text(
+                    label,
+                    color = Color.White.copy(alpha = alpha),
+                    style = MaterialTheme.typography.labelSmall,
+                )
+            }
+        }
+    }
+}
