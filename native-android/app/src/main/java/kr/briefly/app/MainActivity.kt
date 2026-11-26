@@ -94,6 +94,7 @@ private val withNavigation =
         "/issues",
     )
 private val tabs = listOf("/" to "홈", "/feed" to "피드", "/podcasts" to "팟캐스트", "/settings" to "프로필")
+private val retainedNewsTabs = listOf("/", "/feed")
 
 internal fun incomingRoute(uri: Uri?): String? {
     if (uri?.scheme != "briefly-preview") return null
@@ -251,7 +252,8 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
     val route = stack.last()
     val focusManager = LocalFocusManager.current
     fun change(next: List<String>) {
-        if ((route == "/" && next.last() == "/feed") || (route == "/feed" && next.last() == "/")) {
+        val previousPath = route.substringBefore('?')
+        if (previousPath in retainedNewsTabs && previousPath != next.last().substringBefore('?')) {
             focusManager.clearFocus()
         }
         (stack - next.toSet())
@@ -261,11 +263,16 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
     }
     val navigate: (String) -> Unit = { dest ->
         if (route != dest) {
-            val tab = tabs.any { it.first == dest }
-            val samePage = dest.substringBefore('?') == route.substringBefore('?')
+            val targetPath = dest.substringBefore('?')
+            val tab = targetPath in retainedNewsTabs || tabs.any { it.first == dest }
+            val samePage = targetPath == route.substringBefore('?')
             change(
                 when {
-                    tab -> if (dest == "/") listOf("/") else listOf("/", dest)
+                    targetPath == "/" -> listOf(dest)
+                    tab -> {
+                        val home = stack.firstOrNull { it.substringBefore('?') == "/" } ?: "/"
+                        listOf(home, dest)
+                    }
                     samePage && !dest.startsWith("/onboarding") -> stack.dropLast(1) + dest
                     else -> stack + dest
                 }
@@ -283,7 +290,6 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
     val contentRoute =
         if (route.substringBefore('?') == "/player") stack.dropLast(1).lastOrNull() ?: "/edition"
         else route
-    val path = contentRoute.substringBefore('?')
     Surface(color = MaterialTheme.colorScheme.background, modifier = Modifier.fillMaxSize()) {
         Column(
             Modifier.fillMaxSize()
@@ -293,48 +299,7 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
                         .only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal)
                 )
         ) {
-            Box(Modifier.weight(1f).imePadding()) {
-                AudioFrame(route, navigate, back) {
-                    if (contentRoute == "/" || contentRoute == "/feed") {
-                        NewsTabs(contentRoute, holder, navigate, back)
-                        return@AudioFrame
-                    }
-                    Column {
-                        Box(Modifier.weight(1f)) {
-                            holder.SaveableStateProvider(contentRoute) {
-                                when {
-                                    path in audioRoutes -> AudioScreen(contentRoute, navigate, back)
-                                    path == "/reading-settings" -> {
-                                        NewsScreen("/", navigate, back)
-                                        AccountScreen(contentRoute, navigate, back)
-                                    }
-                                    path in accountRoutes ->
-                                        AccountScreen(contentRoute, navigate, back)
-                                    path in newsRoutes ||
-                                        path.startsWith("/issues/") ||
-                                        path.startsWith("/stories/") ->
-                                        NewsScreen(contentRoute, navigate, back)
-                                    else ->
-                                        Column(Modifier.padding(24.dp)) {
-                                            Text("페이지를 찾을 수 없어요.")
-                                            TextButton(onClick = { navigate("/") }) {
-                                                Text("홈으로 돌아가기")
-                                            }
-                                        }
-                                }
-                            }
-                            if (path in withNavigation && path != "/feed")
-                                NavigationCap(Modifier.align(Alignment.BottomCenter))
-                        }
-                        if (path in withNavigation) BottomTabs(path, navigate)
-                        if (
-                            path == "/podcasts" &&
-                                Uri.parse(contentRoute).getQueryParameter("mini") == "1"
-                        )
-                            AudioPodcastMini(navigate)
-                    }
-                }
-            }
+            AppPages(route, contentRoute, holder, navigate, back, Modifier.weight(1f))
             Spacer(
                 Modifier.fillMaxWidth()
                     .background(Color.Black)
@@ -344,20 +309,26 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
     }
 }
 
-/** Keep each visited tab at its own viewport size and retain its drawing layer between visits. */
+/** The news viewports outlive detail routes. Each keeps its own size independent of shared chrome and IME. */
 @Composable
-private fun NewsTabs(
-    selected: String,
+private fun AppPages(
+    route: String,
+    contentRoute: String,
     holder: SaveableStateHolder,
     navigate: (String) -> Unit,
     back: () -> Unit,
+    modifier: Modifier,
 ) {
-    val first = remember { selected }
+    val path = contentRoute.substringBefore('?')
+    val newsTab = path.takeIf { it in retainedNewsTabs }
+    var firstVisit by remember { mutableStateOf(newsTab) }
+    val first = firstVisit ?: newsTab
     var bothPrepared by remember { mutableStateOf(false) }
-    val showBoth = bothPrepared || first != selected
+    val showBoth = bothPrepared || (newsTab != null && first != newsTab)
+    if (firstVisit == null && first != null) SideEffect { firstVisit = first }
     if (showBoth && !bothPrepared) SideEffect { bothPrepared = true }
     val inputObserver =
-        if (showBoth) Modifier
+        if (showBoth || newsTab == null) Modifier
         else {
             val view = LocalView.current
             var touching by remember { mutableStateOf(false) }
@@ -395,34 +366,112 @@ private fun NewsTabs(
                 }
             }
         }
-    val mounted = if (showBoth) listOf("/", "/feed") else listOf(first)
+    val mounted = if (showBoth) retainedNewsTabs else listOfNotNull(first)
+    var lastHome by rememberSaveable { mutableStateOf("/") }
+    var lastFeed by rememberSaveable { mutableStateOf("/feed") }
+    val home = if (newsTab == "/") contentRoute else lastHome
+    val feed = if (newsTab == "/feed") contentRoute else lastFeed
+    if (home != lastHome || feed != lastFeed) SideEffect {
+        lastHome = home
+        lastFeed = feed
+    }
+    fun tabRoute(destination: String) = when (destination) {
+        "/" -> home
+        "/feed" -> feed
+        else -> destination
+    }
     val latestNavigate = rememberUpdatedState(navigate)
     val latestBack = rememberUpdatedState(back)
     val onNavigate: (String) -> Unit = remember { { latestNavigate.value(it) } }
     val onBack: () -> Unit = remember { { latestBack.value() } }
 
-    Box(Modifier.fillMaxSize().clipToBounds().then(inputObserver)) {
+    var requestedTab by remember(route) { mutableStateOf<String?>(null) }
+    requestedTab?.let { destination ->
+        LaunchedEffect(destination) {
+            // Commit the persistent bar's selection before composing a first-visit destination.
+            withFrameNanos {}
+            if (requestedTab == destination) onNavigate(tabRoute(destination))
+        }
+    }
+
+    Box(modifier.fillMaxWidth().clipToBounds().then(inputObserver)) {
         mounted.forEach { tab ->
             key(tab) {
-                val active = tab == selected
-                val semantics = if (active) Modifier else Modifier.clearAndSetSemantics {}
-                Column(
+                val active = newsTab == tab
+                val visible = active || (path == "/reading-settings" && tab == "/")
+                val interactive = active && route.substringBefore('?') != "/player"
+                val variant = tabRoute(tab)
+                Box(
                     Modifier.fillMaxSize()
-                        .graphicsLayer { translationX = if (active) 0f else size.width * 2 }
-                        .then(semantics)
-                        .focusProperties { onEnter = { if (!active) cancelFocusChange() } }
+                        .padding(bottom = tabBarHeight(tab))
+                        .graphicsLayer { translationX = if (visible) 0f else size.width * 2 }
+                        .clipToBounds()
+                        .then(if (interactive) Modifier else Modifier.clearAndSetSemantics {})
+                        .focusProperties { onEnter = { if (!interactive) cancelFocusChange() } }
                         .focusGroup()
                 ) {
-                    Box(Modifier.weight(1f).fillMaxWidth().clipToBounds()) {
-                        holder.SaveableStateProvider(tab) { NewsScreen(tab, onNavigate, onBack) }
-                        if (tab == "/") NavigationCap(Modifier.align(Alignment.BottomCenter))
+                    holder.SaveableStateProvider(tab) {
+                        key(variant) { NewsScreen(variant, onNavigate, onBack) }
                     }
-                    BottomTabs(tab, onNavigate)
+                    if (tab == "/") NavigationCap(Modifier.align(Alignment.BottomCenter))
+                }
+            }
+        }
+
+        Box(Modifier.fillMaxSize().imePadding()) {
+            AudioFrame(route, onNavigate, onBack) {
+                Column(Modifier.fillMaxSize()) {
+                    Box(Modifier.weight(1f).fillMaxWidth()) {
+                        if (newsTab == null) {
+                            holder.SaveableStateProvider(contentRoute) {
+                                when {
+                                    path in audioRoutes -> AudioScreen(contentRoute, onNavigate, onBack)
+                                    path == "/reading-settings" -> {
+                                        if ("/" !in mounted) NewsScreen("/", onNavigate, onBack)
+                                        AccountScreen(contentRoute, onNavigate, onBack)
+                                    }
+                                    path in accountRoutes ->
+                                        AccountScreen(contentRoute, onNavigate, onBack)
+                                    path in newsRoutes ||
+                                        path.startsWith("/issues/") ||
+                                        path.startsWith("/stories/") ->
+                                        NewsScreen(contentRoute, onNavigate, onBack)
+                                    else ->
+                                        Column(Modifier.padding(24.dp)) {
+                                            Text("페이지를 찾을 수 없어요.")
+                                            TextButton(onClick = { onNavigate("/") }) {
+                                                Text("홈으로 돌아가기")
+                                            }
+                                        }
+                                }
+                            }
+                            if (path in withNavigation) NavigationCap(Modifier.align(Alignment.BottomCenter))
+                        }
+                    }
+                    if (path in withNavigation) {
+                        BottomTabs(
+                            path = path,
+                            selectedPath = requestedTab ?: path,
+                            navigate = { destination ->
+                                if (destination in mounted || destination == path) {
+                                    requestedTab = null
+                                    onNavigate(tabRoute(destination))
+                                } else {
+                                    requestedTab = destination
+                                }
+                            },
+                        )
+                    }
+                    if (path == "/podcasts" && Uri.parse(contentRoute).getQueryParameter("mini") == "1") {
+                        AudioPodcastMini(onNavigate)
+                    }
                 }
             }
         }
     }
 }
+
+private fun tabBarHeight(path: String) = if (path == "/") 72.dp else 58.dp
 
 @Composable
 internal fun NavigationCap(modifier: Modifier) {
@@ -439,7 +488,7 @@ internal fun NavigationCap(modifier: Modifier) {
 }
 
 @Composable
-internal fun BottomTabs(path: String, navigate: (String) -> Unit) {
+internal fun BottomTabs(path: String, navigate: (String) -> Unit, selectedPath: String = path) {
     val icons =
         listOf(
             R.drawable.nav_home,
@@ -450,16 +499,16 @@ internal fun BottomTabs(path: String, navigate: (String) -> Unit) {
     Row(Modifier.fillMaxWidth().background(Color.Black).padding(horizontal = 8.dp)) {
         tabs.forEachIndexed { index, (dest, label) ->
             val selected =
-                dest == path ||
+                dest == selectedPath ||
                     (dest == "/podcasts" &&
-                        path in setOf("/edition", "/shows", "/episodes", "/show"))
+                        selectedPath in setOf("/edition", "/shows", "/episodes", "/show"))
             val interactions = remember { MutableInteractionSource() }
             val pressed = interactions.collectIsPressedAsState()
             val focused = interactions.collectIsFocusedAsState()
             val hovered = interactions.collectIsHoveredAsState()
             Column(
                 Modifier.weight(1f)
-                    .height(if (path == "/") 72.dp else 58.dp)
+                    .height(tabBarHeight(path))
                     .selectable(
                         selected = selected,
                         role = Role.Tab,
