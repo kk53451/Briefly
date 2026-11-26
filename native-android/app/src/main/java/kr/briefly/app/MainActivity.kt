@@ -37,19 +37,21 @@ import androidx.compose.ui.focus.focusProperties
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.CompositingStrategy
-import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.drawscope.withTransform
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.*
 import androidx.compose.ui.unit.*
+import kotlin.math.roundToInt
 
 internal val audioRoutes =
     setOf(
@@ -367,7 +369,7 @@ private fun NewsTabs(
                 }
             fun waitForQuiet() {
                 view.removeCallbacks(prepare)
-                if (!touching) view.postDelayed(prepare, 350L)
+                if (!touching) view.postDelayed(prepare, if (first == "/feed") 64L else 350L)
             }
             DisposableEffect(view) {
                 // Every draw during loading, a fling or animation postpones the other tab's first
@@ -424,27 +426,15 @@ private fun NewsTabs(
 
 @Composable
 internal fun NavigationCap(modifier: Modifier) {
-    val edge = remember {
-        Path().apply {
-            moveTo(51.2f, 52.2f)
-            cubicTo(33.28f, 52.2f, 24.32f, 52.2f, 17.47f, 48.71f)
-            cubicTo(11.45f, 45.64f, 6.56f, 40.75f, 3.49f, 34.73f)
-            cubicTo(0f, 27.88f, 0f, 18.92f, 0f, 1f)
-            lineTo(0f, 52.2f)
-            close()
-        }
-    }
+    val edge = ImageBitmap.imageResource(R.drawable.navigation_cap_edge)
     Canvas(modifier.fillMaxWidth().height(52.dp)) {
-        val scale = size.height / 52f
-        withTransform({ scale(scale, scale, androidx.compose.ui.geometry.Offset.Zero) }) {
-            drawPath(edge, Color.Black)
-        }
+        val side = size.height.roundToInt()
+        val destination = IntSize(side, side)
+        drawImage(edge, dstSize = destination)
         withTransform({
             translate(size.width)
-            scale(-scale, scale, androidx.compose.ui.geometry.Offset.Zero)
-        }) {
-            drawPath(edge, Color.Black)
-        }
+            scale(-1f, 1f, androidx.compose.ui.geometry.Offset.Zero)
+        }) { drawImage(edge, dstSize = destination) }
     }
 }
 

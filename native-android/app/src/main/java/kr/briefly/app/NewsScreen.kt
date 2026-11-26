@@ -27,7 +27,11 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithCache
+import androidx.compose.ui.graphics.Canvas
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.CompositingStrategy
+import androidx.compose.ui.graphics.drawscope.CanvasDrawScope
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.asImageBitmap
@@ -40,6 +44,8 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.TextLayoutResult
+import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -195,6 +201,31 @@ private fun NewsCard(
 }
 
 @Composable
+private fun WeatherLabel() {
+    val layout = remember { mutableStateOf<TextLayoutResult?>(null) }
+    val styleColor = LocalTextStyle.current.color
+    val color = if (styleColor == Color.Unspecified) LocalContentColor.current else styleColor
+    Text(
+        "36°C  ⛅",
+        color = color,
+        onTextLayout = { layout.value = it },
+        modifier = Modifier.drawWithCache {
+            val result = layout.value
+            if (result == null || result.size.width == 0 || result.size.height == 0) {
+                onDrawWithContent { drawContent() }
+            } else {
+                // Rasterize the platform's color emoji with the same shaped text used for layout.
+                val bitmap = ImageBitmap(result.size.width, result.size.height)
+                CanvasDrawScope().draw(this, layoutDirection, Canvas(bitmap), size) {
+                    drawText(result, color = color)
+                }
+                onDrawWithContent { drawImage(bitmap) }
+            }
+        },
+    )
+}
+
+@Composable
 private fun NewsHome(
     uri: Uri,
     db: JSONObject,
@@ -276,7 +307,7 @@ private fun NewsHome(
                                 NewsHeading("좋은 아침이에요")
                                 Text("2월 28일 화요일")
                             }
-                            Text("36°C  ⛅")
+                            WeatherLabel()
                         }
                     }
                     item {

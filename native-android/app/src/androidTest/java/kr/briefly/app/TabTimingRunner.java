@@ -11,6 +11,7 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemClock;
+import android.os.Trace;
 import android.view.InputDevice;
 import android.view.MotionEvent;
 import android.view.PixelCopy;
@@ -25,15 +26,19 @@ import java.util.concurrent.TimeUnit;
 
 /** Framework-only runner works against the same-signed, R8-optimized target. */
 public class TabTimingRunner extends Instrumentation {
+    private boolean residentProbe;
+
     @Override public void onCreate(Bundle args) {
         super.onCreate(args);
+        residentProbe = args != null && "resident".equals(args.getString("probe"));
         start();
     }
 
     @Override public void onStart() {
         Bundle report = new Bundle();
         try {
-            measure(this, report);
+            if (residentProbe) measureResident(report);
+            else measure(this, report);
             finish(Activity.RESULT_OK, report);
         } catch (Exception | AssertionError e) {
             report.putString("failure", android.util.Log.getStackTraceString(e));
@@ -100,11 +105,49 @@ public class TabTimingRunner extends Instrumentation {
         return total / (a.length * 3.0);
     }
 
-    static void measure(Instrumentation inst, Bundle report) throws Exception {
+    private static Activity startHome(Instrumentation inst) {
         Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse("briefly-preview:///"))
                 .setComponent(new ComponentName(inst.getTargetContext().getPackageName(), "kr.briefly.app.MainActivity"))
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
-        Activity activity = inst.startActivitySync(intent);
+        return inst.startActivitySync(intent);
+    }
+
+    private void measureResident(Bundle report) {
+        Activity activity = startHome(this);
+        try {
+            await(this, "둘러보기");
+            Rect feed = await(this, "피드");
+            tap(this, feed);
+            await(this, "팔로잉");
+            Rect home = await(this, "홈");
+            tap(this, home);
+            await(this, "둘러보기");
+            SystemClock.sleep(550);
+            long start = SystemClock.elapsedRealtimeNanos();
+            Trace.beginSection("BrieflyWarmTabProbe");
+            try {
+                for (int pair = 0; pair < 5; pair++) {
+                    tap(this, feed);
+                    SystemClock.sleep(550);
+                    tap(this, home);
+                    SystemClock.sleep(550);
+                }
+            } finally {
+                Trace.endSection();
+            }
+            long end = SystemClock.elapsedRealtimeNanos();
+            await(this, "둘러보기");
+            report.putLong("resident_start_ns", start);
+            report.putLong("resident_end_ns", end);
+            report.putInt("resident_pid", android.os.Process.myPid());
+            report.putInt("resident_taps", 10);
+        } finally {
+            runOnMainSync(activity::finish);
+        }
+    }
+
+    static void measure(Instrumentation inst, Bundle report) throws Exception {
+        Activity activity = startHome(inst);
         Window window = activity.getWindow();
         Rect crop = new Rect();
         Handler main = new Handler(Looper.getMainLooper());
