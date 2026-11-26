@@ -5,25 +5,32 @@ import android.net.Uri
 import android.view.KeyEvent
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.test.core.app.ActivityScenario
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlin.math.abs
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 
 class TabRestorationTest {
     @get:Rule val ui = createEmptyComposeRule()
 
-    @Test
-    fun sustainedTabPressShowsFeedbackAndCancelRestoresIt() {
+    private fun launch(route: String): ActivityScenario<MainActivity> {
         val context = InstrumentationRegistry.getInstrumentation().targetContext
         val intent =
             Intent(context, MainActivity::class.java)
-                .setData(Uri.parse("briefly-preview:///"))
+                .setData(Uri.parse("briefly-preview://$route"))
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-        ActivityScenario.launch<MainActivity>(intent).use {
+        return ActivityScenario.launch(intent)
+    }
+
+    @Test
+    fun sustainedTabPressShowsFeedbackAndCancelRestoresIt() {
+        launch("/").use {
             val feedTab = ui.onNodeWithText("피드")
             ui.waitUntil(15_000) { ui.onAllNodesWithText("피드").fetchSemanticsNodes().isNotEmpty() }
             feedTab.performTouchInput { click() }
@@ -60,12 +67,7 @@ class TabRestorationTest {
     @Test
     fun repeatedTabTouchesKeepCardAndExposeOnlyTheActivePage() {
         val instrumentation = InstrumentationRegistry.getInstrumentation()
-        val context = instrumentation.targetContext
-        val intent =
-            Intent(context, MainActivity::class.java)
-                .setData(Uri.parse("briefly-preview:///feed"))
-                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-        ActivityScenario.launch<MainActivity>(intent).use {
+        launch("/feed").use {
             val next = hasContentDescription("다음 카드")
             ui.waitUntil(15_000) { ui.onAllNodes(next).fetchSemanticsNodes().isNotEmpty() }
             val previous = ui.onNodeWithContentDescription("이전 카드")
@@ -100,6 +102,112 @@ class TabRestorationTest {
             previous.performTouchInput { click() }
             ui.waitForIdle()
             previous.assertIsNotEnabled()
+        }
+    }
+
+    @Test
+    fun searchAndReaderReturnsReuseBothTabsAndKeepOneInteractiveMenu() {
+        launch("/").use {
+            val home = ui.onNodeWithText("홈")
+            val feed = ui.onNodeWithText("피드")
+            val grid = ui.onNodeWithContentDescription("대표 카드로 보기")
+            val next = ui.onNodeWithContentDescription("다음 카드")
+            val search = ui.onNode(hasText("둘러보기") and hasClickAction())
+            ui.waitUntil(15_000) { ui.onAllNodesWithText("홈").fetchSemanticsNodes().isNotEmpty() }
+            val menuId = home.assertIsSelected().fetchSemanticsNode().id
+            ui.onNodeWithContentDescription("그리드로 보기").performTouchInput { click() }
+            val gridId = grid.fetchSemanticsNode().id
+
+            feed.performTouchInput { click() }
+            feed.assertIsSelected()
+            assertEquals(menuId, home.fetchSemanticsNode().id)
+            next.performTouchInput { click() }
+            ui.waitForIdle()
+            val nextId = next.fetchSemanticsNode().id
+            val secondStory = ui.onNodeWithText("영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화")
+            secondStory.assertIsDisplayed()
+
+            home.performTouchInput { click() }
+            search.performTouchInput { click() }
+            ui.onNodeWithText("인기 검색어").assertIsDisplayed()
+            grid.assertDoesNotExist()
+            next.assertDoesNotExist()
+            assertEquals(menuId, home.fetchSemanticsNode().id)
+            home.performTouchInput { click() }
+            assertEquals(gridId, grid.assertIsDisplayed().fetchSemanticsNode().id)
+
+            val title = "로스앤젤레스 도심, 예술에 다시 큰 기대를 걸다"
+            ui.onNode(hasText(title) and hasClickAction()).performTouchInput { click() }
+            ui.onNodeWithContentDescription("기사 듣기").assertIsDisplayed()
+            ui.onNodeWithText(title).assertIsDisplayed()
+            home.assertDoesNotExist()
+            grid.assertDoesNotExist()
+            next.assertDoesNotExist()
+            ui.onNodeWithContentDescription("이전 화면").performTouchInput { click() }
+            assertEquals(gridId, grid.assertIsDisplayed().fetchSemanticsNode().id)
+            home.assertIsSelected()
+
+            feed.performTouchInput { click() }
+            assertEquals(nextId, next.assertIsDisplayed().fetchSemanticsNode().id)
+            secondStory.assertIsDisplayed()
+            ui.onNodeWithContentDescription("이전 카드").performTouchInput { click() }
+            ui.waitForIdle()
+            ui.onNodeWithContentDescription("이전 카드").assertIsNotEnabled()
+        }
+    }
+
+    @Test
+    fun systemBackFromReaderReturnsToTheRetainedFollowingDeepLink() {
+        launch("/feed?tab=following").use {
+            val title = "크루앙빈의 사운드는 어떻게 새로운 무드 음악이 되었을까"
+            val next = ui.onNodeWithContentDescription("다음 카드")
+            ui.waitUntil(15_000) { ui.onAllNodesWithText(title).fetchSemanticsNodes().isNotEmpty() }
+            val nextId = next.fetchSemanticsNode().id
+            ui.onNodeWithText("피드").assertIsSelected()
+            ui.onNodeWithText("읽기").performTouchInput { click() }
+            ui.onNodeWithContentDescription("기사 듣기").assertIsDisplayed()
+            next.assertDoesNotExist()
+
+            InstrumentationRegistry.getInstrumentation().sendKeyDownUpSync(KeyEvent.KEYCODE_BACK)
+            ui.onNodeWithText(title).assertIsDisplayed()
+            ui.onNodeWithText("피드").assertIsSelected()
+            assertEquals(nextId, next.assertIsDisplayed().fetchSemanticsNode().id)
+        }
+    }
+
+    @Test
+    fun scrolledHomeReturnsToTheSameArticleTouchTarget() {
+        launch("/").use {
+            val listMatcher =
+                SemanticsMatcher.keyIsDefined(SemanticsProperties.VerticalScrollAxisRange) and
+                    SemanticsMatcher.keyIsDefined(SemanticsActions.ScrollToIndex)
+            ui.waitUntil(15_000) { ui.onAllNodes(listMatcher).fetchSemanticsNodes().isNotEmpty() }
+            val list = ui.onNode(listMatcher)
+            fun scrollValue() =
+                list.fetchSemanticsNode().config[SemanticsProperties.VerticalScrollAxisRange].value()
+
+            val title = "다음 여행에서는 편안한 울타리를 벗어나 현지인을 만나 보세요"
+            val cardMatcher = hasText(title) and hasClickAction()
+            val start = scrollValue()
+            list.performScrollToNode(hasText(title))
+            val scrolled = scrollValue()
+            assertTrue("The article must be reached by scrolling down the home list", scrolled > start)
+            val card = ui.onNode(cardMatcher)
+            val originalCenter = card.assertIsDisplayed().fetchSemanticsNode().boundsInRoot.center
+            val root = ui.onRoot()
+            val touchPoint = originalCenter - root.fetchSemanticsNode().boundsInRoot.topLeft
+            root.performTouchInput { click(touchPoint) }
+            val toolbarBack = ui.onNodeWithContentDescription("이전 화면")
+            toolbarBack.assertIsDisplayed()
+            ui.onNodeWithText(title).assertIsDisplayed()
+            toolbarBack.performTouchInput { click() }
+
+            val restoredCenter = card.assertIsDisplayed().fetchSemanticsNode().boundsInRoot.center
+            assertEquals(scrolled, scrollValue(), 0.01f)
+            assertEquals(originalCenter.y, restoredCenter.y, 1f)
+            root.performTouchInput { click(touchPoint) }
+            toolbarBack.assertIsDisplayed()
+            ui.onNodeWithText(title).assertIsDisplayed()
         }
     }
 }

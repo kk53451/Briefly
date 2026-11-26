@@ -24,11 +24,14 @@ class FeedInterruptTest {
             ui.waitUntil(15_000) {
                 ui.onAllNodesWithContentDescription("다음 카드").fetchSemanticsNodes().isNotEmpty()
             }
+            ui.onNodeWithContentDescription("이전 카드").assertIsNotEnabled()
+            val secondStory = ui.onNodeWithText("영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화")
+            val read = ui.onNode(hasText("읽기") and isEnabled())
             ui.onNodeWithContentDescription("다음 카드").performTouchInput { click() }
-            ui.waitForIdle()
-            ui.onNodeWithText("읽기").performTouchInput { click() }
-            ui.waitUntil(10_000) { ui.onAllNodesWithText("Aa").fetchSemanticsNodes().isNotEmpty() }
-            ui.onNodeWithText("영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화").assertIsDisplayed()
+            ui.waitUntil(10_000) { secondStory.isDisplayed() && read.isDisplayed() }
+            read.performTouchInput { click() }
+            ui.waitUntil(10_000) { ui.onNodeWithContentDescription("기사 듣기").isDisplayed() }
+            secondStory.assertIsDisplayed()
         }
     }
 

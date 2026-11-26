@@ -26,18 +26,21 @@ import java.util.concurrent.TimeUnit;
 
 /** Framework-only runner works against the same-signed, R8-optimized target. */
 public class TabTimingRunner extends Instrumentation {
-    private boolean residentProbe;
+    private String probe;
+    private String trials;
 
     @Override public void onCreate(Bundle args) {
         super.onCreate(args);
-        residentProbe = args != null && "resident".equals(args.getString("probe"));
+        probe = args == null ? null : args.getString("probe");
+        trials = args == null ? null : args.getString("trials");
         start();
     }
 
     @Override public void onStart() {
         Bundle report = new Bundle();
         try {
-            if (residentProbe) measureResident(report);
+            if ("routes".equals(probe)) RouteTimingProbe.measure(this, report, trials == null ? 7 : Integer.parseInt(trials));
+            else if ("resident".equals(probe)) measureResident(report);
             else measure(this, report);
             finish(Activity.RESULT_OK, report);
         } catch (Exception | AssertionError e) {
@@ -61,7 +64,7 @@ public class TabTimingRunner extends Instrumentation {
         return null;
     }
 
-    private static Rect await(Instrumentation inst, String label) {
+    static Rect await(Instrumentation inst, String label) {
         long deadline = SystemClock.uptimeMillis() + 10000;
         do {
             Rect rect = find(inst.getUiAutomation().getRootInActiveWindow(), label);
@@ -71,7 +74,7 @@ public class TabTimingRunner extends Instrumentation {
         throw new AssertionError("Visible node missing: " + label);
     }
 
-    private static long tap(Instrumentation inst, Rect rect) {
+    static long tap(Instrumentation inst, Rect rect) {
         long down = SystemClock.uptimeMillis();
         long at = down;
         for (int action : new int[]{MotionEvent.ACTION_DOWN, MotionEvent.ACTION_UP}) {
@@ -105,7 +108,7 @@ public class TabTimingRunner extends Instrumentation {
         return total / (a.length * 3.0);
     }
 
-    private static Activity startHome(Instrumentation inst) {
+    static Activity startHome(Instrumentation inst) {
         Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse("briefly-preview:///"))
                 .setComponent(new ComponentName(inst.getTargetContext().getPackageName(), "kr.briefly.app.MainActivity"))
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
