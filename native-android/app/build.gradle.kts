@@ -54,4 +54,9 @@ dependencies {
     androidTestImplementation(platform("androidx.compose:compose-bom:2025.10.01"))
     androidTestImplementation("androidx.compose.ui:ui-test-junit4")
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
+    constraints {
+        androidTestImplementation("androidx.test.espresso:espresso-core:3.7.0") {
+            because("Compose input tests require the Android 36 InputManager fix")
+        }
+    }
 }
