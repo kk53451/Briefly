@@ -1,0 +1,814 @@
+{
+  "metric": "Longest main thread Choreographer#doFrame per separated transition and nearest-rank p95. Direction inferred from alternating inputs. Same-core RenderThread time counts only periods when the main thread is runnable and the application RenderThread is running on its assigned core. RT scope categories are mutually exclusive during that overlap; DrawFrame denotes unlabelled work inside the frame excluding named subscopes. CPU frequencies from scheduler events; they are not GPU clock readings.",
+  "cohorts": {
+    "historical_v022_quick": {
+      "summary": {
+        "all": {
+          "transitions": 50,
+          "p95_ui_wall_ms": 17.766,
+          "max_ui_wall_ms": 22.814,
+          "p95_main_on_cpu_ms": 11.17,
+          "p95_main_runnable_ms": 8.979,
+          "p95_shared_core_renderthread_ms": 4.799,
+          "over_16_667_ms": 7
+        },
+        "home": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 16.033,
+          "max_ui_wall_ms": 16.402,
+          "p95_main_on_cpu_ms": 11.17,
+          "p95_main_runnable_ms": 5.526,
+          "p95_shared_core_renderthread_ms": 3.583,
+          "over_16_667_ms": 0
+        },
+        "feed": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 19.746,
+          "max_ui_wall_ms": 22.814,
+          "p95_main_on_cpu_ms": 10.711,
+          "p95_main_runnable_ms": 11.339,
+          "p95_shared_core_renderthread_ms": 9.073,
+          "over_16_667_ms": 7
+        }
+      },
+      "slowest_one": [
+        {
+          "rank": 1,
+          "direction": "feed",
+          "batch": 1,
+          "tap": 9,
+          "ui_duration_ms": 22.814,
+          "ui_thread_states_ms": {
+            "running": 10.044,
+            "runnable": 12.77
+          },
+          "same_core_renderthread_while_main_runnable_ms": 10.341,
+          "rt_exclusive_while_main_runnable_ms": {
+            "unmarked": 0.134,
+            "DrawFrame": 3.615,
+            "query": 1.594,
+            "syncFrameState": 0.245,
+            "prepareTree": 1.206,
+            "dequeueBuffer": 0.485,
+            "eglBeginFrame": 0.036,
+            "flush commands": 2.07,
+            "eglSwapBuffersWithDamageKHR": 0.956
+          },
+          "main_frame_index_in_transition": 0,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -16.672,
+            -6.796
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              9.865,
+              26.375
+            ]
+          ]
+        }
+      ]
+    },
+    "historical_v023_quick": {
+      "summary": {
+        "all": {
+          "transitions": 50,
+          "p95_ui_wall_ms": 23.063,
+          "max_ui_wall_ms": 25.711,
+          "p95_main_on_cpu_ms": 9.328,
+          "p95_main_runnable_ms": 15.133,
+          "p95_shared_core_renderthread_ms": 13.021,
+          "over_16_667_ms": 3
+        },
+        "home": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 25.185,
+          "max_ui_wall_ms": 25.711,
+          "p95_main_on_cpu_ms": 9.633,
+          "p95_main_runnable_ms": 17.302,
+          "p95_shared_core_renderthread_ms": 14.059,
+          "over_16_667_ms": 3
+        },
+        "feed": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 13.454,
+          "max_ui_wall_ms": 14.581,
+          "p95_main_on_cpu_ms": 9.168,
+          "p95_main_runnable_ms": 3.034,
+          "p95_shared_core_renderthread_ms": 2.057,
+          "over_16_667_ms": 0
+        }
+      },
+      "slowest_three": [
+        {
+          "rank": 1,
+          "direction": "home",
+          "batch": 5,
+          "tap": 6,
+          "ui_duration_ms": 25.711,
+          "ui_thread_states_ms": {
+            "running": 8.409,
+            "runnable": 17.302
+          },
+          "same_core_renderthread_while_main_runnable_ms": 14.059,
+          "rt_exclusive_while_main_runnable_ms": {
+            "unmarked": 0.092,
+            "DrawFrame": 4.535,
+            "query": 1.595,
+            "syncFrameState": 0.26,
+            "prepareTree": 0.939,
+            "dequeueBuffer": 0.54,
+            "eglBeginFrame": 0.032,
+            "flush commands": 5.314,
+            "eglSwapBuffersWithDamageKHR": 0.752
+          },
+          "main_frame_index_in_transition": 0,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -18.083,
+            -10.1
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              8.219,
+              29.465
+            ]
+          ],
+          "same_core_rt_cpu_khz_range": [
+            455000,
+            715000
+          ],
+          "cpu_core": 3
+        },
+        {
+          "rank": 2,
+          "direction": "home",
+          "batch": 3,
+          "tap": 8,
+          "ui_duration_ms": 25.185,
+          "ui_thread_states_ms": {
+            "running": 7.425,
+            "runnable": 17.76
+          },
+          "same_core_renderthread_while_main_runnable_ms": 15.379,
+          "rt_exclusive_while_main_runnable_ms": {
+            "unmarked": 0.1,
+            "DrawFrame": 4.912,
+            "query": 1.634,
+            "syncFrameState": 0.189,
+            "prepareTree": 0.693,
+            "dequeueBuffer": 0.52,
+            "eglBeginFrame": 0.036,
+            "flush commands": 6.179,
+            "eglSwapBuffersWithDamageKHR": 1.116
+          },
+          "main_frame_index_in_transition": 0,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -12.453,
+            -2.883
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              7.25,
+              28.78
+            ]
+          ],
+          "same_core_rt_cpu_khz_range": [
+            455000,
+            598000
+          ],
+          "cpu_core": 3
+        },
+        {
+          "rank": 3,
+          "direction": "home",
+          "batch": 5,
+          "tap": 8,
+          "ui_duration_ms": 23.063,
+          "ui_thread_states_ms": {
+            "running": 6.34,
+            "runnable": 15.133,
+            "sleeping": 1.59
+          },
+          "same_core_renderthread_while_main_runnable_ms": 13.021,
+          "rt_exclusive_while_main_runnable_ms": {
+            "unmarked": 0.096,
+            "DrawFrame": 4.577,
+            "query": 0.899,
+            "dequeueBuffer": 0.289,
+            "eglBeginFrame": 0.033,
+            "flush commands": 6.292,
+            "eglSwapBuffersWithDamageKHR": 0.835
+          },
+          "main_frame_index_in_transition": 0,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -12.274,
+            -5.073
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              6.213,
+              26.373
+            ]
+          ],
+          "same_core_rt_cpu_khz_range": [
+            598000,
+            715000
+          ],
+          "cpu_core": 3
+        }
+      ]
+    },
+    "same_session_v023_quick": {
+      "summary": {
+        "all": {
+          "transitions": 50,
+          "p95_ui_wall_ms": 18.438,
+          "max_ui_wall_ms": 26.3,
+          "p95_main_on_cpu_ms": 9.51,
+          "p95_main_runnable_ms": 10.728,
+          "p95_shared_core_renderthread_ms": 8.924,
+          "over_16_667_ms": 4
+        },
+        "home": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 24.374,
+          "max_ui_wall_ms": 26.3,
+          "p95_main_on_cpu_ms": 9.201,
+          "p95_main_runnable_ms": 17.809,
+          "p95_shared_core_renderthread_ms": 14.972,
+          "over_16_667_ms": 3
+        },
+        "feed": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 15.155,
+          "max_ui_wall_ms": 18.438,
+          "p95_main_on_cpu_ms": 9.711,
+          "p95_main_runnable_ms": 5.32,
+          "p95_shared_core_renderthread_ms": 4.12,
+          "over_16_667_ms": 1
+        }
+      },
+      "slowest_three": [
+        {
+          "rank": 1,
+          "direction": "home",
+          "batch": 2,
+          "tap": 6,
+          "ui_duration_ms": 26.3,
+          "ui_thread_states_ms": {
+            "running": 8.491,
+            "runnable": 17.809
+          },
+          "same_core_renderthread_while_main_runnable_ms": 14.972,
+          "rt_exclusive_while_main_runnable_ms": {
+            "unmarked": 0.126,
+            "DrawFrame": 4.977,
+            "query": 1.959,
+            "syncFrameState": 0.348,
+            "prepareTree": 0.898,
+            "dequeueBuffer": 0.464,
+            "eglBeginFrame": 0.042,
+            "flush commands": 5.24,
+            "eglSwapBuffersWithDamageKHR": 0.918
+          },
+          "main_frame_index_in_transition": 0,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -19.218,
+            -10.994
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              8.206,
+              30.607
+            ]
+          ]
+        },
+        {
+          "rank": 2,
+          "direction": "home",
+          "batch": 1,
+          "tap": 2,
+          "ui_duration_ms": 24.374,
+          "ui_thread_states_ms": {
+            "running": 6.383,
+            "runnable": 17.991
+          },
+          "same_core_renderthread_while_main_runnable_ms": 15.083,
+          "rt_exclusive_while_main_runnable_ms": {
+            "unmarked": 0.25,
+            "DrawFrame": 5.63,
+            "query": 0.983,
+            "syncFrameState": 0.118,
+            "prepareTree": 0.523,
+            "dequeueBuffer": 0.332,
+            "eglBeginFrame": 0.038,
+            "flush commands": 7.209
+          },
+          "main_frame_index_in_transition": 0,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -12.984,
+            -3.655
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              6.366,
+              32.51
+            ]
+          ]
+        },
+        {
+          "rank": 3,
+          "direction": "feed",
+          "batch": 2,
+          "tap": 3,
+          "ui_duration_ms": 18.438,
+          "ui_thread_states_ms": {
+            "running": 9.711,
+            "sleeping": 8.443,
+            "runnable": 0.284
+          },
+          "same_core_renderthread_while_main_runnable_ms": 0,
+          "rt_exclusive_while_main_runnable_ms": {},
+          "main_frame_index_in_transition": 1,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -2.569,
+            8.331
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              -12.065,
+              15.406
+            ],
+            [
+              15.535,
+              30.904
+            ]
+          ]
+        }
+      ]
+    },
+    "v024_graphics_only_quick": {
+      "summary": {
+        "all": {
+          "transitions": 50,
+          "p95_ui_wall_ms": 15.771,
+          "max_ui_wall_ms": 17.113,
+          "p95_main_on_cpu_ms": 10.075,
+          "p95_main_runnable_ms": 5.675,
+          "p95_shared_core_renderthread_ms": 3.417,
+          "over_16_667_ms": 1
+        },
+        "home": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 13.396,
+          "max_ui_wall_ms": 13.898,
+          "p95_main_on_cpu_ms": 9.837,
+          "p95_main_runnable_ms": 5.541,
+          "p95_shared_core_renderthread_ms": 2.403,
+          "over_16_667_ms": 0
+        },
+        "feed": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 15.854,
+          "max_ui_wall_ms": 17.113,
+          "p95_main_on_cpu_ms": 10.075,
+          "p95_main_runnable_ms": 7.043,
+          "p95_shared_core_renderthread_ms": 3.417,
+          "over_16_667_ms": 1
+        }
+      },
+      "slowest_one": [
+        {
+          "rank": 1,
+          "direction": "feed",
+          "batch": 4,
+          "tap": 1,
+          "ui_duration_ms": 17.113,
+          "ui_thread_states_ms": {
+            "running": 9.043,
+            "runnable": 8.07
+          },
+          "same_core_renderthread_while_main_runnable_ms": 5.045,
+          "rt_exclusive_while_main_runnable_ms": {
+            "unmarked": 0.103,
+            "DrawFrame": 0.624,
+            "query": 1.067,
+            "syncFrameState": 0.39,
+            "prepareTree": 0.714,
+            "dequeueBuffer": 2.147
+          },
+          "main_frame_index_in_transition": 0,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -12.148,
+            -3.715
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              9.117,
+              26.223
+            ]
+          ]
+        }
+      ]
+    },
+    "installed_v024_quick": {
+      "summary": {
+        "all": {
+          "transitions": 50,
+          "p95_ui_wall_ms": 15.524,
+          "max_ui_wall_ms": 26.042,
+          "p95_main_on_cpu_ms": 9.554,
+          "p95_main_runnable_ms": 6.557,
+          "p95_shared_core_renderthread_ms": 4.312,
+          "over_16_667_ms": 1
+        },
+        "home": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 15.854,
+          "max_ui_wall_ms": 26.042,
+          "p95_main_on_cpu_ms": 9.554,
+          "p95_main_runnable_ms": 6.647,
+          "p95_shared_core_renderthread_ms": 4.461,
+          "over_16_667_ms": 1
+        },
+        "feed": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 12.29,
+          "max_ui_wall_ms": 12.306,
+          "p95_main_on_cpu_ms": 8.841,
+          "p95_main_runnable_ms": 2.281,
+          "p95_shared_core_renderthread_ms": 1.608,
+          "over_16_667_ms": 0
+        }
+      },
+      "slowest_one": [
+        {
+          "rank": 1,
+          "direction": "home",
+          "batch": 5,
+          "tap": 2,
+          "ui_duration_ms": 26.042,
+          "ui_thread_states_ms": {
+            "running": 8.376,
+            "runnable": 17.666
+          },
+          "same_core_renderthread_while_main_runnable_ms": 14.43,
+          "rt_exclusive_while_main_runnable_ms": {
+            "unmarked": 0.096,
+            "DrawFrame": 5.185,
+            "query": 1.455,
+            "syncFrameState": 0.198,
+            "prepareTree": 0.686,
+            "dequeueBuffer": 0.38,
+            "eglBeginFrame": 0.039,
+            "flush commands": 5.203,
+            "eglSwapBuffersWithDamageKHR": 1.188
+          },
+          "main_frame_index_in_transition": 0,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -9.472,
+            -2.491
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              8.17,
+              29.844
+            ]
+          ],
+          "cpu_core": 3,
+          "same_core_rt_cpu_khz_range": [
+            455000,
+            598000
+          ]
+        }
+      ]
+    },
+    "same_session_v023_resident": {
+      "summary": {
+        "all": {
+          "transitions": 50,
+          "p95_ui_wall_ms": 19.506,
+          "max_ui_wall_ms": 21.234,
+          "p95_main_on_cpu_ms": 10.831,
+          "p95_main_runnable_ms": 6.935,
+          "p95_shared_core_renderthread_ms": 5.567,
+          "over_16_667_ms": 6
+        },
+        "home": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 18.245,
+          "max_ui_wall_ms": 19.506,
+          "p95_main_on_cpu_ms": 10.173,
+          "p95_main_runnable_ms": 6.935,
+          "p95_shared_core_renderthread_ms": 5.567,
+          "over_16_667_ms": 2
+        },
+        "feed": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 21.057,
+          "max_ui_wall_ms": 21.234,
+          "p95_main_on_cpu_ms": 12.644,
+          "p95_main_runnable_ms": 6.026,
+          "p95_shared_core_renderthread_ms": 2.131,
+          "over_16_667_ms": 4
+        }
+      },
+      "slowest_one": [
+        {
+          "rank": 1,
+          "direction": "feed",
+          "batch": 1,
+          "tap": 9,
+          "ui_duration_ms": 21.234,
+          "ui_thread_states_ms": {
+            "running": 8.951,
+            "sleeping": 10.042,
+            "runnable": 2.241
+          },
+          "same_core_renderthread_while_main_runnable_ms": 0,
+          "rt_exclusive_while_main_runnable_ms": {},
+          "main_frame_index_in_transition": 1,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -7.704,
+            28.179
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              -30.416,
+              0.242
+            ],
+            [
+              18.976,
+              33.678
+            ]
+          ]
+        }
+      ],
+      "resident_slowest_frames": [
+        {
+          "batch": 1,
+          "tap": 9,
+          "direction": "feed",
+          "ui_wall_ms": 21.234,
+          "main_cpu_ms": 8.951,
+          "main_runnable_ms": 2.241,
+          "main_sleep_or_block_ms": 10.042,
+          "animation_phase_wall_ms": 7.448
+        },
+        {
+          "batch": 5,
+          "tap": 1,
+          "direction": "feed",
+          "ui_wall_ms": 21.057,
+          "main_cpu_ms": 14.881,
+          "main_runnable_ms": 4.23,
+          "main_sleep_or_block_ms": 1.946,
+          "animation_phase_wall_ms": 18.055
+        },
+        {
+          "batch": 4,
+          "tap": 2,
+          "direction": "home",
+          "ui_wall_ms": 19.506,
+          "main_cpu_ms": 10.005,
+          "main_runnable_ms": 5.57,
+          "main_sleep_or_block_ms": 3.931,
+          "animation_phase_wall_ms": 14.189
+        }
+      ],
+      "resident_sample_note": "The framework animation callback can include Compose work. Its wall time does not identify an individual composable or prove an app regression. The top three are order statistics from 50 transitions."
+    },
+    "v024_graphics_only_resident": {
+      "summary": {
+        "all": {
+          "transitions": 50,
+          "p95_ui_wall_ms": 20.032,
+          "max_ui_wall_ms": 22.42,
+          "p95_main_on_cpu_ms": 14.175,
+          "p95_main_runnable_ms": 4.064,
+          "p95_shared_core_renderthread_ms": 1.864,
+          "over_16_667_ms": 5
+        },
+        "home": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 15.886,
+          "max_ui_wall_ms": 22.42,
+          "p95_main_on_cpu_ms": 9.992,
+          "p95_main_runnable_ms": 4.064,
+          "p95_shared_core_renderthread_ms": 1.926,
+          "over_16_667_ms": 1
+        },
+        "feed": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 20.032,
+          "max_ui_wall_ms": 20.109,
+          "p95_main_on_cpu_ms": 14.633,
+          "p95_main_runnable_ms": 2.391,
+          "p95_shared_core_renderthread_ms": 0.932,
+          "over_16_667_ms": 4
+        }
+      },
+      "slowest_one": [
+        {
+          "rank": 1,
+          "direction": "home",
+          "batch": 5,
+          "tap": 10,
+          "ui_duration_ms": 22.42,
+          "ui_thread_states_ms": {
+            "running": 8.69,
+            "runnable": 0.265,
+            "sleeping": 13.465
+          },
+          "same_core_renderthread_while_main_runnable_ms": 0,
+          "rt_exclusive_while_main_runnable_ms": {},
+          "main_frame_index_in_transition": 1,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -19.825,
+            14.643
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              -16.593,
+              20.376
+            ],
+            [
+              20.491,
+              37.861
+            ]
+          ]
+        }
+      ]
+    },
+    "installed_v024_resident": {
+      "summary": {
+        "all": {
+          "transitions": 50,
+          "p95_ui_wall_ms": 21.739,
+          "max_ui_wall_ms": 25.708,
+          "p95_main_on_cpu_ms": 12.322,
+          "p95_main_runnable_ms": 9.059,
+          "p95_shared_core_renderthread_ms": 4.015,
+          "over_16_667_ms": 6
+        },
+        "home": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 18.411,
+          "max_ui_wall_ms": 18.986,
+          "p95_main_on_cpu_ms": 10.069,
+          "p95_main_runnable_ms": 11.621,
+          "p95_shared_core_renderthread_ms": 9.189,
+          "over_16_667_ms": 2
+        },
+        "feed": {
+          "transitions": 25,
+          "p95_ui_wall_ms": 23.516,
+          "max_ui_wall_ms": 25.708,
+          "p95_main_on_cpu_ms": 19.813,
+          "p95_main_runnable_ms": 3.442,
+          "p95_shared_core_renderthread_ms": 1.816,
+          "over_16_667_ms": 4
+        }
+      },
+      "slowest_one": [
+        {
+          "rank": 1,
+          "direction": "feed",
+          "batch": 3,
+          "tap": 1,
+          "ui_duration_ms": 25.708,
+          "ui_thread_states_ms": {
+            "running": 21.417,
+            "sleeping": 3.172,
+            "runnable": 1.119
+          },
+          "same_core_renderthread_while_main_runnable_ms": 0,
+          "rt_exclusive_while_main_runnable_ms": {},
+          "main_frame_index_in_transition": 1,
+          "input_finishes_relative_to_first_ui_frame_ms": [
+            -2.478,
+            35.945
+          ],
+          "rt_frames_relative_to_selected_ui_ms": [
+            [
+              23.102,
+              39.909
+            ]
+          ]
+        }
+      ],
+      "resident_slowest_frames": [
+        {
+          "batch": 3,
+          "tap": 1,
+          "direction": "feed",
+          "ui_wall_ms": 25.708,
+          "main_cpu_ms": 21.417,
+          "main_runnable_ms": 1.119,
+          "main_sleep_or_block_ms": 3.172,
+          "animation_phase_wall_ms": 21.582
+        },
+        {
+          "batch": 2,
+          "tap": 1,
+          "direction": "feed",
+          "ui_wall_ms": 23.516,
+          "main_cpu_ms": 19.813,
+          "main_runnable_ms": 3.442,
+          "main_sleep_or_block_ms": 0.261,
+          "animation_phase_wall_ms": 18.933
+        },
+        {
+          "batch": 5,
+          "tap": 7,
+          "direction": "feed",
+          "ui_wall_ms": 21.739,
+          "main_cpu_ms": 9.879,
+          "main_runnable_ms": 1.82,
+          "main_sleep_or_block_ms": 10.04,
+          "animation_phase_wall_ms": 10.335
+        }
+      ],
+      "resident_sample_note": "The framework animation callback can include Compose work. Its wall time does not identify an individual composable or prove an app regression. The top three are order statistics from 50 transitions."
+    }
+  },
+  "device": "Samsung Galaxy Note9 SM-N960N, 60 Hz",
+  "installed_apk_sha256": "2290a78711ed3d327eaaf7bcf977d98c780d6ae795d9d457595711ff3ce0880a",
+  "graphics_only_apk_sha256": "eb0f32ce3e220a278ce4c69077a8089484e8d87bec287b52ac73380d2352a255",
+  "builds": "v022 and v023 are historical and same-session controls. Graphics-only and final builds both use versionName 0.2.4; the graphics-only version keeps the 350 ms quiet period and the final installed build uses 64 ms when starting from Feed. The release APK hashes identify the exact builds.",
+  "protocols": {
+    "quick": "Five process restarts. Warm with one Feed/Home round trip, then capture five measured Feed/Home pairs per process. Android shell input tap delivers DOWN and UP in quick succession. Historical and current cohorts are recorded separately.",
+    "resident": "Five independent in-process instrumentation runs of the same installed preview. Warm one round trip, then measure 5 round trips within the BrieflyWarmTabProbe trace section. A 32 ms finger hold separates DOWN and UP, each next tap follows a 550 ms idle. Destination coordinates come from visible controls; both inputs and app frame markers are on-device.",
+    "scope": "Scopes describe app CPU work only during main-thread runnable intervals when the two app threads occupied the same CPU. Their millisecond subtotals round separately; they do not describe the entire RenderThread frame. The range labelled DrawFrame excludes labelled child scopes. Actual input completion offsets are compared with the first UI frame. Every cohort has 5 complete scheduler traces, with 10 verified frame groups per run."
+  },
+  "pixelcopy": {
+    "definition": "Separate five samples per direction per installed APK. Elapsed upper bound from finger release to first PixelCopy sample matching the destination. This is not device presentation latency or a Choreographer frame duration.",
+    "by_release": {
+      "same_session_v023": {
+        "home": {
+          "samples_ms": [
+            55,
+            67,
+            43,
+            74,
+            66
+          ],
+          "median_ms": 66
+        },
+        "feed": {
+          "samples_ms": [
+            56,
+            70,
+            58,
+            54,
+            52
+          ],
+          "median_ms": 56
+        }
+      },
+      "v024_graphics_only": {
+        "home": {
+          "samples_ms": [
+            82,
+            65,
+            70,
+            64,
+            59
+          ],
+          "median_ms": 65
+        },
+        "feed": {
+          "samples_ms": [
+            65,
+            61,
+            66,
+            53,
+            59
+          ],
+          "median_ms": 61
+        }
+      },
+      "installed_v024": {
+        "home": {
+          "samples_ms": [
+            64,
+            75,
+            73,
+            73,
+            69
+          ],
+          "median_ms": 73
+        },
+        "feed": {
+          "samples_ms": [
+            62,
+            77,
+            64,
+            69,
+            70
+          ],
+          "median_ms": 69
+        }
+      }
+    }
+  }
+}
