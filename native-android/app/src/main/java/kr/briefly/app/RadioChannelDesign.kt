@@ -38,8 +38,6 @@ private fun RadioChannel.art() = when (id) {
     else -> StationArtwork.General
 }
 
-internal fun radioStationTint(channel: RadioChannel): Color = channel.art().tint
-
 @Composable
 internal fun RadioStationCover(channel: RadioChannel, modifier: Modifier = Modifier) {
     val art = channel.art()

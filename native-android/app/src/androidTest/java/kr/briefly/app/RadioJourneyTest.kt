@@ -62,15 +62,18 @@ class RadioJourneyTest {
                 })
             }
             ui.waitUntil(15_000) { ui.onAllNodesWithText(url).fetchSemanticsNodes().isNotEmpty() }
-            ui.onNodeWithText("신청하기").performScrollTo().assertExists()
             ui.onNodeWithText("이 버전은 아직 재생할 수 없어요.").performScrollTo().assertExists()
+            ui.onNodeWithText("신청하기").assertDoesNotExist()
+            ui.onNodeWithContentDescription("검색어 지우기").performClick()
+            ui.onNodeWithText("이 버전은 아직 재생할 수 없어요.").assertDoesNotExist()
+            ui.onNodeWithText("신청 대기열").assertExists()
         } finally {
             instrumentation.runOnMainSync { activity.finish() }
         }
     }
 
     @Test
-    fun licensedYoutubeShareAndTitleSearchPopulateTheSelectedStationsQueueInOrder() {
+    fun licensedShareQuickAddAndTitleSearchPopulateTheSelectedStationsQueueInOrder() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val catalog = RadioCatalog.load(context)
         val channel = catalog.channels.first { it.id == "society" }
@@ -92,16 +95,23 @@ class RadioJourneyTest {
                 ui.onNodeWithText(channel.title).performClick()
                 ui.waitUntil(15_000) { ui.onAllNodesWithText("신청하기").filter(isEnabled()).fetchSemanticsNodes().isNotEmpty() }
                 ui.onNodeWithText("신청하기").performScrollTo().performClick()
-                ui.waitUntil(15_000) { ui.onAllNodesWithText("신청 목록에", substring = true).fetchSemanticsNodes().isNotEmpty() }
+                ui.waitUntil(15_000) { ui.onAllNodesWithTag("radio-queue-0").fetchSemanticsNodes().isNotEmpty() }
                 ui.onNodeWithTag("radio-queue-0").performScrollTo().assert(hasText(recording.title))
                 val second = catalog.tracks.first { it.requestAllowed && it.id != recording.id }
-                ui.onNodeWithTag("radio-request-search").performScrollTo().performTextReplacement(second.title)
+                ui.onNodeWithText("신청 가능한 곡").assertExists()
+                ui.onNodeWithContentDescription("${recording.title} 신청").assertDoesNotExist()
+                ui.onNodeWithContentDescription("${second.title} 신청").performScrollTo().performClick()
+                ui.waitUntil(15_000) { ui.onAllNodesWithTag("radio-queue-1").fetchSemanticsNodes().isNotEmpty() }
+                ui.onNodeWithTag("radio-queue-1").performScrollTo().assert(hasText(second.title))
+                ui.onNodeWithTag("radio-request-search").performScrollTo().performTextReplacement(recording.title)
+                ui.onNodeWithText("신청 대기열").assertDoesNotExist()
                 ui.onNodeWithText("신청하기").performScrollTo().performClick()
-                ui.waitUntil(15_000) { org.json.JSONArray(requests.getString(channel.id, "[]")).length() == 2 }
+                ui.waitUntil(15_000) { org.json.JSONArray(requests.getString(channel.id, "[]")).length() == 3 }
                 val ids = org.json.JSONArray(requests.getString(channel.id, "[]"))
                 assertEquals(recording.id, ids.getString(0))
                 assertEquals(second.id, ids.getString(1))
-                ui.onNodeWithTag("radio-queue-1").performScrollTo().assert(hasText(second.title))
+                assertEquals(recording.id, ids.getString(2))
+                ui.onNodeWithTag("radio-queue-2").performScrollTo().assert(hasText(recording.title))
                 ui.onNodeWithContentDescription("채널 선택").performClick()
                 ui.onNodeWithText("문화").performClick()
                 ui.onNodeWithText("사회 신청 목록에", substring = true).assertDoesNotExist()
