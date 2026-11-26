@@ -6,8 +6,8 @@ import android.net.Uri
 import android.os.Bundle
 import android.view.ViewTreeObserver
 import androidx.activity.ComponentActivity
+import androidx.activity.OnBackPressedCallback
 import androidx.activity.SystemBarStyle
-import androidx.activity.compose.BackHandler
 import androidx.activity.compose.LocalActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -95,6 +95,7 @@ private val withNavigation =
     )
 private val tabs = listOf("/" to "홈", "/feed" to "피드", "/podcasts" to "팟캐스트", "/settings" to "프로필")
 private val retainedNewsTabs = listOf("/", "/feed")
+private val exitRoutes = setOf("/", "/welcome")
 
 internal fun incomingRoute(uri: Uri?): String? {
     if (uri?.scheme != "briefly-preview") return null
@@ -116,7 +117,18 @@ private fun routeForIntent(intent: Intent): String? {
 }
 
 class MainActivity : ComponentActivity() {
-    private var newLink by mutableStateOf<Pair<Int, String>?>(null)
+    private var navigateFromIntent: ((String) -> Unit)? = null
+    private var waitingLink: String? = null
+    private var linkSequence = 0
+
+    private fun bindNavigator(navigate: ((String) -> Unit)?) {
+        navigateFromIntent = navigate
+        if (navigate != null) {
+            val link = waitingLink
+            waitingLink = null
+            if (link != null) navigate(link)
+        }
+    }
 
     @Suppress("DEPRECATION")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -168,7 +180,7 @@ class MainActivity : ComponentActivity() {
                         AppShell(
                             routeForIntent(intent)
                                 ?: if (prefs.getBoolean("onboarded", false)) "/" else "/welcome",
-                            newLink,
+                            ::bindNavigator,
                         )
                     }
                 }
@@ -180,9 +192,10 @@ class MainActivity : ComponentActivity() {
         super.onNewIntent(intent)
         setIntent(intent)
         routeForIntent(intent)?.let {
-            val sequence = (newLink?.first ?: 0) + 1
-            val destination = if (intent.action == Intent.ACTION_SEND) "$it&share=$sequence" else it
-            newLink = sequence to destination
+            linkSequence++
+            val destination = if (intent.action == Intent.ACTION_SEND) "$it&share=$linkSequence" else it
+            val navigate = navigateFromIntent
+            if (navigate == null) waitingLink = destination else navigate(destination)
         }
     }
 }
@@ -246,13 +259,21 @@ private fun BrieflyTheme(dark: Boolean, content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun AppShell(initial: String, link: Pair<Int, String>?) {
+private fun AppShell(initial: String, bindNavigator: (((String) -> Unit)?) -> Unit) {
     var stack by rememberSaveable { mutableStateOf<List<String>>(arrayListOf(initial)) }
+    fun canPop() = stack.size > 1 || stack.last().substringBefore('?') !in exitRoutes
+    val backCallback = remember {
+        object : OnBackPressedCallback(canPop()) {
+            var action: () -> Unit = {}
+            override fun handleOnBackPressed() = action()
+        }
+    }
+    val tabRequests = remember { TabRequests { pending -> backCallback.isEnabled = pending || canPop() } }
     val holder = rememberSaveableStateHolder()
     val route = stack.last()
     val focusManager = LocalFocusManager.current
     fun change(next: List<String>) {
-        val previousPath = route.substringBefore('?')
+        val previousPath = stack.last().substringBefore('?')
         if (previousPath in retainedNewsTabs && previousPath != next.last().substringBefore('?')) {
             focusManager.clearFocus()
         }
@@ -260,12 +281,15 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
             .filterNot { removed -> tabs.any { it.first == removed } }
             .forEach(holder::removeState)
         stack = ArrayList(next)
+        backCallback.isEnabled = canPop()
     }
     val navigate: (String) -> Unit = { dest ->
-        if (route != dest) {
+        tabRequests.cancel()
+        val current = stack.last()
+        if (current != dest) {
             val targetPath = dest.substringBefore('?')
             val tab = targetPath in retainedNewsTabs || tabs.any { it.first == dest }
-            val samePage = targetPath == route.substringBefore('?')
+            val samePage = targetPath == current.substringBefore('?')
             change(
                 when {
                     targetPath == "/" -> listOf(dest)
@@ -281,12 +305,23 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
     }
     val activity = LocalActivity.current
     val back: () -> Unit = {
+        val pending = tabRequests.pending != null
+        tabRequests.cancel()
         if (stack.size > 1) change(stack.dropLast(1))
-        else if (route.substringBefore('?') !in setOf("/", "/welcome")) change(listOf("/"))
-        else activity?.finish()
+        else if (stack.last().substringBefore('?') !in exitRoutes) change(listOf("/"))
+        else if (!pending) activity?.finish()
     }
-    BackHandler(stack.size > 1 || route.substringBefore('?') !in setOf("/", "/welcome"), back)
-    LaunchedEffect(link) { link?.second?.let(navigate) }
+    val currentNavigate = rememberUpdatedState(navigate)
+    SideEffect { backCallback.action = back }
+    DisposableEffect(activity) {
+        val host = activity as ComponentActivity
+        host.onBackPressedDispatcher.addCallback(host, backCallback)
+        bindNavigator { currentNavigate.value(it) }
+        onDispose {
+            bindNavigator(null)
+            backCallback.remove()
+        }
+    }
     val contentRoute =
         if (route.substringBefore('?') == "/player") stack.dropLast(1).lastOrNull() ?: "/edition"
         else route
@@ -299,7 +334,7 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
                         .only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal)
                 )
         ) {
-            AppPages(route, contentRoute, holder, navigate, back, Modifier.weight(1f))
+            AppPages(route, contentRoute, holder, tabRequests, navigate, back, Modifier.weight(1f))
             Spacer(
                 Modifier.fillMaxWidth()
                     .background(Color.Black)
@@ -309,12 +344,37 @@ private fun AppShell(initial: String, link: Pair<Int, String>?) {
     }
 }
 
+/** A deferred first visit is valid only for the exact press that requested it. */
+internal class TabRequests(private val onPendingChanged: (Boolean) -> Unit = {}) {
+    class Request(val path: String, val destination: String)
+    var pending by mutableStateOf<Request?>(null)
+        private set
+
+    fun defer(path: String, destination: String) {
+        pending = Request(path, destination)
+        onPendingChanged(true)
+    }
+
+    fun cancel() {
+        if (pending == null) return
+        pending = null
+        onPendingChanged(false)
+    }
+
+    fun commit(request: Request, navigate: (String) -> Unit) {
+        if (pending !== request) return
+        cancel()
+        navigate(request.destination)
+    }
+}
+
 /** The news viewports outlive detail routes. Each keeps its own size independent of shared chrome and IME. */
 @Composable
 private fun AppPages(
     route: String,
     contentRoute: String,
     holder: SaveableStateHolder,
+    tabRequests: TabRequests,
     navigate: (String) -> Unit,
     back: () -> Unit,
     modifier: Modifier,
@@ -385,12 +445,11 @@ private fun AppPages(
     val onNavigate: (String) -> Unit = remember { { latestNavigate.value(it) } }
     val onBack: () -> Unit = remember { { latestBack.value() } }
 
-    var requestedTab by remember(route) { mutableStateOf<String?>(null) }
-    requestedTab?.let { destination ->
-        LaunchedEffect(destination) {
+    tabRequests.pending?.let { request ->
+        LaunchedEffect(request) {
             // Commit the persistent bar's selection before composing a first-visit destination.
             withFrameNanos {}
-            if (requestedTab == destination) onNavigate(tabRoute(destination))
+            tabRequests.commit(request, onNavigate)
         }
     }
 
@@ -451,13 +510,12 @@ private fun AppPages(
                     if (path in withNavigation) {
                         BottomTabs(
                             path = path,
-                            selectedPath = requestedTab ?: path,
+                            selectedPath = tabRequests.pending?.path ?: path,
                             navigate = { destination ->
                                 if (destination in mounted || destination == path) {
-                                    requestedTab = null
                                     onNavigate(tabRoute(destination))
                                 } else {
-                                    requestedTab = destination
+                                    tabRequests.defer(destination, tabRoute(destination))
                                 }
                             },
                         )
