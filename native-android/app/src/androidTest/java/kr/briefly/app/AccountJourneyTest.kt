@@ -81,9 +81,20 @@ class AccountJourneyTest {
             ui.onNodeWithText("비즈니스").performClick()
             ui.onNodeWithText("계속").performClick()
             ui.onNodeWithText("계속").assertIsNotEnabled()
-            ui.onNodeWithText("CNN", substring = false).performClick()
-            ui.onNodeWithText("계속").performClick()
-            ui.waitUntil(10_000L) { prefs.getBoolean("onboarded", false) }
+            val publisher = ui.onNodeWithText("CNN", substring = false)
+            publisher.performClick()
+            publisher.assertIsOn()
+            val continueButton = ui.onNodeWithText("계속").assertIsEnabled()
+            ui.mainClock.autoAdvance = false
+            try {
+                continueButton.performClick()
+                ui.mainClock.advanceTimeByFrame()
+                ui.onNodeWithText("피드를 만들고 있어요...").assertIsDisplayed()
+                ui.mainClock.advanceTimeUntil(5_000L) { prefs.getBoolean("onboarded", false) }
+            } finally {
+                ui.mainClock.autoAdvance = true
+            }
+            ui.onNodeWithText("둘러보기").assertIsDisplayed()
         }
         launch("onboarding?step=publishers").use {
             ui.onNodeWithText("CNN", substring = false).assertIsOn()
