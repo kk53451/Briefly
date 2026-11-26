@@ -241,7 +241,8 @@ private fun AccountAction(label: String, click: () -> Unit) {
 
 @Composable
 private fun AccountMessage(value: String, close: () -> Unit) {
-    if (value.isNotEmpty())
+    if (value.isNotEmpty() && !LocalTabInteractive.current) SideEffect(close)
+    else if (value.isNotEmpty())
         AlertDialog(
             onDismissRequest = close,
             text = { Text(value) },

@@ -61,7 +61,8 @@ fun AudioScreen(route: String, navigate: (String) -> Unit, back: () -> Unit) {
     val episode = episodes.find { it.id == id } ?: episodes[2]
     var error by rememberSaveable(route) { mutableStateOf(false) }
     val unavailable = { error = true }
-    if (error)
+    if (error && !LocalTabInteractive.current) SideEffect { error = false }
+    else if (error)
         AlertDialog(
             onDismissRequest = { error = false },
             title = { Text("재생할 수 없습니다") },

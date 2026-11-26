@@ -34,6 +34,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.focus.focusProperties
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.CompositingStrategy
@@ -41,8 +43,11 @@ import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.drawscope.withTransform
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.InputMode
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalInputModeManager
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.res.painterResource
@@ -95,6 +100,8 @@ private val withNavigation =
     )
 private val tabs = listOf("/" to "홈", "/feed" to "피드", "/podcasts" to "팟캐스트", "/settings" to "프로필")
 private val retainedNewsTabs = listOf("/", "/feed")
+private val otherTabRoots = setOf("/podcasts", "/settings")
+internal val LocalTabInteractive = compositionLocalOf { true }
 private val exitRoutes = setOf("/", "/welcome")
 
 internal fun incomingRoute(uri: Uri?): String? {
@@ -272,10 +279,15 @@ private fun AppShell(initial: String, bindNavigator: (((String) -> Unit)?) -> Un
     val holder = rememberSaveableStateHolder()
     val route = stack.last()
     val focusManager = LocalFocusManager.current
+    val inputMode = LocalInputModeManager.current
+    val selectedTabFocus = remember { FocusRequester() }
     fun change(next: List<String>) {
-        val previousPath = stack.last().substringBefore('?')
-        if (previousPath in retainedNewsTabs && previousPath != next.last().substringBefore('?')) {
-            focusManager.clearFocus()
+        val previous = stack.last()
+        if (previous != next.last() && tabs.any { it.first == previous.substringBefore('?') }) {
+            // In keyboard mode clearFocus may immediately choose the departing editor again.
+            // The persistent menu is still attached while the route changes.
+            if (inputMode.inputMode == InputMode.Keyboard) selectedTabFocus.requestFocus()
+            else focusManager.clearFocus()
         }
         (stack - next.toSet())
             .filterNot { removed -> tabs.any { it.first == removed } }
@@ -334,7 +346,7 @@ private fun AppShell(initial: String, bindNavigator: (((String) -> Unit)?) -> Un
                         .only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal)
                 )
         ) {
-            AppPages(route, contentRoute, holder, tabRequests, navigate, back, Modifier.weight(1f))
+            AppPages(route, contentRoute, holder, tabRequests, selectedTabFocus, navigate, back, Modifier.weight(1f))
             Spacer(
                 Modifier.fillMaxWidth()
                     .background(Color.Black)
@@ -375,6 +387,7 @@ private fun AppPages(
     contentRoute: String,
     holder: SaveableStateHolder,
     tabRequests: TabRequests,
+    selectedTabFocus: FocusRequester,
     navigate: (String) -> Unit,
     back: () -> Unit,
     modifier: Modifier,
@@ -387,33 +400,42 @@ private fun AppPages(
     val showBoth = bothPrepared || (newsTab != null && first != newsTab)
     if (firstVisit == null && first != null) SideEffect { firstVisit = first }
     if (showBoth && !bothPrepared) SideEffect { bothPrepared = true }
+    val otherTab = contentRoute.takeIf { it in otherTabRoots }
+    var visitedRoots by remember { mutableStateOf(emptySet<String>()) }
+    val selectedRoots = if (otherTab != null && otherTab !in visitedRoots) visitedRoots + otherTab else visitedRoots
+    if (selectedRoots !== visitedRoots) SideEffect { visitedRoots = selectedRoots }
+    var podcastPrepared by remember { mutableStateOf(false) }
+    val preparePodcast = showBoth && newsTab == "/feed" && !podcastPrepared && "/podcasts" !in selectedRoots
     val inputObserver =
-        if (showBoth || newsTab == null) Modifier
+        if (newsTab == null || route != contentRoute || tabRequests.pending != null || (showBoth && !preparePodcast)) Modifier
         else {
             val view = LocalView.current
-            var touching by remember { mutableStateOf(false) }
+            var touching by remember(newsTab) { mutableStateOf(false) }
             val prepare =
-                remember(view) {
+                remember(view, newsTab, preparePodcast) {
                     Runnable {
-                        if (!touching && view.isShown && view.hasWindowFocus()) bothPrepared = true
+                        if (!touching && tabRequests.pending == null && view.isShown && view.hasWindowFocus()) {
+                            if (preparePodcast) podcastPrepared = true else bothPrepared = true
+                        }
                     }
                 }
             fun waitForQuiet() {
                 view.removeCallbacks(prepare)
-                if (!touching) view.postDelayed(prepare, if (first == "/feed") 64L else 350L)
+                if (!touching) view.postDelayed(prepare, if (!preparePodcast && first == "/feed") 64L else 350L)
             }
-            DisposableEffect(view) {
+            DisposableEffect(prepare) {
                 // Every draw during loading, a fling or animation postpones the other tab's first
                 // layout.
                 val observer = view.viewTreeObserver
                 val listener = ViewTreeObserver.OnDrawListener { waitForQuiet() }
                 observer.addOnDrawListener(listener)
+                waitForQuiet()
                 onDispose {
                     if (observer.isAlive) observer.removeOnDrawListener(listener)
                     view.removeCallbacks(prepare)
                 }
             }
-            Modifier.pointerInput(view) {
+            Modifier.pointerInput(prepare) {
                 awaitPointerEventScope {
                     while (true) {
                         val held =
@@ -427,6 +449,8 @@ private fun AppPages(
             }
         }
     val mounted = if (showBoth) retainedNewsTabs else listOfNotNull(first)
+    // Preparing a viewport does not select the tab or change how its first press handles Back.
+    val rootPages = if (podcastPrepared && "/podcasts" !in selectedRoots) selectedRoots + "/podcasts" else selectedRoots
     var lastHome by rememberSaveable { mutableStateOf("/") }
     var lastFeed by rememberSaveable { mutableStateOf("/feed") }
     val home = if (newsTab == "/") contentRoute else lastHome
@@ -481,7 +505,26 @@ private fun AppPages(
             AudioFrame(route, onNavigate, onBack) {
                 Column(Modifier.fillMaxSize()) {
                     Box(Modifier.weight(1f).fillMaxWidth()) {
-                        if (newsTab == null) {
+                        for (tab in rootPages) key(tab) {
+                            val visible = tab == otherTab
+                            val interactive = visible && route.substringBefore('?') != "/player"
+                            Box(
+                                Modifier.fillMaxSize()
+                                    .tabViewport(visible)
+                                    .then(if (interactive) Modifier else Modifier.clearAndSetSemantics {})
+                                    .focusProperties { onEnter = { if (!interactive) cancelFocusChange() } }
+                                    .focusGroup()
+                            ) {
+                                CompositionLocalProvider(LocalTabInteractive provides interactive) {
+                                    holder.SaveableStateProvider(tab) {
+                                        if (tab == "/podcasts") AudioScreen(tab, onNavigate, onBack)
+                                        else AccountScreen(tab, onNavigate, onBack)
+                                    }
+                                }
+                                NavigationCap(Modifier.align(Alignment.BottomCenter))
+                            }
+                        }
+                        if (newsTab == null && otherTab == null) {
                             holder.SaveableStateProvider(contentRoute) {
                                 when {
                                     path in audioRoutes -> AudioScreen(contentRoute, onNavigate, onBack)
@@ -511,8 +554,9 @@ private fun AppPages(
                         BottomTabs(
                             path = path,
                             selectedPath = tabRequests.pending?.path ?: path,
+                            selectedTabFocus = selectedTabFocus,
                             navigate = { destination ->
-                                if (destination in mounted || destination == path) {
+                                if (destination in mounted || destination in selectedRoots || destination == path) {
                                     onNavigate(tabRoute(destination))
                                 } else {
                                     tabRequests.defer(destination, tabRoute(destination))
@@ -527,6 +571,25 @@ private fun AppPages(
             }
         }
     }
+}
+
+/** Keep the same display list and viewport while another route resizes for its menu or keyboard. */
+@Composable
+private fun Modifier.tabViewport(visible: Boolean): Modifier {
+    val active = rememberUpdatedState(visible)
+    return then(remember {
+        var lastConstraints: Constraints? = null
+        Modifier.layout { measurable, constraints ->
+            val viewport = if (active.value) constraints else lastConstraints ?: constraints
+            lastConstraints = viewport
+            val page = measurable.measure(viewport)
+            layout(constraints.maxWidth, constraints.maxHeight) {
+                page.placeWithLayer(0, 0) {
+                    translationX = if (active.value) 0f else size.width * 2
+                }
+            }
+        }
+    })
 }
 
 private fun tabBarHeight(path: String) = if (path == "/") 72.dp else 58.dp
@@ -546,7 +609,12 @@ internal fun NavigationCap(modifier: Modifier) {
 }
 
 @Composable
-internal fun BottomTabs(path: String, navigate: (String) -> Unit, selectedPath: String = path) {
+internal fun BottomTabs(
+    path: String,
+    navigate: (String) -> Unit,
+    selectedPath: String = path,
+    selectedTabFocus: FocusRequester? = null,
+) {
     val icons =
         listOf(
             R.drawable.nav_home,
@@ -567,6 +635,7 @@ internal fun BottomTabs(path: String, navigate: (String) -> Unit, selectedPath: 
             Column(
                 Modifier.weight(1f)
                     .height(tabBarHeight(path))
+                    .then(if (dest == path && selectedTabFocus != null) Modifier.focusRequester(selectedTabFocus) else Modifier)
                     .selectable(
                         selected = selected,
                         role = Role.Tab,

@@ -8,6 +8,8 @@ import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.test.core.app.ActivityScenario
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlin.math.abs
@@ -61,6 +63,72 @@ class TabRestorationTest {
             feedContent.assertIsDisplayed()
             homeTab.performTouchInput { click() }
             ui.onNodeWithText("둘러보기").assertIsDisplayed()
+        }
+    }
+
+    @Test
+    fun podcastsAndProfileReuseTheirViewportsWithoutExposingHiddenContent() {
+        launch("/feed").use {
+            val search = ui.onNodeWithContentDescription("프로그램·에피소드 검색")
+            val profile = ui.onNodeWithText("화면 모드")
+            ui.waitUntil(15_000) { ui.onAllNodesWithText("팟캐스트").fetchSemanticsNodes().isNotEmpty() }
+            ui.onNodeWithText("팟캐스트").performClick()
+            val searchId = search.assertIsDisplayed().fetchSemanticsNode().id
+            ui.onNodeWithText("프로필").performClick()
+            val profileId = profile.assertIsDisplayed().fetchSemanticsNode().id
+            search.assertDoesNotExist()
+            repeat(2) {
+                ui.onNodeWithText("피드").performClick()
+                profile.assertDoesNotExist()
+                search.assertDoesNotExist()
+                ui.onNodeWithText("팟캐스트").performClick()
+                assertEquals(searchId, search.assertIsDisplayed().fetchSemanticsNode().id)
+                ui.onNodeWithText("프로필").performClick()
+                assertEquals(profileId, profile.assertIsDisplayed().fetchSemanticsNode().id)
+            }
+        }
+    }
+
+    @Test
+    fun podcastMiniDeepLinkClearsTheRetainedSearchFocus() {
+        launch("/podcasts").use { scenario ->
+            val matcher = hasContentDescription("프로그램·에피소드 검색")
+            ui.waitUntil(15_000) { ui.onAllNodes(matcher).fetchSemanticsNodes().isNotEmpty() }
+            val search = ui.onNode(matcher)
+            val rootId = search.fetchSemanticsNode().id
+            fun open(route: String) = scenario.onActivity { activity ->
+                activity.startActivity(Intent(activity, MainActivity::class.java).apply {
+                    data = Uri.parse("briefly-preview://$route")
+                    addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP)
+                })
+            }
+            val mini = hasContentDescription("팟캐스트 재생")
+            for (keyboard in listOf(false, true)) {
+                if (keyboard) {
+                    InstrumentationRegistry.getInstrumentation().sendKeyDownUpSync(KeyEvent.KEYCODE_TAB)
+                    search.performSemanticsAction(SemanticsActions.RequestFocus)
+                } else {
+                    search.performTouchInput { click() }
+                }
+                search.assertIsFocused()
+                open("/podcasts?mini=1")
+                ui.waitUntil(10_000) { ui.onAllNodes(mini).fetchSemanticsNodes().isNotEmpty() }
+                ui.onNode(mini).assertIsDisplayed()
+                assertTrue(rootId != search.fetchSemanticsNode().id)
+                search.assertIsNotFocused()
+                open("/podcasts")
+                ui.waitUntil(10_000) { ui.onAllNodes(mini).fetchSemanticsNodes().isEmpty() }
+                assertEquals(rootId, search.fetchSemanticsNode().id)
+                search.assertIsNotFocused()
+                ui.waitUntil(5_000) {
+                    var imeVisible = false
+                    scenario.onActivity { activity ->
+                        imeVisible = ViewCompat.getRootWindowInsets(activity.window.decorView)
+                            ?.isVisible(WindowInsetsCompat.Type.ime()) == true
+                    }
+                    !imeVisible
+                }
+            }
         }
     }
 

@@ -165,24 +165,17 @@ class FeedInterruptTest {
     @Test
     fun consecutiveForwardFlicksAdvanceTwoCards() {
         val context = InstrumentationRegistry.getInstrumentation().targetContext
-        val data =
-            context.assets.open("news/catalog.json").bufferedReader().use {
-                org.json.JSONObject(it.readText())
-            }
-        val thirdId = data.getJSONArray("recommended").getString(2)
-        val stories = data.getJSONArray("stories")
-        val expected =
-            (0 until stories.length())
-                .map { stories.getJSONObject(it) }
-                .first { it.getString("id") == thirdId }
-                .getString("title")
+        val catalog = BrieflyCatalog.load(context.assets)
+        val first = catalog.stories.getValue(catalog.recommendedIds.first()).getString("title")
+        val third = catalog.stories.getValue(catalog.recommendedIds[2]).getString("title")
         val intent =
             Intent(context, MainActivity::class.java)
                 .setData(Uri.parse("briefly-preview:///feed"))
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         ActivityScenario.launch<MainActivity>(intent).use {
             ui.waitUntil(15_000) {
-                ui.onAllNodesWithContentDescription("다음 카드").fetchSemanticsNodes().isNotEmpty()
+                ui.onNodeWithText(first).isDisplayed() &&
+                    ui.onNodeWithContentDescription("다음 카드").isDisplayed()
             }
             ui.mainClock.autoAdvance = false
             try {
@@ -197,7 +190,7 @@ class FeedInterruptTest {
                     ui.mainClock.advanceTimeBy(32)
                 }
                 ui.mainClock.advanceTimeBy(600)
-                ui.onNodeWithText(expected).assertIsDisplayed()
+                ui.onNodeWithText(third).assertIsDisplayed()
             } finally {
                 ui.mainClock.autoAdvance = true
             }
