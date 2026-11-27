@@ -124,6 +124,23 @@ private fun routeForIntent(intent: Intent): String? {
 }
 
 class MainActivity : ComponentActivity() {
+    private val cachingTabs = mutableStateOf(false)
+
+    override fun onStop() {
+        cachingTabs.value = false
+        super.onStop()
+    }
+
+    override fun onTrimMemory(level: Int) {
+        super.onTrimMemory(level)
+        if (level >= android.content.ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW) cachingTabs.value = false
+    }
+
+    override fun onLowMemory() {
+        super.onLowMemory()
+        cachingTabs.value = false
+    }
+
     private var navigateFromIntent: ((String) -> Unit)? = null
     private var waitingLink: String? = null
     private var linkSequence = 0
@@ -187,6 +204,7 @@ class MainActivity : ComponentActivity() {
                         AppShell(
                             routeForIntent(intent)
                                 ?: if (prefs.getBoolean("onboarded", false)) "/" else "/welcome",
+                            cachingTabs,
                             ::bindNavigator,
                         )
                     }
@@ -266,7 +284,7 @@ private fun BrieflyTheme(dark: Boolean, content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun AppShell(initial: String, bindNavigator: (((String) -> Unit)?) -> Unit) {
+private fun AppShell(initial: String, switching: MutableState<Boolean>, bindNavigator: (((String) -> Unit)?) -> Unit) {
     var stack by rememberSaveable { mutableStateOf<List<String>>(arrayListOf(initial)) }
     fun canPop() = stack.size > 1 || stack.last().substringBefore('?') !in exitRoutes
     val backCallback = remember {
@@ -277,11 +295,14 @@ private fun AppShell(initial: String, bindNavigator: (((String) -> Unit)?) -> Un
     }
     val tabRequests = remember { TabRequests { pending -> backCallback.isEnabled = pending || canPop() } }
     val holder = rememberSaveableStateHolder()
-    val route = stack.last()
+    val route = remember { derivedStateOf { stack.last() } }
     val focusManager = LocalFocusManager.current
     val inputMode = LocalInputModeManager.current
     val selectedTabFocus = remember { FocusRequester() }
     fun change(next: List<String>) {
+        if (next.last().substringBefore('?') !in retainedNewsTabs && next.last() !in otherTabRoots) {
+            switching.value = false
+        }
         val previous = stack.last()
         if (previous != next.last() && tabs.any { it.first == previous.substringBefore('?') }) {
             // In keyboard mode clearFocus may immediately choose the departing editor again.
@@ -334,9 +355,12 @@ private fun AppShell(initial: String, bindNavigator: (((String) -> Unit)?) -> Un
             backCallback.remove()
         }
     }
-    val contentRoute =
-        if (route.substringBefore('?') == "/player") stack.dropLast(1).lastOrNull() ?: "/edition"
-        else route
+    val contentRoute = remember {
+        derivedStateOf {
+            if (route.value.substringBefore('?') == "/player") stack.getOrNull(stack.lastIndex - 1) ?: "/edition"
+            else route.value
+        }
+    }
     Surface(color = MaterialTheme.colorScheme.background, modifier = Modifier.fillMaxSize()) {
         Column(
             Modifier.fillMaxSize()
@@ -346,7 +370,7 @@ private fun AppShell(initial: String, bindNavigator: (((String) -> Unit)?) -> Un
                         .only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal)
                 )
         ) {
-            AppPages(route, contentRoute, holder, tabRequests, selectedTabFocus, navigate, back, Modifier.weight(1f))
+            AppPages(route, contentRoute, switching, holder, tabRequests, selectedTabFocus, navigate, back, Modifier.weight(1f))
             Spacer(
                 Modifier.fillMaxWidth()
                     .background(Color.Black)
@@ -383,8 +407,9 @@ internal class TabRequests(private val onPendingChanged: (Boolean) -> Unit = {})
 /** The news viewports outlive detail routes. Each keeps its own size independent of shared chrome and IME. */
 @Composable
 private fun AppPages(
-    route: String,
-    contentRoute: String,
+    route: State<String>,
+    contentRoute: State<String>,
+    switching: MutableState<Boolean>,
     holder: SaveableStateHolder,
     tabRequests: TabRequests,
     selectedTabFocus: FocusRequester,
@@ -392,22 +417,25 @@ private fun AppPages(
     back: () -> Unit,
     modifier: Modifier,
 ) {
-    val path = contentRoute.substringBefore('?')
-    val newsTab = path.takeIf { it in retainedNewsTabs }
+    val newsTab by remember(contentRoute) {
+        derivedStateOf { contentRoute.value.substringBefore('?').takeIf { it in retainedNewsTabs } }
+    }
     var firstVisit by remember { mutableStateOf(newsTab) }
     val first = firstVisit ?: newsTab
     var bothPrepared by remember { mutableStateOf(false) }
     val showBoth = bothPrepared || (newsTab != null && first != newsTab)
     if (firstVisit == null && first != null) SideEffect { firstVisit = first }
     if (showBoth && !bothPrepared) SideEffect { bothPrepared = true }
-    val otherTab = contentRoute.takeIf { it in otherTabRoots }
     var visitedRoots by remember { mutableStateOf(emptySet<String>()) }
-    val selectedRoots = if (otherTab != null && otherTab !in visitedRoots) visitedRoots + otherTab else visitedRoots
+    val newRoot by remember(contentRoute) {
+        derivedStateOf { contentRoute.value.takeIf { it in otherTabRoots && it !in visitedRoots } }
+    }
+    val selectedRoots = newRoot?.let { visitedRoots + it } ?: visitedRoots
     if (selectedRoots !== visitedRoots) SideEffect { visitedRoots = selectedRoots }
     var podcastPrepared by remember { mutableStateOf(false) }
-    val preparePodcast = showBoth && newsTab == "/feed" && !podcastPrepared && "/podcasts" !in selectedRoots
+    val preparePodcast = showBoth && !podcastPrepared && "/podcasts" !in selectedRoots && newsTab == "/feed"
     val inputObserver =
-        if (newsTab == null || route != contentRoute || tabRequests.pending != null || (showBoth && !preparePodcast)) Modifier
+        if ((showBoth && !preparePodcast) || newsTab == null || route.value != contentRoute.value || tabRequests.pending != null) Modifier
         else {
             val view = LocalView.current
             var touching by remember(newsTab) { mutableStateOf(false) }
@@ -453,8 +481,12 @@ private fun AppPages(
     val rootPages = if (podcastPrepared && "/podcasts" !in selectedRoots) selectedRoots + "/podcasts" else selectedRoots
     var lastHome by rememberSaveable { mutableStateOf("/") }
     var lastFeed by rememberSaveable { mutableStateOf("/feed") }
-    val home = if (newsTab == "/") contentRoute else lastHome
-    val feed = if (newsTab == "/feed") contentRoute else lastFeed
+    val home by remember(contentRoute) {
+        derivedStateOf { if (newsTab == "/") contentRoute.value else lastHome }
+    }
+    val feed by remember(contentRoute) {
+        derivedStateOf { if (newsTab == "/feed") contentRoute.value else lastFeed }
+    }
     if (home != lastHome || feed != lastFeed) SideEffect {
         lastHome = home
         lastFeed = feed
@@ -463,6 +495,23 @@ private fun AppPages(
         "/" -> home
         "/feed" -> feed
         else -> destination
+    }
+    val menuSettled = remember { mutableStateOf(true) }
+    val view = LocalView.current
+    val settleMenu = remember { Runnable { menuSettled.value = true } }
+    val onMenuTouch: (Boolean) -> Unit = remember(view, switching) {
+        { pressed ->
+            view.removeCallbacks(settleMenu)
+            if (pressed) {
+                menuSettled.value = false
+                switching.value = true
+            } else {
+                view.postDelayed(settleMenu, android.view.ViewConfiguration.getDoubleTapTimeout().toLong())
+            }
+        }
+    }
+    DisposableEffect(view) {
+        onDispose { view.removeCallbacks(settleMenu) }
     }
     val latestNavigate = rememberUpdatedState(navigate)
     val latestBack = rememberUpdatedState(back)
@@ -480,20 +529,9 @@ private fun AppPages(
     Box(modifier.fillMaxWidth().clipToBounds().then(inputObserver)) {
         mounted.forEach { tab ->
             key(tab) {
-                val active = newsTab == tab
-                val visible = active || (path == "/reading-settings" && tab == "/")
-                val interactive = active && route.substringBefore('?') != "/player"
-                val variant = tabRoute(tab)
-                Box(
-                    Modifier.fillMaxSize()
-                        .padding(bottom = tabBarHeight(tab))
-                        .graphicsLayer { translationX = if (visible) 0f else size.width * 2 }
-                        .clipToBounds()
-                        .then(if (interactive) Modifier else Modifier.clearAndSetSemantics {})
-                        .focusProperties { onEnter = { if (!interactive) cancelFocusChange() } }
-                        .focusGroup()
-                ) {
+                RetainedTab(tab, route, contentRoute, switching, menuSettled) {
                     holder.SaveableStateProvider(tab) {
+                        val variant = tabRoute(tab)
                         key(variant) { NewsScreen(variant, onNavigate, onBack) }
                     }
                     if (tab == "/") NavigationCap(Modifier.align(Alignment.BottomCenter))
@@ -501,71 +539,68 @@ private fun AppPages(
             }
         }
 
+        // None of the four tab roots changes the audio overlay or detail pane.
+        val audioRoute by remember(route) {
+            derivedStateOf {
+                val dest = route.value
+                val path = dest.substringBefore('?')
+                if (path == "/player" || path == "/edition" || path.startsWith("/issues/")) dest else "/"
+            }
+        }
+        val detail by remember(contentRoute) {
+            derivedStateOf {
+                contentRoute.value.takeUnless { it in otherTabRoots || it.substringBefore('?') in retainedNewsTabs }
+            }
+        }
         Box(Modifier.fillMaxSize().imePadding()) {
-            AudioFrame(route, onNavigate, onBack) {
-                Column(Modifier.fillMaxSize()) {
-                    Box(Modifier.weight(1f).fillMaxWidth()) {
-                        for (tab in rootPages) key(tab) {
-                            val visible = tab == otherTab
-                            val interactive = visible && route.substringBefore('?') != "/player"
-                            Box(
-                                Modifier.fillMaxSize()
-                                    .tabViewport(visible)
-                                    .then(if (interactive) Modifier else Modifier.clearAndSetSemantics {})
-                                    .focusProperties { onEnter = { if (!interactive) cancelFocusChange() } }
-                                    .focusGroup()
-                            ) {
-                                CompositionLocalProvider(LocalTabInteractive provides interactive) {
-                                    holder.SaveableStateProvider(tab) {
-                                        if (tab == "/podcasts") AudioScreen(tab, onNavigate, onBack)
-                                        else AccountScreen(tab, onNavigate, onBack)
-                                    }
-                                }
-                                NavigationCap(Modifier.align(Alignment.BottomCenter))
+            AudioFrame(audioRoute, onNavigate, onBack) {
+                Box(Modifier.fillMaxSize()) {
+                    for (tab in rootPages) key(tab) {
+                        RetainedTab(tab, route, contentRoute, switching, menuSettled) {
+                            holder.SaveableStateProvider(tab) {
+                                if (tab == "/podcasts") AudioScreen(tab, onNavigate, onBack)
+                                else AccountScreen(tab, onNavigate, onBack)
                             }
+                            NavigationCap(Modifier.align(Alignment.BottomCenter))
                         }
-                        if (newsTab == null && otherTab == null) {
-                            holder.SaveableStateProvider(contentRoute) {
-                                when {
-                                    path in audioRoutes -> AudioScreen(contentRoute, onNavigate, onBack)
-                                    path == "/reading-settings" -> {
-                                        if ("/" !in mounted) NewsScreen("/", onNavigate, onBack)
-                                        AccountScreen(contentRoute, onNavigate, onBack)
-                                    }
-                                    path in accountRoutes ->
-                                        AccountScreen(contentRoute, onNavigate, onBack)
-                                    path in newsRoutes ||
-                                        path.startsWith("/issues/") ||
-                                        path.startsWith("/stories/") ->
-                                        NewsScreen(contentRoute, onNavigate, onBack)
-                                    else ->
-                                        Column(Modifier.padding(24.dp)) {
-                                            Text("페이지를 찾을 수 없어요.")
-                                            TextButton(onClick = { onNavigate("/") }) {
-                                                Text("홈으로 돌아가기")
-                                            }
+                    }
+                    Column(Modifier.fillMaxSize()) {
+                        Box(Modifier.weight(1f).fillMaxWidth()) {
+                            detail?.let { detailRoute ->
+                                val path = detailRoute.substringBefore('?')
+                                holder.SaveableStateProvider(detailRoute) {
+                                    when {
+                                        path in audioRoutes -> AudioScreen(detailRoute, onNavigate, onBack)
+                                        path == "/reading-settings" -> {
+                                            if ("/" !in mounted) NewsScreen("/", onNavigate, onBack)
+                                            AccountScreen(detailRoute, onNavigate, onBack)
                                         }
+                                        path in accountRoutes ->
+                                            AccountScreen(detailRoute, onNavigate, onBack)
+                                        path in newsRoutes ||
+                                            path.startsWith("/issues/") ||
+                                            path.startsWith("/stories/") ->
+                                            NewsScreen(detailRoute, onNavigate, onBack)
+                                        else ->
+                                            Column(Modifier.padding(24.dp)) {
+                                                Text("페이지를 찾을 수 없어요.")
+                                                TextButton(onClick = { onNavigate("/") }) {
+                                                    Text("홈으로 돌아가기")
+                                                }
+                                            }
+                                    }
                                 }
+                                if (path in withNavigation) NavigationCap(Modifier.align(Alignment.BottomCenter))
                             }
-                            if (path in withNavigation) NavigationCap(Modifier.align(Alignment.BottomCenter))
                         }
-                    }
-                    if (path in withNavigation) {
-                        BottomTabs(
-                            path = path,
-                            selectedPath = tabRequests.pending?.path ?: path,
-                            selectedTabFocus = selectedTabFocus,
-                            navigate = { destination ->
-                                if (destination in mounted || destination in selectedRoots || destination == path) {
-                                    onNavigate(tabRoute(destination))
-                                } else {
-                                    tabRequests.defer(destination, tabRoute(destination))
-                                }
-                            },
-                        )
-                    }
-                    if (path == "/podcasts" && Uri.parse(contentRoute).getQueryParameter("mini") == "1") {
-                        AudioPodcastMini(onNavigate)
+                        TabMenu(contentRoute, tabRequests, selectedTabFocus, onNavigate, onMenuTouch) { destination ->
+                            if (destination in mounted || destination in selectedRoots ||
+                                destination == contentRoute.value.substringBefore('?')) {
+                                onNavigate(tabRoute(destination))
+                            } else {
+                                tabRequests.defer(destination, tabRoute(destination))
+                            }
+                        }
                     }
                 }
             }
@@ -573,9 +608,72 @@ private fun AppPages(
     }
 }
 
+@Composable
+private fun RetainedTab(
+    tab: String,
+    route: State<String>,
+    contentRoute: State<String>,
+    switching: MutableState<Boolean>,
+    menuSettled: State<Boolean>,
+    content: @Composable BoxScope.() -> Unit,
+) {
+    val news = tab in retainedNewsTabs
+    val active by remember(tab, contentRoute) {
+        derivedStateOf { (if (news) contentRoute.value.substringBefore('?') else contentRoute.value) == tab }
+    }
+    val visible by remember(tab, contentRoute) {
+        derivedStateOf { active || (tab == "/" && contentRoute.value.substringBefore('?') == "/reading-settings") }
+    }
+    val interactive by remember(tab, route, contentRoute) {
+        derivedStateOf { active && route.value.substringBefore('?') != "/player" }
+    }
+    // Keep hidden pages ready between presses, but let the settled page draw its original pixels.
+    val cachePage = remember(switching, menuSettled) {
+        derivedStateOf { switching.value && (!menuSettled.value || !visible) }
+    }
+    val onContentTouch: (Boolean) -> Unit = remember(switching) {
+        { pressed -> if (pressed) switching.value = false }
+    }
+    val canvas = MaterialTheme.colorScheme.background
+    val viewport = if (news) Modifier.graphicsLayer {
+        clip = true
+        compositingStrategy = if (cachePage.value) CompositingStrategy.Offscreen else CompositingStrategy.ModulateAlpha
+        alpha = if (visible) 1f else 0f
+        translationX = if (visible) 0f else size.width * 2
+    } else Modifier.tabViewport(visible, cachePage)
+    Box(
+        Modifier.fillMaxSize().padding(bottom = tabBarHeight(tab))
+            .then(viewport)
+            .then(if (interactive) Modifier.observeTouch(onContentTouch) else Modifier)
+            .drawBehind { if (cachePage.value) drawRect(canvas) }
+            .then(if (interactive) Modifier else Modifier.clearAndSetSemantics {})
+            .focusProperties { onEnter = { if (!interactive) cancelFocusChange() } }
+            .focusGroup()
+    ) {
+        if (news) content()
+        else CompositionLocalProvider(LocalTabInteractive provides interactive) { content() }
+    }
+}
+
+@Composable
+private fun TabMenu(
+    contentRoute: State<String>,
+    requests: TabRequests,
+    focus: FocusRequester,
+    navigate: (String) -> Unit,
+    onMenuTouch: (Boolean) -> Unit,
+    select: (String) -> Unit,
+) {
+    val path = contentRoute.value.substringBefore('?')
+    if (path in withNavigation) BottomTabs(path, select, requests.pending?.path ?: path, focus, onMenuTouch)
+    if (path == "/podcasts" && Uri.parse(contentRoute.value).getQueryParameter("mini") == "1") {
+        AudioPodcastMini(navigate)
+    }
+}
+
 /** Keep the same display list and viewport while another route resizes for its menu or keyboard. */
 @Composable
-private fun Modifier.tabViewport(visible: Boolean): Modifier {
+private fun Modifier.tabViewport(visible: Boolean, cachePage: State<Boolean>): Modifier {
     val active = rememberUpdatedState(visible)
     return then(remember {
         var lastConstraints: Constraints? = null
@@ -585,6 +683,9 @@ private fun Modifier.tabViewport(visible: Boolean): Modifier {
             val page = measurable.measure(viewport)
             layout(constraints.maxWidth, constraints.maxHeight) {
                 page.placeWithLayer(0, 0) {
+                    clip = true
+                    compositingStrategy = if (cachePage.value) CompositingStrategy.Offscreen else CompositingStrategy.ModulateAlpha
+                    alpha = if (active.value) 1f else 0f
                     translationX = if (active.value) 0f else size.width * 2
                 }
             }
@@ -608,12 +709,30 @@ internal fun NavigationCap(modifier: Modifier) {
     }
 }
 
+private fun Modifier.observeTouch(onTouch: (Boolean) -> Unit): Modifier = pointerInput(onTouch) {
+    var held = false
+    try {
+        awaitPointerEventScope {
+            while (true) {
+                val pressed = awaitPointerEvent(PointerEventPass.Initial).changes.any { it.pressed }
+                if (pressed != held) {
+                    held = pressed
+                    onTouch(pressed)
+                }
+            }
+        }
+    } finally {
+        if (held) onTouch(false)
+    }
+}
+
 @Composable
 internal fun BottomTabs(
     path: String,
     navigate: (String) -> Unit,
     selectedPath: String = path,
     selectedTabFocus: FocusRequester? = null,
+    onMenuTouch: (Boolean) -> Unit = {},
 ) {
     val icons =
         listOf(
@@ -622,63 +741,78 @@ internal fun BottomTabs(
             R.drawable.nav_listen,
             R.drawable.nav_profile,
         )
-    Row(Modifier.fillMaxWidth().background(Color.Black).padding(horizontal = 8.dp)) {
+    Row(
+        Modifier.fillMaxWidth().height(tabBarHeight(path))
+            .observeTouch(onMenuTouch)
+            .background(Color.Black).padding(horizontal = 8.dp)
+    ) {
         tabs.forEachIndexed { index, (dest, label) ->
-            val selected =
-                dest == selectedPath ||
-                    (dest == "/podcasts" &&
-                        selectedPath in setOf("/edition", "/shows", "/episodes", "/show"))
-            val interactions = remember { MutableInteractionSource() }
-            val pressed = interactions.collectIsPressedAsState()
-            val focused = interactions.collectIsFocusedAsState()
-            val hovered = interactions.collectIsHoveredAsState()
-            Column(
-                Modifier.weight(1f)
-                    .height(tabBarHeight(path))
-                    .then(if (dest == path && selectedTabFocus != null) Modifier.focusRequester(selectedTabFocus) else Modifier)
-                    .selectable(
-                        selected = selected,
-                        role = Role.Tab,
-                        interactionSource = interactions,
-                        indication = null,
-                        onClick = { navigate(dest) },
-                    )
-                    .drawBehind {
-                        val opacity =
-                            when {
-                                focused.value -> .16f
-                                hovered.value -> .08f
-                                else -> 0f
-                            }
-                        if (opacity > 0f) {
-                            drawRoundRect(
-                                Color.White.copy(alpha = opacity),
-                                cornerRadius = CornerRadius(12.dp.toPx()),
-                            )
-                        }
-                    }
-                    .graphicsLayer {
-                        compositingStrategy = CompositingStrategy.ModulateAlpha
-                        alpha = when {
-                            pressed.value -> if (selected) .72f else 1f
-                            selected -> 1f
-                            else -> .56f
-                        }
-                    }
-                    .padding(top = 10.dp),
-                horizontalAlignment = Alignment.CenterHorizontally,
-            ) {
-                Image(
-                    painterResource(icons[index]),
-                    null,
-                    Modifier.size(24.dp).clip(CircleShape),
-                )
-                Text(
-                    label,
-                    color = Color.White,
-                    style = MaterialTheme.typography.labelSmall,
-                )
+            val selected = dest == selectedPath || (dest == "/podcasts" &&
+                selectedPath in setOf("/edition", "/shows", "/episodes", "/show"))
+            BottomTab(label, icons[index], selected, selectedTabFocus.takeIf { dest == path }) {
+                navigate(dest)
             }
         }
+    }
+}
+
+@Composable
+private fun RowScope.BottomTab(
+    label: String,
+    icon: Int,
+    selected: Boolean,
+    focus: FocusRequester?,
+    onClick: () -> Unit,
+) {
+    val interactions = remember { MutableInteractionSource() }
+    val pressed = interactions.collectIsPressedAsState()
+    val focused = interactions.collectIsFocusedAsState()
+    val hovered = interactions.collectIsHoveredAsState()
+    Column(
+        Modifier.weight(1f)
+            .fillMaxHeight()
+            .then(if (focus != null) Modifier.focusRequester(focus) else Modifier)
+            .selectable(
+                selected = selected,
+                role = Role.Tab,
+                interactionSource = interactions,
+                indication = null,
+                onClick = onClick,
+            )
+            .drawBehind {
+                val opacity =
+                    when {
+                        focused.value -> .16f
+                        hovered.value -> .08f
+                        else -> 0f
+                    }
+                if (opacity > 0f) {
+                    drawRoundRect(
+                        Color.White.copy(alpha = opacity),
+                        cornerRadius = CornerRadius(12.dp.toPx()),
+                    )
+                }
+            }
+            .graphicsLayer {
+                compositingStrategy = CompositingStrategy.ModulateAlpha
+                alpha = when {
+                    pressed.value -> if (selected) .72f else 1f
+                    selected -> 1f
+                    else -> .56f
+                }
+            }
+            .padding(top = 10.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Image(
+            painterResource(icon),
+            null,
+            Modifier.size(24.dp).clip(CircleShape),
+        )
+        Text(
+            label,
+            color = Color.White,
+            style = MaterialTheme.typography.labelSmall,
+        )
     }
 }

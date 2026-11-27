@@ -1,0 +1,1829 @@
+{
+  "method": {
+    "hwui": "Each distinct untraced gfxinfo reset counted once. p50, p95, p99, max and thresholds are reported histogram bucket labels, using nearest rank. A bucket label is not an exact per-frame duration.",
+    "deadlines": "Android 10 Number Frame deadline missed counter divided by Total frames rendered. Janky frames is a separate counter.",
+    "cadence": "Target 120 ms. Inter-tap differences from actual injection-start timestamps within each burst. No between-trial idle time.",
+    "presentation": "Input UP delivery to first subsequently recorded frame matched to SurfaceFlinger actual presentation. Secondary traced sample; frame content is not identified by timing.",
+    "comparisons": "Settled screen hashes and setting fingerprints use the first baseline phase as reference. Changed pixel counts, when present, use the original before phase. Null means unavailable."
+  },
+  "groups": {
+    "baseline": {
+      "phases": [
+        "control3",
+        "crossover"
+      ],
+      "same_archived_apk": true,
+      "tabs": {
+        "2": {
+          "trials": 16,
+          "rendered_frames": 264,
+          "missed_deadlines": 137,
+          "missed_deadline_pct": 51.89,
+          "janky_frames": 215,
+          "hwui_bucket_ms": {
+            "n": 264,
+            "min": 11,
+            "p50": 22,
+            "p95": 34,
+            "p99": 38,
+            "max": 46
+          },
+          "bucket_gt32": 20,
+          "bucket_gt48": 0,
+          "taps": 88,
+          "correct_final_screens": 16,
+          "tap_start_interval_ms": {
+            "n": 72,
+            "min": 119,
+            "p50": 120,
+            "p95": 121,
+            "p99": 121,
+            "max": 121
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 22,
+            "min": 53.4,
+            "p50": 62.94,
+            "p95": 73.96,
+            "p99": 84.01,
+            "max": 84.01
+          }
+        },
+        "4": {
+          "trials": 16,
+          "rendered_frames": 279,
+          "missed_deadlines": 147,
+          "missed_deadline_pct": 52.69,
+          "janky_frames": 221,
+          "hwui_bucket_ms": {
+            "n": 279,
+            "min": 8,
+            "p50": 22,
+            "p95": 36,
+            "p99": 38,
+            "max": 42
+          },
+          "bucket_gt32": 23,
+          "bucket_gt48": 0,
+          "taps": 104,
+          "correct_final_screens": 16,
+          "tap_start_interval_ms": {
+            "n": 88,
+            "min": 119,
+            "p50": 120,
+            "p95": 121,
+            "p99": 121,
+            "max": 121
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 22,
+            "min": 54.74,
+            "p50": 66.76,
+            "p95": 80.06,
+            "p99": 85.37,
+            "max": 85.37
+          }
+        }
+      },
+      "scroll_present_rate_hz": {
+        "home-scroll": {
+          "phases": [
+            "control2",
+            "control3"
+          ],
+          "intervals": 684,
+          "pooled_approx_hz": 58.99,
+          "per_run_rate_hz": [
+            59.16,
+            58.83
+          ],
+          "per_run_gap_p95_ms": [
+            16.97,
+            16.92
+          ]
+        },
+        "feed-swipe": {
+          "phases": [
+            "control2",
+            "control3"
+          ],
+          "intervals": 318,
+          "pooled_approx_hz": 59.28,
+          "per_run_rate_hz": [
+            58.75,
+            59.83
+          ],
+          "per_run_gap_p95_ms": [
+            17.14,
+            17.04
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "phases": [
+        "settled",
+        "final"
+      ],
+      "same_archived_apk": true,
+      "tabs": {
+        "2": {
+          "trials": 16,
+          "rendered_frames": 277,
+          "missed_deadlines": 126,
+          "missed_deadline_pct": 45.49,
+          "janky_frames": 173,
+          "hwui_bucket_ms": {
+            "n": 277,
+            "min": 9,
+            "p50": 19,
+            "p95": 30,
+            "p99": 34,
+            "max": 36
+          },
+          "bucket_gt32": 3,
+          "bucket_gt48": 0,
+          "taps": 88,
+          "correct_final_screens": 16,
+          "tap_start_interval_ms": {
+            "n": 72,
+            "min": 119,
+            "p50": 120,
+            "p95": 121,
+            "p99": 121,
+            "max": 121
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 22,
+            "min": 48.06,
+            "p50": 57.62,
+            "p95": 69.73,
+            "p99": 76.27,
+            "max": 76.27
+          }
+        },
+        "4": {
+          "trials": 16,
+          "rendered_frames": 323,
+          "missed_deadlines": 143,
+          "missed_deadline_pct": 44.27,
+          "janky_frames": 187,
+          "hwui_bucket_ms": {
+            "n": 323,
+            "min": 8,
+            "p50": 18,
+            "p95": 30,
+            "p99": 34,
+            "max": 36
+          },
+          "bucket_gt32": 4,
+          "bucket_gt48": 0,
+          "taps": 104,
+          "correct_final_screens": 16,
+          "tap_start_interval_ms": {
+            "n": 88,
+            "min": 117,
+            "p50": 120,
+            "p95": 121,
+            "p99": 122,
+            "max": 122
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 22,
+            "min": 51.04,
+            "p50": 61.32,
+            "p95": 77.95,
+            "p99": 79.72,
+            "max": 79.72
+          }
+        }
+      },
+      "scroll_present_rate_hz": {
+        "home-scroll": {
+          "phases": [
+            "settled",
+            "final"
+          ],
+          "intervals": 699,
+          "pooled_approx_hz": 59.02,
+          "per_run_rate_hz": [
+            58.53,
+            59.52
+          ],
+          "per_run_gap_p95_ms": [
+            16.97,
+            16.94
+          ]
+        },
+        "feed-swipe": {
+          "phases": [
+            "settled",
+            "final"
+          ],
+          "intervals": 319,
+          "pooled_approx_hz": 59.65,
+          "per_run_rate_hz": [
+            59.85,
+            59.46
+          ],
+          "per_run_gap_p95_ms": [
+            17.04,
+            16.97
+          ]
+        }
+      }
+    }
+  },
+  "runs": {
+    "control3": {
+      "archived_apk_sha256": "349d9ae050a436f14a1ceaf1cdaac4881139a9587fc4d7167eedf36c9d47ad8b",
+      "archived_dm_sha256": "5e548b5421da9d9f5b23f042e94feb7a03b772a8df97faab86703e942b26e7cd",
+      "installed_apk_matches_archive": true,
+      "installed_dm_matches_archive": true,
+      "signer_sha256": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
+      "package": "com.briefly.preview",
+      "installation_evidence": "phase/installation.json",
+      "art_compilation": "[status=speed-profile] [reason=install-dm]",
+      "install_succeeded": true,
+      "update_identity_unchanged": {
+        "firstInstallTime": true,
+        "dataDir": true,
+        "userId": true
+      },
+      "identity_matches_reference": {
+        "userId": true,
+        "dataDir": true,
+        "firstInstallTime": true
+      },
+      "visible_setting_fingerprints": {
+        "reading-settings": {
+          "sha256": "98b3448a57f6dd1cdd0ba2751bd3599dc10dde2808d0ff56161ff4a4752adea4",
+          "matches_reference": true
+        },
+        "topics": {
+          "sha256": "305e487b0f114e6b0be08a2b8f9dda24dae40035971351b67a8dc24f8431f110",
+          "matches_reference": true
+        }
+      },
+      "settled_screen_pixels": {
+        "home": {
+          "sha256": "35ec038dd98e585cd374d9b5c6b24e0223ce8ae3a89a5cbfd5cd43291cfa4c5c",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "feed": {
+          "sha256": "d787df6e6ab9113beee6f7bd222a1ca51e86528cb0015cda83d206691b657ae4",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "podcasts": {
+          "sha256": "6e082aecddc13fca6522cf60af87b7d3a51d8cfb55bca41e740206fd4a4acc59",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "profile": {
+          "sha256": "97d28f0ff335f2dab6fd179fe8acb319c224df0820f7d930eacbc26dc69dbef8",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        }
+      },
+      "visit_order_from_recording": {
+        "2": {
+          "trials": 2,
+          "video_frames": 44,
+          "unclassified_frames": 0,
+          "equal": true
+        },
+        "4": {
+          "trials": 4,
+          "video_frames": 85,
+          "unclassified_frames": 0,
+          "equal": true
+        }
+      },
+      "scroll": {
+        "home-scroll": {
+          "active_present_rate_hz": 58.83,
+          "presentation_intervals": 345,
+          "present_gap_p95_ms": 16.92,
+          "estimated_skipped_present_slots": 6,
+          "platform_missed_frame_deadlines": 6,
+          "platform_rendered_frames": 351,
+          "gestures_without_presentation_samples": 0
+        },
+        "feed-swipe": {
+          "active_present_rate_hz": 59.83,
+          "presentation_intervals": 158,
+          "present_gap_p95_ms": 17.04,
+          "estimated_skipped_present_slots": 0,
+          "platform_missed_frame_deadlines": 6,
+          "platform_rendered_frames": 164,
+          "gestures_without_presentation_samples": 0
+        }
+      },
+      "scroll_apk_matches_archive": true,
+      "tabs": {
+        "2": {
+          "trials": 8,
+          "rendered_frames": 132,
+          "missed_deadlines": 68,
+          "missed_deadline_pct": 51.52,
+          "janky_frames": 105,
+          "hwui_bucket_ms": {
+            "n": 132,
+            "min": 12,
+            "p50": 21,
+            "p95": 36,
+            "p99": 44,
+            "max": 46
+          },
+          "bucket_gt32": 9,
+          "bucket_gt48": 0,
+          "taps": 44,
+          "correct_final_screens": 8,
+          "tap_start_interval_ms": {
+            "n": 36,
+            "min": 119,
+            "p50": 120,
+            "p95": 121,
+            "p99": 121,
+            "max": 121
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 11,
+            "min": 53.4,
+            "p50": 60.97,
+            "p95": 67.65,
+            "p99": 67.65,
+            "max": 67.65
+          },
+          "complete_eight_trial_schedule": true,
+          "trials_breakdown": [
+            {
+              "trial": 0,
+              "frames": 15,
+              "missed": 8,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 1,
+              "frames": 18,
+              "missed": 10,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 2,
+              "frames": 15,
+              "missed": 7,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 3,
+              "frames": 18,
+              "missed": 8,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 4,
+              "frames": 15,
+              "missed": 9,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 5,
+              "frames": 18,
+              "missed": 9,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 6,
+              "frames": 15,
+              "missed": 8,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 7,
+              "frames": 18,
+              "missed": 9,
+              "taps": 6,
+              "final_content_correct": true
+            }
+          ],
+          "nonzero_hwui_buckets_ms": {
+            "12": 4,
+            "13": 3,
+            "14": 7,
+            "15": 10,
+            "16": 5,
+            "17": 6,
+            "18": 9,
+            "19": 9,
+            "20": 8,
+            "21": 5,
+            "22": 6,
+            "23": 7,
+            "24": 9,
+            "25": 4,
+            "26": 2,
+            "27": 4,
+            "28": 3,
+            "29": 8,
+            "30": 2,
+            "31": 4,
+            "32": 8,
+            "34": 2,
+            "36": 3,
+            "38": 2,
+            "44": 1,
+            "46": 1
+          }
+        },
+        "4": {
+          "trials": 8,
+          "rendered_frames": 140,
+          "missed_deadlines": 78,
+          "missed_deadline_pct": 55.71,
+          "janky_frames": 114,
+          "hwui_bucket_ms": {
+            "n": 140,
+            "min": 8,
+            "p50": 23,
+            "p95": 36,
+            "p99": 38,
+            "max": 42
+          },
+          "bucket_gt32": 14,
+          "bucket_gt48": 0,
+          "taps": 52,
+          "correct_final_screens": 8,
+          "tap_start_interval_ms": {
+            "n": 44,
+            "min": 119,
+            "p50": 120,
+            "p95": 121,
+            "p99": 121,
+            "max": 121
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 11,
+            "min": 56.38,
+            "p50": 68.19,
+            "p95": 85.37,
+            "p99": 85.37,
+            "max": 85.37
+          },
+          "complete_eight_trial_schedule": true,
+          "trials_breakdown": [
+            {
+              "trial": 0,
+              "frames": 14,
+              "missed": 7,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 1,
+              "frames": 16,
+              "missed": 11,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 2,
+              "frames": 19,
+              "missed": 10,
+              "taps": 7,
+              "final_content_correct": true
+            },
+            {
+              "trial": 3,
+              "frames": 22,
+              "missed": 14,
+              "taps": 8,
+              "final_content_correct": true
+            },
+            {
+              "trial": 4,
+              "frames": 13,
+              "missed": 7,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 5,
+              "frames": 15,
+              "missed": 9,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 6,
+              "frames": 19,
+              "missed": 9,
+              "taps": 7,
+              "final_content_correct": true
+            },
+            {
+              "trial": 7,
+              "frames": 22,
+              "missed": 11,
+              "taps": 8,
+              "final_content_correct": true
+            }
+          ],
+          "nonzero_hwui_buckets_ms": {
+            "8": 1,
+            "9": 1,
+            "10": 1,
+            "11": 1,
+            "12": 3,
+            "13": 4,
+            "14": 4,
+            "15": 8,
+            "16": 5,
+            "17": 7,
+            "18": 7,
+            "19": 6,
+            "20": 8,
+            "21": 7,
+            "22": 6,
+            "23": 9,
+            "24": 4,
+            "25": 6,
+            "26": 7,
+            "27": 3,
+            "28": 2,
+            "29": 6,
+            "30": 9,
+            "31": 4,
+            "32": 7,
+            "34": 5,
+            "36": 7,
+            "38": 1,
+            "42": 1
+          }
+        }
+      },
+      "snapshot_meminfo_KiB": {
+        "total_pss": 246636,
+        "graphics": 126995
+      },
+      "trace_render_thread_draw_frame_medians_ms": {
+        "4": {
+          "elapsed": 17.8,
+          "cpu": 12.45,
+          "runnable": 3.21
+        },
+        "2": {
+          "elapsed": 14.06,
+          "cpu": 9.21,
+          "runnable": 2.4
+        }
+      },
+      "battery_temperature_C": 25.7
+    },
+    "crossover": {
+      "archived_apk_sha256": "349d9ae050a436f14a1ceaf1cdaac4881139a9587fc4d7167eedf36c9d47ad8b",
+      "archived_dm_sha256": "5e548b5421da9d9f5b23f042e94feb7a03b772a8df97faab86703e942b26e7cd",
+      "installed_apk_matches_archive": true,
+      "installed_dm_matches_archive": true,
+      "signer_sha256": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
+      "package": "com.briefly.preview",
+      "installation_evidence": "phase/installation.json",
+      "art_compilation": "[status=speed-profile] [reason=install-dm]",
+      "install_succeeded": true,
+      "update_identity_unchanged": {
+        "firstInstallTime": true,
+        "dataDir": true,
+        "userId": true
+      },
+      "identity_matches_reference": {
+        "userId": true,
+        "dataDir": true,
+        "firstInstallTime": true
+      },
+      "visible_setting_fingerprints": {
+        "reading-settings": {
+          "sha256": "98b3448a57f6dd1cdd0ba2751bd3599dc10dde2808d0ff56161ff4a4752adea4",
+          "matches_reference": true
+        },
+        "topics": {
+          "sha256": "305e487b0f114e6b0be08a2b8f9dda24dae40035971351b67a8dc24f8431f110",
+          "matches_reference": true
+        }
+      },
+      "settled_screen_pixels": {
+        "home": {
+          "sha256": "35ec038dd98e585cd374d9b5c6b24e0223ce8ae3a89a5cbfd5cd43291cfa4c5c",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "feed": {
+          "sha256": "d787df6e6ab9113beee6f7bd222a1ca51e86528cb0015cda83d206691b657ae4",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "podcasts": {
+          "sha256": "6e082aecddc13fca6522cf60af87b7d3a51d8cfb55bca41e740206fd4a4acc59",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "profile": {
+          "sha256": "97d28f0ff335f2dab6fd179fe8acb319c224df0820f7d930eacbc26dc69dbef8",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        }
+      },
+      "visit_order_from_recording": null,
+      "scroll": null,
+      "scroll_apk_matches_archive": null,
+      "tabs": {
+        "2": {
+          "trials": 8,
+          "rendered_frames": 132,
+          "missed_deadlines": 69,
+          "missed_deadline_pct": 52.27,
+          "janky_frames": 110,
+          "hwui_bucket_ms": {
+            "n": 132,
+            "min": 11,
+            "p50": 23,
+            "p95": 34,
+            "p99": 38,
+            "max": 38
+          },
+          "bucket_gt32": 11,
+          "bucket_gt48": 0,
+          "taps": 44,
+          "correct_final_screens": 8,
+          "tap_start_interval_ms": {
+            "n": 36,
+            "min": 119,
+            "p50": 120,
+            "p95": 121,
+            "p99": 121,
+            "max": 121
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 11,
+            "min": 54.6,
+            "p50": 65.73,
+            "p95": 84.01,
+            "p99": 84.01,
+            "max": 84.01
+          },
+          "complete_eight_trial_schedule": true,
+          "trials_breakdown": [
+            {
+              "trial": 0,
+              "frames": 15,
+              "missed": 7,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 1,
+              "frames": 18,
+              "missed": 9,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 2,
+              "frames": 15,
+              "missed": 9,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 3,
+              "frames": 18,
+              "missed": 9,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 4,
+              "frames": 15,
+              "missed": 9,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 5,
+              "frames": 18,
+              "missed": 8,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 6,
+              "frames": 15,
+              "missed": 9,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 7,
+              "frames": 18,
+              "missed": 9,
+              "taps": 6,
+              "final_content_correct": true
+            }
+          ],
+          "nonzero_hwui_buckets_ms": {
+            "11": 1,
+            "12": 1,
+            "13": 5,
+            "14": 2,
+            "15": 10,
+            "16": 4,
+            "17": 9,
+            "18": 14,
+            "19": 5,
+            "20": 6,
+            "21": 2,
+            "22": 5,
+            "23": 7,
+            "24": 7,
+            "25": 10,
+            "26": 3,
+            "27": 7,
+            "28": 3,
+            "29": 3,
+            "30": 5,
+            "31": 2,
+            "32": 10,
+            "34": 7,
+            "36": 1,
+            "38": 3
+          }
+        },
+        "4": {
+          "trials": 8,
+          "rendered_frames": 139,
+          "missed_deadlines": 69,
+          "missed_deadline_pct": 49.64,
+          "janky_frames": 107,
+          "hwui_bucket_ms": {
+            "n": 139,
+            "min": 10,
+            "p50": 22,
+            "p95": 34,
+            "p99": 38,
+            "max": 40
+          },
+          "bucket_gt32": 9,
+          "bucket_gt48": 0,
+          "taps": 52,
+          "correct_final_screens": 8,
+          "tap_start_interval_ms": {
+            "n": 44,
+            "min": 119,
+            "p50": 120,
+            "p95": 121,
+            "p99": 121,
+            "max": 121
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 11,
+            "min": 54.74,
+            "p50": 66.76,
+            "p95": 79.22,
+            "p99": 79.22,
+            "max": 79.22
+          },
+          "complete_eight_trial_schedule": true,
+          "trials_breakdown": [
+            {
+              "trial": 0,
+              "frames": 14,
+              "missed": 6,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 1,
+              "frames": 16,
+              "missed": 9,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 2,
+              "frames": 19,
+              "missed": 10,
+              "taps": 7,
+              "final_content_correct": true
+            },
+            {
+              "trial": 3,
+              "frames": 21,
+              "missed": 11,
+              "taps": 8,
+              "final_content_correct": true
+            },
+            {
+              "trial": 4,
+              "frames": 13,
+              "missed": 6,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 5,
+              "frames": 16,
+              "missed": 9,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 6,
+              "frames": 18,
+              "missed": 7,
+              "taps": 7,
+              "final_content_correct": true
+            },
+            {
+              "trial": 7,
+              "frames": 22,
+              "missed": 11,
+              "taps": 8,
+              "final_content_correct": true
+            }
+          ],
+          "nonzero_hwui_buckets_ms": {
+            "10": 2,
+            "12": 4,
+            "13": 4,
+            "14": 7,
+            "15": 12,
+            "16": 3,
+            "17": 11,
+            "18": 4,
+            "19": 7,
+            "20": 3,
+            "21": 9,
+            "22": 5,
+            "23": 4,
+            "24": 1,
+            "25": 9,
+            "26": 7,
+            "27": 4,
+            "28": 8,
+            "29": 5,
+            "30": 9,
+            "31": 5,
+            "32": 7,
+            "34": 3,
+            "36": 1,
+            "38": 4,
+            "40": 1
+          }
+        }
+      },
+      "snapshot_meminfo_KiB": {
+        "total_pss": 246494,
+        "graphics": 126968
+      },
+      "trace_render_thread_draw_frame_medians_ms": {
+        "4": {
+          "elapsed": 15.57,
+          "cpu": 10.98,
+          "runnable": 2.58
+        },
+        "2": {
+          "elapsed": 17.03,
+          "cpu": 11.61,
+          "runnable": 2.93
+        }
+      },
+      "battery_temperature_C": 25.6
+    },
+    "settled": {
+      "archived_apk_sha256": "788e9f97419cfc11965ee8f46972482488ff659f817ac59a6265f4e0e48cf528",
+      "archived_dm_sha256": "6b5ed21fb42588b89a251779292e3ac662fd9e5c1419f8b031bc55725ac6de33",
+      "installed_apk_matches_archive": true,
+      "installed_dm_matches_archive": true,
+      "signer_sha256": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
+      "package": "com.briefly.preview",
+      "installation_evidence": "phase/installation.json",
+      "art_compilation": "[status=speed-profile] [reason=install-dm]",
+      "install_succeeded": true,
+      "update_identity_unchanged": {
+        "firstInstallTime": true,
+        "dataDir": true,
+        "userId": true
+      },
+      "identity_matches_reference": {
+        "userId": true,
+        "dataDir": true,
+        "firstInstallTime": true
+      },
+      "visible_setting_fingerprints": {
+        "reading-settings": {
+          "sha256": "98b3448a57f6dd1cdd0ba2751bd3599dc10dde2808d0ff56161ff4a4752adea4",
+          "matches_reference": true
+        },
+        "topics": {
+          "sha256": "305e487b0f114e6b0be08a2b8f9dda24dae40035971351b67a8dc24f8431f110",
+          "matches_reference": true
+        }
+      },
+      "settled_screen_pixels": {
+        "home": {
+          "sha256": "35ec038dd98e585cd374d9b5c6b24e0223ce8ae3a89a5cbfd5cd43291cfa4c5c",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "feed": {
+          "sha256": "d787df6e6ab9113beee6f7bd222a1ca51e86528cb0015cda83d206691b657ae4",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "podcasts": {
+          "sha256": "6e082aecddc13fca6522cf60af87b7d3a51d8cfb55bca41e740206fd4a4acc59",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "profile": {
+          "sha256": "97d28f0ff335f2dab6fd179fe8acb319c224df0820f7d930eacbc26dc69dbef8",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        }
+      },
+      "visit_order_from_recording": null,
+      "scroll": {
+        "home-scroll": {
+          "active_present_rate_hz": 58.53,
+          "presentation_intervals": 349,
+          "present_gap_p95_ms": 16.97,
+          "estimated_skipped_present_slots": 8,
+          "platform_missed_frame_deadlines": 7,
+          "platform_rendered_frames": 362,
+          "gestures_without_presentation_samples": 0
+        },
+        "feed-swipe": {
+          "active_present_rate_hz": 59.85,
+          "presentation_intervals": 160,
+          "present_gap_p95_ms": 17.04,
+          "estimated_skipped_present_slots": 0,
+          "platform_missed_frame_deadlines": 6,
+          "platform_rendered_frames": 166,
+          "gestures_without_presentation_samples": 0
+        }
+      },
+      "scroll_apk_matches_archive": true,
+      "tabs": {
+        "2": {
+          "trials": 8,
+          "rendered_frames": 138,
+          "missed_deadlines": 67,
+          "missed_deadline_pct": 48.55,
+          "janky_frames": 90,
+          "hwui_bucket_ms": {
+            "n": 138,
+            "min": 10,
+            "p50": 19,
+            "p95": 29,
+            "p99": 34,
+            "max": 34
+          },
+          "bucket_gt32": 2,
+          "bucket_gt48": 0,
+          "taps": 44,
+          "correct_final_screens": 8,
+          "tap_start_interval_ms": {
+            "n": 36,
+            "min": 119,
+            "p50": 120,
+            "p95": 121,
+            "p99": 121,
+            "max": 121
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 11,
+            "min": 48.06,
+            "p50": 58.05,
+            "p95": 69.73,
+            "p99": 69.73,
+            "max": 69.73
+          },
+          "complete_eight_trial_schedule": true,
+          "trials_breakdown": [
+            {
+              "trial": 0,
+              "frames": 14,
+              "missed": 8,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 1,
+              "frames": 19,
+              "missed": 10,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 2,
+              "frames": 16,
+              "missed": 8,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 3,
+              "frames": 19,
+              "missed": 10,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 4,
+              "frames": 16,
+              "missed": 8,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 5,
+              "frames": 19,
+              "missed": 7,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 6,
+              "frames": 16,
+              "missed": 8,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 7,
+              "frames": 19,
+              "missed": 8,
+              "taps": 6,
+              "final_content_correct": true
+            }
+          ],
+          "nonzero_hwui_buckets_ms": {
+            "10": 3,
+            "11": 3,
+            "12": 8,
+            "13": 14,
+            "14": 7,
+            "15": 7,
+            "16": 11,
+            "17": 6,
+            "18": 5,
+            "19": 9,
+            "20": 5,
+            "21": 5,
+            "22": 1,
+            "23": 15,
+            "24": 7,
+            "25": 8,
+            "26": 5,
+            "27": 9,
+            "28": 1,
+            "29": 3,
+            "30": 1,
+            "31": 1,
+            "32": 2,
+            "34": 2
+          }
+        },
+        "4": {
+          "trials": 8,
+          "rendered_frames": 162,
+          "missed_deadlines": 72,
+          "missed_deadline_pct": 44.44,
+          "janky_frames": 94,
+          "hwui_bucket_ms": {
+            "n": 162,
+            "min": 8,
+            "p50": 18,
+            "p95": 31,
+            "p99": 34,
+            "max": 34
+          },
+          "bucket_gt32": 3,
+          "bucket_gt48": 0,
+          "taps": 52,
+          "correct_final_screens": 8,
+          "tap_start_interval_ms": {
+            "n": 44,
+            "min": 117,
+            "p50": 120,
+            "p95": 121,
+            "p99": 122,
+            "max": 122
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 11,
+            "min": 51.78,
+            "p50": 61.32,
+            "p95": 79.72,
+            "p99": 79.72,
+            "max": 79.72
+          },
+          "complete_eight_trial_schedule": true,
+          "trials_breakdown": [
+            {
+              "trial": 0,
+              "frames": 16,
+              "missed": 8,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 1,
+              "frames": 19,
+              "missed": 8,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 2,
+              "frames": 21,
+              "missed": 10,
+              "taps": 7,
+              "final_content_correct": true
+            },
+            {
+              "trial": 3,
+              "frames": 25,
+              "missed": 9,
+              "taps": 8,
+              "final_content_correct": true
+            },
+            {
+              "trial": 4,
+              "frames": 16,
+              "missed": 7,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 5,
+              "frames": 19,
+              "missed": 9,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 6,
+              "frames": 21,
+              "missed": 9,
+              "taps": 7,
+              "final_content_correct": true
+            },
+            {
+              "trial": 7,
+              "frames": 25,
+              "missed": 12,
+              "taps": 8,
+              "final_content_correct": true
+            }
+          ],
+          "nonzero_hwui_buckets_ms": {
+            "8": 1,
+            "9": 1,
+            "10": 3,
+            "11": 9,
+            "12": 14,
+            "13": 11,
+            "14": 15,
+            "15": 11,
+            "16": 7,
+            "17": 6,
+            "18": 6,
+            "19": 9,
+            "20": 7,
+            "21": 5,
+            "22": 6,
+            "23": 3,
+            "24": 10,
+            "25": 6,
+            "26": 7,
+            "27": 3,
+            "28": 9,
+            "29": 1,
+            "30": 2,
+            "31": 2,
+            "32": 5,
+            "34": 3
+          }
+        }
+      },
+      "snapshot_meminfo_KiB": {
+        "total_pss": 308275,
+        "graphics": 187111
+      },
+      "trace_render_thread_draw_frame_medians_ms": {
+        "4": {
+          "elapsed": 15.79,
+          "cpu": 9.4,
+          "runnable": 3.05
+        },
+        "2": {
+          "elapsed": 15.54,
+          "cpu": 9.86,
+          "runnable": 3.09
+        }
+      },
+      "battery_temperature_C": 25.7
+    },
+    "final": {
+      "archived_apk_sha256": "788e9f97419cfc11965ee8f46972482488ff659f817ac59a6265f4e0e48cf528",
+      "archived_dm_sha256": "6b5ed21fb42588b89a251779292e3ac662fd9e5c1419f8b031bc55725ac6de33",
+      "installed_apk_matches_archive": true,
+      "installed_dm_matches_archive": true,
+      "signer_sha256": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
+      "package": "com.briefly.preview",
+      "installation_evidence": "phase/installation.json",
+      "art_compilation": "[status=speed-profile] [reason=install-dm]",
+      "install_succeeded": true,
+      "update_identity_unchanged": {
+        "firstInstallTime": true,
+        "dataDir": true,
+        "userId": true
+      },
+      "identity_matches_reference": {
+        "userId": true,
+        "dataDir": true,
+        "firstInstallTime": true
+      },
+      "visible_setting_fingerprints": {
+        "reading-settings": {
+          "sha256": "98b3448a57f6dd1cdd0ba2751bd3599dc10dde2808d0ff56161ff4a4752adea4",
+          "matches_reference": true
+        },
+        "topics": {
+          "sha256": "305e487b0f114e6b0be08a2b8f9dda24dae40035971351b67a8dc24f8431f110",
+          "matches_reference": true
+        }
+      },
+      "settled_screen_pixels": {
+        "home": {
+          "sha256": "35ec038dd98e585cd374d9b5c6b24e0223ce8ae3a89a5cbfd5cd43291cfa4c5c",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "feed": {
+          "sha256": "d787df6e6ab9113beee6f7bd222a1ca51e86528cb0015cda83d206691b657ae4",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "podcasts": {
+          "sha256": "6e082aecddc13fca6522cf60af87b7d3a51d8cfb55bca41e740206fd4a4acc59",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        },
+        "profile": {
+          "sha256": "97d28f0ff335f2dab6fd179fe8acb319c224df0820f7d930eacbc26dc69dbef8",
+          "matches_reference": true,
+          "stable_in_pair": true,
+          "changed_pixels_vs_before": 0
+        }
+      },
+      "visit_order_from_recording": {
+        "2": {
+          "trials": 2,
+          "video_frames": 47,
+          "unclassified_frames": 0,
+          "equal": true
+        },
+        "4": {
+          "trials": 4,
+          "video_frames": 100,
+          "unclassified_frames": 0,
+          "equal": true
+        }
+      },
+      "scroll": {
+        "home-scroll": {
+          "active_present_rate_hz": 59.52,
+          "presentation_intervals": 350,
+          "present_gap_p95_ms": 16.94,
+          "estimated_skipped_present_slots": 2,
+          "platform_missed_frame_deadlines": 5,
+          "platform_rendered_frames": 356,
+          "gestures_without_presentation_samples": 0
+        },
+        "feed-swipe": {
+          "active_present_rate_hz": 59.46,
+          "presentation_intervals": 159,
+          "present_gap_p95_ms": 16.97,
+          "estimated_skipped_present_slots": 1,
+          "platform_missed_frame_deadlines": 6,
+          "platform_rendered_frames": 165,
+          "gestures_without_presentation_samples": 0
+        }
+      },
+      "scroll_apk_matches_archive": true,
+      "tabs": {
+        "2": {
+          "trials": 8,
+          "rendered_frames": 139,
+          "missed_deadlines": 59,
+          "missed_deadline_pct": 42.45,
+          "janky_frames": 83,
+          "hwui_bucket_ms": {
+            "n": 139,
+            "min": 9,
+            "p50": 18,
+            "p95": 30,
+            "p99": 32,
+            "max": 36
+          },
+          "bucket_gt32": 1,
+          "bucket_gt48": 0,
+          "taps": 44,
+          "correct_final_screens": 8,
+          "tap_start_interval_ms": {
+            "n": 36,
+            "min": 119,
+            "p50": 120,
+            "p95": 121,
+            "p99": 121,
+            "max": 121
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 11,
+            "min": 51.05,
+            "p50": 57.56,
+            "p95": 76.27,
+            "p99": 76.27,
+            "max": 76.27
+          },
+          "complete_eight_trial_schedule": true,
+          "trials_breakdown": [
+            {
+              "trial": 0,
+              "frames": 16,
+              "missed": 7,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 1,
+              "frames": 19,
+              "missed": 7,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 2,
+              "frames": 15,
+              "missed": 8,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 3,
+              "frames": 19,
+              "missed": 7,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 4,
+              "frames": 16,
+              "missed": 6,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 5,
+              "frames": 19,
+              "missed": 9,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 6,
+              "frames": 16,
+              "missed": 6,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 7,
+              "frames": 19,
+              "missed": 9,
+              "taps": 6,
+              "final_content_correct": true
+            }
+          ],
+          "nonzero_hwui_buckets_ms": {
+            "9": 1,
+            "10": 3,
+            "11": 8,
+            "12": 4,
+            "13": 9,
+            "14": 9,
+            "15": 13,
+            "16": 12,
+            "17": 3,
+            "18": 11,
+            "19": 6,
+            "20": 4,
+            "21": 6,
+            "22": 5,
+            "23": 4,
+            "24": 9,
+            "25": 7,
+            "26": 3,
+            "27": 1,
+            "28": 7,
+            "29": 5,
+            "30": 6,
+            "31": 1,
+            "32": 1,
+            "36": 1
+          }
+        },
+        "4": {
+          "trials": 8,
+          "rendered_frames": 161,
+          "missed_deadlines": 71,
+          "missed_deadline_pct": 44.1,
+          "janky_frames": 93,
+          "hwui_bucket_ms": {
+            "n": 161,
+            "min": 9,
+            "p50": 18,
+            "p95": 29,
+            "p99": 31,
+            "max": 36
+          },
+          "bucket_gt32": 1,
+          "bucket_gt48": 0,
+          "taps": 52,
+          "correct_final_screens": 8,
+          "tap_start_interval_ms": {
+            "n": 44,
+            "min": 118,
+            "p50": 120,
+            "p95": 121,
+            "p99": 122,
+            "max": 122
+          },
+          "trace_up_to_first_presented_buffer_ms": {
+            "n": 11,
+            "min": 51.04,
+            "p50": 62.93,
+            "p95": 76.75,
+            "p99": 76.75,
+            "max": 76.75
+          },
+          "complete_eight_trial_schedule": true,
+          "trials_breakdown": [
+            {
+              "trial": 0,
+              "frames": 16,
+              "missed": 6,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 1,
+              "frames": 18,
+              "missed": 8,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 2,
+              "frames": 22,
+              "missed": 8,
+              "taps": 7,
+              "final_content_correct": true
+            },
+            {
+              "trial": 3,
+              "frames": 25,
+              "missed": 13,
+              "taps": 8,
+              "final_content_correct": true
+            },
+            {
+              "trial": 4,
+              "frames": 16,
+              "missed": 7,
+              "taps": 5,
+              "final_content_correct": true
+            },
+            {
+              "trial": 5,
+              "frames": 19,
+              "missed": 10,
+              "taps": 6,
+              "final_content_correct": true
+            },
+            {
+              "trial": 6,
+              "frames": 22,
+              "missed": 9,
+              "taps": 7,
+              "final_content_correct": true
+            },
+            {
+              "trial": 7,
+              "frames": 23,
+              "missed": 10,
+              "taps": 8,
+              "final_content_correct": true
+            }
+          ],
+          "nonzero_hwui_buckets_ms": {
+            "9": 1,
+            "10": 4,
+            "11": 6,
+            "12": 7,
+            "13": 19,
+            "14": 11,
+            "15": 15,
+            "16": 9,
+            "17": 6,
+            "18": 6,
+            "19": 7,
+            "20": 5,
+            "21": 7,
+            "22": 8,
+            "23": 4,
+            "24": 2,
+            "25": 9,
+            "26": 6,
+            "27": 7,
+            "28": 10,
+            "29": 4,
+            "30": 2,
+            "31": 5,
+            "36": 1
+          }
+        }
+      },
+      "snapshot_meminfo_KiB": {
+        "total_pss": 308151,
+        "graphics": 187093
+      },
+      "trace_render_thread_draw_frame_medians_ms": {
+        "4": {
+          "elapsed": 14.5,
+          "cpu": 8.82,
+          "runnable": 2.81
+        },
+        "2": {
+          "elapsed": 14.99,
+          "cpu": 9.22,
+          "runnable": 3.25
+        }
+      },
+      "battery_temperature_C": 25.7
+    }
+  },
+  "device": {
+    "model": "Galaxy Note9 SM-N960N",
+    "api": 29,
+    "pixels": [
+      1440,
+      2960
+    ],
+    "density_dpi": 560,
+    "refresh_hz": 60,
+    "package_version": "0.2.5 (7)"
+  },
+  "previous_change_four_tabs": {
+    "before": {
+      "counters": {
+        "Total frames rendered": 157,
+        "Janky frames": 110,
+        "Number Missed Vsync": 3,
+        "Number High input latency": 74,
+        "Number Slow UI thread": 39,
+        "Number Slow bitmap uploads": 3,
+        "Number Slow issue draw commands": 41,
+        "Number Frame deadline missed": 62
+      },
+      "histogram_bands_ms": {
+        "1-16": 53,
+        "17-24": 44,
+        "25-32": 18,
+        "33-48": 10,
+        "49-80": 6,
+        "81-10000": 26
+      },
+      "histogram_percentiles_ms": {
+        "p50": 21,
+        "p95": 129
+      }
+    },
+    "after": {
+      "counters": {
+        "Total frames rendered": 141,
+        "Janky frames": 118,
+        "Number Missed Vsync": 0,
+        "Number High input latency": 47,
+        "Number Slow UI thread": 40,
+        "Number Slow bitmap uploads": 1,
+        "Number Slow issue draw commands": 62,
+        "Number Frame deadline missed": 81
+      },
+      "histogram_bands_ms": {
+        "1-16": 23,
+        "17-24": 63,
+        "25-32": 44,
+        "33-48": 11,
+        "49-80": 0,
+        "81-10000": 0
+      },
+      "histogram_percentiles_ms": {
+        "p50": 22,
+        "p95": 34
+      }
+    }
+  },
+  "selected_render_policy": "Cache visited page layers on bottom-menu touch. After the final release + system double-tap timeout, draw the visible page directly. Release optional page caches on content touch, detail, stop or low memory.",
+  "cached_then_direct_rgb_checks": {
+    "home": {
+      "after_menu": {
+        "changed_pixels": 0,
+        "over_two_levels": 0,
+        "max_rgb_delta": 0
+      },
+      "after_content": {
+        "changed_pixels": 0,
+        "over_two_levels": 0,
+        "max_rgb_delta": 0
+      }
+    },
+    "feed": {
+      "after_menu": {
+        "changed_pixels": 0,
+        "over_two_levels": 0,
+        "max_rgb_delta": 0
+      },
+      "after_content": {
+        "changed_pixels": 0,
+        "over_two_levels": 0,
+        "max_rgb_delta": 0
+      }
+    },
+    "podcasts": {
+      "after_menu": {
+        "changed_pixels": 0,
+        "over_two_levels": 0,
+        "max_rgb_delta": 0
+      },
+      "after_content": {
+        "changed_pixels": 0,
+        "over_two_levels": 0,
+        "max_rgb_delta": 0
+      }
+    },
+    "profile": {
+      "after_menu": {
+        "changed_pixels": 0,
+        "over_two_levels": 0,
+        "max_rgb_delta": 0
+      },
+      "after_content": {
+        "changed_pixels": 0,
+        "over_two_levels": 0,
+        "max_rgb_delta": 0
+      }
+    }
+  },
+  "diagnostic_variants_one_run": {
+    "profile": {
+      "4": {
+        "p50": 20,
+        "p95": 32,
+        "missed": 77,
+        "frames": 153
+      },
+      "2": {
+        "p50": 20.0,
+        "p95": 32,
+        "missed": 66,
+        "frames": 130
+      }
+    },
+    "opaque": {
+      "4": {
+        "p50": 18.0,
+        "p95": 30,
+        "missed": 61,
+        "frames": 154
+      },
+      "2": {
+        "p50": 18.0,
+        "p95": 30,
+        "missed": 57,
+        "frames": 130
+      }
+    },
+    "compiled": {
+      "4": {
+        "p50": 17,
+        "p95": 31,
+        "missed": 61,
+        "frames": 153
+      },
+      "2": {
+        "p50": 17,
+        "p95": 31,
+        "missed": 57,
+        "frames": 131
+      }
+    },
+    "placement": {
+      "4": {
+        "p50": 24,
+        "p95": 48,
+        "missed": 80,
+        "frames": 155
+      },
+      "2": {
+        "p50": 26,
+        "p95": 48,
+        "missed": 70,
+        "frames": 131
+      }
+    },
+    "static": {
+      "4": {
+        "p50": 17.0,
+        "p95": 31,
+        "missed": 67,
+        "frames": 154
+      },
+      "2": {
+        "p50": 16,
+        "p95": 29,
+        "missed": 48,
+        "frames": 131
+      }
+    },
+    "partition": {
+      "4": {
+        "p50": 18,
+        "p95": 31,
+        "missed": 70,
+        "frames": 153
+      },
+      "2": {
+        "p50": 19,
+        "p95": 32,
+        "missed": 62,
+        "frames": 131
+      }
+    },
+    "settled": {
+      "4": {
+        "p50": 18.0,
+        "p95": 31,
+        "missed": 72,
+        "frames": 162
+      },
+      "2": {
+        "p50": 19.0,
+        "p95": 29,
+        "missed": 67,
+        "frames": 138
+      }
+    }
+  },
+  "tests": {
+    "jvm_passed": 5,
+    "instrumentation_passed": 33,
+    "lint_errors": 0,
+    "lint_warnings": 30
+  }
+}

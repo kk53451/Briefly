@@ -43,8 +43,9 @@ fun AudioFrame(
     val path = route.substringBefore("?")
     val expanded = path == "/player"
     val eligible = expanded || path == "/edition" || path.startsWith("/issues/")
-    val prefs = LocalContext.current.getSharedPreferences("audio", Context.MODE_PRIVATE)
-    val showEdition = eligible && (expanded || preview || prefs.getBoolean("opened", false))
+    val context = LocalContext.current
+    val showEdition = eligible && (expanded || preview ||
+        context.getSharedPreferences("audio", Context.MODE_PRIVATE).getBoolean("opened", false))
     val player = if (showEdition) audioController(back) else null
     var radioActive by remember(player) {
         mutableStateOf(player?.currentMediaItem?.mediaId?.startsWith("radio:") == true)
@@ -59,17 +60,29 @@ fun AudioFrame(
         onDispose { player?.removeListener(listener) }
     }
     val visible = showEdition && (expanded || !radioActive)
-    BoxWithConstraints(Modifier.fillMaxSize().clipToBounds()) {
-        val mini = 96.dp.coerceAtMost(maxHeight)
+    Box(Modifier.fillMaxSize().clipToBounds()) {
         Box(
             Modifier.fillMaxSize()
-                .padding(bottom = if (visible) mini else 0.dp)
+                .padding(bottom = if (visible) 96.dp else 0.dp)
                 .then(if (expanded) Modifier.clearAndSetSemantics {}
                     .focusProperties { onEnter = { cancelFocusChange() } }.focusGroup() else Modifier)
         ) {
             content()
         }
-        if (!visible) return@BoxWithConstraints
+        if (visible) AudioSheet(route, expanded, player, navigate, back)
+    }
+}
+
+@Composable
+private fun AudioSheet(
+    route: String,
+    expanded: Boolean,
+    player: androidx.media3.session.MediaController?,
+    navigate: (String) -> Unit,
+    back: () -> Unit,
+) {
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        val mini = 96.dp.coerceAtMost(maxHeight)
         if (expanded) {
             // The background can be exposed while the sheet moves. It must not receive touches.
             Box(Modifier.matchParentSize().pointerInput(Unit) {
