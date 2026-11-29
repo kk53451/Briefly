@@ -60,7 +60,7 @@ Galaxy Note9(SM-N960N, Android 10)에서 1440×2960, 560dpi, 60Hz를 유지했�
 | 질문 | 저장소에서 확인할 수 있는 근거와 한계 |
 | --- | --- |
 | 전후 표를 다시 계산할 수 있는가? | JSON의 `runs`에 회차별 프레임 수·초과 건수와 설치 회차별 히스토그램이 있다. 탭 비교 순서는 `control3 → settled → crossover → final`이다. 스크롤의 기준 회차는 `control2`와 `control3`이고 수정 회차는 `settled`와 `final`이다. 설치한 APK와 ART 프로필은 SHA-256으로 식별한다. [측정 데이터](note9-tab-deadline-frames.json) |
-| 같은 입력을 다시 줄 수 있는가? | 당시 전용 도구는 기기 안에서 비동기로 터치를 주입했다. 홈에서 700ms 대기하고 통계를 초기화한 뒤, 각 누름은 35ms를 목표로 유지하고 **누름 시작부터 다음 누름 시작까지** 120ms로 맞췄다. 마지막 입력 450ms 후 프레임 통계를 읽고 목적지 본문을 검사했다. 이 순서에는 멈춘 뒤의 마지막 그리기도 들어간다. 전용 도구와 당시 APK·원본 추적·녹화는 이 사례의 Git 자료에 포함되어 있지 않다. |
+| 같은 입력을 다시 줄 수 있는가? | 저장소의 계측 앱과 실행기로 같은 두 조건을 재현한다. 홈에서 700ms 대기하고 통계를 초기화한 뒤, 누름 목표 35ms·누름 시작 간격 120ms로 터치를 주입한다. 마지막 입력 450ms 후 프레임 통계를 읽고 목적지 본문을 검사한다. 당시 비교에 쓴 앱 바이너리·원본 추적·녹화는 별도로 보관했다. [새 체크아웃에서 실행하기](note9-tab-burst-runner.md) |
 | 저장소의 측정 도구로 확인할 동작은? | `frame_probe.py`로 홈 스크롤과 피드 스와이프를 각각 예열 후 3회 측정할 수 있다. 이 도구의 `tab-switch`는 홈↔피드 개별 전환과 입력 뒤 관찰 시간을 포함한다. 아래 실기기 명령의 출력은 스크롤과 비교한다. [측정 도구](../tools/frame_probe.py) |
 | 다른 기기와 장시간 사용에도 같은가? | 실기기 교차 측정은 API 29·60Hz 한 모델에서 수행했다. 90/120Hz, 다른 GPU, 장시간 왕복 후 메모리 회수량은 추가 검증 대상이다. 59MiB는 탭을 모두 방문한 한 시점의 차이다. 정지 화면의 0픽셀 차이와 조작 중 모든 프레임의 색 일치도 별도 판정이다. |
 
@@ -97,7 +97,7 @@ for group, series in data["groups"].items():
 **설치된 미리보기 앱의 스크롤 재측정.** 같은 노트9 설정과 ADB 환경에서 아래 명령을 `native-android/`에서 실행한다. 출력 폴더는 측정 회차마다 새 이름을 쓴다. 이전 스크롤 결과와 비교할 때는 `summary.json`에서 기기·APK 해시·주사율·표시 간격 표본 수를 함께 확인한다.
 
 ```powershell
-$serial = Read-Host "adb devices -l에 표시된 노트9 시리얼"
+$serial = Read-Host "전용 ADB 5038에서 확인한 노트9 Wi-Fi 주소와 포트"
 $out = "build/scroll-" + (Get-Date -Format yyyyMMdd-HHmmss)
-python tools/frame_probe.py --port 5037 --serial $serial --package com.briefly.preview --scenario home-scroll --scenario feed-swipe --trials 3 --output $out
+python tools/frame_probe.py --port 5038 --serial $serial --package com.briefly.preview --scenario home-scroll --scenario feed-swipe --trials 3 --output $out
 ```

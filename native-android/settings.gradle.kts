@@ -4,4 +4,4 @@ dependencyResolutionManagement {
     repositories { google(); mavenCentral() }
 }
 rootProject.name = "Briefly"
-include(":app")
+include(":app", ":tab-probe")

@@ -60,4 +60,4 @@ python tools/frame_probe.py --port 5048 --serial emulator-5580 --output build/fr
 
 [화면 비교 및 에뮬레이터 검증](qa/validation.md) · [Note9 연속 스와이프 실측](qa/note9-interaction.md) · [0.2.2 홈·피드 전환 추적](qa/note9-tab-switch.md) · [0.2.5 검색·기사 복귀 및 다음 터치 실측](qa/note9-retained-tabs.md)
 
-빠른 하단 탭 전환은 노트9 비교 보고서에서 회차별 근거, 메모리 비용, 저장된 값의 검산 방법을 확인할 수 있습니다. 다른 Kotlin 앱에서 같은 종류의 끊김을 조사할 때는 성능 가이드의 측정 절차와 기록 양식을 사용합니다. [노트9 하단 탭 전환과 프레임 마감](qa/note9-tab-deadlines.md) · [Android UI 성능 가이드](../docs/engineering/android-ui-performance.md)
+기존 앱 데이터를 유지한 채 노트9에서 홈↔피드와 네 탭 순환을 재현하려면 [120ms 탭 테스트 실행 방법](qa/note9-tab-burst-runner.md)을 따릅니다. 이전 교차 실험의 측정값·메모리 비용과 다른 Kotlin 앱에서 쓸 기록 양식도 확인할 수 있습니다. [노트9 하단 탭 전환과 프레임 마감](qa/note9-tab-deadlines.md) · [Android UI 성능 가이드](../docs/engineering/android-ui-performance.md)

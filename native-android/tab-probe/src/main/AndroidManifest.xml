@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:label="Briefly tab QA" android:allowBackup="false"
+        android:icon="@android:drawable/ic_menu_info_details" />
+    <instrumentation
+        android:name="kr.briefly.qa.AsyncBurst"
+        android:targetPackage="kr.briefly.qa.note9motion" />
+</manifest>
