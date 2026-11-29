@@ -11,6 +11,11 @@
 - [2026-04-21 팟캐스트 품질·길이 튜닝](podcast-tuning-2026-04-21.md)
 - [이전 파이프라인 실험 가이드](pipeline-experiments.md)
 
+## Android 상호작용 연구
+
+- [X Android의 스크롤과 화면 전환](x-android-interaction-performance-2026-11-26.md) · [Kotlin 앱 구조](x-android-kotlin-architecture-2026-11-26.md) — 배포본의 정적 분석으로 확인한 구조와 적용 가설
+- [Briefly 노트9 실측](../../native-android/qa/note9-tab-deadlines.md) · [다른 앱에 적용할 측정법](../engineering/android-ui-performance.md)
+
 옛 실험 스크립트와 알고리즘 구현은 [보존 태그](../DEPRECATED.md)에서 확인할 수 있습니다.
 대용량 임베딩 캐시는 현재 master에 포함하지 않습니다.
 현행 검증 도구와 뉴스 샘플은 [백엔드 테스트 안내](../../backend/test/README.md)를 따르세요.

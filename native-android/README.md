@@ -59,3 +59,5 @@ python tools/frame_probe.py --port 5048 --serial emulator-5580 --output build/fr
 측정 도구는 예열 후 홈 스크롤, 피드 넘기기, 카테고리 전환, 미니 플레이어 드래그를 실행하고 `gfxinfo framestats` 원문과 요약 JSON을 기록합니다. `FrameCompleted − IntendedVsync`는 프레임 완료 지연을 나타냅니다. 표시 주기의 역수와 프레임 완료 지연은 서로 다른 값입니다. S25+에서 벤치마크 APK를 실행할 때는 실제 활성 디스플레이 모드와 프레임 간격 8.33ms를 결과에서 함께 확인합니다.
 
 [화면 비교 및 에뮬레이터 검증](qa/validation.md) · [Note9 연속 스와이프 실측](qa/note9-interaction.md) · [0.2.2 홈·피드 전환 추적](qa/note9-tab-switch.md) · [0.2.5 검색·기사 복귀 및 다음 터치 실측](qa/note9-retained-tabs.md)
+
+빠른 하단 탭 전환은 노트9 비교 보고서에서 회차별 근거, 메모리 비용, 저장된 값의 검산 방법을 확인할 수 있습니다. 다른 Kotlin 앱에서 같은 종류의 끊김을 조사할 때는 성능 가이드의 측정 절차와 기록 양식을 사용합니다. [노트9 하단 탭 전환과 프레임 마감](qa/note9-tab-deadlines.md) · [Android UI 성능 가이드](../docs/engineering/android-ui-performance.md)
