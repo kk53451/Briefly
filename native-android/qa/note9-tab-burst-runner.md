@@ -48,3 +48,22 @@ python -m unittest discover -s tools -p test_tab_burst.py
 ```
 
 빌드 간 비교에는 각 빌드에서 이 절차를 동일하게 실행한다. 같은 버전 이름이라도 APK나 ART 프로필이 다를 수 있으므로 설치 회차별 해시를 기록하고, 온도·충전 상태와 백그라운드 부하도 가능한 한 맞춘다. 이전 교차 실험의 기준·수정값과 재집계 예제는 [노트9 하단 탭 전환과 프레임 마감](note9-tab-deadlines.md)에 있다.
+
+## 2026-11-30 새 체크아웃 검증
+
+커밋 `1108fc012`의 추적 파일만 있는 체크아웃에서 앱 서명 키와 기존 빌드 산출물 없이 계측 APK를 빌드했다. 노트9에 이미 설치된 Briefly 0.2.5(7)를 유지해 두 시나리오를 차례로 실행했다. 아래는 이 설치본에서 한 번 완주한 결과다.
+
+| 시나리오 | 입력 | 실제 시작 간격 중앙값 / p95 | HWUI 중앙값 / p95 | 프레임 마감 초과 | 마지막 본문 확인 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 네 탭 순환 | 52번 | 120 / 121ms | 15 / 28ms | 55/164 (33.54%) | 8/8회 |
+| 홈↔피드 | 44번 | 120 / 121ms | 18 / 28ms | 67/138 (48.55%) | 8/8회 |
+
+설치된 앱의 APK(`788e9f97…`)와 ART 메타데이터(`6b5ed21f…`), 컴파일 상태(`speed-profile / install-dm`), UID·설치 시각 및 두 설정 화면의 해시가 전후 일치했다. 계측 앱은 제거됐고 Briefly는 홈으로 돌아왔다. 이 측정은 도구의 재현성을 검증한 것이며, 별도 최적화의 전후 비교에는 두 설치본의 교차 측정이 필요하다. [이 실행의 회차별 원본과 설치 전후 기록](note9-tab-burst-2026-11-30.zip)
+
+`native-android/`에서 보관된 결과를 기기 없이 검산할 수 있다. ZIP에는 바로 집계할 수 있는 두 입력 조건의 로그와 저장 당시의 `summary.json`이 함께 있다.
+
+```powershell
+$sample = 'build/sample-' + (Get-Date -Format 'yyyyMMdd-HHmmss')
+Expand-Archive -LiteralPath qa/note9-tab-burst-2026-11-30.zip -DestinationPath $sample
+python tools/tab_burst.py summarize --input $sample
+```
