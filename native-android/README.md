@@ -38,11 +38,11 @@ JDK 17, Android SDK Platform 36, Android SDK Build Tools를 설치한 환경에�
 
 **채널 선택**에서 다른 채널의 방송과 편성을 둘러볼 수 있습니다. **지금 방송 듣기**를 누르면 그 채널로 전환합니다. 편성표에서 시간대를 고르거나 **지금**을 눌러 방송 중인 코너로 돌아올 수 있습니다. **내 신청곡**에서 선택한 채널의 대기열을 재생 순서대로 확인합니다. [Figma 채널 홈](https://www.figma.com/design/D0l6pgIQRqw9YkdiHLkplv/?node-id=8201-29605) · [채널 선택](https://www.figma.com/design/D0l6pgIQRqw9YkdiHLkplv/?node-id=8201-29207) · [편성표](https://www.figma.com/design/D0l6pgIQRqw9YkdiHLkplv/?node-id=8201-26237) · [신청곡](https://www.figma.com/design/D0l6pgIQRqw9YkdiHLkplv/?node-id=8201-29141)
 
-곡명·가수 검색, 유튜브 링크 붙여넣기, Android 공유 메뉴로 신청할 수 있습니다. 확인된 영상 ID는 같은 녹음의 독립 음원에 연결됩니다. 신청곡은 해당 기기와 채널의 다음 음악 순서에만 들어가며, 다음 말 코너는 처음부터 시작합니다. [신청곡 기능 명세](../docs/radio-song-requests.md)
+**내 신청곡** 검색창에 자유롭게 입력해 YouTube 영상을 검색합니다. **CC 표시 영상만**을 켜면 YouTube의 라이선스 필터가 적용됩니다. 선택한 영상에 사용이 허가된 동일 녹음이 있으면 내 라디오 대기열에 신청하고, 그 밖의 영상은 이 기기·채널의 영상 목록에 최대 30일 보관할 수 있습니다. 원본은 YouTube에서 열립니다. 라디오 재생에는 카탈로그의 독립 음원을 사용합니다. [신청곡 기능 명세](../docs/radio-song-requests.md)
 
 기본 빌드에는 문화·사회 채널의 024회 편집 샘플과 개발용 간주가 포함됩니다. 운영 채널에는 `-PbrieflyRadioFeedUrl=https://<API 호스트>/v1/radio`를 지정해 APK를 빌드합니다. 앱은 마지막으로 읽은 유효한 편성을 보관합니다. 운영팀은 권리를 확인한 기본 플레이리스트와 신청 가능한 녹음을 카탈로그에서 관리합니다. [라디오 생성·검수·발행](../api/README.md) · [내장 카탈로그](app/src/main/assets/radio/catalog.json)
 
-신청 동작은 `Monkeys Spinning Monkeys` 또는 제작자가 연결한 `https://youtu.be/2eZVbrO6Z1M`으로 확인할 수 있습니다. Kevin MacLeod의 원본 MP3를 작곡가 사이트에서 제공받아 변경 없이 포함했습니다. ISRC는 `USUAN1400011`이며 앱의 **음원 정보**에도 저작자와 이용 조건이 표시됩니다. [원본 음원](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+실제 YouTube 검색을 사용하려면 위 `brieflyRadioFeedUrl`에 해당하는 API 서버에 `YOUTUBE_DATA_API_KEY`를 설정합니다. 내장 예시에서 영상 ID `2eZVbrO6Z1M`는 Kevin MacLeod의 `Monkeys Spinning Monkeys`와 연결됩니다. 작곡가 사이트에서 제공받은 원본 MP3를 사용하며 **음원 정보**에서 저작자와 이용 조건을 확인할 수 있습니다. 화면의 YouTube 아이콘은 공식 배포 자산을 사용합니다. [API 설정](../api/README.md#channel-radio) · [원본 음원](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [YouTube 아이콘](https://brand.youtube/youtube-icon)
 
 ## 기기 검증
 

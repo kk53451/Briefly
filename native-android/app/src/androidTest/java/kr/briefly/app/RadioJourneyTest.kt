@@ -73,7 +73,7 @@ class RadioJourneyTest {
     }
 
     @Test
-    fun licensedShareQuickAddAndTitleSearchPopulateTheSelectedStationsQueueInOrder() {
+    fun licensedShareAndQuickAddPopulateTheSelectedStationsQueueInOrder() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val catalog = RadioCatalog.load(context)
         val channel = catalog.channels.first { it.id == "society" }
@@ -103,15 +103,7 @@ class RadioJourneyTest {
                 ui.onNodeWithContentDescription("${second.title} 신청").performScrollTo().performClick()
                 ui.waitUntil(15_000) { ui.onAllNodesWithTag("radio-queue-1").fetchSemanticsNodes().isNotEmpty() }
                 ui.onNodeWithTag("radio-queue-1").performScrollTo().assert(hasText(second.title))
-                ui.onNodeWithTag("radio-request-search").performScrollTo().performTextReplacement(recording.title)
-                ui.onNodeWithText("신청 대기열").assertDoesNotExist()
-                ui.onNodeWithText("신청하기").performScrollTo().performClick()
-                ui.waitUntil(15_000) { org.json.JSONArray(requests.getString(channel.id, "[]")).length() == 3 }
-                val ids = org.json.JSONArray(requests.getString(channel.id, "[]"))
-                assertEquals(recording.id, ids.getString(0))
-                assertEquals(second.id, ids.getString(1))
-                assertEquals(recording.id, ids.getString(2))
-                ui.onNodeWithTag("radio-queue-2").performScrollTo().assert(hasText(recording.title))
+                assertEquals(listOf(recording.id, second.id), requests.radioRequestIds(channel.id))
                 ui.onNodeWithContentDescription("채널 선택").performClick()
                 ui.onNodeWithText("문화").performClick()
                 ui.onNodeWithText("사회 신청 목록에", substring = true).assertDoesNotExist()

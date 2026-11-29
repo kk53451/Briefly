@@ -29,6 +29,55 @@ let fixture: Awaited<ReturnType<typeof seedFixture>>;
 before(async () => { fixture = await seedFixture(db, auth, config, { users: 3, news: 60, bookmarks: 6 }); });
 after(() => { db.close(); rmSync(dir, { recursive: true, force: true }); });
 
+test('YouTube search validates input, preserves source order and shares upstream lookups', async () => {
+  const path = '/v1/radio/youtube/search';
+  assert.equal((await app.request(path + '?q=%20')).status, 400);
+  assert.equal((await app.request(path + '?q=test&license=other')).status, 400);
+  const missing = await app.request(path + '?q=test');
+  assert.equal(missing.status, 503);
+  assert.deepEqual(await missing.json(), { error: 'youtube_search_unavailable' });
+  let calls = 0;
+  const proxy = createApp(db, auth, { ...config, YOUTUBE_DATA_API_KEY: 'test-only' }, async (input, init) => {
+    calls++;
+    const params = new URL(String(input)).searchParams;
+    assert.equal(params.get('type'), 'video');
+    assert.equal(params.get('order'), 'relevance');
+    assert.equal(params.get('q'), '문화 음악');
+    assert.equal(new Headers(init?.headers).get('X-Goog-Api-Key'), 'test-only');
+    if (params.get('videoLicense') === 'any') return Response.json({ items: [] });
+    assert.equal(params.get('videoLicense'), 'creativeCommon');
+    return Response.json({ items: ['zzzzzzzzzzz', 'aaaaaaaaaaa'].map(videoId => ({
+      id: { videoId }, snippet: { title: 'A &amp; B', channelTitle: 'Music',
+        thumbnails: { default: { url: 'https://i.ytimg.com/example.jpg' } } },
+    })) });
+  });
+  const q = path + '?q=' + encodeURIComponent('문화 음악');
+  const lookup = () => proxy.request(q + '&license=creativeCommon');
+  const both = await Promise.all([lookup(), lookup()]);
+  const items = ['zzzzzzzzzzz', 'aaaaaaaaaaa'].map(videoId => ({
+    videoId, title: 'A &amp; B', channelTitle: 'Music', thumbnailUrl: 'https://i.ytimg.com/example.jpg',
+  }));
+  for (const res of [...both, await lookup()]) assert.deepEqual(await res.json(), { items });
+  assert.equal(calls, 1);
+  assert.deepEqual(await (await proxy.request(q)).json(), { items: [] });
+  assert.equal(calls, 2);
+});
+
+test('YouTube search reports upstream errors separately from empty results and retries', async () => {
+  const replies = [
+    Response.json({ error: { errors: [{ reason: 'quotaExceeded' }] } }, { status: 403 }),
+    Response.json({ items: [{}] }), Response.json({ items: [] }),
+  ];
+  const proxy = createApp(db, auth, { ...config, YOUTUBE_DATA_API_KEY: 'test-only' },
+    async () => replies.shift()!);
+  for (const [status, body] of [[429, { error: 'youtube_search_quota' }],
+    [502, { error: 'youtube_search_failed' }], [200, { items: [] }]] as const) {
+    const res = await proxy.request('/v1/radio/youtube/search?q=music');
+    assert.equal(res.status, status);
+    assert.deepEqual(await res.json(), body);
+  }
+});
+
 function request(path: string, options: { method?: string; body?: unknown; cookie?: string; internal?: boolean; origin?: string } = {}) {
   const headers = new Headers();
   if (options.cookie) headers.set('cookie', options.cookie);

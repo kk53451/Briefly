@@ -9,6 +9,7 @@ import type { Config } from './config.js';
 import type { Auth } from './auth.js';
 import type { Db } from './db.js';
 import * as schema from './validation.js';
+import { youtubeSearch } from './youtube-search.js';
 
 type Row = Record<string, unknown>;
 type Job = { id: string; status: string; runner_id: string | null; result: string | null };
@@ -30,7 +31,7 @@ function decodeRow(row: Row) {
   return result;
 }
 
-export function createApp(db: Db, auth: Auth, config: Config) {
+export function createApp(db: Db, auth: Auth, config: Config, fetchYoutube: typeof fetch = fetch) {
   const app = new Hono();
   app.use('*', bodyLimit({ maxSize: 2 * 1024 * 1024 }));
   app.use('*', cors({
@@ -90,6 +91,7 @@ export function createApp(db: Db, auth: Auth, config: Config) {
   app.get('/v1/news', c => c.json(readList('news_cards', c.req.query())));
   app.get('/v1/headlines', c => c.json(readList('headlines', c.req.query())));
   app.get('/v1/podcasts', c => c.json(readList('podcasts', c.req.query())));
+  app.get('/v1/radio/youtube/search', youtubeSearch(config.YOUTUBE_DATA_API_KEY, fetchYoutube));
   const catalogPath = config.RADIO_CATALOG_PATH ??
     new URL('../../native-android/app/src/main/assets/radio/catalog.json', import.meta.url);
   async function readRadioCatalog() {

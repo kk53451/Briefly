@@ -8,7 +8,9 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
@@ -25,6 +27,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
@@ -34,7 +37,10 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.media3.session.MediaController
+import java.io.IOException
 import java.util.Locale
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -48,6 +54,7 @@ internal fun RadioRequestScreen(
     onBack: () -> Unit,
     onChannels: () -> Unit,
     onCredit: (RadioTrack) -> Unit,
+    searchVideos: (suspend (String, Boolean) -> List<RadioYouTubeVideo>)? = null,
 ) {
     val context = LocalContext.current.applicationContext
     val prefs = remember(context) { context.radioRequestPreferences() }
@@ -78,11 +85,52 @@ internal fun RadioRequestScreen(
 
     var input by rememberSaveable(sharedText) { mutableStateOf(sharedText) }
     val term = input.trim()
-    val matches = remember(catalog, term) { catalog.match(term) }
+    val link = isRadioLink(term)
+    val matches = remember(catalog, term) { if (link) catalog.match(term) else emptyList() }
+    val shelf = remember(context) { RadioVideoShelf(context) }
+    var saved by remember(channel.id) { mutableStateOf(emptyList<RadioYouTubeVideo>()) }
+    var shelfRevision by remember(channel.id) { mutableIntStateOf(0) }
+    LaunchedEffect(channel.id, shelfRevision) {
+        saved = withContext(Dispatchers.IO) { shelf.list(channel.id) }
+    }
+    var showSearchInfo by remember { mutableStateOf(false) }
+    val links = LocalUriHandler.current
+    val licensedByVideo = remember(eligible) {
+        buildMap { for (track in eligible.values) for (id in track.youtubeIds) put(id, track) }
+    }
+    var ccOnly by rememberSaveable { mutableStateOf(false) }
+    var submitted by rememberSaveable { mutableStateOf("") }
+    var attempt by remember { mutableIntStateOf(0) }
+    var results by remember(term, ccOnly, attempt) { mutableStateOf<List<RadioYouTubeVideo>?>(null) }
+    var errorText by remember(term, ccOnly, attempt) { mutableStateOf<String?>(null) }
+    LaunchedEffect(term, submitted, ccOnly, attempt) {
+        if (term.isEmpty() || link || submitted != term) return@LaunchedEffect
+        if (term.length > 160) {
+            errorText = "검색어를 160자 이내로 입력해 주세요."
+            return@LaunchedEffect
+        }
+        try {
+            results = searchVideos?.invoke(term, ccOnly)
+                ?: searchRadioVideos(context.getString(R.string.radio_feed_url), term, ccOnly)
+        } catch (error: IOException) {
+            errorText = when ((error as? VideoSearchFailure)?.status) {
+                503 -> "지금은 YouTube 검색을 이용할 수 없어요."
+                429 -> "YouTube 검색 한도에 도달했어요. 나중에 다시 시도해 주세요."
+                else -> "검색 결과를 불러오지 못했어요."
+            }
+        }
+    }
     val scope = rememberCoroutineScope()
     val focus = LocalFocusManager.current
     val messages = remember(channel.id) { SnackbarHostState() }
     var adding by remember { mutableStateOf(false) }
+
+    fun submitSearch() {
+        if (term.isBlank()) return
+        focus.clearFocus()
+        submitted = term
+        attempt++
+    }
 
     fun add(track: RadioTrack) {
         val player = controller ?: return
@@ -95,12 +143,30 @@ internal fun RadioRequestScreen(
             } finally {
                 adding = false
             }
-            if (accepted) input = ""
+            if (accepted) {
+                input = ""
+                submitted = ""
+            }
             messages.currentSnackbarData?.dismiss()
             messages.showSnackbar(if (accepted) "${channel.title} 신청 목록에 추가했어요." else "지금 이 버전을 추가할 수 없어요.")
         }
     }
 
+    if (showSearchInfo) AlertDialog(
+        onDismissRequest = { showSearchInfo = false },
+        title = { Text("YouTube 검색 안내") },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState())) {
+                Text("‘CC 표시 영상만’은 업로더가 Creative Commons 라이선스를 선택한 영상을 보여줘요. 라디오 신청은 Briefly가 사용 권한을 확인한 녹음에만 가능해요.")
+                Spacer(Modifier.height(12.dp))
+                Text("검색어는 Briefly 서버를 거쳐 YouTube로 전달되며, 검색 기능에는 YouTube 이용약관이 적용됩니다. 보관한 영상은 이 기기에 최대 30일 저장됩니다.",
+                    style = MaterialTheme.typography.bodyMedium)
+                TextButton(onClick = { links.openUri("https://www.youtube.com/t/terms") }) { Text("YouTube 이용약관") }
+                TextButton(onClick = { links.openUri("https://policies.google.com/privacy") }) { Text("Google 개인정보처리방침") }
+            }
+        },
+        confirmButton = { TextButton(onClick = { showSearchInfo = false }) { Text("닫기") } },
+    )
     val colors = MaterialTheme.colorScheme
     val type = MaterialTheme.typography
     val canRequest = controller != null && !adding
@@ -138,11 +204,11 @@ internal fun RadioRequestScreen(
                     }
                 }
                 item(key = "search") {
-                    val hint = "곡명, 가수 또는 유튜브 링크"
+                    val hint = "YouTube에서 영상 검색"
                     var focused by remember { mutableStateOf(false) }
                     val centered = input.isEmpty() && !focused
                     BasicTextField(
-                        value = input, onValueChange = { input = it },
+                        value = input, onValueChange = { input = it; submitted = "" },
                         modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
                             .border(1.dp, colors.outlineVariant, CircleShape)
                             .testTag("radio-request-search").onFocusChanged { focused = it.isFocused }
@@ -151,11 +217,7 @@ internal fun RadioRequestScreen(
                         textStyle = type.bodyLarge.copy(color = colors.onBackground),
                         cursorBrush = SolidColor(colors.onBackground),
                         keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
-                        keyboardActions = KeyboardActions(onSearch = {
-                            val exact = if (isRadioLink(term)) matches.singleOrNull()
-                                else matches.singleOrNull { it.title.equals(term, true) }
-                            if (exact != null && canRequest) add(exact) else focus.clearFocus()
-                        }),
+                        keyboardActions = KeyboardActions(onSearch = { submitSearch() }),
                         decorationBox = { field ->
                             Row(Modifier.fillMaxWidth().padding(start = 12.dp, end = if (input.isEmpty()) 12.dp else 0.dp),
                                 horizontalArrangement = if (centered) Arrangement.Center else Arrangement.Start,
@@ -168,17 +230,46 @@ internal fun RadioRequestScreen(
                                         maxLines = 1, overflow = TextOverflow.Ellipsis)
                                     field()
                                 }
-                                if (input.isNotEmpty()) IconButton(onClick = { input = "" }) {
+                                if (input.isNotEmpty()) IconButton(onClick = { input = ""; submitted = "" }) {
                                     Icon(Icons.Filled.Close, "검색어 지우기", Modifier.size(18.dp), tint = colors.onSurfaceVariant)
                                 }
                             }
                         },
                     )
                 }
-                if (term.isNotEmpty()) {
+                if (term.isNotEmpty() && !link) {
+                    item {
+                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically) {
+                            FilterChip(selected = ccOnly, onClick = { ccOnly = !ccOnly }, label = { Text("CC 표시 영상만") })
+                            TextButton(onClick = { showSearchInfo = true }) { Text("검색 안내") }
+                            TextButton(onClick = { submitSearch() }) { Text("검색") }
+                        }
+                    }
+                    if (term == submitted) {
+                        item { YouTubeHeading("YouTube 검색 결과") }
+                        when {
+                            errorText != null -> item {
+                                Text(errorText.orEmpty(), Modifier.padding(top = 12.dp), style = type.bodyMedium)
+                                if (term.length <= 160) TextButton(onClick = { submitSearch() }) { Text("다시 시도") }
+                            }
+                            results == null -> item { LinearProgressIndicator(Modifier.fillMaxWidth()) }
+                            results.orEmpty().isEmpty() -> item { Text("검색 결과가 없어요.", Modifier.padding(vertical = 12.dp)) }
+                            else -> items(results.orEmpty(), key = { "video-" + it.videoId }) { video ->
+                                RadioVideoRow(video, false, saved.any { it.videoId == video.videoId },
+                                    licensedByVideo[video.videoId], canRequest, ::add, onSave = {
+                                        scope.launch {
+                                            withContext(Dispatchers.IO) { shelf.save(channel.id, video) }
+                                            shelfRevision++
+                                        }
+                                    }, onRemove = {})
+                            }
+                        }
+                    }
+                } else if (link) {
                     item(key = "result-heading") { RequestHeading("검색 결과", matches.size) }
                     if (matches.isEmpty()) item {
-                        Text(if (isRadioLink(term)) "이 버전은 아직 재생할 수 없어요." else "신청 가능한 곡을 찾지 못했어요.",
+                        Text("이 버전은 아직 재생할 수 없어요.",
                             Modifier.padding(vertical = 12.dp).semantics { liveRegion = LiveRegionMode.Polite },
                             style = type.bodyMedium, color = colors.onSurfaceVariant)
                     }
@@ -200,6 +291,18 @@ internal fun RadioRequestScreen(
                             val seconds = track.clip.durationMs / 1000
                             Text("%d:%02d".format(Locale.ROOT, seconds / 60, seconds % 60),
                                 style = type.labelSmall, color = colors.onSurfaceVariant)
+                        }
+                    }
+                    if (saved.isNotEmpty()) {
+                        item { YouTubeHeading("보관한 영상", "최근 30일") }
+                        items(saved, key = { "saved-" + it.videoId }) { video ->
+                            RadioVideoRow(video, true, true, licensedByVideo[video.videoId], canRequest,
+                                ::add, onSave = {}, onRemove = {
+                                    scope.launch {
+                                        withContext(Dispatchers.IO) { shelf.remove(channel.id, video.videoId) }
+                                        shelfRevision++
+                                    }
+                                })
                         }
                     }
                     if (available.isNotEmpty()) {

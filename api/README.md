@@ -26,6 +26,8 @@ Browser mutations require the configured trusted Origin (or a same-origin reques
 
 ## Channel radio
 
+`GET /v1/radio/youtube/search?q=...&license=any` searches public YouTube videos by relevance. Enable YouTube Data API v3 and configure `YOUTUBE_DATA_API_KEY` on the API server. Restrict the key to that API. The optional `license=creativeCommon` selects videos tagged Creative Commons by the uploader. Briefly verifies separate recording rights before queuing radio audio. The response is `{items:[{videoId,title,channelTitle,thumbnailUrl}]}` in YouTube result order. Queries accept 1–160 characters. Identical concurrent searches share an upstream call and successful responses stay in memory for five minutes. Missing credentials return 503, an exhausted quota or saturated search pool returns 429, and upstream failures return 502 or 504. An empty successful result returns 200 with an empty list.
+
 `GET /v1/radio` returns the catalog with `channels` and `tracks`. Each channel defines its ordered spoken programs and default music IDs. The Android player calculates the same 24-hour schedule from these durations. The default catalog is `native-android/app/src/main/assets/radio/catalog.json` in this checkout. For an API-only deployment, set `RADIO_CATALOG_PATH` to the installed catalog JSON. An `asset:///` entry must refer to an asset bundled with the client. Use HTTPS URLs for new recordings. Catalog editors maintain the recording version, authorized request use, attribution and exact YouTube video IDs for music.
 
 From `backend/`, a completed `app.tasks.news_summary` run can generate and publish a channel corner:

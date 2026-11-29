@@ -10,6 +10,7 @@ const configSchema = z.object({
   TRUSTED_ORIGINS: z.string().default(''),
   AUDIO_ORIGINS: z.string().default(''),
   RADIO_CATALOG_PATH: z.string().min(1).optional(),
+  YOUTUBE_DATA_API_KEY: z.string().trim().optional(),
   GOOGLE_CLIENT_ID: z.string().optional(), GOOGLE_CLIENT_SECRET: z.string().optional(),
   KAKAO_CLIENT_ID: z.string().optional(), KAKAO_CLIENT_SECRET: z.string().optional(),
 });
