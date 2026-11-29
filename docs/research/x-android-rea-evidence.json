@@ -1,0 +1,143 @@
+{
+  "package": "com.twitter.android",
+  "version_name": "12.31.0-prod.01",
+  "version_code": 312310001,
+  "base_apk_sha256": "10a9cc7df96f6838fe7f767117fd9c969a0a2c6b103fd5e487e46a3d48fb7140",
+  "dex_sha256": {
+    "classes.dex": "9762183b3791b9c406a89182f0fa579fbcbbdf33f7be7eb8333370f6cd2be49a",
+    "classes11.dex": "eee9a367ab2112167d40ab3a889456cd6ef8c0f72b097e14be355fa38ce63d40",
+    "classes5.dex": "7642549c28c01245d2ca247d591925ee1da0e96db6bb1642a0e422ce5c464919",
+    "classes8.dex": "1570e10a66e1594644395a30faa89f7436558f1a6c0bda7aad2753ca13552f93"
+  },
+  "rea_version": "6.10.1",
+  "operation": "inspect-android-method",
+  "provider_2026_11_30": {
+    "name": "JADX headless",
+    "version": "0.7.1",
+    "jar_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75"
+  },
+  "records": {
+    "2026-11-30": [
+      {
+        "method": "com.x.main.h.j",
+        "descriptor": "(Lcom/x/navigation/xb;Lkotlin/jvm/functions/Function0;)V",
+        "dex": "classes5.dex",
+        "representation": "java",
+        "id": "ev_fbd93e1f93657b2c6219fa27cb110dfcd941ff37bc2ae637a607724ced670248"
+      },
+      {
+        "method": "com.x.android.main.qf0.invoke",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;",
+        "dex": "classes8.dex",
+        "representation": "java",
+        "id": "ev_0b96d10657c7b7d35539f6a06f6ec731277783f1a4dbe79d25ce76c641e879cd"
+      },
+      {
+        "method": "com.x.main.landing.d.b",
+        "descriptor": "(Lcom/x/scribing/w0;)V",
+        "dex": "classes11.dex",
+        "representation": "java",
+        "id": "ev_58dcc9e35bfbda18f1dd3ce34ec172e0d8baf03000197ef91602f82b8810dfff"
+      },
+      {
+        "method": "com.x.main.t.invoke",
+        "descriptor": "()Ljava/lang/Object;",
+        "dex": "classes5.dex",
+        "representation": "smali",
+        "id": "ev_54ecb66d29e4ffd81874ca558f638c6f18635a0d2375b603bf94406739c91d46"
+      }
+    ],
+    "2026-11-26": [
+      {
+        "method": "com.x.ui.common.tabs.a.i",
+        "dex": "classes5.dex",
+        "id": "ev_3d63a4f253f95ef26882861dcc6eaee8300916a69e9ff1575a067fa79b98474e"
+      },
+      {
+        "method": "com.x.ui.common.tabs.a.f",
+        "dex": "classes5.dex",
+        "id": "ev_5ccd815c318d9f88759d49722e16b3c143a4e9ff4ecd4df31b7d53a60298c4cc"
+      },
+      {
+        "method": "androidx.compose.material.g0.invoke",
+        "dex": "classes.dex",
+        "id": "ev_0b3be576ee516b0fd04565c6c07b41627c8728a830e7559c2b94bd6a8a2b896b"
+      },
+      {
+        "method": "com.x.ui.common.tabs.y0.g",
+        "dex": "classes5.dex",
+        "id": "ev_15be9173854d7ba7c4c42fe6dab78b5ef462a489f0efeaaf38a0047dd9210d96"
+      },
+      {
+        "method": "com.x.ui.common.tabs.w0.invoke",
+        "dex": "classes5.dex",
+        "id": "ev_5192f26bcc6142c346b06eaae964ebe29af053b7c4389d07bb0806e3eddb6424"
+      },
+      {
+        "method": "com.x.ui.common.gestures.c.invokeSuspend",
+        "dex": "classes5.dex",
+        "id": "ev_90bbf4ea0028f73caf326c065ac0e0630805b7a4fc78cf816231f342442dc90b"
+      },
+      {
+        "method": "com.x.ui.common.pulltorefresh.b.emit",
+        "dex": "classes5.dex",
+        "id": "ev_d33d1cf4f5c50a41f74530b499bc3fbe09f802bff159dfc182c98f38d5437363"
+      },
+      {
+        "method": "com.x.media.imageloader.prefetch.a.a",
+        "dex": "classes5.dex",
+        "id": "ev_5bfedd3aa8d78a03f39fe2428387229fbad8e6219b25c0a7d5ed903b24c7ea9a"
+      },
+      {
+        "method": "com.x.media.playback.preloadmanager.w.a",
+        "dex": "classes5.dex",
+        "id": "ev_9148b422c472ba4945478c7b4a42c040a26f2df6db5700eb0fb85c72386925ee"
+      },
+      {
+        "method": "com.x.urt.scroll.b.invokeSuspend",
+        "dex": "classes5.dex",
+        "id": "ev_df9e5f0b8287932d48fea13dae9fc295582ad6879b5888528decd92bfb5fe981"
+      },
+      {
+        "method": "com.x.perftown.k.doFrame",
+        "dex": "classes5.dex",
+        "id": "ev_e40bf22061b913091d2b644fee9e4c071755a0c25d67be84e8c2dbd7443a855b"
+      },
+      {
+        "method": "com.x.home.tabbed.a.b",
+        "dex": "classes5.dex",
+        "id": "ev_f1cd3910cbb87d24c4fc17b505e52e56f11aed4d010b0aec02e210931615ea28"
+      },
+      {
+        "method": "com.x.home.tabbed.a.g",
+        "dex": "classes5.dex",
+        "id": "ev_626be1fa0ca68da283c881567ad32c07125c997baf12ce518e6029d71b003eed"
+      },
+      {
+        "method": "com.x.home.following.m.B",
+        "dex": "classes5.dex",
+        "id": "ev_020afc5ead03650f39a3fa33997ae68fa1c1883b0a34486eddfb3489f99a296b"
+      },
+      {
+        "method": "com.x.home.following.h.e",
+        "dex": "classes5.dex",
+        "id": "ev_d743feeeb810bc63618549231847b20b5e74983eeec564f9001bb1a4def3ba9f"
+      },
+      {
+        "method": "com.x.home.following.y.invoke",
+        "dex": "classes5.dex",
+        "id": "ev_cb71d8714067ca48ecf3c53a66a2ea2256440c84818c9d35547566c133944a05"
+      },
+      {
+        "method": "com.x.home.following.m.s",
+        "dex": "classes5.dex",
+        "id": "ev_7a21b45ac059ed5ce1ebd5767382fecb8d96b74d3970ff73d959a40f22264d15"
+      },
+      {
+        "method": "com.x.repositories.home.n.invoke",
+        "dex": "classes5.dex",
+        "id": "ev_c53f1f0b05998f67b3a7d6f2d5699b08c106eed9aabb1aaa140bd98dbed9b4c0"
+      }
+    ]
+  }
+}

@@ -13,8 +13,9 @@
 
 ## Android 상호작용 연구
 
+- [X 메인 하단 탭의 재선택·탐색 경로와 최적화 기법](x-android-rea-evidence.md) · [REA 메서드 22개 증거 색인](x-android-rea-evidence.json) · [ART 프로필 검산값](evidence/x-android-12.31.0-art-profile.json)
 - [X Android의 스크롤과 화면 전환](x-android-interaction-performance-2026-11-26.md) · [Kotlin 앱 구조](x-android-kotlin-architecture-2026-11-26.md) — 배포본의 정적 분석으로 확인한 구조와 적용 가설
-- [Briefly 노트9 실측](../../native-android/qa/note9-tab-deadlines.md) · [다른 앱에 적용할 측정법](../engineering/android-ui-performance.md)
+- [Briefly 노트9 실측](../../native-android/qa/note9-tab-deadlines.md) · [120ms 하단 탭 재현 도구](../../native-android/qa/note9-tab-burst-runner.md) · [다른 앱에 적용할 측정법](../engineering/android-ui-performance.md)
 
 옛 실험 스크립트와 알고리즘 구현은 [보존 태그](../DEPRECATED.md)에서 확인할 수 있습니다.
 대용량 임베딩 캐시는 현재 master에 포함하지 않습니다.

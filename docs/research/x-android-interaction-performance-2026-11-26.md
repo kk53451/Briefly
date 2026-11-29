@@ -30,6 +30,34 @@ X의 홈 탭은 페이지 이동 중에 **출발 탭, 도착 탭, 진행률**을
 
 Android 런타임은 이 정보를 이용해 지정된 실행 경로를 미리 컴파일할 수 있다. 사용자가 처음 홈에 들어가거나 처음 스크롤할 때 컴파일 작업이 입력·렌더링과 겹칠 가능성을 줄이는 방법이다. 특정 기기에서 어느 항목이 실제로 컴파일됐는지, 몇 ms를 절약했는지는 측정이 필요하다. [Android Baseline Profiles](https://developer.android.com/topic/performance/baselineprofiles/overview)
 
+### 배포 프로필이 실제로 포함한 경로
+
+11월 30일에 같은 해시의 기반 APK에서 프로필을 꺼내 Android SDK의 `profgen dumpProfile`로 다시 읽었다. 최상위 DEX 12개 중 10개에 대응하는 프로필 레코드가 있었다. 각 레코드의 체크섬·메서드 테이블 크기를 해당 DEX와 대조했다. 클래스 단독 규칙을 뺀 메서드 규칙 54,476개의 플래그 조합은 HSP 50,572개, P 3,616개, HP 175개, SP 109개, S 4개였다. H는 자주 실행되는 경로, S는 시작 중, P는 시작 후를 표시한다. 아래 수는 패키지 접두어로 분류했으며 한 메서드가 실행된 횟수나 CPU 사용량을 나타내지는 않는다. [검산값과 대표 메서드 12개](evidence/x-android-12.31.0-art-profile.json) · [Android 프로필 규칙 형식](https://developer.android.com/topic/performance/baselineprofiles/manually-create-measure)
+
+| 경로 | 메서드 규칙 | 이 배포본에서 대조한 동작 |
+| --- | ---: | --- |
+| `com/x/home/tabbed/` · `com/x/home/following/` | 81 · 63 | 홈 페이지 구성과 팔로잉 정렬 이벤트 처리 |
+| `com/x/ui/common/tabs/` · `com/x/navigation/` | 79 · 329 | 전자는 Pager 진행률·표시선 경로를 포함한다. 후자는 탐색 패키지 전체의 규칙 수다. |
+| `com/x/ui/common/gestures/` · `com/x/ui/common/pulltorefresh/` | 18 · 6 | 제스처 처리와 새로고침 상태 관찰 |
+| `com/x/media/imageloader/prefetch/` · `com/x/media/playback/preloadmanager/` | 8 · 30 | 이미지 선로딩 후보 갱신과 동영상 준비 단계 선택. 두 패키지의 모든 규칙에 HSP가 붙었다. |
+| `com/x/urt/scroll/` · `com/x/perftown/` | 16 · 67 | 타임라인 스크롤 관찰과 프레임 콜백을 포함한다. |
+| `androidx/compose/` · `androidx/media3/` · `coil3/` | 11,152 · 1,990 · 410 | 배포 프로필에는 앱이 호출하는 라이브러리 메서드도 들어간다. 규칙을 앱 팀과 라이브러리 중 누가 작성했는지는 이 결과로 식별할 수 없다. |
+
+같은 배포본을 가진 경우 다음 PowerShell로 총계와 개별 메서드를 확인할 수 있다. Android SDK Command-line Tools 20.0에서 실행했다. 전체 텍스트는 로컬 임시 폴더에 생성한다.
+
+```powershell
+$apk = (Resolve-Path (Read-Host 'X 12.31.0-prod.01 기반 APK 경로')).Path
+if ((Get-FileHash -Algorithm SHA256 $apk).Hash -ne '10a9cc7df96f6838fe7f767117fd9c969a0a2c6b103fd5e487e46a3d48fb7140') { throw '분석 표본 해시가 다릅니다.' }
+$dir = New-Item -ItemType Directory -Path (Join-Path $env:TEMP ('x-profile-' + [guid]::NewGuid()))
+$prof = Join-Path $dir.FullName 'baseline.prof'
+$rules = Join-Path $dir.FullName 'rules.txt'
+python -c "import pathlib,sys,zipfile; pathlib.Path(sys.argv[2]).write_bytes(zipfile.ZipFile(sys.argv[1]).read('assets/dexopt/baseline.prof'))" $apk $prof
+& "$env:ANDROID_HOME/cmdline-tools/latest/bin/profgen.bat" dumpProfile --profile $prof --apk $apk --output $rules
+if ($LASTEXITCODE -ne 0) { throw '프로필 변환에 실패했습니다.' }
+(Select-String -LiteralPath $rules -Pattern '^[HSP]+L.+;->' | Measure-Object).Count
+Select-String -LiteralPath $rules -Pattern '^[HSP]+Lcom/x/media/playback/preloadmanager/w;->a\('
+```
+
 ## 5. 홈 스크롤을 독립된 구간으로 계측한다
 
 홈 타임라인의 Compose 목록 상태는 X의 `perftown` 측정기로 연결된다. 스크롤 관찰 경로가 측정을 시작하고 정상 종료와 예외 종료 양쪽에서 정리한다. `Choreographer.FrameCallback` 구현은 다음 콜백을 예약하고 현재 순번과 `frameTimeNanos`를 수집기로 넘긴다. 같은 패키지에는 최근 **최대 30개**의 프레임 시각을 보관하고 **10회마다** 첫 시각과 마지막 시각의 차이에서 평균 콜백 빈도를 구하는 구현도 있다.
