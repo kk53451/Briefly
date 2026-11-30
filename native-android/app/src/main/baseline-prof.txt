@@ -1,0 +1,16 @@
+# Retained navigation: compose the selection, apply modifier changes and record the destination.
+HPLkr/briefly/app/MainActivityKt**;->**(**)**
+HPLkr/briefly/app/TabRequests**;->**(**)**
+HPLandroidx/compose/runtime/ComposerImpl**;->**(**)**
+HPLandroidx/compose/runtime/Recomposer**;->**(**)**
+HPLandroidx/compose/runtime/CompositionImpl**;->**(**)**
+HPLandroidx/compose/runtime/changelist/**;->**(**)**
+HPLandroidx/compose/runtime/snapshots/SnapshotStateObserver**;->**(**)**
+HPLandroidx/compose/ui/node/**;->**(**)**
+HPLandroidx/compose/ui/focus/**;->**(**)**
+HPLandroidx/compose/ui/platform/AndroidComposeView**;->**(**)**
+HPLandroidx/compose/ui/platform/GraphicsLayerOwnerLayer**;->**(**)**
+HPLandroidx/compose/ui/input/pointer/**;->**(**)**
+HPLandroidx/compose/ui/semantics/**;->**(**)**
+HPLandroidx/compose/ui/graphics/layer/**;->**(**)**
+HPLandroidx/compose/foundation/AbstractClickableNode**;->**(**)**
