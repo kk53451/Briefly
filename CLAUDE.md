@@ -6,17 +6,7 @@
 
 **Briefly** — 한국어 뉴스를 자동 수집·클러스터링해서 하루 2회(오전/오후) **통합 브리핑 팟캐스트**로 만들고, 모바일 앱으로 전달하는 개인 프로젝트.
 
-**현재 아키텍처는 2계층입니다. API 서버 계층이 없습니다.**
-
-```
-backend/   로컬 배치 파이프라인 (cron, 하루 2회)
-        ↓ 직접 쓰기
-    Supabase           Postgres 3테이블 + Storage(오디오)
-        ↑ 직접 읽기
-    flutter/           모바일 앱 (supabase_flutter 로 DB 직접 조회)
-```
-
-Flutter 앱은 **Supabase 를 직접 호출합니다.** 중간에 REST API 서버가 없으므로, 데이터 형태를 바꾸려면 파이프라인의 저장 로직과 앱의 조회 로직을 같이 고쳐야 합니다.
+Android 클라이언트는 `native-android/`에 있습니다. 내장 회차를 표시하고, 서버가 설정된 빌드는 파일럿 API에서 라디오 편성과 신청곡 검색 결과를 조회합니다. 배치와 파일럿 API의 실행 환경은 [루트 안내](README.md)를 따릅니다.
 
 **핵심 스택**
 - 배치: Python 3.12 (CLI 스케줄러, FastAPI 아님)
@@ -27,7 +17,7 @@ Flutter 앱은 **Supabase 를 직접 호출합니다.** 중간에 REST API 서�
 - 헤드라인: Ollama `gemma4:e4b-it-q4_K_M` 로컬
 - 오디오: NotebookLM (`notebooklm-py`, 비공식 API)
 - 저장: Supabase (Postgres + Storage)
-- 앱: Flutter + Riverpod + go_router + just_audio
+- 앱: Kotlin + Jetpack Compose + Media3
 - 알림: Discord 웹훅 2채널
 
 ## 저장소 구조
@@ -35,8 +25,9 @@ Flutter 앱은 **Supabase 를 직접 호출합니다.** 중간에 REST API 서�
 **현재 활성 — 여기서 작업합니다**
 | 경로 | 역할 |
 |---|---|
-| `backend/` | 배치 파이프라인 (유일한 백엔드) |
-| `flutter/` | 모바일 앱 (유일한 클라이언트) |
+| `backend/` | 콘텐츠 배치 파이프라인 |
+| `native-android/` | Kotlin Android 앱 |
+| `api/` | 라디오·뉴스·인증 파일럿 API |
 
 **종료된 구현과 보존 자료**
 
@@ -54,7 +45,7 @@ Flutter 앱은 **Supabase 를 직접 호출합니다.** 중간에 REST API 서�
 
 과거 자료의 코드·명령·지표는 작성 당시의 기록이며 현재 동작의 근거로 삼지 마세요.
 BigKinds, ElevenLabs, DynamoDB, FastAPI의 직접 JWT 발급, Union-Find 클러스터링은
-종료된 구현에 속합니다. 현행 Flutter의 Kakao 로그인은 Supabase OAuth를 사용합니다.
+종료된 구현에 속합니다.
 
 ## 개발 명령어
 
@@ -92,14 +83,9 @@ Windows 에서 테스트할 때는 콘솔이 cp949 라 이모지 로그가 `Unic
 $env:PYTHONIOENCODING='utf-8'; python -m app.tasks.scheduler --skip-script
 ```
 
-### Flutter 앱
+### Kotlin Android 앱
 
-```bash
-cd flutter
-flutter pub get
-flutter run
-flutter build apk --release
-```
+빌드, 테스트, 노트9 업데이트는 [Android 안내](native-android/README.md)를 따르세요.
 
 ## 파이프라인 구조
 
@@ -262,7 +248,7 @@ DISCORD_WEBHOOK_URL=...            # alerts 채널
 DISCORD_PIPELINE_WEBHOOK_URL=...   # pipeline 채널
 ```
 
-Flutter 쪽 Supabase 설정은 `flutter/lib/core/config/` 에 있습니다.
+파일럿 API의 별도 환경 변수는 [API 안내](api/README.md)에 있습니다.
 
 ## 자주 겪는 문제
 

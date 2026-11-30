@@ -60,7 +60,9 @@ node_modules/
 # Keep private research inputs, operations evidence and retry artifacts local.
 /backend/experiments/
 /docs/qa/oracle-api/
-/client/test-results-*/
+# Retired mobile workspaces may still contain local builds, credentials and QA captures.
+/client/
+/flutter/
 .venv/
 .pytest_cache/
 .ruff_cache/
