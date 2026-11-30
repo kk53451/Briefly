@@ -60,6 +60,8 @@ python -m unittest discover -s tools -p test_tab_burst.py
 
 설치된 앱의 APK(`788e9f97…`)와 ART 메타데이터(`6b5ed21f…`), 컴파일 상태(`speed-profile / install-dm`), UID·설치 시각 및 두 설정 화면의 해시가 전후 일치했다. 계측 앱은 제거됐고 Briefly는 홈으로 돌아왔다. 이 측정은 도구의 재현성을 검증한 것이며, 별도 최적화의 전후 비교에는 두 설치본의 교차 측정이 필요하다. [이 실행의 회차별 원본과 설치 전후 기록](note9-tab-burst-2026-11-30.zip)
 
+이후 같은 기기에서 48.6%를 재현하고 기존판과 수정 후보를 교차 설치했다. 홈↔피드와 네 탭의 초과 건수·프레임 시간·본문 검증은 [후속 실기기 비교](note9-tab-glyph-layer.md)에 있다.
+
 `native-android/`에서 보관된 결과를 기기 없이 검산할 수 있다. ZIP에는 바로 집계할 수 있는 두 입력 조건의 로그와 저장 당시의 `summary.json`이 함께 있다.
 
 ```powershell
