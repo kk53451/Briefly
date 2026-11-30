@@ -795,7 +795,18 @@ private fun RowScope.BottomTab(
             }
             .padding(top = 10.dp)
             // The glyph layer keeps its measured height when the touch target changes height.
-            .wrapContentHeight(Alignment.Top)
+            .layout { measurable, bounds ->
+                // Keep the child's constraints identical across both tab heights when it fits.
+                val compactHeight = tabBarHeight("/feed").roundToPx() - 10.dp.roundToPx()
+                val fits = measurable.maxIntrinsicHeight(bounds.maxWidth) <= minOf(compactHeight, bounds.maxHeight)
+                val glyph = measurable.measure(bounds.copy(
+                    minHeight = 0,
+                    maxHeight = if (fits) Constraints.Infinity else bounds.maxHeight,
+                ))
+                layout(glyph.width, glyph.height.coerceIn(bounds.minHeight, bounds.maxHeight)) {
+                    glyph.placeRelative(0, 0)
+                }
+            }
             .graphicsLayer {
                 compositingStrategy = CompositingStrategy.ModulateAlpha
                 alpha = when {
