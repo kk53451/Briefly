@@ -4,6 +4,7 @@ import android.content.Intent
 import android.net.Uri
 import android.view.KeyEvent
 import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.*
@@ -28,6 +29,40 @@ class TabRestorationTest {
                 .setData(Uri.parse("briefly-preview://$route"))
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         return ActivityScenario.launch(intent)
+    }
+
+    @Test
+    fun keyboardActivatesTheFocusedTabAndExposesOneSelectedTab() {
+        val tab = SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.Tab) and hasClickAction()
+        val selected = SemanticsMatcher.expectValue(SemanticsProperties.Selected, true)
+        val home = ui.onNode(tab and hasText("홈"))
+        val feed = ui.onNode(tab and hasText("피드"))
+        val podcasts = ui.onNode(tab and hasText("팟캐스트"))
+        val keyboard = InstrumentationRegistry.getInstrumentation()
+        launch("/").use {
+            ui.waitUntil(15_000) { ui.onAllNodes(tab).fetchSemanticsNodes().size == 4 }
+            home.assertIsSelected()
+            keyboard.sendKeyDownUpSync(KeyEvent.KEYCODE_TAB)
+            home.performSemanticsAction(SemanticsActions.RequestFocus)
+            keyboard.sendKeyDownUpSync(KeyEvent.KEYCODE_DPAD_RIGHT)
+            feed.assertIsFocused().assertIsNotSelected()
+            home.assertIsSelected()
+
+            keyboard.sendKeyDownUpSync(KeyEvent.KEYCODE_ENTER)
+            ui.waitUntil(10_000) { ui.onAllNodesWithText("팔로잉").fetchSemanticsNodes().isNotEmpty() }
+            ui.onNodeWithText("팔로잉").assertIsDisplayed()
+            feed.assertIsSelected()
+            ui.onAllNodes(tab and selected).assertCountEquals(1)
+
+            podcasts.performSemanticsAction(SemanticsActions.RequestFocus)
+            podcasts.assertIsFocused().assertIsNotSelected()
+            keyboard.sendKeyDownUpSync(KeyEvent.KEYCODE_DPAD_CENTER)
+            val search = hasContentDescription("프로그램·에피소드 검색")
+            ui.waitUntil(10_000) { ui.onAllNodes(search).fetchSemanticsNodes().isNotEmpty() }
+            ui.onNode(search).assertIsDisplayed()
+            podcasts.assertIsSelected()
+            ui.onAllNodes(tab and selected).assertCountEquals(1)
+        }
     }
 
     @Test
