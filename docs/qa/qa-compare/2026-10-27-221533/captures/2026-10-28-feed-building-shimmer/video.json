@@ -1,0 +1,21 @@
+{
+  "recordedAt": "2026-10-28T09:11:47.055Z",
+  "actual": "captures/2026-10-28-feed-building-shimmer/note9-feed-shimmer.mp4",
+  "localRaw": "C:/BrieflyReleaseEvidence/feed-building-shimmer-20261028/note9-feed-shimmer-raw.mp4",
+  "route": "/onboarding?step=building&preview=true",
+  "previewNote": "Preview holds this state to show multiple loops; normal completion remains 1800ms.",
+  "durationSeconds": 12.012,
+  "width": 720,
+  "height": 1480,
+  "sha256": "47ee49dafc102cdd187f5ced53bb7f0e53d09e201fe81554d4c0f51a89ea1052",
+  "bytes": 129409,
+  "apkSha256": "805528eb1e8309675ecc3377fd5baa4f630919d8a44596b183ec629bed3f3146",
+  "device": {
+    "verifiedAt": "2026-10-28T09:11:20.062Z",
+    "sha256": "805528eb1e8309675ecc3377fd5baa4f630919d8a44596b183ec629bed3f3146",
+    "packagePath": "/data/app/com.briefly.preview-ZXhztv5lOLypLbkF1uGUVQ==/base.apk",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

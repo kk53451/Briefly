@@ -1,0 +1,7 @@
+# Keep fingerprinted exports byte-identical across Windows and other checkouts.
+brand/** -text
+covers/** -text
+logos/*.svg -text
+tokens.json -text
+tokens.css -text
+tokens.js -text

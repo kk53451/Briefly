@@ -1,0 +1,25 @@
+{
+  "screen": "onboarding-interests",
+  "route": "/onboarding?step=interests",
+  "actual": "onboarding-interests.png",
+  "capturedAt": "2026-10-27T13:17:21.129Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "388520597e2a7578673da07c63b4fcb2df137c20e73f17e14619487f54dd727d",
+  "raw": true,
+  "notes": [
+    "Fresh native screenshot; sample content; current preferences preserved.",
+    "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+  ]
+}

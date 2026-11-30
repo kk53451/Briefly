@@ -1,0 +1,1136 @@
+{
+  "capturedAt": "2026-10-28T09:30:21.173Z",
+  "source": "D:/Github/Briefly/client",
+  "target": "C:/BrieflyRelease",
+  "changed": [
+    "src/ui/FeedBuildingScreen.tsx"
+  ],
+  "sourceFingerprint": "7af96e3b29b7a2b7c2d1741d45303e2a7c880a142b01014ee230fce314fbdd07",
+  "files": [
+    {
+      "file": "src/app/+html.tsx",
+      "sha256": "b26a04f47102cf56f679afde542f3a7da44f7c6f0d7a45a155f50855751536e0",
+      "bytes": 567
+    },
+    {
+      "file": "src/app/+not-found.tsx",
+      "sha256": "2b7f1e572bb28bd73899de113b729d3746c6742d809f1f2e5bd1b7a09d7ae0fa",
+      "bytes": 424
+    },
+    {
+      "file": "src/app/_layout.tsx",
+      "sha256": "8f57f0bc7991d6366235993d8b4d4d2166e673ad987fde5237b3b119d6af4ed8",
+      "bytes": 4016
+    },
+    {
+      "file": "src/app/article-player.tsx",
+      "sha256": "0d18729b8a646b1e85169482d352b53860b516aa7781c3e210ac55cefc9c8ebb",
+      "bytes": 139
+    },
+    {
+      "file": "src/app/article.tsx",
+      "sha256": "02de12c046cbc1168282719f5dda31164838c16e9f7c13b4c9b4e00df54f4f7c",
+      "bytes": 2508
+    },
+    {
+      "file": "src/app/comments.tsx",
+      "sha256": "b7a0f5e7289d40bf368096567abef8135d38e8950222807e451946fc3b6db8ff",
+      "bytes": 7821
+    },
+    {
+      "file": "src/app/edition.tsx",
+      "sha256": "9ab7d0c2c5e8b84f346eab19b2179a80641ed5594410c0645f79502a844ad94c",
+      "bytes": 4569
+    },
+    {
+      "file": "src/app/episodes.tsx",
+      "sha256": "aea1c0eb8607a742ad457fa970b8393328c4bc142806a06b42111319258b2e27",
+      "bytes": 773
+    },
+    {
+      "file": "src/app/feed.tsx",
+      "sha256": "808bf9174c6310cc794559f91381254adda14477a6925e4a5e9deb3c9540cf02",
+      "bytes": 2192
+    },
+    {
+      "file": "src/app/index.tsx",
+      "sha256": "2946b53425eb52c771291c558276b16070693f4bb806fb0d4ed76540e49faa69",
+      "bytes": 15367
+    },
+    {
+      "file": "src/app/issues/[id].tsx",
+      "sha256": "40892593fb9248fa008da594e881a3166f8b1d50ad8697cdb6f47586cefce886",
+      "bytes": 8391
+    },
+    {
+      "file": "src/app/issues/index.tsx",
+      "sha256": "60ae31677a86388f7528112152eb24ad72e3bfd63fae1749574f2e807efc7c1c",
+      "bytes": 2667
+    },
+    {
+      "file": "src/app/motion-preview.tsx",
+      "sha256": "3a0b550fadb009c4c79574c24578f50d1902acd6aa87a1e6fdf2ce94416c564d",
+      "bytes": 258
+    },
+    {
+      "file": "src/app/notification-settings.tsx",
+      "sha256": "c14c024996209222daf0db418b296f8f6643c237a39ac3ea666c7f2b9e193d08",
+      "bytes": 1283
+    },
+    {
+      "file": "src/app/notifications.tsx",
+      "sha256": "f286f927eb692152c9f20856d4b8500927974b3c637625a172c47a3c36d95123",
+      "bytes": 1216
+    },
+    {
+      "file": "src/app/onboarding.tsx",
+      "sha256": "91cef48ff1f72ced88d87dc47b3c252b8dd85e89e27393ac5cd157ac6de226f0",
+      "bytes": 3855
+    },
+    {
+      "file": "src/app/player.tsx",
+      "sha256": "e19e64e8936bfd1fc3389b56182076b9a55a8dc6e9b891e7ee09b1293cca12b5",
+      "bytes": 282
+    },
+    {
+      "file": "src/app/playlist.tsx",
+      "sha256": "260b6b9edd3a8b6ad5e842a23d1dc7d800150e75b630a68fb0abadf4e28852be",
+      "bytes": 11742
+    },
+    {
+      "file": "src/app/podcast-player.tsx",
+      "sha256": "9ff804e34a2b808051af70301fc74715667d53a3a463a9e046d2868b7cc143d3",
+      "bytes": 131
+    },
+    {
+      "file": "src/app/podcasts.tsx",
+      "sha256": "8e6e9cadd6aecb529ea69bbefeb40886491563bcf73e284a03b5cbc921fd4e57",
+      "bytes": 3870
+    },
+    {
+      "file": "src/app/reading-settings.tsx",
+      "sha256": "f1044054583f3432deb75699955252bfbb0db716cbd83db0148280ba09c4ea3e",
+      "bytes": 360
+    },
+    {
+      "file": "src/app/search.tsx",
+      "sha256": "c4a9304c1a70e90bf9151f4a5493259b1631cf48a1c57ac865dd95bf3d21c630",
+      "bytes": 4103
+    },
+    {
+      "file": "src/app/settings.tsx",
+      "sha256": "b0d4da385feddab171a142c19a15f04605b54ccf336b3de99a553bfd62d848e0",
+      "bytes": 5633
+    },
+    {
+      "file": "src/app/show.tsx",
+      "sha256": "39900ff1e8f95f4495c962348ab90d0b2938699e0a8c3417d8bc9e75c92bc0a9",
+      "bytes": 2643
+    },
+    {
+      "file": "src/app/shows.tsx",
+      "sha256": "9b3ac39736513146c008e78448607d8f23f8759fc08b442b9df42cc7726f8004",
+      "bytes": 1360
+    },
+    {
+      "file": "src/app/sign-in.tsx",
+      "sha256": "e32f6f9565f977ce2767bc92908f7fe3de9221e9ba90f36e6f9e538e763e859e",
+      "bytes": 4748
+    },
+    {
+      "file": "src/app/stories/[id].tsx",
+      "sha256": "855699c56f169a7e99ef82d52c909917ace2e0cecd33e72777d2275c5b9f0bff",
+      "bytes": 920
+    },
+    {
+      "file": "src/app/topics.tsx",
+      "sha256": "d42498766eccb38086754235ecad7064f637424a44e4fcd932f608f24df6c74f",
+      "bytes": 3276
+    },
+    {
+      "file": "src/app/welcome.tsx",
+      "sha256": "b98b69d109b7781eaf90081e7b0924d796bf503af185a2e899eacf3d01bed7d5",
+      "bytes": 1396
+    },
+    {
+      "file": "src/data/audio-manifest.json",
+      "sha256": "0876ed834c994863fdd187392b4b116a422a69bdf1dcf5049ec21ede05b5de0b",
+      "bytes": 937
+    },
+    {
+      "file": "src/data/catalog.ts",
+      "sha256": "db13f60661846735d1e9bcf968a9e2510a5a8f887e08f98c2bae7b2bf460a41d",
+      "bytes": 685
+    },
+    {
+      "file": "src/data/community-art.ts",
+      "sha256": "daf0698925ad4a76b1be77aa3133b2f367d291b3f8648a309a9629a27e64d1ce",
+      "bytes": 18427
+    },
+    {
+      "file": "src/data/community-vectors.ts",
+      "sha256": "f9d33103ab36d7b40a8c0d18e3e62a5a661fdb7987a76aa0a146f3d5ba0cd4ec",
+      "bytes": 25085
+    },
+    {
+      "file": "src/data/community.ts",
+      "sha256": "06f4501c39576c437e6af7715f72c0ca25c6516b8d9f4105c876249a2262cf2f",
+      "bytes": 3611
+    },
+    {
+      "file": "src/data/design-tokens.json",
+      "sha256": "3d847c13af8693c6cc743b2f9a6bfb79ff5d45079844b097b23646aeaa8efd3b",
+      "bytes": 10001
+    },
+    {
+      "file": "src/data/edition.json",
+      "sha256": "b163eb9bc0ac9f1ddaf51756a347b6ca5f9c359540cd02df86c222490a931717",
+      "bytes": 4094
+    },
+    {
+      "file": "src/data/feed-assets.ts",
+      "sha256": "8a365d50e7755da6c52268491b68a85b9d63665a11df26c56c50f6bf571f5117",
+      "bytes": 5889
+    },
+    {
+      "file": "src/data/feed-catalog.ts",
+      "sha256": "382c72cefdb73f5fc9e43841f5bd973869e1a65c0c4b9ac1632d00aa2c7a573c",
+      "bytes": 8091
+    },
+    {
+      "file": "src/data/podcasts.ts",
+      "sha256": "0bf14316769d14044d5b3360b8de2bd56cd82e1c45565de62b91c798f53b6feb",
+      "bytes": 4017
+    },
+    {
+      "file": "src/data/vectors.ts",
+      "sha256": "b11a88dfec8548747e8e0284638cf717b7bf3ee5e7d3a34c7f1138b7dd2f46d5",
+      "bytes": 25123
+    },
+    {
+      "file": "src/domain/edition.ts",
+      "sha256": "21d02465c1ebc6545ff6edadfbe16cf1a6727ef4a31bf67e7b80eb95ff2a9958",
+      "bytes": 2405
+    },
+    {
+      "file": "src/domain/feed.ts",
+      "sha256": "8af7c27d4726f52f3c1679b1da7c4ad3a0e35d8e413cf81d47fbaf5512042424",
+      "bytes": 374
+    },
+    {
+      "file": "src/domain/player-motion.ts",
+      "sha256": "170e50319281d4cf754b8263cad54ebec11f6c72804983f2b6fd8b8c4cf19b4c",
+      "bytes": 1234
+    },
+    {
+      "file": "src/domain/podcast-playlist.ts",
+      "sha256": "84e3ab7e68268507ab7f42d53f057ff82e2b820fc9b82a10523ee82554b54980",
+      "bytes": 574
+    },
+    {
+      "file": "src/state/community.tsx",
+      "sha256": "158be970b5b34d61b9f87784b1f810a02bd8bd0ec92d8722159742e1023df38f",
+      "bytes": 5702
+    },
+    {
+      "file": "src/state/playback.tsx",
+      "sha256": "dcbb7f1fa9d9708ecb8624158087abd98413f2acaff74c9c78238120f924c406",
+      "bytes": 7973
+    },
+    {
+      "file": "src/state/preferences.tsx",
+      "sha256": "dc0bd059635d435bc0e44ea8c5ff710a13df374dca26c21d0b523c8712332ed8",
+      "bytes": 4187
+    },
+    {
+      "file": "src/ui/AppModal.tsx",
+      "sha256": "488df8d2045acb1cdfe358671e546bf27174221567149da43e214ae87e9c06f4",
+      "bytes": 467
+    },
+    {
+      "file": "src/ui/ArticleScreen.tsx",
+      "sha256": "cb38ab8fa9328b61df351139d55257b2b02fb1a6e1a8ff2feacd652b8d5b8af9",
+      "bytes": 6957
+    },
+    {
+      "file": "src/ui/CommunityParts.tsx",
+      "sha256": "23e0a4c9f03959629db1fb197d7101a9ee140eadcbf411aab235a038d587415a",
+      "bytes": 7014
+    },
+    {
+      "file": "src/ui/CoverBackdrop.tsx",
+      "sha256": "966d4d5c5d22566de1608959d73275e6f10ada243628a9fb182ce9c0f3238194",
+      "bytes": 694
+    },
+    {
+      "file": "src/ui/DesignAudioPlayer.tsx",
+      "sha256": "1dd21a7328548b63179c075652c0c7c557fe1341e32c3c53634f31e63449a054",
+      "bytes": 7552
+    },
+    {
+      "file": "src/ui/FeedDeck.tsx",
+      "sha256": "0e63eeb009fe578bff236d40b6ae643e035605e086be4359446cee2ec5b333ed",
+      "bytes": 14682
+    },
+    {
+      "file": "src/ui/FeedHeader.tsx",
+      "sha256": "29bccd1d27d737fadd138a0f1b249281bd5b6fb07d3763e288b33965dddf9963",
+      "bytes": 2028
+    },
+    {
+      "file": "src/ui/Head.tsx",
+      "sha256": "a53db585b4e2e4de8a0fce7121ca7c8d4e1834d93df8cd051e44349cb2ade280",
+      "bytes": 44
+    },
+    {
+      "file": "src/ui/Head.web.tsx",
+      "sha256": "cc26b820bfead65d5a143cf5ec6a729f07882ef073583ccdbbe034ad7a658545",
+      "bytes": 299
+    },
+    {
+      "file": "src/ui/HomeCategoryPager.tsx",
+      "sha256": "81ae9c9db5073f38693eb1de44175029c42d5f26ff88a5e7057ea9f314b36c2d",
+      "bytes": 4570
+    },
+    {
+      "file": "src/ui/Image.tsx",
+      "sha256": "755313f50d73253c67fe48bf399a265854f8e72b794678e8afeb5a4168b412ac",
+      "bytes": 1046
+    },
+    {
+      "file": "src/ui/ImageReady.tsx",
+      "sha256": "3b0219ec129aca8bcb24f158cafc65dca3af7baf5b1f4bc16cd913e8b900888d",
+      "bytes": 1546
+    },
+    {
+      "file": "src/ui/NavigationCap.tsx",
+      "sha256": "b7158b4fedeab2e46911f99717f6627fa18da0b0e83b7993cd81d987b5bba2ca",
+      "bytes": 1166
+    },
+    {
+      "file": "src/ui/PlatformPressable.android.ts",
+      "sha256": "1395e27543c192742d546213fde6984867ecb0044c0dd323dc0cacf55364fdd0",
+      "bytes": 236
+    },
+    {
+      "file": "src/ui/PlatformPressable.ts",
+      "sha256": "ebb7d7090e5a3162d72b3c53430c38aad6307c695c893dc35adab86abebea87d",
+      "bytes": 145
+    },
+    {
+      "file": "src/ui/PlaybackIcon.tsx",
+      "sha256": "15cd01189d44abbffb1995bcecb37ed7e4f168ebed0d0f57b4a9623098e25d32",
+      "bytes": 771
+    },
+    {
+      "file": "src/ui/PlayerFrame.tsx",
+      "sha256": "deaf8b51b9be58913a7f7bdf42d5dc10c6b7969f8ddb72af308cc197426d45a0",
+      "bytes": 13794
+    },
+    {
+      "file": "src/ui/PlayerMotionPreview.tsx",
+      "sha256": "d5a2308e53a267af357ec59c2b11e00c4c509e8b48f4abd145f213f2cd5d4ed8",
+      "bytes": 11046
+    },
+    {
+      "file": "src/ui/PlayerNavigator.tsx",
+      "sha256": "f6828a494e20f3a8609963ff0b823063b76045538d944d2709eb40acdc4f07fb",
+      "bytes": 1687
+    },
+    {
+      "file": "src/ui/ReadingSettings.tsx",
+      "sha256": "eda6f7e66a01bb4ae98b674061b3190ffbcd371029e6081dfacba6aae3bcff43",
+      "bytes": 9357
+    },
+    {
+      "file": "src/ui/ScreenSwap.tsx",
+      "sha256": "f793b33f28f0f1bbb874eb923811a0e3dd91ff34ea5f9a48814c9af66197a2a9",
+      "bytes": 1922
+    },
+    {
+      "file": "src/ui/Timeline.tsx",
+      "sha256": "a47b0bdda5513abe437f795c62f587823bf7f87c5fcf85c6f4592066a72d4b03",
+      "bytes": 517
+    },
+    {
+      "file": "src/ui/Timeline.web.tsx",
+      "sha256": "911bd49c979fd1f3ab6f56f31a8fea93b0458bbda12f842a5b490cd737ba88a3",
+      "bytes": 1381
+    },
+    {
+      "file": "src/ui/WelcomeLogos.tsx",
+      "sha256": "d066bac9b82c539def5ac44d5cfefc2d6d09e27ea70e4e3f9e0ab8def5f5ba99",
+      "bytes": 3101
+    },
+    {
+      "file": "src/ui/common.tsx",
+      "sha256": "b91c80fc2b076dac58ab8e60b82b92bf37382113581d83c614ce87d4cd7c6494",
+      "bytes": 6394
+    },
+    {
+      "file": "src/ui/motion.tsx",
+      "sha256": "3c5e8d3523df7874879b4c31a7543d5b48ce885ad64a271ae21f0d96dbfd1011",
+      "bytes": 13410
+    },
+    {
+      "file": "src/ui/podcast.tsx",
+      "sha256": "df2285e3efcf25fecb04ad35cbbce7067d01b9d9e6f01a87a122a623224de143",
+      "bytes": 9530
+    },
+    {
+      "file": "src/ui/usePlayerMotion.ts",
+      "sha256": "034dbcff593b1a7722e7873692150a54d3b2d2136e9bb8565d84dae16784816f",
+      "bytes": 4757
+    },
+    {
+      "file": "assets/README.md",
+      "sha256": "1b5b2c3d66aa8d3103c46f51c4473d2f4f37fdd528f6cf07eee26b2476661390",
+      "bytes": 1018
+    },
+    {
+      "file": "assets/audio/edition-024.mp3",
+      "sha256": "b1028a493245e085be59e1074c5e97e88935b425ae66fab0972626e82cdf9d3d",
+      "bytes": 1088408
+    },
+    {
+      "file": "assets/design/PlayfairDisplay-OFL.txt",
+      "sha256": "ffdcfcc83d9335ec5c0bcf7ba2b2cbfbaade71571949fd8e529f914d7045dd4c",
+      "bytes": 4542
+    },
+    {
+      "file": "assets/design/app-icon.png",
+      "sha256": "a262c7bf36694284ea1b94d4050409e9403a027855cec1adaafcef2ec6829baa",
+      "bytes": 42705
+    },
+    {
+      "file": "assets/design/city.png",
+      "sha256": "f80f2a0417308482c5524fcd5253ee4ad969171f4dda9fc031a036f87d17ff81",
+      "bytes": 2228321
+    },
+    {
+      "file": "assets/design/city.webp",
+      "sha256": "dd5bb84bde23df3ac803d6138c8d26f85b4266c654c76a4eaa8ce62e666b3dfb",
+      "bytes": 57572
+    },
+    {
+      "file": "assets/design/community/bbc-news.png",
+      "sha256": "58844b916fe81e6e923b37cef76d76acfe0443128431229ab6134fbb75570081",
+      "bytes": 41010
+    },
+    {
+      "file": "assets/design/community/beach.png",
+      "sha256": "7cd6bf375ea01b22183d22ce44b0e0497b4bf4552a8131ab645eba90da4c828c",
+      "bytes": 29304
+    },
+    {
+      "file": "assets/design/community/briefcase.png",
+      "sha256": "0479fddc03e6537da60bffc5574b16449e332f06c8f815a22013134230fdb5ce",
+      "bytes": 35832
+    },
+    {
+      "file": "assets/design/community/cbs-news.png",
+      "sha256": "a399bd2454bfa169b9f6b8eaf63336c9f96254304b37b68dabc8574c0c8cfbf4",
+      "bytes": 25026
+    },
+    {
+      "file": "assets/design/community/clock.png",
+      "sha256": "3794010e3fe1bea623264c8853fef25ad07c84ae3e2727f858500c5311ae18ed",
+      "bytes": 31868
+    },
+    {
+      "file": "assets/design/community/cnbc.png",
+      "sha256": "be50da48fa078d2cdafcdebb78299c25fc76cb70d7f410976c2e87f542f7ea42",
+      "bytes": 19607
+    },
+    {
+      "file": "assets/design/community/cnn.png",
+      "sha256": "f9cb59e5942f2b1a03f06e7e2ec126c7e4c010395f38b44b08cda5739691dc0d",
+      "bytes": 15152
+    },
+    {
+      "file": "assets/design/community/dress.png",
+      "sha256": "7d1545f4807a2f67ae31cfbc88a2506e457ac87f3a1c815b31d3a2e63cc8287a",
+      "bytes": 24854
+    },
+    {
+      "file": "assets/design/community/earth.png",
+      "sha256": "8313d1b1f84273def86846aa2595e76025dd08735681ddb69f13704f8c2c69f5",
+      "bytes": 44376
+    },
+    {
+      "file": "assets/design/community/fire.png",
+      "sha256": "f420585a5d01e1b0ee63f1afefee4c95f48bec244c73703274a6788a3555ef28",
+      "bytes": 25345
+    },
+    {
+      "file": "assets/design/community/football.png",
+      "sha256": "178a4f5007cd081aa094ff2aceeeef367b9f8cca838936caa6e740f4868cde7c",
+      "bytes": 20927
+    },
+    {
+      "file": "assets/design/community/fox-news.png",
+      "sha256": "af4af1780f8fa35fc420a49b4f1143e3b281bd4fd673f6bdf3a67e83b5f3cb85",
+      "bytes": 18703
+    },
+    {
+      "file": "assets/design/community/hand-horns.png",
+      "sha256": "2c6d0cd6bdacac7059de0c76a6dfceb1843a80f1ac74404da03c634c90875eed",
+      "bytes": 20779
+    },
+    {
+      "file": "assets/design/community/heart.png",
+      "sha256": "9fbb17aaf7688bd13018fec76e7ea5d6aea4fc76181d794e33983dad8e75e63a",
+      "bytes": 24252
+    },
+    {
+      "file": "assets/design/community/memoji-facepalm.png",
+      "sha256": "c87bfa37b69c6f426fc31d383c6b18636f3e66b0e1fc232422fd7b200923cbd9",
+      "bytes": 45189
+    },
+    {
+      "file": "assets/design/community/memoji-shushing.png",
+      "sha256": "66807d5db9ffec3d425afa6076f20a34f732ede9d3c750a55300b4052d8e7182",
+      "bytes": 1145208
+    },
+    {
+      "file": "assets/design/community/memoji-shushing.webp",
+      "sha256": "257dd901a8450edf99758680fb0ea716f91fa0958da06f240271c92d96e97571",
+      "bytes": 54588
+    },
+    {
+      "file": "assets/design/community/memoji-thinking.png",
+      "sha256": "30e8ca50eaf04f69cadc40d9a7b040cb1f902c791bf346e4a7291fa5361ea37e",
+      "bytes": 52860
+    },
+    {
+      "file": "assets/design/community/microscope.png",
+      "sha256": "1a381d73ff67aad6e1ca3aa245fb71b99b404503ef4706db49ea6edb12fcf79b",
+      "bytes": 29502
+    },
+    {
+      "file": "assets/design/community/new-york-times.png",
+      "sha256": "4da13bbf76e87c61b8cc5b2fa6988121182e09b8c8d28802cb3091e27740877d",
+      "bytes": 14183
+    },
+    {
+      "file": "assets/design/community/poultry-leg.png",
+      "sha256": "2c77b1605431c036b4349b579425e9672c11f7a3f59ff626c2f3dc0ba6af54ad",
+      "bytes": 23239
+    },
+    {
+      "file": "assets/design/community/scroll.png",
+      "sha256": "a641de8e217322baa7f922564d961da6b5dd5d99356a917af32f76cd9e32b78f",
+      "bytes": 46238
+    },
+    {
+      "file": "assets/design/community/the-guardian.png",
+      "sha256": "27459eacc032f8b4d3fab276df8b3dffc8b0c8248abdde4ac7e3504c642af1f7",
+      "bytes": 16776
+    },
+    {
+      "file": "assets/design/community/wall-street-journal.png",
+      "sha256": "ebe6787a2f66bf03ab4a05a67ce7ae8e702b65e229c20ab91e97fa46359cc858",
+      "bytes": 19806
+    },
+    {
+      "file": "assets/design/community/washington-post.png",
+      "sha256": "dbc7c97c60ede252f2c5daa87f5b45ce9cece9b6f4d48cfbba527524f1d61173",
+      "bytes": 19321
+    },
+    {
+      "file": "assets/design/cover.png",
+      "sha256": "bdd26301a0ae23262745e851072f3822c62008d39122dde962b4a65f49a0c780",
+      "bytes": 907164
+    },
+    {
+      "file": "assets/design/cover.webp",
+      "sha256": "1368687fe3a4fa10a2ff70d9c832f87ef56e768b71e967f00fe112cba64689f7",
+      "bytes": 360310
+    },
+    {
+      "file": "assets/design/music.png",
+      "sha256": "76421c5bf26f9dc4869ba782f4c92e8a749806dfdef8fd9dc9bc68abdf2b5167",
+      "bytes": 2289348
+    },
+    {
+      "file": "assets/design/music.webp",
+      "sha256": "6bd3863c3c8bf33a13d29d9571d8effdfdc89e02202f8faeb9f1243465162079",
+      "bytes": 244462
+    },
+    {
+      "file": "assets/design/podcasts/dear-hank-and-john.png",
+      "sha256": "1af8b1708868fddc1e7d1a5a919729f3a3eda7bb4aa58fda791a153369a77928",
+      "bytes": 46218
+    },
+    {
+      "file": "assets/design/podcasts/earth.png",
+      "sha256": "8313d1b1f84273def86846aa2595e76025dd08735681ddb69f13704f8c2c69f5",
+      "bytes": 44376
+    },
+    {
+      "file": "assets/design/podcasts/h3-podcast.png",
+      "sha256": "41d4e48300b8fae7347826d976b6507150ef29081b9f9cb96fc77ac8b78996f1",
+      "bytes": 31211
+    },
+    {
+      "file": "assets/design/podcasts/icons.json",
+      "sha256": "ef059c7681e2f0e29ed0b13a7912d4d2642b3631bc4048f459e01374c72b7d60",
+      "bytes": 11878
+    },
+    {
+      "file": "assets/design/podcasts/joe-rogan-experience.png",
+      "sha256": "d9d3c59c37d15ce0606b03524fedff4113d71057143000105699153a9d53af67",
+      "bytes": 58200
+    },
+    {
+      "file": "assets/design/podcasts/loudest-girl-in-the-world.png",
+      "sha256": "90aff864168d20771fa65349aeecca45722989343e2a1f089da8459162872acf",
+      "bytes": 367868
+    },
+    {
+      "file": "assets/design/podcasts/loudest-girl-in-the-world.webp",
+      "sha256": "b077ca162dd3b97524d1d58a35d4f2a835e8744c2773d253d039e20d0e5be005",
+      "bytes": 52516
+    },
+    {
+      "file": "assets/design/podcasts/new-heights.png",
+      "sha256": "a0b2e7929e0e63cc664590b4da958ee3c3cb5619a96bbdffec05296ecdfd6bbe",
+      "bytes": 1585093
+    },
+    {
+      "file": "assets/design/podcasts/new-heights.webp",
+      "sha256": "942464086f56eba53983f4296d892292f923823c6ad53a17b97f16199062c928",
+      "bytes": 83590
+    },
+    {
+      "file": "assets/design/podcasts/office-ladies.png",
+      "sha256": "211d3cc7daca1c77dd1c98f23726450fbd5f8901f3da274cdc3cbc6f702d1900",
+      "bytes": 222557
+    },
+    {
+      "file": "assets/design/podcasts/office-ladies.webp",
+      "sha256": "c4ff95dd59c375fd6e5deba72591db3fd591bb2400288b14d715fd6cbc5ef505",
+      "bytes": 35754
+    },
+    {
+      "file": "assets/design/podcasts/provenance.json",
+      "sha256": "f05a0d114f9350e9126f35571dc2341495219bd24d8251414b683d4af73b6018",
+      "bytes": 3607
+    },
+    {
+      "file": "assets/design/podcasts/stuff-you-should-know-small.png",
+      "sha256": "1885e31f6399f232f528fa0d833eaf85c8368c71f41d3a733bd23a0ea6129968",
+      "bytes": 158510
+    },
+    {
+      "file": "assets/design/podcasts/stuff-you-should-know.png",
+      "sha256": "7a915ff13af97b7f828ca75e57f9da72f4f92ab396377b97d09ddf555fa989ff",
+      "bytes": 5069034
+    },
+    {
+      "file": "assets/design/podcasts/stuff-you-should-know.webp",
+      "sha256": "79e09ce9d5992ece350de3baf789d30c52b1793f7b7979c57e706adb93d34a24",
+      "bytes": 56056
+    },
+    {
+      "file": "assets/design/podcasts/the-daily.png",
+      "sha256": "485399adcf6042217a46c6fb564382e9a66f6554db01b665ed3f0e95c4438543",
+      "bytes": 212389
+    },
+    {
+      "file": "assets/design/podcasts/the-daily.webp",
+      "sha256": "1cad403288ed775843968190208d3031f350eb0a6ce00fe4333f327c68b17363",
+      "bytes": 11992
+    },
+    {
+      "file": "assets/design/podcasts/this-american-life.png",
+      "sha256": "27fdcee3f055949800179285b88b9a873173d65d8418e6b2447446e86533842f",
+      "bytes": 66882
+    },
+    {
+      "file": "assets/design/podcasts/wall-street-journal.png",
+      "sha256": "ebe6787a2f66bf03ab4a05a67ce7ae8e702b65e229c20ab91e97fa46359cc858",
+      "bytes": 19806
+    },
+    {
+      "file": "assets/design/provenance.json",
+      "sha256": "db4784ab9b3cdbab017f375e230931a886b5c0ee8f13e7e460bbb857dda48cf5",
+      "bytes": 725
+    },
+    {
+      "file": "assets/design/seat.png",
+      "sha256": "4e95f70ec12e8a3cacae8ad298d090ac6c91a303cd75fd3645f6be6305719cb8",
+      "bytes": 303956
+    },
+    {
+      "file": "assets/design/seat.webp",
+      "sha256": "1ab756c5764e4c8e2db3cd6ae52a4f3abf95fb1d1ccde980252e3cb24ed89ab7",
+      "bytes": 36564
+    },
+    {
+      "file": "assets/feed-kit/airline-cabin.png",
+      "sha256": "054c7ec953da9cdebb5bc3d2cdf10e4e09a533ccda9c34e249d5d5ed7a79c939",
+      "bytes": 377302
+    },
+    {
+      "file": "assets/feed-kit/airline-cabin.webp",
+      "sha256": "6bf4b878f796e9a5b662684940e2092e3b3c86f2b68d15b8a52ef316194589f7",
+      "bytes": 35482
+    },
+    {
+      "file": "assets/feed-kit/airline-illustration.png",
+      "sha256": "4e95f70ec12e8a3cacae8ad298d090ac6c91a303cd75fd3645f6be6305719cb8",
+      "bytes": 303956
+    },
+    {
+      "file": "assets/feed-kit/airline-illustration.webp",
+      "sha256": "1ab756c5764e4c8e2db3cd6ae52a4f3abf95fb1d1ccde980252e3cb24ed89ab7",
+      "bytes": 36564
+    },
+    {
+      "file": "assets/feed-kit/airline-passengers.png",
+      "sha256": "d8499f6d5a467fdedfa932b67a19e98b6fa61138c37b995ce6a1e7a1e8df70e6",
+      "bytes": 441810
+    },
+    {
+      "file": "assets/feed-kit/airline-passengers.webp",
+      "sha256": "c0880b8c456892f4a9ae8943d7b794ef5400d39d2db887728fecaadeb07f82d4",
+      "bytes": 44616
+    },
+    {
+      "file": "assets/feed-kit/bbc.png",
+      "sha256": "58844b916fe81e6e923b37cef76d76acfe0443128431229ab6134fbb75570081",
+      "bytes": 41010
+    },
+    {
+      "file": "assets/feed-kit/bell.svg",
+      "sha256": "af25961984a6e471e44a0de556528493addfdcefcc80467656a7220e1a5f3384",
+      "bytes": 811
+    },
+    {
+      "file": "assets/feed-kit/bitcoin.png",
+      "sha256": "2b227985df9e6bf543f6ec4299b80b2dd1d942d5a8a9199dd403b31d31673282",
+      "bytes": 1942331
+    },
+    {
+      "file": "assets/feed-kit/bitcoin.webp",
+      "sha256": "c8d5c90b6093c729747076fed78e794e9036f4787697d6d8de7e2a11546c080d",
+      "bytes": 232134
+    },
+    {
+      "file": "assets/feed-kit/brighton.png",
+      "sha256": "9d71fe7b7537019e6a416b46ea95371581226bc841cffde20da0d3c2d016af4a",
+      "bytes": 4260
+    },
+    {
+      "file": "assets/feed-kit/bundesliga.png",
+      "sha256": "3940e2e936a35acc67e56ce87ce9d10280f7e70d761e1f5e32b0f5b774ab939c",
+      "bytes": 12630
+    },
+    {
+      "file": "assets/feed-kit/burnley.png",
+      "sha256": "9849a579f02eee0dd9d0ec27f2981a339d4146742098f1b11b38024156a2cc77",
+      "bytes": 3710
+    },
+    {
+      "file": "assets/feed-kit/clock.png",
+      "sha256": "3794010e3fe1bea623264c8853fef25ad07c84ae3e2727f858500c5311ae18ed",
+      "bytes": 31868
+    },
+    {
+      "file": "assets/feed-kit/cnbc.png",
+      "sha256": "be50da48fa078d2cdafcdebb78299c25fc76cb70d7f410976c2e87f542f7ea42",
+      "bytes": 19607
+    },
+    {
+      "file": "assets/feed-kit/cnn.png",
+      "sha256": "f9cb59e5942f2b1a03f06e7e2ec126c7e4c010395f38b44b08cda5739691dc0d",
+      "bytes": 15152
+    },
+    {
+      "file": "assets/feed-kit/coindesk.png",
+      "sha256": "d722ec3032742ced8afd806e14e330596375a69d9666f73ae62a9fb84bf8a3ab",
+      "bytes": 14254
+    },
+    {
+      "file": "assets/feed-kit/desert-house.png",
+      "sha256": "c2c464eac0197a9917799c8103ebc092a0c3b70a76628cb31670e7186d7967e0",
+      "bytes": 2321305
+    },
+    {
+      "file": "assets/feed-kit/desert-house.webp",
+      "sha256": "f8b2258b60eab781a5a15cca350ba223173b1c4eea371427886fe25a38abb334",
+      "bytes": 95576
+    },
+    {
+      "file": "assets/feed-kit/earth.png",
+      "sha256": "8313d1b1f84273def86846aa2595e76025dd08735681ddb69f13704f8c2c69f5",
+      "bytes": 44376
+    },
+    {
+      "file": "assets/feed-kit/fire.png",
+      "sha256": "f420585a5d01e1b0ee63f1afefee4c95f48bec244c73703274a6788a3555ef28",
+      "bytes": 25345
+    },
+    {
+      "file": "assets/feed-kit/football-stadium.png",
+      "sha256": "cef69a53940ae421abdbf0c8c1090f5d34c35b4de18143b4b67df942468a718d",
+      "bytes": 591028
+    },
+    {
+      "file": "assets/feed-kit/football-stadium.webp",
+      "sha256": "7ed51b61d52b5475faa63fecc493a7e454406b7403a07e989b7f36085f40d0ea",
+      "bytes": 84782
+    },
+    {
+      "file": "assets/feed-kit/football-supporters.png",
+      "sha256": "769abd6e3925393984293c8d821ae2a3982f5237fb525536737b31ee6e390746",
+      "bytes": 1657115
+    },
+    {
+      "file": "assets/feed-kit/football-supporters.webp",
+      "sha256": "864740f3f93b483a13d663d8510126c176adf29ea02f731f8a025a19b57eba47",
+      "bytes": 220990
+    },
+    {
+      "file": "assets/feed-kit/football.png",
+      "sha256": "178a4f5007cd081aa094ff2aceeeef367b9f8cca838936caa6e740f4868cde7c",
+      "bytes": 20927
+    },
+    {
+      "file": "assets/feed-kit/guardian.png",
+      "sha256": "27459eacc032f8b4d3fab276df8b3dffc8b0c8248abdde4ac7e3504c642af1f7",
+      "bytes": 16776
+    },
+    {
+      "file": "assets/feed-kit/hands-and-flowers.png",
+      "sha256": "572d35b7bd298af01b222ec3dcf2f46b6db8b8f7500cfba66bded58befa13845",
+      "bytes": 1696787
+    },
+    {
+      "file": "assets/feed-kit/hands-and-flowers.webp",
+      "sha256": "5eec5e7b37f98c30f5a7eb02b082d36cfc4caa4dcb3a6f975dc0e63dbc3ab766",
+      "bytes": 60142
+    },
+    {
+      "file": "assets/feed-kit/list.svg",
+      "sha256": "19871572b41d25d096d49d85ba3c068afd7307aa696cd4f019cce91d5c1ecb0b",
+      "bytes": 485
+    },
+    {
+      "file": "assets/feed-kit/luton-town.png",
+      "sha256": "00a3f8fe72191c3b69ec66bb6e8d1897d7e3ad0fb4bf0947e97a9bf125e0be1a",
+      "bytes": 4759
+    },
+    {
+      "file": "assets/feed-kit/man-city.png",
+      "sha256": "87e03a40dae69ee42240938bca278299338ed25c55591f3e43a7b214d0240912",
+      "bytes": 5493
+    },
+    {
+      "file": "assets/feed-kit/mlb.png",
+      "sha256": "27949e05a12382ef0f242703a18a675ad8c82cec884a20c966325832f5f781d0",
+      "bytes": 24384
+    },
+    {
+      "file": "assets/feed-kit/mls.png",
+      "sha256": "e420400dc27f61c0d97c97850c390e1b4cc423ac102c23eb9d25336acf40d147",
+      "bytes": 14747
+    },
+    {
+      "file": "assets/feed-kit/newcastle.png",
+      "sha256": "df3ddef7555b43950055148893414a7bd04d9de650ac0e222820d921c7e96ce5",
+      "bytes": 5166
+    },
+    {
+      "file": "assets/feed-kit/painting.png",
+      "sha256": "f80f2a0417308482c5524fcd5253ee4ad969171f4dda9fc031a036f87d17ff81",
+      "bytes": 2228321
+    },
+    {
+      "file": "assets/feed-kit/painting.webp",
+      "sha256": "dd5bb84bde23df3ac803d6138c8d26f85b4266c654c76a4eaa8ce62e666b3dfb",
+      "bytes": 57572
+    },
+    {
+      "file": "assets/feed-kit/plane-moon.png",
+      "sha256": "d3213ff59608be18b9e7ab43ded0681fec0b783a5c6d0b56f0a3afd82000c5ef",
+      "bytes": 166374
+    },
+    {
+      "file": "assets/feed-kit/plane-moon.webp",
+      "sha256": "b03b96816bf00dbe15012288b3db1cf4a5dca2e2d1b83cf5b0c1ec13114bfd10",
+      "bytes": 8686
+    },
+    {
+      "file": "assets/feed-kit/plane-window.png",
+      "sha256": "5b8ed1f3bce0cda6059bc942bb5a5190a2359cfd95bb54ea3f877d8672aee3e7",
+      "bytes": 192571
+    },
+    {
+      "file": "assets/feed-kit/plane-window.webp",
+      "sha256": "7de8cb0ad102e96b77d7c54db5d8d8b393d4fcccbd23f213c6e9c40cb330596c",
+      "bytes": 10910
+    },
+    {
+      "file": "assets/feed-kit/poolside-hat.png",
+      "sha256": "76421c5bf26f9dc4869ba782f4c92e8a749806dfdef8fd9dc9bc68abdf2b5167",
+      "bytes": 2289348
+    },
+    {
+      "file": "assets/feed-kit/poolside-hat.webp",
+      "sha256": "6bd3863c3c8bf33a13d29d9571d8effdfdc89e02202f8faeb9f1243465162079",
+      "bytes": 244462
+    },
+    {
+      "file": "assets/feed-kit/premier-league.png",
+      "sha256": "82eb1c450da943e79461076fc8debd4dd21c1f032e8c1ee164080285f99d60bc",
+      "bytes": 106965
+    },
+    {
+      "file": "assets/feed-kit/premier-league.webp",
+      "sha256": "79c0136273b3596a82b3e0b7b01b547741965b7680694bebe6364e51ef1f846d",
+      "bytes": 16330
+    },
+    {
+      "file": "assets/feed-kit/record-player.png",
+      "sha256": "7858b7fdfe6fc0347fe072209c5149780260cdd0325255157738aae976946eed",
+      "bytes": 531701
+    },
+    {
+      "file": "assets/feed-kit/record-player.webp",
+      "sha256": "0bc4811e26682cff5f369a51eb96e7e997f61e8bc85f213ee74f8c0f92d39d1d",
+      "bytes": 36918
+    },
+    {
+      "file": "assets/feed-kit/roses.png",
+      "sha256": "40f9b713da8893dcbbaa9d430e832b6f1a168c33975eecaad5e1050b895cec42",
+      "bytes": 3035794
+    },
+    {
+      "file": "assets/feed-kit/roses.webp",
+      "sha256": "be078e28afd30f1767a34cb0e7a3fdbda98cc0a9b2a7fe67d72f7f89c239e685",
+      "bytes": 83334
+    },
+    {
+      "file": "assets/feed-kit/search.svg",
+      "sha256": "d04747aa09f5e2e23bb448817e118688b88e0e10de9c035fbebc39c18a5fcece",
+      "bytes": 553
+    },
+    {
+      "file": "assets/feed-kit/silhouette-portrait.png",
+      "sha256": "221f6d8cb873fb1b3c7daf907e6e663baae2b6fdae67d423c87d1e55af31f4ca",
+      "bytes": 203762
+    },
+    {
+      "file": "assets/feed-kit/silhouette-portrait.webp",
+      "sha256": "3c6e7fa252a3dd65b9829fdc065d4726fbd9d90e6c754c8822933d227db91cba",
+      "bytes": 12828
+    },
+    {
+      "file": "assets/feed-kit/sources.json",
+      "sha256": "ea88b30d5c1cab4e924a9d81957e09742b93ebfb7d5ff2242241cde94cf30ab0",
+      "bytes": 19490
+    },
+    {
+      "file": "assets/feed-kit/sports-car.png",
+      "sha256": "945f998bf95a3f4f05938ff2318e4d5a6a0e6573e220818b3dee17110a938295",
+      "bytes": 1559866
+    },
+    {
+      "file": "assets/feed-kit/sports-car.webp",
+      "sha256": "36ec2e33ab9251d3824d4ffa142aa66ea6eb20a73560d19779c734a78bbb1a5f",
+      "bytes": 148250
+    },
+    {
+      "file": "assets/feed-kit/statue-of-liberty.png",
+      "sha256": "622d6a50d257bbe2592903957725f6264549305cd495644ae33172be35668534",
+      "bytes": 135815
+    },
+    {
+      "file": "assets/feed-kit/statue-of-liberty.webp",
+      "sha256": "50150e4dfed4863f6b8a05c290f08c1d48175b5061c3a525a79d3527b3fbfe7d",
+      "bytes": 8276
+    },
+    {
+      "file": "assets/feed-kit/tesla.png",
+      "sha256": "8eb6429cbf5a846356afaf51c283392946d6bb6cfd660dec6f4a7056f58ff238",
+      "bytes": 797874
+    },
+    {
+      "file": "assets/feed-kit/tesla.webp",
+      "sha256": "1065c34da23ac5df9e529500540d6061c46014642bde49192f243c5f8f17c4f9",
+      "bytes": 56900
+    },
+    {
+      "file": "assets/feed-kit/tottenham.png",
+      "sha256": "6c5caafe47d5a00aea63ce90b6feaf06ee81614705b99740bb91ad3b31fe6a58",
+      "bytes": 2477
+    },
+    {
+      "file": "assets/feed-kit/tuning.svg",
+      "sha256": "16a45b37d70c9988e1f9fb455dcc19f89e542e4540c7e27770665be821014b83",
+      "bytes": 1124
+    },
+    {
+      "file": "assets/feed-kit/wall-street-journal.png",
+      "sha256": "ebe6787a2f66bf03ab4a05a67ce7ae8e702b65e229c20ab91e97fa46359cc858",
+      "bytes": 19806
+    },
+    {
+      "file": "assets/figma-article/bitcoin.png",
+      "sha256": "2b227985df9e6bf543f6ec4299b80b2dd1d942d5a8a9199dd403b31d31673282",
+      "bytes": 1942331
+    },
+    {
+      "file": "assets/figma-article/chatgpt.png",
+      "sha256": "fd3d3afac31a2e165ef80f179e87b2cbafcf9be374efebb0dcbee6700ae6802e",
+      "bytes": 994203
+    },
+    {
+      "file": "assets/figma-article/chatgpt.webp",
+      "sha256": "0d1ca15b28aaf31f8aaaaf24f774482c13dd6fb83d64ea58fa09f0bae23679a6",
+      "bytes": 128208
+    },
+    {
+      "file": "assets/figma-article/cnn.png",
+      "sha256": "f9cb59e5942f2b1a03f06e7e2ec126c7e4c010395f38b44b08cda5739691dc0d",
+      "bytes": 15152
+    },
+    {
+      "file": "assets/figma-article/comments.svg",
+      "sha256": "ab4775cc0f7d0f4584667b382927852f1bd69bfe8cc9ddd3fb7ffb454831d7f8",
+      "bytes": 1295
+    },
+    {
+      "file": "assets/figma-article/desert-road.png",
+      "sha256": "369a8c9e781853a49e4d473f4688fa63fff84cf3ffefd1d7234feee4753041e9",
+      "bytes": 2325360
+    },
+    {
+      "file": "assets/figma-article/desert-road.webp",
+      "sha256": "533ea9ff93ac1c62d43232eb8920264919e43cbb2d794e0ec962de164938a1f6",
+      "bytes": 328378
+    },
+    {
+      "file": "assets/figma-article/forward.svg",
+      "sha256": "defeef6b8854114413e1eb2f3f6d3d161ddee41edcf0b151f0f72370898a2e1f",
+      "bytes": 881
+    },
+    {
+      "file": "assets/figma-article/glass-bottle.png",
+      "sha256": "3dd5cdb7724fc8a66a4d38d1dbec5ff76b235c0bc60a99974a53721b82eec497",
+      "bytes": 684473
+    },
+    {
+      "file": "assets/figma-article/glass-bottle.webp",
+      "sha256": "ce08e3aabf4af8233e8b993a9a633d3d69b241a13859d2c9a22f2d35d599240f",
+      "bytes": 30430
+    },
+    {
+      "file": "assets/figma-article/library.svg",
+      "sha256": "d57b16ac87c1654fb8829bebfe0335275b048bac78409c9f039a74f9b8e50b4a",
+      "bytes": 1362
+    },
+    {
+      "file": "assets/figma-article/play.svg",
+      "sha256": "3e2f359c863d5647aa7115e92e81b246de8dee818e7de8d5bca2d968ed9ba445",
+      "bytes": 675
+    },
+    {
+      "file": "assets/figma-article/profile.png",
+      "sha256": "66807d5db9ffec3d425afa6076f20a34f732ede9d3c750a55300b4052d8e7182",
+      "bytes": 1145208
+    },
+    {
+      "file": "assets/figma-article/profile.webp",
+      "sha256": "257dd901a8450edf99758680fb0ea716f91fa0958da06f240271c92d96e97571",
+      "bytes": 54588
+    },
+    {
+      "file": "assets/figma-article/repeat.svg",
+      "sha256": "a2021c448d34f50d1186b9d025a304bb0984145488c38b4454d52f23586e9ec9",
+      "bytes": 2234
+    },
+    {
+      "file": "assets/figma-article/rewind.svg",
+      "sha256": "827292ad04877e41a2ebafc5137701287f633cbc76048bead7cfe90f880bfb34",
+      "bytes": 878
+    },
+    {
+      "file": "assets/figma-article/roses.png",
+      "sha256": "40f9b713da8893dcbbaa9d430e832b6f1a168c33975eecaad5e1050b895cec42",
+      "bytes": 3035794
+    },
+    {
+      "file": "assets/figma-article/washington-post-paper.png",
+      "sha256": "c0e368fa9d1b7278c9cfabba05f903bbdd06277e4105b0438db4447f2c0e1bf0",
+      "bytes": 111771
+    },
+    {
+      "file": "assets/figma-article/washington-post-paper.webp",
+      "sha256": "6685eab744fd64a2b177fc94cc2d4544d691f926131240e0fb36d0826216cecc",
+      "bytes": 12198
+    },
+    {
+      "file": "assets/fonts/Editorial-500.ttf",
+      "sha256": "734b28381e4f257839fa9a9e82cd839bd65055a4998761c04393d0ed074e2d61",
+      "bytes": 14131976
+    },
+    {
+      "file": "assets/fonts/NotoSerifKR-OFL.txt",
+      "sha256": "64538aaa923b7e75559725ecf64eff7b18f623857b8e6d31a7347743ab27e907",
+      "bytes": 4444
+    },
+    {
+      "file": "assets/fonts/Pretendard-400.ttf",
+      "sha256": "767545a14fe5f6fa75efd12e56f2e00e32a23a7671c269380cdeaedec6ab93ac",
+      "bytes": 3122052
+    },
+    {
+      "file": "assets/fonts/Pretendard-500.ttf",
+      "sha256": "0d78d609ea6e4591f6c8b4069003e27cc048e10e1d7c3ab751a341c68b0695b7",
+      "bytes": 3124328
+    },
+    {
+      "file": "assets/fonts/Pretendard-600.ttf",
+      "sha256": "1a56b07795fea917ce20118106bc0c828e12dc268a6c6e5a79d117fd02a6cd04",
+      "bytes": 3122912
+    },
+    {
+      "file": "assets/fonts/Pretendard-OFL.txt",
+      "sha256": "82e9c8a4b203261f10ddba1296422d64914ff3d4b7bd8a12896d03f0f088d70a",
+      "bytes": 4816
+    },
+    {
+      "file": "app.json",
+      "sha256": "bec3d09daa65287768f5f0269f7db86538ca1d5e347a131af3aec75de4bd33f2",
+      "bytes": 956
+    },
+    {
+      "file": "package.json",
+      "sha256": "66b794517177e0022a0ff38843b7df4634a54ab294faf708b24de421c395ebe3",
+      "bytes": 1995
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "801df0360d70141fe373bbbdf4c32c5e1b1a7cda7f94046ff088c8a31582e877",
+      "bytes": 461774
+    },
+    {
+      "file": "tsconfig.json",
+      "sha256": "ae2fa62208f08ba11469bf958d619627715794bf424eb275251c842590fe393d",
+      "bytes": 186
+    },
+    {
+      "file": "src/ui/FeedBuildingPlaceholder.tsx",
+      "sha256": "c4d8cddfa89532711ea27e5fdbf942babc7fdbdeb2bc6669b8efe8057d680919",
+      "bytes": 2814
+    },
+    {
+      "file": "src/ui/FeedBuildingScreen.tsx",
+      "sha256": "3a063ee70573521b2bbe2f4cab8f670a6fa09b42273318e1b207b1a1f0d21b60",
+      "bytes": 2990
+    }
+  ]
+}

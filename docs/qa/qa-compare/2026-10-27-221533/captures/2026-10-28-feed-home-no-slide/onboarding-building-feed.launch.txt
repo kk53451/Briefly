@@ -1,0 +1,7 @@
+Starting: Intent { act=android.intent.action.VIEW dat=briefly-preview:///onboarding?step=building&preview=true pkg=com.briefly.preview }
+Status: ok
+LaunchState: COLD
+Activity: com.briefly.preview/.MainActivity
+TotalTime: 388
+WaitTime: 662
+Complete

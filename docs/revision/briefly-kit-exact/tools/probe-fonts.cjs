@@ -1,0 +1,4 @@
+// Diagnostic only. Explicitly requested Mimikyu PNG measurement, with unchanged baseline defaults.
+const {chromium}=require('C:/Users/PC/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');const fs=require('fs'),path=require('path');
+const root=path.resolve(__dirname,'..');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:375,height:812},deviceScaleFactor:1});await p.emulateMedia({reducedMotion:'reduce'});for(const offset of [-150,-100,-75,-50,-25,0,25]){await p.goto('http://127.0.0.1:8773/app.html?screen=player&theme=light&fontProbe='+offset,{waitUntil:'networkidle'});await p.waitForSelector('body[data-ready="true"]');await p.screenshot({path:path.join(root,'screenshots','font-probe-'+offset+'.png'),fullPage:true});}await b.close();console.log('Seven font-axis diagnostic captures saved.');})().catch(e=>{console.error(e);process.exit(1)});

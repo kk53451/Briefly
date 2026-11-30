@@ -1,0 +1,25 @@
+{
+  "screen": "article-audio-player",
+  "route": "/article-player",
+  "actual": "article-audio-player.png",
+  "capturedAt": "2026-10-27T13:18:26.355Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "90044ede0218b753ac956eb3538ab2684fba721cd62a288bfe7abe8249b3ae56",
+  "raw": true,
+  "notes": [
+    "Fresh native screenshot; sample content; current preferences preserved.",
+    "Deep-link entry, initial scroll state; article related route explicitly selects related content."
+  ]
+}

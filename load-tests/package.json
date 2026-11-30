@@ -1,0 +1,6 @@
+{
+  "name": "briefly-load-tests",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test workload.test.js" }
+}

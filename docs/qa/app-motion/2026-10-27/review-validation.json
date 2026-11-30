@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-10-27T06:17:55.127Z",
+  "results": [
+    {
+      "width": 1360,
+      "videos": [
+        {
+          "duration": 29.339756,
+          "width": 1080,
+          "height": 2220
+        },
+        {
+          "duration": 18.788067,
+          "width": 1080,
+          "height": 2220
+        }
+      ],
+      "imagesDecoded": 20,
+      "liveExpoFeed": true,
+      "heightControls": true,
+      "horizontalOverflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "videos": [
+        {
+          "duration": 29.339756,
+          "width": 1080,
+          "height": 2220
+        },
+        {
+          "duration": 18.788067,
+          "width": 1080,
+          "height": 2220
+        }
+      ],
+      "imagesDecoded": 20,
+      "liveExpoFeed": true,
+      "heightControls": true,
+      "horizontalOverflow": false,
+      "pageErrors": []
+    }
+  ],
+  "missingLocalFiles": [],
+  "initialCheckCorrection": "Scroll lazy comparison images into view before checking decode"
+}

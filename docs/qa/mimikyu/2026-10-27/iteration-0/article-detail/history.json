@@ -1,0 +1,38 @@
+[
+  {
+    "iteration": 0,
+    "overall_match": 57.6,
+    "bg_match": null,
+    "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-detail\\v0_diff_heatmap.png",
+    "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-detail\\v0_diff_overlay.png",
+    "regions": {
+      "top-left": 88.0,
+      "top-center": 77.9,
+      "top-right": 89.0,
+      "mid-left": 24.9,
+      "mid-center": 12.4,
+      "mid-right": 25.7,
+      "bot-left": 69.5,
+      "bot-center": 59.2,
+      "bot-right": 72.2
+    }
+  },
+  {
+    "iteration": 0,
+    "overall_match": 57.2,
+    "bg_match": null,
+    "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-detail\\v0_diff_heatmap.png",
+    "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-detail\\v0_diff_overlay.png",
+    "regions": {
+      "top-left": 87.0,
+      "top-center": 77.9,
+      "top-right": 88.0,
+      "mid-left": 24.9,
+      "mid-center": 12.4,
+      "mid-right": 25.7,
+      "bot-left": 68.4,
+      "bot-center": 59.2,
+      "bot-right": 71.2
+    }
+  }
+]

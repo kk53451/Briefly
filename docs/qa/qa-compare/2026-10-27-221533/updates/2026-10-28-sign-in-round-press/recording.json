@@ -1,0 +1,9 @@
+{
+  "recordedAt": "2026-10-28T14:33:25.736Z",
+  "route": "/sign-in?preview=motion",
+  "apkSha256": "cdb1cb1b5b8913f5d552acc8621db577cc9bfa2631dbdc1cd6e106fbe13ceca8",
+  "previewOnly": true,
+  "noCredentialsEntered": true,
+  "homeReached": true,
+  "buttonBounds": "[53,1520][1028,1646]"
+}

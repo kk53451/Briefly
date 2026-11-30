@@ -1,0 +1,25 @@
+{
+  "builtAt": "2026-10-27T03:31:38.841Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\card-return20261027\\briefly-feed-card-return-release.apk",
+  "sha256": "231797ee0b2020497e2910bae00ddda565c4e33368c904e96a8f9257d572147c",
+  "bytes": 83858559,
+  "sourceFingerprint": "fb7ec19ed8454ef77a754099b6d7b7295b3ec1059196edc8eae95311a92b6fdc",
+  "changed": [
+    "src/ui/FeedDeck.tsx"
+  ],
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 51s",
+  "sourceCopyVerifiedAfterBuild": true,
+  "installed": {
+    "verifiedAt": "2026-10-27T03:31:46.663Z",
+    "packagePath": "/data/app/com.briefly.preview-oXncV-mBadulx9bN1Bfehw==/base.apk",
+    "sha256": "231797ee0b2020497e2910bae00ddda565c4e33368c904e96a8f9257d572147c",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0"
+  }
+}

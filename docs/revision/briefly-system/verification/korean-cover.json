@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "A_logo_paths_unchanged": true,
+  "cover": "covers/edition-024/cover.png",
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "typography": "outlined Korean title 500 / metadata 400",
+  "screenCaptureCheck": "16 light/dark routes load without errors"
+}

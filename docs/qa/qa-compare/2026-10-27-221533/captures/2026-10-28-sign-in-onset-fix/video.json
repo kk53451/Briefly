@@ -1,0 +1,18 @@
+{
+  "actual": "captures/2026-10-28-sign-in-onset-fix/note9-sign-in-onset-fix.mp4",
+  "recordedAt": "2026-10-28T13:24:17.927Z",
+  "route": "/sign-in?preview=motion",
+  "previewOnly": true,
+  "noCredentialsEntered": true,
+  "noProfileCreated": true,
+  "durationSeconds": 6.045244,
+  "width": 1080,
+  "height": 2220,
+  "nb_frames": "150",
+  "bytes": 1126590,
+  "sha256": "65beca116e8e14c9402de0dfe860f7a0c80174afbae45623cf4c019bc42e87be",
+  "apkSha256": "e56928fc8e13684f343633f578ab2f577bf8ac071057c46e7d20ca1f743218c4",
+  "localRaw": "C:\\BrieflyReleaseEvidence\\sign-in-onset-fix-20261028/note9-onset-raw.mp4",
+  "allSourceFramesAndTimestampsRetained": true,
+  "note": "New Note9 recording after login onset fix. Stream-copy remux; no frame-rate reduction. Visual preview only; authentication is not connected."
+}

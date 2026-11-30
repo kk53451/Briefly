@@ -1,0 +1,194 @@
+{
+  "verifiedAt": "2026-10-28T08:20:37.895Z",
+  "dpr": 2.625,
+  "cardHeightDp": {
+    "before": 48,
+    "after": 54
+  },
+  "cardWidthPx": 996,
+  "cardWidthDp": 379.42857142857144,
+  "firstCardTopPx": 646,
+  "rows": [
+    {
+      "label": "비즈니스",
+      "before": [
+        42,
+        646,
+        1038,
+        772
+      ],
+      "after": [
+        42,
+        646,
+        1038,
+        788
+      ]
+    },
+    {
+      "label": "엔터테인먼트",
+      "before": [
+        42,
+        793,
+        1038,
+        919
+      ],
+      "after": [
+        42,
+        809,
+        1038,
+        950
+      ]
+    },
+    {
+      "label": "스포츠",
+      "before": [
+        42,
+        940,
+        1038,
+        1066
+      ],
+      "after": [
+        42,
+        972,
+        1038,
+        1114
+      ]
+    },
+    {
+      "label": "과학",
+      "before": [
+        42,
+        1087,
+        1038,
+        1213
+      ],
+      "after": [
+        42,
+        1134,
+        1038,
+        1276
+      ]
+    },
+    {
+      "label": "건강",
+      "before": [
+        42,
+        1234,
+        1038,
+        1360
+      ],
+      "after": [
+        42,
+        1297,
+        1038,
+        1439
+      ]
+    },
+    {
+      "label": "요리",
+      "before": [
+        42,
+        1381,
+        1038,
+        1507
+      ],
+      "after": [
+        42,
+        1460,
+        1038,
+        1601
+      ]
+    },
+    {
+      "label": "패션",
+      "before": [
+        42,
+        1528,
+        1038,
+        1654
+      ],
+      "after": [
+        42,
+        1623,
+        1038,
+        1765
+      ]
+    }
+  ],
+  "gapsPx": [
+    21,
+    22,
+    20,
+    21,
+    21,
+    22
+  ],
+  "fixedBounds": [
+    {
+      "label": "이전 화면",
+      "before": "[21,74][126,189]",
+      "after": "[21,74][126,189]"
+    },
+    {
+      "label": "관심 주제 검색",
+      "before": "[44,480][1036,596]",
+      "after": "[44,480][1036,596]"
+    },
+    {
+      "label": "계속",
+      "before": "[42,1947][1038,2073]",
+      "after": "[42,1947][1038,2073]"
+    },
+    {
+      "label": "제목",
+      "before": "[42,221][1038,448]",
+      "after": "[42,221][1038,448]"
+    }
+  ],
+  "pixelComparison": [
+    {
+      "region": "header-title-search",
+      "rectangle": {
+        "left": 0,
+        "top": 63,
+        "width": 1080,
+        "height": 541
+      },
+      "changedPixels": 0,
+      "totalPixels": 584280
+    },
+    {
+      "region": "fixed-footer-and-Android-navigation",
+      "rectangle": {
+        "left": 0,
+        "top": 1926,
+        "width": 1080,
+        "height": 294
+      },
+      "changedPixels": 0,
+      "totalPixels": 317520
+    }
+  ],
+  "selectedTopics": [
+    "비즈니스",
+    "엔터테인먼트"
+  ],
+  "lastItemReachable": {
+    "label": "라이프",
+    "bounds": [
+      42,
+      1743,
+      1038,
+      1884
+    ],
+    "continueButton": [
+      42,
+      1947,
+      1038,
+      2073
+    ],
+    "evidence": "scroll-bottom.xml"
+  },
+  "restoredTop": true,
+  "scope": "Only requested interests state. Excludes time-varying OS status bar and changed list area; no whole-screen match score."
+}

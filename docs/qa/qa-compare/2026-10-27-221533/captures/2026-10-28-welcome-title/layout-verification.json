@@ -1,0 +1,59 @@
+{
+  "pixels": [
+    1080,
+    2220
+  ],
+  "textAndButtonBounds": [
+    {
+      "text": "좋은 아침이에요!",
+      "before": "[0,207][1080,291]",
+      "after": "[0,207][1080,291]",
+      "unchanged": true
+    },
+    {
+      "text": "손끝에서 만나는\n세상의 모든 소식.",
+      "before": "[158,1257][922,1425]",
+      "after": "[158,1257][922,1425]",
+      "unchanged": true
+    },
+    {
+      "text": "수백 개의 매거진과\n주요 언론사의 이야기를 만나보세요.",
+      "before": "[158,1456][922,1582]",
+      "after": "[158,1456][922,1582]",
+      "unchanged": true
+    },
+    {
+      "text": "시작하기",
+      "before": "[53,1730][1028,1877]",
+      "after": "[53,1730][1028,1877]",
+      "unchanged": true
+    },
+    {
+      "text": "시작하기",
+      "before": "[425,1772][571,1835]",
+      "after": "[425,1772][571,1835]",
+      "unchanged": true
+    }
+  ],
+  "headlineBrightPixelsBefore": 11272,
+  "headlineBrightPixelsAfter": 16073,
+  "headlineInkIncreasePercent": 42.59,
+  "outsideHeadlineAppAreaChangedPixels": 0,
+  "differenceRegions": [
+    {
+      "region": "aboveHeadline",
+      "changedPixels": 0,
+      "bounds": null
+    },
+    {
+      "region": "belowHeadline",
+      "changedPixels": 0,
+      "bounds": null
+    },
+    {
+      "region": "bottomSystemNavigation",
+      "changedPixels": 0,
+      "bounds": null
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "format": "WebP",
+  "quality": 88,
+  "alpha": "lossless for transparent sources",
+  "originalBytes": 40171978,
+  "runtimeBytes": 3041958,
+  "originalPixels": 51183726,
+  "runtimePixels": 22648766,
+  "assets": [
+    {
+      "source": "assets/figma-article/chatgpt.png",
+      "runtime": "assets/figma-article/chatgpt.webp",
+      "originalBytes": 994203,
+      "runtimeBytes": 128208,
+      "originalWidth": 1200,
+      "originalHeight": 675,
+      "runtimeWidth": 1200,
+      "runtimeHeight": 675,
+      "alpha": false,
+      "sourceSha256": "fd3d3afac31a2e165ef80f179e87b2cbafcf9be374efebb0dcbee6700ae6802e",
+      "uses": [
+        "src/app/article.tsx",
+        "src/app/_layout.tsx",
+        "src/ui/DesignAudioPlayer.tsx"
+      ]
+    },
+    {
+      "source": "assets/figma-article/washington-post-paper.png",
+      "runtime": "assets/figma-article/washington-post-paper.webp",
+      "originalBytes": 111771,
+      "runtimeBytes": 12198,
+      "originalWidth": 320,
+      "originalHeight": 320,
+      "runtimeWidth": 320,
+      "runtimeHeight": 320,
+      "alpha": false,
+      "sourceSha256": "c0e368fa9d1b7278c9cfabba05f903bbdd06277e4105b0438db4447f2c0e1bf0",
+      "uses": [
+        "src/app/article.tsx"
+      ]
+    },
+    {
+      "source": "assets/figma-article/glass-bottle.png",
+      "runtime": "assets/figma-article/glass-bottle.webp",
+      "originalBytes": 684473,
+      "runtimeBytes": 30430,
+      "originalWidth": 1500,
+      "originalHeight": 1000,
+      "runtimeWidth": 1200,
+      "runtimeHeight": 800,
+      "alpha": false,
+      "sourceSha256": "3dd5cdb7724fc8a66a4d38d1dbec5ff76b235c0bc60a99974a53721b82eec497",
+      "uses": [
+        "src/app/article.tsx"
+      ]
+    },
+    {
+      "source": "assets/figma-article/desert-road.png",
+      "runtime": "assets/figma-article/desert-road.webp",
+      "originalBytes": 2325360,
+      "runtimeBytes": 328378,
+      "originalWidth": 1200,
+      "originalHeight": 1500,
+      "runtimeWidth": 1200,
+      "runtimeHeight": 1500,
+      "alpha": false,
+      "sourceSha256": "369a8c9e781853a49e4d473f4688fa63fff84cf3ffefd1d7234feee4753041e9",
+      "uses": [
+        "src/app/article.tsx"
+      ]
+    },
+    {
+      "source": "assets/design/cover.png",
+      "runtime": "assets/design/cover.webp",
+      "originalBytes": 907164,
+      "runtimeBytes": 360310,
+      "originalWidth": 1024,
+      "originalHeight": 1024,
+      "runtimeWidth": 1024,
+      "runtimeHeight": 1024,
+      "alpha": true,
+      "sourceSha256": "bdd26301a0ae23262745e851072f3822c62008d39122dde962b4a65f49a0c780",
+      "uses": [
+        "src/data/catalog.ts"
+      ]
+    },
+    {
+      "source": "assets/design/seat.png",
+      "runtime": "assets/design/seat.webp",
+      "originalBytes": 303956,
+      "runtimeBytes": 36564,
+      "originalWidth": 574,
+      "originalHeight": 382,
+      "runtimeWidth": 574,
+      "runtimeHeight": 382,
+      "alpha": false,
+      "sourceSha256": "4e95f70ec12e8a3cacae8ad298d090ac6c91a303cd75fd3645f6be6305719cb8",
+      "uses": [
+        "src/data/catalog.ts"
+      ]
+    },
+    {
+      "source": "assets/design/music.png",
+      "runtime": "assets/design/music.webp",
+      "originalBytes": 2289348,
+      "runtimeBytes": 244462,
+      "originalWidth": 1400,
+      "originalHeight": 932,
+      "runtimeWidth": 1200,
+      "runtimeHeight": 799,
+      "alpha": false,
+      "sourceSha256": "76421c5bf26f9dc4869ba782f4c92e8a749806dfdef8fd9dc9bc68abdf2b5167",
+      "uses": [
+        "src/data/catalog.ts"
+      ]
+    },
+    {
+      "source": "assets/design/city.png",
+      "runtime": "assets/design/city.webp",
+      "originalBytes": 2228321,
+      "runtimeBytes": 57572,
+      "originalWidth": 2250,
+      "originalHeight": 1500,
+      "runtimeWidth": 1200,
+      "runtimeHeight": 800,
+      "alpha": false,
+      "sourceSha256": "f80f2a0417308482c5524fcd5253ee4ad969171f4dda9fc031a036f87d17ff81",
+      "uses": [
+        "src/data/catalog.ts"
+      ]
+    },
+    {
+      "source": "assets/design/community/memoji-shushing.png",
+      "runtime": "assets/design/community/memoji-shushing.webp",
+      "originalBytes": 1145208,
+      "runtimeBytes": 54588,
+      "originalWidth": 2088,
+      "originalHeight": 2088,
+      "runtimeWidth": 288,
+      "runtimeHeight": 288,
+      "alpha": true,
+      "sourceSha256": "66807d5db9ffec3d425afa6076f20a34f732ede9d3c750a55300b4052d8e7182",
+      "uses": [
+        "src/data/community.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/airline-illustration.png",
+      "runtime": "assets/feed-kit/airline-illustration.webp",
+      "originalBytes": 303956,
+      "runtimeBytes": 36564,
+      "originalWidth": 574,
+      "originalHeight": 382,
+      "runtimeWidth": 574,
+      "runtimeHeight": 382,
+      "alpha": false,
+      "sourceSha256": "4e95f70ec12e8a3cacae8ad298d090ac6c91a303cd75fd3645f6be6305719cb8",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/desert-house.png",
+      "runtime": "assets/feed-kit/desert-house.webp",
+      "originalBytes": 2321305,
+      "runtimeBytes": 95576,
+      "originalWidth": 2000,
+      "originalHeight": 1026,
+      "runtimeWidth": 1200,
+      "runtimeHeight": 616,
+      "alpha": false,
+      "sourceSha256": "c2c464eac0197a9917799c8103ebc092a0c3b70a76628cb31670e7186d7967e0",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/silhouette-portrait.png",
+      "runtime": "assets/feed-kit/silhouette-portrait.webp",
+      "originalBytes": 203762,
+      "runtimeBytes": 12828,
+      "originalWidth": 574,
+      "originalHeight": 382,
+      "runtimeWidth": 574,
+      "runtimeHeight": 382,
+      "alpha": false,
+      "sourceSha256": "221f6d8cb873fb1b3c7daf907e6e663baae2b6fdae67d423c87d1e55af31f4ca",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/poolside-hat.png",
+      "runtime": "assets/feed-kit/poolside-hat.webp",
+      "originalBytes": 2289348,
+      "runtimeBytes": 244462,
+      "originalWidth": 1400,
+      "originalHeight": 932,
+      "runtimeWidth": 1200,
+      "runtimeHeight": 799,
+      "alpha": false,
+      "sourceSha256": "76421c5bf26f9dc4869ba782f4c92e8a749806dfdef8fd9dc9bc68abdf2b5167",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/painting.png",
+      "runtime": "assets/feed-kit/painting.webp",
+      "originalBytes": 2228321,
+      "runtimeBytes": 57572,
+      "originalWidth": 2250,
+      "originalHeight": 1500,
+      "runtimeWidth": 1200,
+      "runtimeHeight": 800,
+      "alpha": false,
+      "sourceSha256": "f80f2a0417308482c5524fcd5253ee4ad969171f4dda9fc031a036f87d17ff81",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/sports-car.png",
+      "runtime": "assets/feed-kit/sports-car.webp",
+      "originalBytes": 1559866,
+      "runtimeBytes": 148250,
+      "originalWidth": 1001,
+      "originalHeight": 1500,
+      "runtimeWidth": 1001,
+      "runtimeHeight": 1500,
+      "alpha": false,
+      "sourceSha256": "945f998bf95a3f4f05938ff2318e4d5a6a0e6573e220818b3dee17110a938295",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/hands-and-flowers.png",
+      "runtime": "assets/feed-kit/hands-and-flowers.webp",
+      "originalBytes": 1696787,
+      "runtimeBytes": 60142,
+      "originalWidth": 1665,
+      "originalHeight": 1500,
+      "runtimeWidth": 1200,
+      "runtimeHeight": 1081,
+      "alpha": false,
+      "sourceSha256": "572d35b7bd298af01b222ec3dcf2f46b6db8b8f7500cfba66bded58befa13845",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/plane-moon.png",
+      "runtime": "assets/feed-kit/plane-moon.webp",
+      "originalBytes": 166374,
+      "runtimeBytes": 8686,
+      "originalWidth": 740,
+      "originalHeight": 416,
+      "runtimeWidth": 740,
+      "runtimeHeight": 416,
+      "alpha": false,
+      "sourceSha256": "d3213ff59608be18b9e7ab43ded0681fec0b783a5c6d0b56f0a3afd82000c5ef",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/airline-passengers.png",
+      "runtime": "assets/feed-kit/airline-passengers.webp",
+      "originalBytes": 441810,
+      "runtimeBytes": 44616,
+      "originalWidth": 740,
+      "originalHeight": 416,
+      "runtimeWidth": 740,
+      "runtimeHeight": 416,
+      "alpha": false,
+      "sourceSha256": "d8499f6d5a467fdedfa932b67a19e98b6fa61138c37b995ce6a1e7a1e8df70e6",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/statue-of-liberty.png",
+      "runtime": "assets/feed-kit/statue-of-liberty.webp",
+      "originalBytes": 135815,
+      "runtimeBytes": 8276,
+      "originalWidth": 740,
+      "originalHeight": 416,
+      "runtimeWidth": 740,
+      "runtimeHeight": 416,
+      "alpha": false,
+      "sourceSha256": "622d6a50d257bbe2592903957725f6264549305cd495644ae33172be35668534",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/plane-window.png",
+      "runtime": "assets/feed-kit/plane-window.webp",
+      "originalBytes": 192571,
+      "runtimeBytes": 10910,
+      "originalWidth": 740,
+      "originalHeight": 416,
+      "runtimeWidth": 740,
+      "runtimeHeight": 416,
+      "alpha": false,
+      "sourceSha256": "5b8ed1f3bce0cda6059bc942bb5a5190a2359cfd95bb54ea3f877d8672aee3e7",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/airline-cabin.png",
+      "runtime": "assets/feed-kit/airline-cabin.webp",
+      "originalBytes": 377302,
+      "runtimeBytes": 35482,
+      "originalWidth": 740,
+      "originalHeight": 416,
+      "runtimeWidth": 740,
+      "runtimeHeight": 416,
+      "alpha": false,
+      "sourceSha256": "054c7ec953da9cdebb5bc3d2cdf10e4e09a533ccda9c34e249d5d5ed7a79c939",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/tesla.png",
+      "runtime": "assets/feed-kit/tesla.webp",
+      "originalBytes": 797874,
+      "runtimeBytes": 56900,
+      "originalWidth": 1160,
+      "originalHeight": 653,
+      "runtimeWidth": 1160,
+      "runtimeHeight": 653,
+      "alpha": false,
+      "sourceSha256": "8eb6429cbf5a846356afaf51c283392946d6bb6cfd660dec6f4a7056f58ff238",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/football-stadium.png",
+      "runtime": "assets/feed-kit/football-stadium.webp",
+      "originalBytes": 591028,
+      "runtimeBytes": 84782,
+      "originalWidth": 800,
+      "originalHeight": 533,
+      "runtimeWidth": 800,
+      "runtimeHeight": 533,
+      "alpha": false,
+      "sourceSha256": "cef69a53940ae421abdbf0c8c1090f5d34c35b4de18143b4b67df942468a718d",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/football-supporters.png",
+      "runtime": "assets/feed-kit/football-supporters.webp",
+      "originalBytes": 1657115,
+      "runtimeBytes": 220990,
+      "originalWidth": 800,
+      "originalHeight": 1200,
+      "runtimeWidth": 800,
+      "runtimeHeight": 1200,
+      "alpha": false,
+      "sourceSha256": "769abd6e3925393984293c8d821ae2a3982f5237fb525536737b31ee6e390746",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/premier-league.png",
+      "runtime": "assets/feed-kit/premier-league.webp",
+      "originalBytes": 106965,
+      "runtimeBytes": 16330,
+      "originalWidth": 512,
+      "originalHeight": 512,
+      "runtimeWidth": 512,
+      "runtimeHeight": 512,
+      "alpha": false,
+      "sourceSha256": "82eb1c450da943e79461076fc8debd4dd21c1f032e8c1ee164080285f99d60bc",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/roses.png",
+      "runtime": "assets/feed-kit/roses.webp",
+      "originalBytes": 3035794,
+      "runtimeBytes": 83334,
+      "originalWidth": 2250,
+      "originalHeight": 1500,
+      "runtimeWidth": 1200,
+      "runtimeHeight": 800,
+      "alpha": false,
+      "sourceSha256": "40f9b713da8893dcbbaa9d430e832b6f1a168c33975eecaad5e1050b895cec42",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/bitcoin.png",
+      "runtime": "assets/feed-kit/bitcoin.webp",
+      "originalBytes": 1942331,
+      "runtimeBytes": 232134,
+      "originalWidth": 1000,
+      "originalHeight": 1500,
+      "runtimeWidth": 1000,
+      "runtimeHeight": 1500,
+      "alpha": false,
+      "sourceSha256": "2b227985df9e6bf543f6ec4299b80b2dd1d942d5a8a9199dd403b31d31673282",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/feed-kit/record-player.png",
+      "runtime": "assets/feed-kit/record-player.webp",
+      "originalBytes": 531701,
+      "runtimeBytes": 36918,
+      "originalWidth": 1125,
+      "originalHeight": 750,
+      "runtimeWidth": 1125,
+      "runtimeHeight": 750,
+      "alpha": false,
+      "sourceSha256": "7858b7fdfe6fc0347fe072209c5149780260cdd0325255157738aae976946eed",
+      "uses": [
+        "src/data/feed-assets.ts"
+      ]
+    },
+    {
+      "source": "assets/design/podcasts/stuff-you-should-know.png",
+      "runtime": "assets/design/podcasts/stuff-you-should-know.webp",
+      "originalBytes": 5069034,
+      "runtimeBytes": 56056,
+      "originalWidth": 3000,
+      "originalHeight": 3000,
+      "runtimeWidth": 900,
+      "runtimeHeight": 900,
+      "alpha": false,
+      "sourceSha256": "7a915ff13af97b7f828ca75e57f9da72f4f92ab396377b97d09ddf555fa989ff",
+      "uses": [
+        "src/data/podcasts.ts"
+      ]
+    },
+    {
+      "source": "assets/design/podcasts/the-daily.png",
+      "runtime": "assets/design/podcasts/the-daily.webp",
+      "originalBytes": 212389,
+      "runtimeBytes": 11992,
+      "originalWidth": 620,
+      "originalHeight": 610,
+      "runtimeWidth": 620,
+      "runtimeHeight": 610,
+      "alpha": false,
+      "sourceSha256": "485399adcf6042217a46c6fb564382e9a66f6554db01b665ed3f0e95c4438543",
+      "uses": [
+        "src/data/podcasts.ts"
+      ]
+    },
+    {
+      "source": "assets/design/podcasts/loudest-girl-in-the-world.png",
+      "runtime": "assets/design/podcasts/loudest-girl-in-the-world.webp",
+      "originalBytes": 367868,
+      "runtimeBytes": 52516,
+      "originalWidth": 500,
+      "originalHeight": 500,
+      "runtimeWidth": 500,
+      "runtimeHeight": 500,
+      "alpha": false,
+      "sourceSha256": "90aff864168d20771fa65349aeecca45722989343e2a1f089da8459162872acf",
+      "uses": [
+        "src/data/podcasts.ts"
+      ]
+    },
+    {
+      "source": "assets/design/podcasts/office-ladies.png",
+      "runtime": "assets/design/podcasts/office-ladies.webp",
+      "originalBytes": 222557,
+      "runtimeBytes": 35754,
+      "originalWidth": 482,
+      "originalHeight": 482,
+      "runtimeWidth": 482,
+      "runtimeHeight": 482,
+      "alpha": false,
+      "sourceSha256": "211d3cc7daca1c77dd1c98f23726450fbd5f8901f3da274cdc3cbc6f702d1900",
+      "uses": [
+        "src/data/podcasts.ts"
+      ]
+    },
+    {
+      "source": "assets/design/podcasts/new-heights.png",
+      "runtime": "assets/design/podcasts/new-heights.webp",
+      "originalBytes": 1585093,
+      "runtimeBytes": 83590,
+      "originalWidth": 1268,
+      "originalHeight": 1270,
+      "runtimeWidth": 899,
+      "runtimeHeight": 900,
+      "alpha": false,
+      "sourceSha256": "a0b2e7929e0e63cc664590b4da958ee3c3cb5619a96bbdffec05296ecdfd6bbe",
+      "uses": [
+        "src/data/podcasts.ts"
+      ]
+    },
+    {
+      "source": "assets/figma-article/profile.png",
+      "runtime": "assets/figma-article/profile.webp",
+      "originalBytes": 1145208,
+      "runtimeBytes": 54588,
+      "originalWidth": 2088,
+      "originalHeight": 2088,
+      "runtimeWidth": 288,
+      "runtimeHeight": 288,
+      "alpha": true,
+      "sourceSha256": "66807d5db9ffec3d425afa6076f20a34f732ede9d3c750a55300b4052d8e7182",
+      "uses": [
+        "src/ui/common.tsx"
+      ]
+    }
+  ]
+}

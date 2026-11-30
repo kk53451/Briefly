@@ -1,0 +1,27 @@
+{
+  "screen": "onboarding-building-feed",
+  "route": "/onboarding?step=building&preview=true",
+  "actual": "onboarding-building-feed.png",
+  "capturedAt": "2026-10-28T09:11:34.590Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "c91fc1c1bb3f8748ae9e45057d9f2ced855c7921ca0c8479b4f59f1c30d5321a",
+  "raw": true,
+  "notes": [
+    "Horizontal shimmer replaces whole-bar pulse; 1.8s left-to-right loop; rows delayed by 270ms.",
+    "Base bars, logo positions, safe areas and normal completion timing retained.",
+    "Preview holds this screen for multiple recorded cycles."
+  ],
+  "xmlError": ""
+}

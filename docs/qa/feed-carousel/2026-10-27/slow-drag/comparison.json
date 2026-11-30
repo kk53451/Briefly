@@ -1,0 +1,113 @@
+{
+  "viewport": {
+    "width": 375,
+    "height": 812
+  },
+  "cardBefore": {
+    "width": 316,
+    "height": 490
+  },
+  "cardAfter": {
+    "width": 324,
+    "height": 502
+  },
+  "mouseRows": [
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distancePx": 8,
+      "durationMs": 1200,
+      "before": {
+        "currentX": 0,
+        "currentScale": 1,
+        "previousVisibleWidth": 0
+      },
+      "after": {
+        "currentX": -8,
+        "currentScale": 1.0000001398966067,
+        "previousVisibleWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distancePx": 16,
+      "durationMs": 1200,
+      "before": {
+        "currentX": -16,
+        "currentScale": 1.0000000987015,
+        "previousVisibleWidth": 0
+      },
+      "after": {
+        "currentX": -16,
+        "currentScale": 0.9999995580540224,
+        "previousVisibleWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distancePx": 40,
+      "durationMs": 1200,
+      "before": {
+        "currentX": -40,
+        "currentScale": 0.9999998233186294,
+        "previousVisibleWidth": 0
+      },
+      "after": {
+        "currentX": -40,
+        "currentScale": 1.0000004463229801,
+        "previousVisibleWidth": 0
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distancePx": 8,
+      "durationMs": 1200,
+      "before": {
+        "currentX": 0,
+        "currentScale": 1,
+        "previousVisibleWidth": 0
+      },
+      "after": {
+        "currentX": 0,
+        "currentScale": 0.997916,
+        "previousVisibleWidth": 7
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distancePx": 16,
+      "durationMs": 1200,
+      "before": {
+        "currentX": 0,
+        "currentScale": 1,
+        "previousVisibleWidth": 0
+      },
+      "after": {
+        "currentX": 0,
+        "currentScale": 0.995832,
+        "previousVisibleWidth": 15
+      }
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distancePx": 40,
+      "durationMs": 1200,
+      "before": {
+        "currentX": 0,
+        "currentScale": 1,
+        "previousVisibleWidth": 17.98162841796875
+      },
+      "after": {
+        "currentX": 0,
+        "currentScale": 0.989579,
+        "previousVisibleWidth": 39
+      }
+    }
+  ],
+  "touchAfterMatchesMouse": true
+}

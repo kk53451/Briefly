@@ -1,0 +1,14 @@
+[Unit]
+Description=Briefly enqueue %i batch for PC runner
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+EnvironmentFile=/opt/briefly/infra/oracle/.env
+ExecStart=/usr/bin/python3 /opt/briefly/infra/oracle/enqueue.py %i
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true

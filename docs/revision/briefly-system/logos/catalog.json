@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a",
+    "name": "한 문장의 B",
+    "en": "Editorial B",
+    "pattern": "활자",
+    "font": "serif",
+    "weight": 700,
+    "track": -8,
+    "why": "키트의 Playfair 제목을 로고로 잇는다. 읽는 서비스라는 인상을 가장 직접적으로 남긴다.",
+    "risk": "얇은 세리프의 16px 표현을 확인해야 한다.",
+    "selected": true
+  },
+  {
+    "id": "b",
+    "name": "읽고 듣는 괄호",
+    "en": "Read & Listen",
+    "pattern": "기하 + 여백",
+    "font": "sans",
+    "weight": 700,
+    "track": -35,
+    "why": "문장의 세로획과 두 개의 말 곡선을 분리한 B. 작은 앱 아이콘에서도 굵은 면을 유지한다.",
+    "risk": "기하학적 B는 범용성이 높아 간격을 식별점으로 유지해야 한다.",
+    "selected": false
+  },
+  {
+    "id": "c",
+    "name": "회차의 세 문장",
+    "en": "Three Lines",
+    "pattern": "선",
+    "font": "sans",
+    "weight": 600,
+    "track": -20,
+    "why": "한 회차의 세 이슈를 길이가 다른 세 문장으로 압축한다. 키트의 카드·대본 행과 같은 리듬이다.",
+    "risk": "메뉴 아이콘과 혼동될 수 있어 헤더에는 워드마크를 함께 쓴다.",
+    "selected": false
+  },
+  {
+    "id": "d",
+    "name": "한 번의 재생",
+    "en": "One Take",
+    "pattern": "면 + 음각",
+    "font": "serif",
+    "weight": 500,
+    "track": -5,
+    "why": "키트의 원형 재생 버튼을 브랜드의 기억점으로 바꾼다. 글을 읽고 같은 내용을 듣는 한 번의 행동이다.",
+    "risk": "플레이어 버튼과 닮으므로 제품 내 행동 버튼에는 심벌을 대신 쓰지 않는다.",
+    "selected": false
+  },
+  {
+    "id": "e",
+    "name": "겹친 회차",
+    "en": "Edition Fold",
+    "pattern": "면 + 선",
+    "font": "sans",
+    "weight": 800,
+    "track": -35,
+    "why": "현재 읽는 이슈와 그 이슈가 속한 회차를 두 장으로 표현한다. 겹친 피드 카드의 구조를 사용한다.",
+    "risk": "문서 보관함으로 읽힐 수 있다. 표지에는 회차 날짜를 함께 둔다.",
+    "selected": false
+  },
+  {
+    "id": "f",
+    "name": "짧은 파장",
+    "en": "Brief Wave",
+    "pattern": "점 + 선",
+    "font": "sans",
+    "weight": 500,
+    "track": -15,
+    "why": "문장의 마침표에서 음성으로 이어지는 짧은 파형. 읽기와 듣기의 연결을 추상화한다.",
+    "risk": "오디오만 제공하는 서비스로 보일 수 있어 워드마크와 함께 검토한다.",
+    "selected": false
+  }
+]

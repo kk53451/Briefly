@@ -1,0 +1,6 @@
+const fs=require('fs'),path=require('path');
+const root=path.resolve(__dirname,'..'),dir=path.join(root,'designs');
+const nodes={};for(const file of fs.readdirSync(dir).filter(f=>f.endsWith('.lzw.json'))){const obj=JSON.parse(fs.readFileSync(path.join(dir,file)));const b=Buffer.from(obj.lzw,'base64'),codes=[];for(let i=0;i<b.length;i+=2)codes.push(b.readUInt16BE(i));const dict=Array.from({length:256},(_,i)=>String.fromCharCode(i));let w=dict[codes[0]],out=[w];for(const k of codes.slice(1)){const entry=dict[k]??(w+w[0]);out.push(entry);if(dict.length<65535)dict.push(w+entry[0]);w=entry;}nodes[obj.id]={document:JSON.parse(Buffer.from(out.join(''),'latin1').toString('utf8'))};}
+fs.writeFileSync(path.join(dir,'figma-data.json'),JSON.stringify({fileKey:'D0l6pgIQRqw9YkdiHLkplv',extractedAt:'2026-10-24',nodes},null,2));
+const all=[];function walk(n){all.push(n);for(const c of n.children||[])walk(c)}Object.values(nodes).forEach(n=>walk(n.document));
+console.log(JSON.stringify({frames:Object.keys(nodes),nodes:all.length,fonts:[...new Set(all.flatMap(n=>n.segments?.map(s=>s.fontName.family)||[]))],images:[...new Set(all.flatMap(n=>n.fills?.filter(f=>f.type==='IMAGE').map(f=>f.imageHash)||[]))],masks:all.filter(n=>n.isMask).map(n=>({id:n.id,name:n.name,type:n.type}))},null,2));

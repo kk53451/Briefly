@@ -1,0 +1,7 @@
+Starting: Intent { act=android.intent.action.VIEW dat=briefly-preview:///comments?issue=chatgpt&reply=sample-1 pkg=com.briefly.preview }
+Status: ok
+LaunchState: COLD
+Activity: com.briefly.preview/.MainActivity
+TotalTime: 256
+WaitTime: 257
+Complete

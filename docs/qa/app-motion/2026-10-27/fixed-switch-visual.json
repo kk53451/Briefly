@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-10-27T06:13:00.860Z",
+  "route": "/reading-settings",
+  "viewport": {
+    "width": 375,
+    "height": 812
+  },
+  "changedPixels": 0,
+  "change": "Fixed native switch target; visual child animation preserved"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "screen": "comments-thread",
+    "errors": [],
+    "before": "957c8530e775aa812e433e67ebcf46cdc757c00ed9715b2ba884beb1255acc86",
+    "after": "957c8530e775aa812e433e67ebcf46cdc757c00ed9715b2ba884beb1255acc86",
+    "identical": true
+  },
+  {
+    "screen": "comments-reply-keyboard",
+    "errors": [],
+    "before": "cdbc5d92016ccae66207c039a6affcf04b234e6e45e871d3cda97c64813e6d22",
+    "after": "cdbc5d92016ccae66207c039a6affcf04b234e6e45e871d3cda97c64813e6d22",
+    "identical": true
+  }
+]

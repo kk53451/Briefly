@@ -1,0 +1,30 @@
+
+Mimikyu Structural Verify — 25 text nodes, 0 matched, 0 mismatches, 25 unmatched
+
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Episode"
+  ⚠️  The Wall Street Journal — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The Wall Street Journal"
+  ⚠️  16 Apr 2021, 00:00 — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "06 May 2024, 22:00"
+  ⚠️  You Might Also Like: McCartney: A Life in Lyrics — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "You Might Also Like: McCartney"
+  ⚠️  In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "In this guest post, Lior Durah"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "21 min"
+  ⚠️  Comments (24) — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Comments (24)"
+  ⚠️  The Wall Street Journal — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The Wall Street Journal"
+  ⚠️  16 Apr 2021, 00:00 — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "03 May 2024, 22:00"
+  ⚠️  You Might Also Like: McCartney: A Life in Lyrics — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The almost-lost art of Susan T"
+  ⚠️  In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "In this guest post, Lior Durah"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "21 min"
+  ⚠️  Comments (24) — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Comments (52)"
+  ⚠️  The Wall Street Journal — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The Wall Street Journal"
+  ⚠️  16 Apr 2021, 00:00 — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "10 Feb 2024, 22:00"
+  ⚠️  You Might Also Like: McCartney: A Life in Lyrics — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "From Where There's a Will: Fin"
+  ⚠️  In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "In this guest post, Lior Durah"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "21 min"
+  ⚠️  Comments (24) — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Comments (24)"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Home"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Feed"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Podcast"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Profile"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Stuff You Should Know"
+
+  nodes: 25/25 passed · checks: 0/0 passed · overlaps: 0

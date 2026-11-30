@@ -1,0 +1,27 @@
+
+Mimikyu Structural Verify — 22 text nodes, 0 matched, 0 mismatches, 22 unmatched
+
+  ⚠️  From Where There's a Will: Finding Shakespeare — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "From Where There's a Will: Fin"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Placeholder Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Shows, Episodes, and More"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "FOR YOU"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "CONTINUE LISTENING"
+  ⚠️  The Wall Street Journal — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The Wall Street Journal"
+  ⚠️  16 Apr 2021, 00:00 — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "06 May 2024, 22:00"
+  ⚠️  You Might Also Like: McCartney: A Life in Lyrics — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The 1977 Women's Conference Th"
+  ⚠️  In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The 70s were the decade of the"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "21 min"
+  ⚠️  Comments (24) — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Comments (24)"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "NEW EPISODES"
+  ⚠️  The Wall Street Journal — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The Wall Street Journal"
+  ⚠️  16 Apr 2021, 00:00 — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "06 May 2024, 22:00"
+  ⚠️  You Might Also Like: McCartney: A Life in Lyrics — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Chelsea Wolfe, your everyday t"
+  ⚠️  In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "In this guest post, Lior Durah"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "21 min"
+  ⚠️  Comments (24) — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Comments (24)"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Home"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Feed"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Podcast"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Profile"
+
+  nodes: 22/22 passed · checks: 0/0 passed · overlaps: 0

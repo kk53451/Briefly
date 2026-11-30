@@ -1,0 +1,38 @@
+[
+  {
+    "text": "",
+    "decoration": "none",
+    "color": "rgb(0, 0, 238)",
+    "html": "<a href=\"/player\" aria-label=\"전체 플레이어 열기\" role=\"link\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" data-testid=\"mini-player\" style=\"position: absolute; top: 36px; left: 0px; right: 64px; height"
+  },
+  {
+    "text": "같은 이슈 읽기",
+    "decoration": "none",
+    "color": "rgb(0, 0, 238)",
+    "html": "<a href=\"/issues/seat\" role=\"link\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"min-height: 44px; margin-top: 10px; border-width: 1px; border-color: rgba(255, 255, 255, 0.53); border-rad"
+  },
+  {
+    "text": "오늘",
+    "decoration": "none",
+    "color": "rgb(0, 0, 238)",
+    "html": "<a href=\"/\" aria-label=\"오늘\" role=\"link\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"text-decoration-line: none; flex: 1 1 0%; min-height: 44px; align-items: center; justify-content: cen"
+  },
+  {
+    "text": "이슈",
+    "decoration": "none",
+    "color": "rgb(0, 0, 238)",
+    "html": "<a href=\"/issues\" aria-label=\"이슈\" role=\"link\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"text-decoration-line: none; flex: 1 1 0%; min-height: 44px; align-items: center; justify-conten"
+  },
+  {
+    "text": "듣기",
+    "decoration": "none",
+    "color": "rgb(0, 0, 238)",
+    "html": "<a href=\"/edition\" aria-label=\"듣기\" role=\"link\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"text-decoration-line: none; flex: 1 1 0%; min-height: 44px; align-items: center; justify-conte"
+  },
+  {
+    "text": "설정",
+    "decoration": "none",
+    "color": "rgb(0, 0, 238)",
+    "html": "<a href=\"/settings\" aria-label=\"설정\" role=\"link\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"text-decoration-line: none; flex: 1 1 0%; min-height: 44px; align-items: center; justify-cont"
+  }
+]

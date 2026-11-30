@@ -1,0 +1,6 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Briefly · 글꼴 굵기 비교</title><link rel="stylesheet" href="gallery.css"><style>main{max-width:1300px}figure{margin:24px 0}figure img{width:100%;height:auto}header{flex-wrap:wrap}.type-note{max-width:760px;color:#595959}.type-note strong{font-weight:500;color:#000}</style>
+<header><a href="index.html#screens">← 디자인 시스템</a><span>2026.10.25 · 글꼴 굵기 보정</span></header>
+<main><h1 style="font-size:28px;font-weight:500">키트의 가벼운 문장 위계로</h1><p class="type-note">왼쪽은 키트 원본, 가운데는 이전 한국어 화면, 오른쪽은 수정 화면입니다. <strong>본문 400은 유지</strong>하고, 한국어 UI는 원본 500→400, 600→500, 700→600으로 조정했습니다. 명조 제목은 Bold 전용 파일 대신 가변 글꼴의 500을 사용합니다. A 로고의 형태와 굵기는 유지합니다.</p>
+<label>화면 <select id="type-screen"><option value="read">이슈 읽기</option><option value="home">오늘의 회차</option><option value="player">전체 플레이어</option><option value="settings">설정</option></select></label>
+<figure><img id="comparison" src="previews/typography-read.png" alt="키트 원본, 이전 한국어, 수정 한국어의 글꼴 굵기 비교"></figure><p><a href="TYPOGRAPHY_REVIEW.md">원본 값·적응 값·실제 글꼴 검증 기록</a></p></main>
+<script>document.querySelector('#type-screen').onchange=e=>document.querySelector('#comparison').src='previews/typography-'+e.target.value+'.png';</script></html>

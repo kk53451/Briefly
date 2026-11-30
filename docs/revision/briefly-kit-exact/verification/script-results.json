@@ -1,0 +1,107 @@
+[
+  {
+    "screen": "home",
+    "theme": "light",
+    "id": "8201:25542",
+    "captureExit": 0,
+    "verifyExit": 1
+  },
+  {
+    "screen": "home",
+    "theme": "dark",
+    "id": "8201:26057",
+    "captureExit": 0,
+    "verifyExit": 1
+  },
+  {
+    "screen": "feed",
+    "theme": "dark",
+    "id": "8201:27041",
+    "captureExit": 0,
+    "verifyExit": 0
+  },
+  {
+    "screen": "feed",
+    "theme": "light",
+    "id": "8203:6419",
+    "captureExit": 0,
+    "verifyExit": 0
+  },
+  {
+    "screen": "read",
+    "theme": "light",
+    "id": "8201:27868",
+    "captureExit": 0,
+    "verifyExit": 1
+  },
+  {
+    "screen": "read",
+    "theme": "dark",
+    "id": "8201:25514",
+    "captureExit": 0,
+    "verifyExit": 1
+  },
+  {
+    "screen": "edition",
+    "theme": "light",
+    "id": "8201:29335",
+    "captureExit": 0,
+    "verifyExit": 1
+  },
+  {
+    "screen": "edition",
+    "theme": "dark",
+    "id": "8201:29605",
+    "captureExit": 0,
+    "verifyExit": 1
+  },
+  {
+    "screen": "player",
+    "theme": "light",
+    "id": "8201:28985",
+    "captureExit": 0,
+    "verifyExit": 1
+  },
+  {
+    "screen": "player",
+    "theme": "dark",
+    "id": "8201:28848",
+    "captureExit": 0,
+    "verifyExit": 1
+  },
+  {
+    "screen": "mini",
+    "theme": "light",
+    "id": "8201:28587",
+    "captureExit": 0,
+    "verifyExit": 1
+  },
+  {
+    "screen": "mini",
+    "theme": "dark",
+    "id": "8201:28928",
+    "captureExit": 0,
+    "verifyExit": 1
+  },
+  {
+    "screen": "search",
+    "theme": "dark",
+    "id": "8201:27736",
+    "captureExit": 0,
+    "verifyExit": 1
+  },
+  {
+    "screen": "settings",
+    "theme": "light",
+    "id": "8201:29925",
+    "captureExit": 0,
+    "verifyExit": 0
+  },
+  {
+    "screen": "settings",
+    "theme": "dark",
+    "id": "8201:29502",
+    "captureExit": 0,
+    "verifyExit": 1
+  }
+]

@@ -1,0 +1,458 @@
+{
+  "device": "Galaxy Note9 SM-N960N, Android 10, 60 Hz",
+  "source": "Previously captured local native-android/build/note9-first-home/*.atrace text traces and adjacent .pid files. No new input or device measurement.",
+  "measurement": [
+    "Five separate process runs per condition, ten alternating taps per run (home to feed, then feed to home), same-day 0.2.3 vs installed 0.2.4. Directions inferred from the alternating input script.",
+    "Start at the second of each pair of S|appPid|deliverInputEvent async-begin markers on the app main thread. The two recorded events per stationary tap are the delivered DOWN and UP. This clock starts at delivery to the app, after system input dispatch.",
+    "Find the compositor main thread from B|pid|latchBuffer where pid equals the marker thread ID. Track nested B/E scopes on that thread. Count the matching app layer com.briefly.preview/kr.briefly.app.MainActivity$_<appPid>#* while both latchBuffer and acquireBuffer are active. This excludes acquisitions for other layers and buffer bookkeeping outside latching.",
+    "Take all matching acquisitions in [UP, UP+250ms). Confirm the next tap starts outside that window. The per-run rows are in input order. Each array contains every acquisition offset in milliseconds. Compute the median and nearest-rank p95 across 50 taps using integer-microsecond timestamps before rounding."
+  ],
+  "interpretation": "An acquisition is when SurfaceFlinger takes an app buffer for composition. Neither its pixels nor panel scanout are identified. A buffer in this window can contain pressed feedback, the destination content, or another change. The first and last offsets do not by themselves prove when users saw the destination. The values must not be equated to release-to-PixelCopy time, doFrame duration, or display refresh rate.",
+  "example": "quickship1.atrace:12172 is the app delivery start for the release of the first tap. Lines 13200, 13212, 13214 show the nested SurfaceFlinger latch, acquisition and matching app layer at +22.877 ms.",
+  "cohorts": {
+    "baseline": {
+      "version": "0.2.3",
+      "input": "short adb tap",
+      "all": {
+        "taps": 50,
+        "first_acquisition_ms": {
+          "p50": 41.373,
+          "p95": 59.208
+        },
+        "last_acquisition_ms": {
+          "p50": 42.442,
+          "p95": 59.233
+        },
+        "acquisition_count_per_tap": {
+          "1": 42,
+          "2": 8
+        }
+      },
+      "to_feed": {
+        "taps": 25,
+        "first_acquisition_ms": {
+          "p50": 40.587,
+          "p95": 49.905
+        },
+        "last_acquisition_ms": {
+          "p50": 42.142,
+          "p95": 59.208
+        },
+        "acquisition_count_per_tap": {
+          "1": 21,
+          "2": 4
+        }
+      },
+      "to_home": {
+        "taps": 25,
+        "first_acquisition_ms": {
+          "p50": 42.97,
+          "p95": 62.013
+        },
+        "last_acquisition_ms": {
+          "p50": 46.145,
+          "p95": 62.013
+        },
+        "acquisition_count_per_tap": {
+          "1": 21,
+          "2": 4
+        }
+      },
+      "per_tap_acquisition_offsets_ms": {
+        "baseline1.atrace": [
+          [35.366],
+          [47.677],
+          [26.002, 59.233],
+          [40.968],
+          [49.905],
+          [50.722],
+          [42.514],
+          [57.292],
+          [35.032],
+          [34.783]
+        ],
+        "baseline2.atrace": [
+          [9.671, 25.765],
+          [51.079],
+          [24.058, 40.148],
+          [26.024, 42.224],
+          [40.587],
+          [47.233],
+          [41.778],
+          [32.387],
+          [37.014],
+          [42.97]
+        ],
+        "baseline3.atrace": [
+          [45.251],
+          [51.621],
+          [32.264],
+          [20.652, 53.939],
+          [11.379, 44.785],
+          [37.758],
+          [48.94],
+          [12.481, 27.997],
+          [44.185],
+          [62.013]
+        ],
+        "baseline4.atrace": [
+          [33.844],
+          [45.432],
+          [42.37],
+          [56.17],
+          [48.055],
+          [36.498],
+          [34.784],
+          [39.349],
+          [38.278],
+          [51.735]
+        ],
+        "baseline5.atrace": [
+          [42.142],
+          [16.472, 49.862],
+          [59.208],
+          [46.145],
+          [42.29],
+          [37.019],
+          [45.748],
+          [63.694],
+          [29.851],
+          [33.621]
+        ]
+      }
+    },
+    "quickship": {
+      "version": "0.2.4",
+      "input": "short adb tap",
+      "all": {
+        "taps": 50,
+        "first_acquisition_ms": {
+          "p50": 37.871,
+          "p95": 51.073
+        },
+        "last_acquisition_ms": {
+          "p50": 40.188,
+          "p95": 53.517
+        },
+        "acquisition_count_per_tap": {
+          "1": 44,
+          "2": 6
+        }
+      },
+      "to_feed": {
+        "taps": 25,
+        "first_acquisition_ms": {
+          "p50": 35.162,
+          "p95": 46.618
+        },
+        "last_acquisition_ms": {
+          "p50": 36.242,
+          "p95": 48.74
+        },
+        "acquisition_count_per_tap": {
+          "1": 21,
+          "2": 4
+        }
+      },
+      "to_home": {
+        "taps": 25,
+        "first_acquisition_ms": {
+          "p50": 40.556,
+          "p95": 53.633
+        },
+        "last_acquisition_ms": {
+          "p50": 45.4,
+          "p95": 53.633
+        },
+        "acquisition_count_per_tap": {
+          "1": 23,
+          "2": 2
+        }
+      },
+      "per_tap_acquisition_offsets_ms": {
+        "quickship1.atrace": [
+          [22.877],
+          [34.47],
+          [48.74],
+          [45.251],
+          [41.565],
+          [38.6],
+          [30.971, 47.447],
+          [11.096, 45.487],
+          [13.963, 30.91],
+          [47.212]
+        ],
+        "quickship2.atrace": [
+          [43.608],
+          [50.927],
+          [46.618],
+          [36.345],
+          [29.374],
+          [40.556],
+          [30.262],
+          [47.08],
+          [28.662],
+          [34.868]
+        ],
+        "quickship3.atrace": [
+          [33.628],
+          [26.107, 46.555],
+          [43.794],
+          [47.219],
+          [37.628],
+          [30.51],
+          [32.032],
+          [40.112],
+          [36.032],
+          [48.732]
+        ],
+        "quickship4.atrace": [
+          [26.979],
+          [51.073],
+          [19.799, 53.517],
+          [40.011],
+          [24.731, 40.263],
+          [32.652],
+          [44.471],
+          [49.315],
+          [43.578],
+          [53.633]
+        ],
+        "quickship5.atrace": [
+          [35.162],
+          [48.163],
+          [39.119],
+          [53.711],
+          [36.242],
+          [32.707],
+          [35.145],
+          [38.115],
+          [35.417],
+          [45.4]
+        ]
+      }
+    },
+    "residentbase": {
+      "version": "0.2.3",
+      "input": "32ms resident tap",
+      "all": {
+        "taps": 50,
+        "first_acquisition_ms": {
+          "p50": 18.55,
+          "p95": 42.358
+        },
+        "last_acquisition_ms": {
+          "p50": 54.752,
+          "p95": 72.49
+        },
+        "acquisition_count_per_tap": {
+          "1": 6,
+          "2": 44
+        }
+      },
+      "to_feed": {
+        "taps": 25,
+        "first_acquisition_ms": {
+          "p50": 16.13,
+          "p95": 39.46
+        },
+        "last_acquisition_ms": {
+          "p50": 53.214,
+          "p95": 67.23
+        },
+        "acquisition_count_per_tap": {
+          "1": 3,
+          "2": 22
+        }
+      },
+      "to_home": {
+        "taps": 25,
+        "first_acquisition_ms": {
+          "p50": 19.444,
+          "p95": 42.358
+        },
+        "last_acquisition_ms": {
+          "p50": 55.694,
+          "p95": 72.49
+        },
+        "acquisition_count_per_tap": {
+          "1": 3,
+          "2": 22
+        }
+      },
+      "per_tap_acquisition_offsets_ms": {
+        "residentbase1.atrace": [
+          [24.171, 56.054],
+          [25.557, 75.207],
+          [6.799, 39.055],
+          [6.88, 55.896],
+          [5.972, 40.793],
+          [22.97, 70.622],
+          [3.987, 51.456],
+          [22.725, 56.314],
+          [8.255, 54.431],
+          [9.675, 41.144]
+        ],
+        "residentbase2.atrace": [
+          [43.058],
+          [38.31],
+          [8.514, 42.179],
+          [42.358],
+          [7.769, 57.639],
+          [57.986],
+          [39.46],
+          [27.546, 43.134],
+          [9.634, 41.328],
+          [19.477, 68.771]
+        ],
+        "residentbase3.atrace": [
+          [7.715, 57.086],
+          [6.633, 55.472],
+          [37.014, 55.924],
+          [22.845, 70.384],
+          [23.733],
+          [4.719, 68.611],
+          [18.457, 53.969],
+          [7.518, 54.36],
+          [8.538, 42.403],
+          [7.022, 72.49]
+        ],
+        "residentbase4.atrace": [
+          [8.017, 57.846],
+          [8.496, 55.539],
+          [16.13, 64.988],
+          [23.564, 54.537],
+          [35.452, 67.23],
+          [6.246, 53.998],
+          [25.502, 56.759],
+          [5.624, 70.042],
+          [6.294, 52.344],
+          [17.701, 67.114]
+        ],
+        "residentbase5.atrace": [
+          [25.499, 74.756],
+          [21.59, 70.999],
+          [21.181, 54.968],
+          [9.342, 55.694],
+          [20.997, 53.214],
+          [30.698, 52.539],
+          [25.36, 40.923],
+          [19.444, 51.824],
+          [6.242, 38.264],
+          [18.644, 51.064]
+        ]
+      }
+    },
+    "residentquick": {
+      "version": "0.2.4",
+      "input": "32ms resident tap",
+      "all": {
+        "taps": 50,
+        "first_acquisition_ms": {
+          "p50": 17.715,
+          "p95": 46.211
+        },
+        "last_acquisition_ms": {
+          "p50": 54.242,
+          "p95": 73.88
+        },
+        "acquisition_count_per_tap": {
+          "1": 9,
+          "2": 41
+        }
+      },
+      "to_feed": {
+        "taps": 25,
+        "first_acquisition_ms": {
+          "p50": 20.274,
+          "p95": 46.109
+        },
+        "last_acquisition_ms": {
+          "p50": 50.857,
+          "p95": 57.746
+        },
+        "acquisition_count_per_tap": {
+          "1": 5,
+          "2": 20
+        }
+      },
+      "to_home": {
+        "taps": 25,
+        "first_acquisition_ms": {
+          "p50": 10.421,
+          "p95": 46.211
+        },
+        "last_acquisition_ms": {
+          "p50": 56.425,
+          "p95": 74.168
+        },
+        "acquisition_count_per_tap": {
+          "1": 4,
+          "2": 21
+        }
+      },
+      "per_tap_acquisition_offsets_ms": {
+        "residentquick1.atrace": [
+          [43.375],
+          [6.9, 71.362],
+          [17.426, 50.857],
+          [8.804, 75.267],
+          [48.293],
+          [2.108, 70.509],
+          [3.93, 53.363],
+          [9.201, 56.989],
+          [3.018, 51.519],
+          [8.812, 41.978]
+        ],
+        "residentquick2.atrace": [
+          [1.643, 50.707],
+          [41.371],
+          [9.062, 42.258],
+          [46.211],
+          [44.701],
+          [52.966],
+          [29.87],
+          [21.621, 71.149],
+          [39.219, 57.746],
+          [20.089, 50.81]
+        ],
+        "residentquick3.atrace": [
+          [19.665, 69.648],
+          [7.232, 56.425],
+          [6.927, 57.267],
+          [26.915, 74.168],
+          [37.945, 56.675],
+          [25.179, 56.765],
+          [23.705, 54.728],
+          [5.796, 54.669],
+          [20.274, 53.067],
+          [18.005, 55.428]
+        ],
+        "residentquick4.atrace": [
+          [8.328, 42.932],
+          [10.421, 60.837],
+          [8.242, 56.39],
+          [7.94, 73.88],
+          [37.335, 57.44],
+          [16.213, 47.437],
+          [8.541, 38.986],
+          [22.46, 53.816],
+          [46.109],
+          [8.398, 72.002]
+        ],
+        "residentquick5.atrace": [
+          [11.162, 42.368],
+          [23.203, 70.371],
+          [23.682, 57.026],
+          [9.347, 55.821],
+          [26.129, 41.826],
+          [5.837, 53.142],
+          [39.053, 56.232],
+          [43.65],
+          [8.253, 38.169],
+          [10.314, 57.991]
+        ]
+      }
+    }
+  }
+}

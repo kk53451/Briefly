@@ -1,0 +1,22 @@
+{
+  "builtAt": "2026-10-28T10:38:46.159Z",
+  "apk": "C:/BrieflyReleaseEvidence/home-nav-spacing-20261028/briefly-home-nav-spacing-release.apk",
+  "sha256": "ab3f7687f09dd98870297d707cba01cd7a59007aeb5c953d16171ad36d3b1d54",
+  "bytes": 53363870,
+  "sourceFingerprint": "4a63e1904cd2ba6f6ed5e534044820da00e53058330e1c1d595df7c68e6041a5",
+  "changed": [
+    "src/app/index.tsx",
+    "src/ui/HomeCategoryPager.tsx",
+    "src/ui/common.tsx"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "buildResult": "BUILD SUCCESSFUL in 1m 54s",
+  "installed": {
+    "verifiedAt": "2026-10-28T10:38:46.169Z",
+    "sha256": "ab3f7687f09dd98870297d707cba01cd7a59007aeb5c953d16171ad36d3b1d54",
+    "packagePath": "/data/app/com.briefly.preview-P1qTJS6hs1usKBpvV9RJrQ==/base.apk",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

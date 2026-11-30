@@ -1,0 +1,15 @@
+
+Mimikyu Structural Verify — 9 text nodes, 3 matched, 2 mismatches, 6 unmatched
+
+  ⚠️  Published Aug. 10, 2024 — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Published Aug. 10, 2024"
+  ⚠️  OpenAI announces GPT-4, claims it can beat 90% of humans on the SAT — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "OpenAI announces GPT-4, claims"
+  ⚠️  OpenAI announced the latest version of its primary large language model, GPT-4, on Tuesday, that it says exhibits “human-level performance” on many professional tests. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "OpenAI announced the latest ve"
+  ⚠️  A line of cars heading away from Lahaina on Thursday, after wildfires burned across most of the town. Marco Garcia/Reuters — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "A line of cars heading away fr"
+  ⚠️  ChatGPT-4 is “larger” than previous versions, which means it has been trained on more data and has more weights in its model file, making it more expensive to run as well. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "ChatGPT-4 is “larger” than pre"
+  ❌ 125 ("125")
+      fontWeight: expected 500 / actual 400
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ❌ Title ("CNN")
+      fontWeight: expected 600 / actual 400
+
+  nodes: 7/9 passed · checks: 15/17 passed · overlaps: 0

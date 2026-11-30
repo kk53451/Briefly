@@ -1,0 +1,24 @@
+{
+  "screen": "feed-following",
+  "route": "/feed?tab=following",
+  "actual": "feed-following.png",
+  "capturedAt": "2026-10-30T20:31:25.530Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "a559dbba35152d94a9157e941e02d7e5bbf310cb96f9785b9229e442a6ba8947",
+  "raw": true,
+  "notes": [
+    "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+  ]
+}

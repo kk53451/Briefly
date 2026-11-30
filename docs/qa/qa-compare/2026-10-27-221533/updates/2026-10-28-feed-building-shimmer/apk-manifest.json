@@ -1,0 +1,20 @@
+{
+  "builtAt": "2026-10-28T09:10:55.367Z",
+  "apk": "C:/BrieflyReleaseEvidence/feed-building-shimmer-20261028/briefly-feed-building-shimmer-release.apk",
+  "sha256": "805528eb1e8309675ecc3377fd5baa4f630919d8a44596b183ec629bed3f3146",
+  "bytes": 53356826,
+  "sourceFingerprint": "2d28015cb8bcc516681fa1013d6bc786e7e4f1775554479b6f92e436b22bc129",
+  "changed": [
+    "src/ui/FeedBuildingPlaceholder.tsx"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "buildResult": "BUILD SUCCESSFUL in 1m 1s",
+  "installed": {
+    "verifiedAt": "2026-10-28T09:11:20.062Z",
+    "sha256": "805528eb1e8309675ecc3377fd5baa4f630919d8a44596b183ec629bed3f3146",
+    "packagePath": "/data/app/com.briefly.preview-ZXhztv5lOLypLbkF1uGUVQ==/base.apk",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

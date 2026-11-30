@@ -1,0 +1,27 @@
+{
+  "overall_match": 70.3,
+  "design_size": [
+    375,
+    812
+  ],
+  "screenshot_size": [
+    375,
+    812
+  ],
+  "threshold": 30,
+  "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-home-mini-player-bottom\\v2_diff_heatmap.png",
+  "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-home-mini-player-bottom\\v2_diff_overlay.png",
+  "iteration": 2,
+  "regions": {
+    "top-left": 87.4,
+    "top-center": 93.3,
+    "top-right": 93.2,
+    "mid-left": 51.5,
+    "mid-center": 60.6,
+    "mid-right": 61.6,
+    "bot-left": 59.8,
+    "bot-center": 59.8,
+    "bot-right": 65.5
+  },
+  "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-2\\podcast-home-mini-player-bottom\\compare.json"
+}

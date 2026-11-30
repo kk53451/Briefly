@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-10-28T14:26:05.808Z",
+  "lint": "passed",
+  "typecheck": "passed",
+  "webExportRoutes": 45,
+  "distinctBrowserScenarios": 19,
+  "initial": {
+    "startTime": "2026-10-28T14:09:59.312Z",
+    "duration": 68903.547,
+    "expected": 18,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  },
+  "recheck": {
+    "startTime": "2026-10-28T14:11:31.923Z",
+    "duration": 3823.8750000000005,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "result": "19 scenarios verified; one existing feed timing test passed on recheck",
+  "sourceFilesMatched": 227,
+  "productFilesChanged": [
+    "src/ui/SignInButton.tsx"
+  ],
+  "nativeInstalledApkHashVerified": true,
+  "layoutEvidence": "captures/2026-10-28-sign-in-slide-press/layout-verification.json",
+  "performance": "No new frame-time benchmark; prior onset evidence belongs to its previous build."
+}

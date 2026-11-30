@@ -1,0 +1,261 @@
+{
+  "measuredAt": "2026-10-27T03:51:57.845Z",
+  "viewport": {
+    "width": 375,
+    "height": 812
+  },
+  "results": [
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 8,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": -8,
+        "angle": -0.38126434712482465,
+        "scale": 1.0000001398966067,
+        "previousRight": null,
+        "previousOpacity": 0,
+        "previousVisibleWidth": 0
+      },
+      "releasedTitle": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락"
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 16,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": -16,
+        "angle": -0.7625265393332551,
+        "scale": 0.9999995580540224,
+        "previousRight": null,
+        "previousOpacity": 0,
+        "previousVisibleWidth": 0
+      },
+      "releasedTitle": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락"
+    },
+    {
+      "input": "mouse",
+      "direction": "next",
+      "distance": 40,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": -40,
+        "angle": -1.9063178674965773,
+        "scale": 1.0000004463229801,
+        "previousRight": null,
+        "previousOpacity": 0,
+        "previousVisibleWidth": 0
+      },
+      "releasedTitle": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락"
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 8,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": 0,
+        "angle": 0,
+        "scale": 0.997916,
+        "previousRight": 7,
+        "previousOpacity": 1,
+        "previousVisibleWidth": 7
+      },
+      "releasedTitle": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화"
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 16,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": 0,
+        "angle": 0,
+        "scale": 0.995832,
+        "previousRight": 15,
+        "previousOpacity": 1,
+        "previousVisibleWidth": 15
+      },
+      "releasedTitle": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화"
+    },
+    {
+      "input": "mouse",
+      "direction": "previous",
+      "distance": 40,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": 0,
+        "angle": 0,
+        "scale": 0.989579,
+        "previousRight": 39,
+        "previousOpacity": 1,
+        "previousVisibleWidth": 39
+      },
+      "releasedTitle": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화"
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 8,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": -8,
+        "angle": -0.38126434712482465,
+        "scale": 1.0000001398966067,
+        "previousRight": null,
+        "previousOpacity": 0,
+        "previousVisibleWidth": 0
+      },
+      "releasedTitle": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락"
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 16,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": -16,
+        "angle": -0.7625265393332551,
+        "scale": 0.9999995580540224,
+        "previousRight": null,
+        "previousOpacity": 0,
+        "previousVisibleWidth": 0
+      },
+      "releasedTitle": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락"
+    },
+    {
+      "input": "touch",
+      "direction": "next",
+      "distance": 40,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": -40,
+        "angle": -1.9063178674965773,
+        "scale": 1.0000004463229801,
+        "previousRight": null,
+        "previousOpacity": 0,
+        "previousVisibleWidth": 0
+      },
+      "releasedTitle": "가상자산의 ‘반복되는 하루’, 비트코인 최고가 뒤 다시 급락"
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 8,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": 0,
+        "angle": 0,
+        "scale": 0.997916,
+        "previousRight": 7,
+        "previousOpacity": 1,
+        "previousVisibleWidth": 7
+      },
+      "releasedTitle": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화"
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 16,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": 0,
+        "angle": 0,
+        "scale": 0.995832,
+        "previousRight": 15,
+        "previousOpacity": 1,
+        "previousVisibleWidth": 15
+      },
+      "releasedTitle": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화"
+    },
+    {
+      "input": "touch",
+      "direction": "previous",
+      "distance": 40,
+      "durationMs": 1200,
+      "before": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502
+      },
+      "held": {
+        "x": 0,
+        "angle": 0,
+        "scale": 0.989579,
+        "previousRight": 39,
+        "previousOpacity": 1,
+        "previousVisibleWidth": 39
+      },
+      "releasedTitle": "영국, 청소년 성별 관련 약물 제한… 유럽의 큰 변화"
+    }
+  ]
+}

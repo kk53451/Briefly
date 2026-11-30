@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-10-28T14:33:58.539Z",
+  "lint": "passed",
+  "typecheck": "passed",
+  "webExportRoutes": 45,
+  "browserScenarios": 12,
+  "browserResult": "all passed",
+  "sourceFilesMatched": 227,
+  "productFilesChanged": [
+    "src/ui/SignInButton.tsx"
+  ],
+  "nativeInstalledApkHashVerified": true,
+  "layoutEvidence": "captures/2026-10-28-sign-in-round-press/layout-verification.json",
+  "motion": "The completion circle retains equal X/Y scale and zero translation, scales1→0.9→1 with opacity1→0.88→1 automatically, and is static under reduced motion. Loader slide unchanged.",
+  "performance": "No new frame-time benchmark."
+}

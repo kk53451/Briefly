@@ -1,0 +1,58 @@
+{
+  "comparison": "Previous bold-title capture vs moving-logo native capture",
+  "staticRegions": [
+    {
+      "region": "greeting_and_top",
+      "pixelBox": [
+        0,
+        90,
+        1080,
+        375
+      ],
+      "changedPixels": 0,
+      "diffBounds": null
+    },
+    {
+      "region": "headline_description_button",
+      "pixelBox": [
+        0,
+        1050,
+        1080,
+        2094
+      ],
+      "changedPixels": 0,
+      "diffBounds": null
+    },
+    {
+      "region": "android_navigation",
+      "pixelBox": [
+        0,
+        2094,
+        1080,
+        2220
+      ],
+      "changedPixels": 0,
+      "diffBounds": null
+    }
+  ],
+  "videoSamples": [
+    {
+      "row": "top",
+      "intervalSeconds": 2,
+      "videoPixelShift": -63,
+      "direction": "left",
+      "approxDpPerSecond": -18.0,
+      "meanAbsolutePixelErrorAtBestShift": 2.777
+    },
+    {
+      "row": "bottom",
+      "intervalSeconds": 2,
+      "videoPixelShift": 63,
+      "direction": "right",
+      "approxDpPerSecond": 18.0,
+      "meanAbsolutePixelErrorAtBestShift": 2.388
+    }
+  ],
+  "xmlAvailable": false,
+  "note": "Only the moving logo band and OS status bar are excluded from the static-region checks. Video correlation verifies direction and approximate speed, not frame-time performance."
+}

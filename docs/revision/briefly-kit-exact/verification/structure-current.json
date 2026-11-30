@@ -1,0 +1,211 @@
+[
+  {
+    "screen": "home",
+    "theme": "light",
+    "nodes": 104,
+    "texts": 28,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": []
+  },
+  {
+    "screen": "home",
+    "theme": "dark",
+    "nodes": 104,
+    "texts": 28,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": []
+  },
+  {
+    "screen": "feed",
+    "theme": "light",
+    "nodes": 59,
+    "texts": 14,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": []
+  },
+  {
+    "screen": "feed",
+    "theme": "dark",
+    "nodes": 59,
+    "texts": 14,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": []
+  },
+  {
+    "screen": "read",
+    "theme": "light",
+    "nodes": 45,
+    "texts": 9,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": []
+  },
+  {
+    "screen": "read",
+    "theme": "dark",
+    "nodes": 45,
+    "texts": 9,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": []
+  },
+  {
+    "screen": "edition",
+    "theme": "light",
+    "nodes": 116,
+    "texts": 28,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": [
+      {
+        "id": "I8201:29339;6244:13217;1871:16108",
+        "field": "duration caption",
+        "contract": "12/16",
+        "referencePNG": "14/20; single line",
+        "reason": "original PNG glyph height differs from current extracted node style"
+      },
+      {
+        "id": "I8201:29340;6244:13217;1871:16108",
+        "field": "duration caption",
+        "contract": "12/16",
+        "referencePNG": "14/20; single line",
+        "reason": "original PNG glyph height differs from current extracted node style"
+      },
+      {
+        "id": "I8201:29341;6244:13217;1871:16108",
+        "field": "duration caption",
+        "contract": "12/16",
+        "referencePNG": "14/20; single line",
+        "reason": "original PNG glyph height differs from current extracted node style"
+      }
+    ]
+  },
+  {
+    "screen": "edition",
+    "theme": "dark",
+    "nodes": 116,
+    "texts": 28,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": [
+      {
+        "id": "I8201:29609;6244:13217;1871:16108",
+        "field": "duration caption",
+        "contract": "12/16",
+        "referencePNG": "14/20; single line",
+        "reason": "original PNG glyph height differs from current extracted node style"
+      },
+      {
+        "id": "I8201:29610;6244:13217;1871:16108",
+        "field": "duration caption",
+        "contract": "12/16",
+        "referencePNG": "14/20; single line",
+        "reason": "original PNG glyph height differs from current extracted node style"
+      },
+      {
+        "id": "I8201:29611;6244:13217;1871:16108",
+        "field": "duration caption",
+        "contract": "12/16",
+        "referencePNG": "14/20; single line",
+        "reason": "original PNG glyph height differs from current extracted node style"
+      }
+    ]
+  },
+  {
+    "screen": "player",
+    "theme": "light",
+    "nodes": 51,
+    "texts": 9,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": []
+  },
+  {
+    "screen": "player",
+    "theme": "dark",
+    "nodes": 51,
+    "texts": 9,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": []
+  },
+  {
+    "screen": "mini",
+    "theme": "light",
+    "nodes": 113,
+    "texts": 21,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": [
+      {
+        "id": "I8201:28606;6244:13217;1871:16108",
+        "field": "duration caption",
+        "contract": "12/16",
+        "referencePNG": "14/20; single line",
+        "reason": "original PNG glyph height differs from current extracted node style"
+      },
+      {
+        "id": "I8201:28609;6244:13217;1871:16108",
+        "field": "duration caption",
+        "contract": "12/16",
+        "referencePNG": "14/20; single line",
+        "reason": "original PNG glyph height differs from current extracted node style"
+      }
+    ]
+  },
+  {
+    "screen": "mini",
+    "theme": "dark",
+    "nodes": 119,
+    "texts": 22,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": [
+      {
+        "id": "I8201:28946;6244:13217;1871:16108",
+        "field": "duration caption",
+        "contract": "12/16",
+        "referencePNG": "14/20; single line",
+        "reason": "original PNG glyph height differs from current extracted node style"
+      },
+      {
+        "id": "I8201:28949;6244:13217;1871:16108",
+        "field": "duration caption",
+        "contract": "12/16",
+        "referencePNG": "14/20; single line",
+        "reason": "original PNG glyph height differs from current extracted node style"
+      }
+    ]
+  },
+  {
+    "screen": "search",
+    "theme": "dark",
+    "nodes": 69,
+    "texts": 22,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": []
+  },
+  {
+    "screen": "settings",
+    "theme": "light",
+    "nodes": 101,
+    "texts": 22,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": []
+  },
+  {
+    "screen": "settings",
+    "theme": "dark",
+    "nodes": 101,
+    "texts": 22,
+    "maxGeometryDeltaPx": 0.015537261962890625,
+    "mismatches": [],
+    "referenceStyleCorrections": []
+  }
+]

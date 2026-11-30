@@ -1,0 +1,13 @@
+{
+  "actual": "captures/2026-10-28-feed-ready-handoff-final/note9-ready-handoff.mp4",
+  "recordedAt": "2026-10-28T09:53:45.646Z",
+  "route": "/onboarding?step=building",
+  "durationSeconds": 12.76275,
+  "width": 720,
+  "height": 1480,
+  "bytes": 244963,
+  "sha256": "cff86b1845d7a44cd77927fd2ced89524d3e195c459ba5703318abdaa692b4d8",
+  "apkSha256": "7bfbdae900579527d133b04146bc5abeae485d39ddfaa342ab16fe33d50178ad",
+  "localRaw": "C:/BrieflyReleaseEvidence/feed-ready-handoff-20261028/note9-ready-handoff-final-raw.mp4",
+  "note": "Normal flow: staged loading-to-ready handoff, held neutral completion screen, explicit CTA tap to home."
+}

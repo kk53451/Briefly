@@ -1,0 +1,22 @@
+{
+  "builtAt": "2026-10-30T20:11:47.841Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\home-grid-width-20261031/briefly-home-grid-width-release.apk",
+  "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+  "bytes": 53382886,
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 2m 14s",
+  "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+  "changed": [
+    "package-lock.json",
+    "src/app/index.tsx"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "filesVerified": 227,
+  "installed": {
+    "verifiedAt": "2026-10-30T20:11:59.496Z",
+    "sha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

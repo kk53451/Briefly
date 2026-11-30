@@ -1,0 +1,937 @@
+{
+  "iteration": 0,
+  "threshold": 30,
+  "gate": false,
+  "results": [
+    {
+      "screen": "article-detail",
+      "nodeId": "8201:25514",
+      "overall_match": 57.2,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-detail\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-detail\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 87,
+        "top-center": 77.9,
+        "top-right": 88,
+        "mid-left": 24.9,
+        "mid-center": 12.4,
+        "mid-right": 25.7,
+        "bot-left": 68.4,
+        "bot-center": 59.2,
+        "bot-right": 71.2
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-detail\\compare.json",
+      "minimumRegion": 12.4,
+      "gate": false
+    },
+    {
+      "screen": "article-related-stories",
+      "nodeId": "8201:25665",
+      "overall_match": 71.3,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-related-stories\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-related-stories\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 67.3,
+        "top-center": 57.5,
+        "top-right": 72.6,
+        "mid-left": 81.9,
+        "mid-center": 80.9,
+        "mid-right": 73,
+        "bot-left": 77.2,
+        "bot-center": 71.4,
+        "bot-right": 60
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-related-stories\\compare.json",
+      "minimumRegion": 57.5,
+      "gate": false
+    },
+    {
+      "screen": "feed-for-you",
+      "nodeId": "8201:25769",
+      "overall_match": 70.9,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\feed-for-you\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\feed-for-you\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 84.7,
+        "top-center": 62.8,
+        "top-right": 70.9,
+        "mid-left": 74.8,
+        "mid-center": 40.3,
+        "mid-right": 34.5,
+        "bot-left": 93.2,
+        "bot-center": 87.4,
+        "bot-right": 89.9
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\feed-for-you\\compare.json",
+      "minimumRegion": 34.5,
+      "gate": false
+    },
+    {
+      "screen": "home-hot-grid",
+      "nodeId": "8201:25863",
+      "overall_match": 59,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-hot-grid\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-hot-grid\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 72.2,
+        "top-center": 73.3,
+        "top-right": 75.2,
+        "mid-left": 30.1,
+        "mid-center": 28.6,
+        "mid-right": 43.6,
+        "bot-left": 70.8,
+        "bot-center": 73,
+        "bot-right": 64.5
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-hot-grid\\compare.json",
+      "minimumRegion": 28.6,
+      "gate": false
+    },
+    {
+      "screen": "home-hot-featured",
+      "nodeId": "8201:26057",
+      "overall_match": 68.5,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-hot-featured\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-hot-featured\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 75.1,
+        "top-center": 76,
+        "top-right": 74.3,
+        "mid-left": 59.8,
+        "mid-center": 53,
+        "mid-right": 64.7,
+        "bot-left": 78.2,
+        "bot-center": 78.8,
+        "bot-right": 56.3
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-hot-featured\\compare.json",
+      "minimumRegion": 53,
+      "gate": false
+    },
+    {
+      "screen": "home-recent-timeline",
+      "nodeId": "8201:26237",
+      "overall_match": 78.5,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-recent-timeline\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-recent-timeline\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 82.2,
+        "top-center": 85.7,
+        "top-right": 88.3,
+        "mid-left": 64.4,
+        "mid-center": 69.4,
+        "mid-right": 79.6,
+        "bot-left": 71.3,
+        "bot-center": 77.6,
+        "bot-right": 88.1
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-recent-timeline\\compare.json",
+      "minimumRegion": 64.4,
+      "gate": false
+    },
+    {
+      "screen": "onboarding-welcome",
+      "nodeId": "8201:26303",
+      "overall_match": 63.3,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-welcome\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-welcome\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 73.8,
+        "top-center": 53.2,
+        "top-right": 50.1,
+        "mid-left": 52,
+        "mid-center": 44,
+        "mid-right": 78.7,
+        "bot-left": 75.6,
+        "bot-center": 66.2,
+        "bot-right": 75.8
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-welcome\\compare.json",
+      "minimumRegion": 44,
+      "gate": false
+    },
+    {
+      "screen": "home-world",
+      "nodeId": "8201:26563",
+      "overall_match": 55,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-world\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-world\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 67.9,
+        "top-center": 70.7,
+        "top-right": 70.9,
+        "mid-left": 56,
+        "mid-center": 48.9,
+        "mid-right": 61.1,
+        "bot-left": 45,
+        "bot-center": 30.5,
+        "bot-right": 44.6
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-world\\compare.json",
+      "minimumRegion": 30.5,
+      "gate": false
+    },
+    {
+      "screen": "onboarding-interests",
+      "nodeId": "8201:26720",
+      "overall_match": 83.8,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-interests\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-interests\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 87.3,
+        "top-center": 93.2,
+        "top-right": 97.1,
+        "mid-left": 86.5,
+        "mid-center": 99.2,
+        "mid-right": 93.1,
+        "bot-left": 63.8,
+        "bot-center": 65.7,
+        "bot-right": 68.3
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-interests\\compare.json",
+      "minimumRegion": 63.8,
+      "gate": false
+    },
+    {
+      "screen": "onboarding-publishers",
+      "nodeId": "8201:26905",
+      "overall_match": 63.1,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-publishers\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-publishers\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 85.9,
+        "top-center": 91.1,
+        "top-right": 95.5,
+        "mid-left": 49.7,
+        "mid-center": 41.2,
+        "mid-right": 56.7,
+        "bot-left": 44.4,
+        "bot-center": 41.9,
+        "bot-right": 62.1
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-publishers\\compare.json",
+      "minimumRegion": 41.2,
+      "gate": false
+    },
+    {
+      "screen": "feed-following",
+      "nodeId": "8201:27041",
+      "overall_match": 71.2,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\feed-following\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\feed-following\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 69.2,
+        "top-center": 53.4,
+        "top-right": 72,
+        "mid-left": 66,
+        "mid-center": 46.2,
+        "mid-right": 65,
+        "bot-left": 91.3,
+        "bot-center": 85.6,
+        "bot-right": 91.5
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\feed-following\\compare.json",
+      "minimumRegion": 46.2,
+      "gate": false
+    },
+    {
+      "screen": "onboarding-building-feed",
+      "nodeId": "8201:27137",
+      "overall_match": 85.6,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-building-feed\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-building-feed\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 92.1,
+        "top-center": 94.6,
+        "top-right": 93.1,
+        "mid-left": 63.7,
+        "mid-center": 86.2,
+        "mid-right": 94.7,
+        "bot-left": 83.6,
+        "bot-center": 78.8,
+        "bot-right": 83.9
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\onboarding-building-feed\\compare.json",
+      "minimumRegion": 63.7,
+      "gate": false
+    },
+    {
+      "screen": "reading-preferences-sheet",
+      "nodeId": "8201:27200",
+      "overall_match": 73.6,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\reading-preferences-sheet\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\reading-preferences-sheet\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 71,
+        "top-center": 78.9,
+        "top-right": 83.5,
+        "mid-left": 52.1,
+        "mid-center": 74,
+        "mid-right": 73.2,
+        "bot-left": 69.2,
+        "bot-center": 73.2,
+        "bot-right": 87.5
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\reading-preferences-sheet\\compare.json",
+      "minimumRegion": 52.1,
+      "gate": false
+    },
+    {
+      "screen": "sign-in",
+      "nodeId": "8201:27518",
+      "overall_match": 67.4,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\sign-in\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\sign-in\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 68.7,
+        "top-center": 71.3,
+        "top-right": 76.6,
+        "mid-left": 69.2,
+        "mid-center": 65.9,
+        "mid-right": 72.9,
+        "bot-left": 62.3,
+        "bot-center": 54,
+        "bot-right": 65.8
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\sign-in\\compare.json",
+      "minimumRegion": 54,
+      "gate": false
+    },
+    {
+      "screen": "topics-edit",
+      "nodeId": "8201:27659",
+      "overall_match": 90.8,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\topics-edit\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\topics-edit\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 88.5,
+        "top-center": 95.6,
+        "top-right": 94.4,
+        "mid-left": 88.6,
+        "mid-center": 98.1,
+        "mid-right": 95.7,
+        "bot-left": 83.5,
+        "bot-center": 86.1,
+        "bot-right": 87
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\topics-edit\\compare.json",
+      "minimumRegion": 83.5,
+      "gate": false
+    },
+    {
+      "screen": "search-trending",
+      "nodeId": "8201:27736",
+      "overall_match": 92.8,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\search-trending\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\search-trending\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 88.5,
+        "top-center": 93.1,
+        "top-right": 96.5,
+        "mid-left": 84.7,
+        "mid-center": 96.9,
+        "mid-right": 98.1,
+        "bot-left": 88.5,
+        "bot-center": 93.7,
+        "bot-right": 95.2
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\search-trending\\compare.json",
+      "minimumRegion": 84.7,
+      "gate": false
+    },
+    {
+      "screen": "home-sports",
+      "nodeId": "8201:27806",
+      "overall_match": 63.4,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-sports\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-sports\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 76.2,
+        "top-center": 83.5,
+        "top-right": 82.1,
+        "mid-left": 55.6,
+        "mid-center": 30,
+        "mid-right": 42.4,
+        "bot-left": 69.7,
+        "bot-center": 64.1,
+        "bot-right": 66.7
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\home-sports\\compare.json",
+      "minimumRegion": 30,
+      "gate": false
+    },
+    {
+      "screen": "notifications-empty",
+      "nodeId": "8201:27911",
+      "overall_match": 92.9,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\notifications-empty\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\notifications-empty\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 97.5,
+        "top-center": 89.3,
+        "top-right": 91.7,
+        "mid-left": 96.3,
+        "mid-center": 78,
+        "mid-right": 97.9,
+        "bot-left": 95.8,
+        "bot-center": 93.1,
+        "bot-right": 96.5
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\notifications-empty\\compare.json",
+      "minimumRegion": 78,
+      "gate": false
+    },
+    {
+      "screen": "notification-preferences",
+      "nodeId": "8201:28160",
+      "overall_match": 52.6,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\notification-preferences\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\notification-preferences\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 77.3,
+        "top-center": 74.3,
+        "top-right": 80.5,
+        "mid-left": 37.8,
+        "mid-center": 24.5,
+        "mid-right": 38.6,
+        "bot-left": 48.7,
+        "bot-center": 40.5,
+        "bot-right": 51.8
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\notification-preferences\\compare.json",
+      "minimumRegion": 24.5,
+      "gate": false
+    },
+    {
+      "screen": "article-audio-player",
+      "nodeId": "8201:28298",
+      "overall_match": 21.4,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-audio-player\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-audio-player\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 61,
+        "top-center": 8.6,
+        "top-right": 27.4,
+        "mid-left": 21.8,
+        "mid-center": 5,
+        "mid-right": 3,
+        "bot-left": 25.2,
+        "bot-center": 17.7,
+        "bot-right": 22.7
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\article-audio-player\\compare.json",
+      "minimumRegion": 3,
+      "gate": false
+    },
+    {
+      "screen": "comments-reply-keyboard",
+      "nodeId": "8201:28371",
+      "overall_match": 74.1,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-reply-keyboard\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-reply-keyboard\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 79.8,
+        "top-center": 86.5,
+        "top-right": 92.2,
+        "mid-left": 81.1,
+        "mid-center": 87.1,
+        "mid-right": 88,
+        "bot-left": 55.6,
+        "bot-center": 46.3,
+        "bot-right": 50.3
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-reply-keyboard\\compare.json",
+      "minimumRegion": 46.3,
+      "gate": false
+    },
+    {
+      "screen": "comments-thread",
+      "nodeId": "8201:28477",
+      "overall_match": 84.8,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-thread\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-thread\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 79.8,
+        "top-center": 86.5,
+        "top-right": 92.2,
+        "mid-left": 82.3,
+        "mid-center": 87.1,
+        "mid-right": 92.9,
+        "bot-left": 78.6,
+        "bot-center": 81.9,
+        "bot-right": 81.7
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\comments-thread\\compare.json",
+      "minimumRegion": 78.6,
+      "gate": false
+    },
+    {
+      "screen": "podcast-episodes",
+      "nodeId": "8201:28654",
+      "overall_match": 82,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-episodes\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-episodes\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 78.3,
+        "top-center": 84.8,
+        "top-right": 82.9,
+        "mid-left": 76.8,
+        "mid-center": 89.3,
+        "mid-right": 77.5,
+        "bot-left": 80.5,
+        "bot-center": 84,
+        "bot-right": 83.7
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-episodes\\compare.json",
+      "minimumRegion": 76.8,
+      "gate": false
+    },
+    {
+      "screen": "podcast-home",
+      "nodeId": "8201:28715",
+      "overall_match": 54.8,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-home\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-home\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 64.4,
+        "top-center": 63.3,
+        "top-right": 65.7,
+        "mid-left": 20.7,
+        "mid-center": 41,
+        "mid-right": 21.6,
+        "bot-left": 76,
+        "bot-center": 79.5,
+        "bot-right": 60.9
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-home\\compare.json",
+      "minimumRegion": 20.7,
+      "gate": false
+    },
+    {
+      "screen": "podcast-player",
+      "nodeId": "8201:28848",
+      "overall_match": 13.3,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-player\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-player\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 1,
+        "top-center": 0.5,
+        "top-right": 0.2,
+        "mid-left": 12.3,
+        "mid-center": 14.6,
+        "mid-right": 8,
+        "bot-left": 32,
+        "bot-center": 18.1,
+        "bot-right": 32.9
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-player\\compare.json",
+      "minimumRegion": 0.2,
+      "gate": false
+    },
+    {
+      "screen": "podcast-home-mini-player-bottom",
+      "nodeId": "8201:28928",
+      "overall_match": 36.1,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-home-mini-player-bottom\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-home-mini-player-bottom\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 64.4,
+        "top-center": 63.3,
+        "top-right": 65.7,
+        "mid-left": 16.5,
+        "mid-center": 4.2,
+        "mid-right": 15.8,
+        "bot-left": 34.2,
+        "bot-center": 35.6,
+        "bot-right": 25.2
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-home-mini-player-bottom\\compare.json",
+      "minimumRegion": 4.2,
+      "gate": false
+    },
+    {
+      "screen": "playlist-player",
+      "nodeId": "8201:29141",
+      "overall_match": 16.5,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\playlist-player\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\playlist-player\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 5.6,
+        "top-center": 3.8,
+        "top-right": 1.8,
+        "mid-left": 20.8,
+        "mid-center": 40.5,
+        "mid-right": 12,
+        "bot-left": 23.4,
+        "bot-center": 18.5,
+        "bot-right": 21.6
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\playlist-player\\compare.json",
+      "minimumRegion": 1.8,
+      "gate": false
+    },
+    {
+      "screen": "podcast-discover",
+      "nodeId": "8201:29207",
+      "overall_match": 43.7,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-discover\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-discover\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 45.9,
+        "top-center": 45,
+        "top-right": 47.4,
+        "mid-left": 29.6,
+        "mid-center": 32.4,
+        "mid-right": 36.8,
+        "bot-left": 59.4,
+        "bot-center": 52.3,
+        "bot-right": 44.6
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-discover\\compare.json",
+      "minimumRegion": 29.6,
+      "gate": false
+    },
+    {
+      "screen": "profile-settings",
+      "nodeId": "8201:29502",
+      "overall_match": 90.2,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\profile-settings\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\profile-settings\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 78.5,
+        "top-center": 90.1,
+        "top-right": 95.3,
+        "mid-left": 87.3,
+        "mid-center": 96,
+        "mid-right": 97.4,
+        "bot-left": 85.1,
+        "bot-center": 89.7,
+        "bot-right": 92
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\profile-settings\\compare.json",
+      "minimumRegion": 78.5,
+      "gate": false
+    },
+    {
+      "screen": "podcast-show-detail",
+      "nodeId": "8201:29605",
+      "overall_match": 46.2,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-show-detail\\v0_diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-show-detail\\v0_diff_overlay.png",
+      "iteration": 0,
+      "regions": {
+        "top-left": 10.3,
+        "top-center": 33.7,
+        "top-right": 12.9,
+        "mid-left": 38.8,
+        "mid-center": 60.6,
+        "mid-right": 33.2,
+        "bot-left": 78.1,
+        "bot-center": 83.7,
+        "bot-right": 64.2
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-0\\podcast-show-detail\\compare.json",
+      "minimumRegion": 10.3,
+      "gate": false
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\ui-motion-native.mp4",
+    "file": "screens-and-settings.mp4",
+    "sha256": "5d353f27c0ec35a1fdc372a5ab532a55753e274e00b8a06ff11bc06ffb2d04da",
+    "bytes": 4118950
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\playlist-motion-native.mp4",
+    "file": "playlist.mp4",
+    "sha256": "162053cf415e1e03269e4954006962e43dc111c9dc9ebf61eb4e42761be1ca84",
+    "bytes": 1449675
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\reading-open.png",
+    "file": "reading.png",
+    "sha256": "2cc084103ce399bfa77ffaf4ea75cb174c22300354a150a1d1fd456981b12a67",
+    "bytes": 431149
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\playlist-restored.png",
+    "file": "playlist.png",
+    "sha256": "ffcb9dc3f717cd2c50e1652fafff081d8448f6d9f082ab4f5391afa9fb4063d4",
+    "bytes": 619094
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\switch-mid.png",
+    "file": "switch-mid.png",
+    "sha256": "ac6a7402c601cd89f3ac3b5edba14122bbd6ce94597d990dadf7864f08b55afd",
+    "bytes": 503495
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\playlist-moving.png",
+    "file": "playlist-moving.png",
+    "sha256": "1322afe1d4994462e8eaa296ccfc016ae0310d9817bedc24f821c98b1f0a54e5",
+    "bytes": 558177
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\modal-mid.png",
+    "file": "modal-mid.png",
+    "sha256": "ab83f137c05d4095ffbdb51a9096161628b5c290ee9d7e6554caf3d048ece379",
+    "bytes": 364730
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\feed-final.png",
+    "file": "feed.png",
+    "sha256": "0d78cb1801213424e4a6e3dd59dc1f433555043db9689bfb66ef1a5acf0ffe64",
+    "bytes": 966124
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\settings-final.png",
+    "file": "settings.png",
+    "sha256": "6669e0c682c3f72411460160857bdd70679639c9418cdea47d3a5d9139435572",
+    "bytes": 167191
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\apk-manifest.json",
+    "file": "apk-manifest.json",
+    "sha256": "85f41c9ada343c6e1462f244d324f81c8b9d10cec8ba9858bafe8481ba807feb",
+    "bytes": 1064
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\source-manifest.json",
+    "file": "source-manifest.json",
+    "sha256": "ca50b73421a50619446dfd3fdf06dc450ee39c3fe3f7414cd91565655eed5228",
+    "bytes": 30486
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\switch-hit-gate.json",
+    "file": "switch-hit-gate.json",
+    "sha256": "2d95b49fab195f3eb5b30f892acb83c414eaa9600da4d6cd5a829af36f433e40",
+    "bytes": 797
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\switch-record-probe.json",
+    "file": "switch-record-probe.json",
+    "sha256": "c6fa74223bdb6e5cf9c1b1a54018466df195887f0616737079fddef8c43f9634",
+    "bytes": 369
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\switch-video-measurement.json",
+    "file": "switch-video-measurement.json",
+    "sha256": "613fdafb283e69d98558194aaad78f30fd8566796a820f5617d85cb10797ac95",
+    "bytes": 1125
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\runtime-errors.txt",
+    "file": "runtime-errors.txt",
+    "sha256": "7eac3f15731263e7cb1e1baf9ba133c9f946d0b9fb34c1d0e9871fc95fa20444",
+    "bytes": 28
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\harness-label-selection-failure.json",
+    "file": "harness-label-selection-failure.json",
+    "sha256": "0a14c71c812c4751296c92c4f297ad1564a5788298a9e9924c4e23d130937d3e",
+    "bytes": 448
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\interaction-audit.json",
+    "file": "interaction-audit.json",
+    "sha256": "5b08b0740828c62c4cdc71ac1d4badb031a9071491d60849145039fcee386861",
+    "bytes": 3946
+  },
+  {
+    "source": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\font-menu.png",
+    "file": "font-menu.png",
+    "sha256": "5601b143d45b6f354d2b3ac95154e5ba2c714b0dd85f7164d73d8dfa7302d234",
+    "bytes": 439305
+  }
+]

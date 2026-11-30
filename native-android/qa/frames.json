@@ -1,0 +1,57 @@
+{
+  "nominal_period_ms": 16.666666,
+  "model": "sdk_gphone64_x86_64",
+  "device": "emulator-5580",
+  "package": "com.briefly.preview.benchmark",
+  "apk_sha256": "fed3da8dd60da4757cedb1f04687a102d99bc4436248c262e820140e323a7e45",
+  "version_code": "2",
+  "version_name": "0.2.0",
+  "display_size": [
+    "1080",
+    "2280"
+  ],
+  "density": "Physical density: 440",
+  "display_info": "DisplayDeviceInfo{\"Built-in Screen\": uniqueId=\"local:4619827259835644672\", 1080 x 2280, modeId 1, renderFrameRate 60.000004, hasArrSupport false, frameRateCategoryRate FrameRateCategoryRate {normal=60.0, high=90.0}, supportedRefreshRates [60.000004], defaultModeId 1, userPreferredModeId -1, supportedModes [{id=1, width=1080, height=2280, fps=60.000004, vsync=60.000004, synthetic=false, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, isForceSdr false, allmSupported false, gameContentTypeSupported false, density 440, 440.0 x 440.0 dpi, appVsyncOff 1000000, presDeadline 16666666, touch INTERNAL, rotation 0, type INTERNAL, address {port=0, model=0x401cec6a7a2b7b}, deviceProductInfo DeviceProductInfo{name=EMU_display_0, manufacturerPnpId=GGL, productId=1, modelYear=null, manufactureDate=ManufactureDate{week=27, year=2006}, connectionToSinkType=1}, state ON, committedState ON, frameRateOverride , brightnessMinimum 0.035433073, brightnessMaximum 1.0, brightnessDefault 0.39763778, brightnessDim 0.05, hdrSdrRatio NaN, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=-275998131 displayWidth=1080 displayHeight=2280 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}",
+  "scenarios": {
+    "home-scroll": {
+      "frames": 569,
+      "frame_interval_ms": 16.67,
+      "p50_ms": 17.76,
+      "p95_ms": 19.03,
+      "p99_ms": 19.35,
+      "missed_deadlines": 23,
+      "deadline_samples": 569,
+      "elapsed_above_nominal_period": 567
+    },
+    "feed-swipe": {
+      "frames": 418,
+      "frame_interval_ms": 16.67,
+      "p50_ms": 17.76,
+      "p95_ms": 19.11,
+      "p99_ms": 19.33,
+      "missed_deadlines": 10,
+      "deadline_samples": 418,
+      "elapsed_above_nominal_period": 418
+    },
+    "home-category": {
+      "frames": 182,
+      "frame_interval_ms": 16.67,
+      "p50_ms": 17.82,
+      "p95_ms": 19.09,
+      "p99_ms": 19.42,
+      "missed_deadlines": 1,
+      "deadline_samples": 182,
+      "elapsed_above_nominal_period": 182
+    },
+    "player-sheet": {
+      "frames": 313,
+      "frame_interval_ms": 16.67,
+      "p50_ms": 17.85,
+      "p95_ms": 19.02,
+      "p99_ms": 19.21,
+      "missed_deadlines": 10,
+      "deadline_samples": 313,
+      "elapsed_above_nominal_period": 312
+    }
+  }
+}

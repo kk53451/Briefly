@@ -1,0 +1,30 @@
+
+Mimikyu Structural Verify — 22 text nodes, 3 matched, 4 mismatches, 19 unmatched
+
+  ⚠️  Trung — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Trung"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "GENERAL"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Bookmarked Sessions"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Activity"
+  ⚠️  Apperance — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Apperance"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Light"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Dark"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "System"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "SETTINGS"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "How to use"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Contact us"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Privacy & Safety"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Home"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Feed"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Podcast"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Profile"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Good morning — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Good morning"
+  ⚠️  Tuesday, 28 February — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Tuesday, 28 February"
+  ❌ 36°C ("36°C")
+      fontWeight: expected 600 / actual 400
+  ❌ 😶 ("⛅️")
+      fontSize: expected 24 / actual 16.0
+      fontWeight: expected 600 / actual 400
+      lineHeight: expected 24.0 (figma 24.0) / actual 28.0
+
+  nodes: 20/22 passed · checks: 14/18 passed · overlaps: 0

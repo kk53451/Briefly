@@ -1,0 +1,131 @@
+{
+  "metric": "JS route render to image-ready callback; excludes input dispatch and final compositor presentation",
+  "samples": [
+    {
+      "cycle": 0,
+      "label": "팟캐스트",
+      "at": 1793104197683,
+      "key": "podcasts:0-1",
+      "ms": 415
+    },
+    {
+      "cycle": 0,
+      "label": "홈",
+      "at": 1793104199033,
+      "key": "index:0-2",
+      "ms": 237
+    },
+    {
+      "cycle": 0,
+      "label": "피드",
+      "at": 1793104200441,
+      "key": "feed:0-3",
+      "ms": 229
+    },
+    {
+      "cycle": 0,
+      "label": "홈",
+      "at": 1793104201796,
+      "key": "index:0-4",
+      "ms": 254
+    },
+    {
+      "cycle": 0,
+      "label": "프로필",
+      "at": 1793104203188,
+      "key": "settings:0-5",
+      "ms": 269
+    },
+    {
+      "cycle": 0,
+      "label": "홈",
+      "at": 1793104204627,
+      "key": "index:0-6",
+      "ms": 207
+    },
+    {
+      "cycle": 1,
+      "label": "팟캐스트",
+      "at": 1793104206063,
+      "key": "podcasts:0-7",
+      "ms": 407
+    },
+    {
+      "cycle": 1,
+      "label": "홈",
+      "at": 1793104207492,
+      "key": "index:0-8",
+      "ms": 149
+    },
+    {
+      "cycle": 1,
+      "label": "피드",
+      "at": 1793104208951,
+      "key": "feed:0-9",
+      "ms": 333
+    },
+    {
+      "cycle": 1,
+      "label": "홈",
+      "at": 1793104210351,
+      "key": "index:0-10",
+      "ms": 188
+    },
+    {
+      "cycle": 1,
+      "label": "프로필",
+      "at": 1793104211791,
+      "key": "settings:0-11",
+      "ms": 372
+    },
+    {
+      "cycle": 1,
+      "label": "홈",
+      "at": 1793104213165,
+      "key": "index:0-12",
+      "ms": 227
+    },
+    {
+      "cycle": 2,
+      "label": "팟캐스트",
+      "at": 1793104214537,
+      "key": "podcasts:0-13",
+      "ms": 407
+    },
+    {
+      "cycle": 2,
+      "label": "홈",
+      "at": 1793104215892,
+      "key": "index:0-14",
+      "ms": 235
+    },
+    {
+      "cycle": 2,
+      "label": "피드",
+      "at": 1793104217343,
+      "key": "feed:0-15",
+      "ms": 372
+    },
+    {
+      "cycle": 2,
+      "label": "홈",
+      "at": 1793104218747,
+      "key": "index:0-16",
+      "ms": 271
+    },
+    {
+      "cycle": 2,
+      "label": "프로필",
+      "at": 1793104220165,
+      "key": "settings:0-17",
+      "ms": 422
+    },
+    {
+      "cycle": 2,
+      "label": "홈",
+      "at": 1793104221636,
+      "key": "index:0-18",
+      "ms": 255
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "mode": "light",
+    "foreground": "text.primary",
+    "background": "canvas",
+    "ratio": 19.26,
+    "AA": true
+  },
+  {
+    "mode": "light",
+    "foreground": "text.secondary",
+    "background": "canvas",
+    "ratio": 6.42,
+    "AA": true
+  },
+  {
+    "mode": "light",
+    "foreground": "text.primary",
+    "background": "surface",
+    "ratio": 21.0,
+    "AA": true
+  },
+  {
+    "mode": "light",
+    "foreground": "action.onPrimary",
+    "background": "action.primary",
+    "ratio": 21.0,
+    "AA": true
+  },
+  {
+    "mode": "light",
+    "foreground": "chrome.text",
+    "background": "chrome",
+    "ratio": 21.0,
+    "AA": true
+  },
+  {
+    "mode": "dark",
+    "foreground": "text.primary",
+    "background": "canvas",
+    "ratio": 17.93,
+    "AA": true
+  },
+  {
+    "mode": "dark",
+    "foreground": "text.secondary",
+    "background": "canvas",
+    "ratio": 9.75,
+    "AA": true
+  },
+  {
+    "mode": "dark",
+    "foreground": "text.primary",
+    "background": "surface",
+    "ratio": 15.13,
+    "AA": true
+  },
+  {
+    "mode": "dark",
+    "foreground": "action.onPrimary",
+    "background": "action.primary",
+    "ratio": 21.0,
+    "AA": true
+  },
+  {
+    "mode": "dark",
+    "foreground": "chrome.text",
+    "background": "chrome",
+    "ratio": 21.0,
+    "AA": true
+  }
+]

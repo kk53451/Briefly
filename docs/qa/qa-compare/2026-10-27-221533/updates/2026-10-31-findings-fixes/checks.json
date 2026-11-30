@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-10-30T21:00:54.631Z",
+  "lint": "passed",
+  "typecheck": "passed",
+  "unit": {
+    "passed": 12,
+    "failed": 0
+  },
+  "webExport": "passed",
+  "nativeBuild": "BUILD SUCCESSFUL in 1m 4s",
+  "browser": {
+    "uniqueScenariosPassed": 18,
+    "initialCore": {
+      "passed": 14,
+      "failed": 1
+    },
+    "articleRecheck": {
+      "passed": 3,
+      "failed": 0
+    },
+    "community": {
+      "passed": 3,
+      "failed": 0
+    },
+    "explanation": "Initial failure matched both retained and staged CNN nodes during the approved image-ready transition. The test now observes the visible transcript in screen-shown before checking CNN. No product transition code changed."
+  },
+  "diffCheck": "passed",
+  "nativeCaptures": 14,
+  "nativeCaptureFailures": [],
+  "visualReviews": 14,
+  "unverified": [
+    "light",
+    "iOS",
+    "real server authentication",
+    "push delivery",
+    "server comment posting",
+    "new audio playback",
+    "motion quality",
+    "frame-time performance",
+    "latest-build recapture of the other 16 states"
+  ],
+  "browserUi": {
+    "checkedAt": "2026-10-30T21:03:42.175Z",
+    "reportReloaded": true,
+    "newCaptureZoomPassed": true,
+    "firstGroupAndHistoryLabelsChecked": true,
+    "unverifiedScopeVisible": true,
+    "narrow": {
+      "viewportWidth": 375,
+      "documentWidth": 360,
+      "gridColumns": "298.4px",
+      "longHeadingFits": true,
+      "overrideReset": true
+    },
+    "proof": "updates/2026-10-31-findings-fixes/browser-proof.png",
+    "narrowProof": "updates/2026-10-31-findings-fixes/browser-narrow-proof.png"
+  }
+}

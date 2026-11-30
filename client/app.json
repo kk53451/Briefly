@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Briefly Preview",
+    "slug": "briefly-preview",
+    "scheme": "briefly-preview",
+    "version": "0.1.0",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/design/app-icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.briefly.preview"
+    },
+    "android": {
+      "package": "com.briefly.preview"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/design/app-icon.png"
+    },
+    "plugins": [
+      ["expo-router", { "asyncRoutes": { "web": false } }],
+      "expo-font",
+      "expo-image",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": true,
+          "enableBackgroundRecording": false
+        }
+      ],
+      "expo-asset",
+      "./plugins/with-short-cmake-paths.cjs"
+    ]
+  }
+}

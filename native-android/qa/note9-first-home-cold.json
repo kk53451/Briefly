@@ -1,0 +1,153 @@
+{
+  "device": "Galaxy Note9 SM-N960N, Android 10, 60 Hz",
+  "protocol": "Freshly install the isolated QA APK with its API 29 dex metadata per run. Launch its Feed deep link, wait 900 ms after am start -W, then begin tracing and touch Home. Stationary presses last 64 ms; the following Home/Feed inputs alternate with 550 ms pauses.",
+  "scope": "First Feed-to-Home gesture in each run. The pressed Feed flush ends before the last app input delivery for this gesture completes; the incoming Home flush begins after it. Times in ms. Flush wall time and measured scheduled RenderThread CPU time are separate. Store counts cover ShaderCache::store inside the corresponding app RenderThread flush. Main-thread CPU and presentation latency are outside this measurement.",
+  "package": "com.briefly.preview.tabtailqa",
+  "source_match": "coldquick is the final 0.2.4 rendering and preparation source built under the isolated QA package ID. coldraster is the preceding diagnostic with the same corner PNG, weather-label drawing and original 350 ms idle delay.",
+  "columns": [
+    "run",
+    "recorded_taps",
+    "trace_entries_buffered",
+    "trace_entries_written",
+    "press_flush_ms",
+    "press_rt_running_ms",
+    "press_stores",
+    "home_release_flush_ms",
+    "home_release_rt_running_ms",
+    "home_release_stores"
+  ],
+  "cohorts": {
+    "coldcontrol": {
+      "variant": "Isolated 0.2.3 control with original vector corners and mixed text.",
+      "version_name": "0.2.3",
+      "version_code": 5,
+      "apk_sha256": "60f016791b5d3b9c00a1562f6ac3d91c4db86547f2c983a14ae52720675f4990",
+      "rows": [
+        [1, 4, 101710, 101710, 1.467, 1.467, 0, 43.243, 40.872, 2],
+        [2, 4, 78935, 78935, 1.096, 1.096, 0, 63.752, 57.704, 2],
+        [3, 4, 62874, 62874, 0.685, 0.685, 0, 50.726, 48.125, 2],
+        [4, 4, 56649, 56649, 0.69, 0.69, 0, 72.5, 63.403, 2]
+      ],
+      "first_home_release_ms": {
+        "min": 43.243,
+        "median": 57.239,
+        "max": 72.5
+      }
+    },
+    "coldnocap": {
+      "variant": "0.2.3 control with both corner decorations removed and layout preserved.",
+      "version_name": "0.2.3",
+      "version_code": 5,
+      "apk_sha256": "9630eaa56d91239b11c023c9b531d2e98fe12d61dbe2881c6b935d2f85954777",
+      "rows": [
+        [1, 4, 73092, 73092, 0.686, 0.686, 0, 35.098, 32.651, 1],
+        [2, 4, 62953, 62953, 0.577, 0.577, 0, 38.595, 33.616, 1],
+        [3, 4, 51403, 51403, 1.327, 1.327, 0, 45.69, 40.754, 1]
+      ],
+      "first_home_release_ms": {
+        "min": 35.098,
+        "median": 38.595,
+        "max": 45.69
+      }
+    },
+    "coldbitmap": {
+      "variant": "Bitmap corners. Original weather glyph and search border.",
+      "version_name": "0.2.3",
+      "version_code": 5,
+      "apk_sha256": "aa6183a13dcf79f95d122cde4651f31efbee0594e84d3c8a6698ff8185a7cefa",
+      "rows": [
+        [1, 4, 69825, 69825, 0.762, 0.762, 0, 45.362, 40.329, 1],
+        [2, 4, 56186, 56186, 0.675, 0.675, 0, 46.655, 42.335, 1],
+        [3, 4, 61083, 61083, 1.659, 1.659, 0, 42.947, 40.384, 1]
+      ],
+      "first_home_release_ms": {
+        "min": 42.947,
+        "median": 45.362,
+        "max": 46.655
+      }
+    },
+    "coldweatheronly": {
+      "variant": "Bitmap corners and weather emoji removed. Original search border.",
+      "version_name": "0.2.3",
+      "version_code": 5,
+      "apk_sha256": "a84af813b62b2a0d5d40af0d99d92f36060ea1bbefbb46098e22165f747014c5",
+      "rows": [
+        [1, 2, 26997, 26997, 1.337, 1.337, 0, 15.833, 15.796, 0],
+        [2, 2, 47670, 47670, 0.595, 0.595, 0, 11.189, 11.189, 0]
+      ],
+      "first_home_release_ms": {
+        "min": 11.189,
+        "median": 13.511,
+        "max": 15.833
+      }
+    },
+    "coldweatherborder": {
+      "variant": "Bitmap corners, weather emoji removed, search button border removed.",
+      "version_name": "0.2.3",
+      "version_code": 5,
+      "apk_sha256": "7fef5be63b45e6b8711a56241ae207250a06b6a2edb92aed19f671a854f92bbf",
+      "rows": [
+        [1, 2, 30088, 30088, 0.749, 0.749, 0, 33.539, 31.183, 0],
+        [2, 2, 30179, 30179, 2.041, 2.041, 0, 24.641, 23.586, 0]
+      ],
+      "first_home_release_ms": {
+        "min": 24.641,
+        "median": 29.09,
+        "max": 33.539
+      }
+    },
+    "coldprime": {
+      "variant": "Unshipped control that renders the inactive page behind the visible one during idle.",
+      "version_name": "0.2.3",
+      "version_code": 5,
+      "apk_sha256": "402a0906f683810571a3287622608fd10bc6b8240a7ff03e83141e0f413802c4",
+      "rows": [
+        [1, 4, 103178, 103178, 0.702, 0.702, 0, 4.066, 4.066, 0],
+        [2, 4, 106215, 106215, 0.69, 0.69, 0, 2.038, 2.038, 0],
+        [3, 4, 58305, 58305, 1.121, 1.121, 0, 3.369, 3.369, 0]
+      ],
+      "first_home_release_ms": {
+        "min": 2.038,
+        "median": 3.369,
+        "max": 4.066
+      }
+    },
+    "coldraster": {
+      "variant": "Rendering-only diagnostic with bitmap corners and the original weather Text rasterized from its measured layout and OEM glyph. Keeps the 350 ms idle layout-preparation delay.",
+      "version_name": "0.2.3",
+      "version_code": 5,
+      "apk_sha256": "9a16ad9a1d9b034ba9dfd4efffc01dd109955081ca09ac669388322813a390a0",
+      "rows": [
+        [1, 4, 64666, 64666, 0.701, 0.701, 0, 29.483, 28.678, 0],
+        [2, 4, 60292, 60292, 0.696, 0.696, 0, 19.708, 19.708, 0],
+        [3, 4, 51508, 51508, 1.889, 1.889, 0, 23.374, 22.862, 0],
+        [4, 4, 59864, 59864, 0.556, 0.556, 0, 16.421, 15.77, 0],
+        [5, 4, 59565, 59565, 0.562, 0.562, 0, 15.833, 15.833, 0]
+      ],
+      "first_home_release_ms": {
+        "min": 15.833,
+        "median": 19.708,
+        "max": 29.483
+      }
+    },
+    "coldquick": {
+      "variant": "Final source with cached bitmap corners and weather label. A direct Feed entry schedules preparation of the inactive Home layout after 64 ms of quiet; a Home entry retains the 350 ms delay. No forced draw of the hidden page.",
+      "version_name": "0.2.4",
+      "version_code": 6,
+      "apk_sha256": "d911f51e85b90bc0225b491aa641aca9551a49b53335955304d07e0bc194395e",
+      "rows": [
+        [1, 4, 74369, 74369, 0.671, 0.671, 0, 21.58, 20.888, 0],
+        [2, 4, 57231, 57231, 0.571, 0.571, 0, 16.87, 16.453, 0],
+        [3, 4, 52985, 52985, 0.741, 0.741, 0, 34.157, 33.332, 0],
+        [4, 4, 72067, 72067, 0.686, 0.686, 0, 25.292, 22.349, 0]
+      ],
+      "first_home_release_ms": {
+        "min": 16.87,
+        "median": 23.436,
+        "max": 34.157
+      }
+    }
+  },
+  "clock_control": "The 900 ms host wait after Feed launch, the injected 64 ms Home press and the final build’s 64 ms no-draw/no-touch layout-preparation delay describe different intervals. The scheduler and hardware clock rates ran normally; they were not pinned or normalized across runs.",
+  "selected_cohort": "coldquick"
+}

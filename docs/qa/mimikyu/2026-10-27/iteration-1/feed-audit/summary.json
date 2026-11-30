@@ -1,0 +1,242 @@
+[
+  {
+    "frame": "8201:26057",
+    "screen": "home-hot-featured",
+    "result": {
+      "overall_match": 91.1,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-hot-featured\\diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-hot-featured\\diff_overlay.png",
+      "regions": {
+        "top-left": 90.5,
+        "top-center": 94.8,
+        "top-right": 92.5,
+        "mid-left": 87.3,
+        "mid-center": 86.8,
+        "mid-right": 92.3,
+        "bot-left": 89.7,
+        "bot-center": 90.1,
+        "bot-right": 96.1
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-hot-featured\\compare.json"
+    }
+  },
+  {
+    "frame": "8201:25863",
+    "screen": "home-hot-grid",
+    "result": {
+      "overall_match": 90.9,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-hot-grid\\diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-hot-grid\\diff_overlay.png",
+      "regions": {
+        "top-left": 89.6,
+        "top-center": 90.8,
+        "top-right": 94.2,
+        "mid-left": 91.0,
+        "mid-center": 91.7,
+        "mid-right": 91.7,
+        "bot-left": 86.5,
+        "bot-center": 86.5,
+        "bot-right": 95.9
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-hot-grid\\compare.json"
+    }
+  },
+  {
+    "frame": "8201:26237",
+    "screen": "home-recent-timeline",
+    "result": {
+      "overall_match": 87.7,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-recent-timeline\\diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-recent-timeline\\diff_overlay.png",
+      "regions": {
+        "top-left": 88.2,
+        "top-center": 85.6,
+        "top-right": 87.9,
+        "mid-left": 90.9,
+        "mid-center": 86.8,
+        "mid-right": 89.6,
+        "bot-left": 86.8,
+        "bot-center": 84.6,
+        "bot-right": 88.8
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-recent-timeline\\compare.json"
+    }
+  },
+  {
+    "frame": "8201:26563",
+    "screen": "home-world",
+    "result": {
+      "overall_match": 89.2,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-world\\diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-world\\diff_overlay.png",
+      "regions": {
+        "top-left": 96.0,
+        "top-center": 95.0,
+        "top-right": 94.3,
+        "mid-left": 87.7,
+        "mid-center": 87.6,
+        "mid-right": 93.1,
+        "bot-left": 84.0,
+        "bot-center": 77.7,
+        "bot-right": 87.3
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-world\\compare.json"
+    }
+  },
+  {
+    "frame": "8201:27806",
+    "screen": "home-sports",
+    "result": {
+      "overall_match": 92.8,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-sports\\diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-sports\\diff_overlay.png",
+      "regions": {
+        "top-left": 93.7,
+        "top-center": 93.3,
+        "top-right": 90.0,
+        "mid-left": 93.2,
+        "mid-center": 95.6,
+        "mid-right": 97.2,
+        "bot-left": 91.0,
+        "bot-center": 90.1,
+        "bot-right": 91.6
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\home-sports\\compare.json"
+    }
+  },
+  {
+    "frame": "8201:27736",
+    "screen": "search-trending",
+    "result": {
+      "overall_match": 94.7,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\search-trending\\diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\search-trending\\diff_overlay.png",
+      "regions": {
+        "top-left": 90.7,
+        "top-center": 97.3,
+        "top-right": 97.4,
+        "mid-left": 86.9,
+        "mid-center": 99.1,
+        "mid-right": 100.0,
+        "bot-left": 88.6,
+        "bot-center": 95.2,
+        "bot-right": 97.0
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\search-trending\\compare.json"
+    }
+  },
+  {
+    "frame": "8201:25769",
+    "screen": "feed-for-you",
+    "result": {
+      "overall_match": 90.2,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\feed-for-you\\diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\feed-for-you\\diff_overlay.png",
+      "regions": {
+        "top-left": 95.2,
+        "top-center": 93.0,
+        "top-right": 87.0,
+        "mid-left": 93.3,
+        "mid-center": 84.9,
+        "mid-right": 82.0,
+        "bot-left": 96.6,
+        "bot-center": 92.4,
+        "bot-right": 87.6
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\feed-for-you\\compare.json"
+    }
+  },
+  {
+    "frame": "8201:27041",
+    "screen": "feed-following",
+    "result": {
+      "overall_match": 89.0,
+      "design_size": [
+        375,
+        812
+      ],
+      "screenshot_size": [
+        375,
+        812
+      ],
+      "threshold": 30,
+      "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\feed-following\\diff_heatmap.png",
+      "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\feed-following\\diff_overlay.png",
+      "regions": {
+        "top-left": 94.7,
+        "top-center": 90.2,
+        "top-right": 94.2,
+        "mid-left": 84.3,
+        "mid-center": 78.9,
+        "mid-right": 86.7,
+        "bot-left": 92.9,
+        "bot-center": 87.4,
+        "bot-right": 92.2
+      },
+      "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\feed-following\\compare.json"
+    }
+  }
+]

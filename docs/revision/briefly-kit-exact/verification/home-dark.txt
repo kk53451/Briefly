@@ -1,0 +1,19 @@
+
+Mimikyu Structural Verify — 28 text nodes, 28 matched, 8 mismatches, 0 unmatched
+
+  ❌ Joshua Tree Was California’s Hottest Housing Market ("The Four Most Divisive W")
+      lineHeight: expected 48.0 (figma 24.0) / actual 24.0
+  ❌ East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate market during the pandemic... ("Most fliers have stronge")
+      color: expected #b2b2b2 / actual #ffffff
+      lineHeight: expected 32.0 (figma 20.0) / actual 20.0
+  ❌ Joshua Tree Was California’s Hottest Housing Market ("Joshua Tree Was Californ")
+      lineHeight: expected 48.0 (figma 24.0) / actual 24.0
+  ❌ East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate market during the pandemic... ("East of Los Angeles in C")
+      color: expected #b2b2b2 / actual #ffffff
+      lineHeight: expected 64.0 (figma 20.0) / actual 20.0
+  ❌ Joshua Tree Was California’s Hottest Housing Market ("What Middle-Aged People ")
+      lineHeight: expected 72.0 (figma 24.0) / actual 24.0
+  ❌ Tuesday, 28 February ("Tuesday, 28 February")
+      color: expected #808080 / actual #ffffff
+
+  nodes: 22/28 passed · checks: 159/167 passed · overlaps: 0

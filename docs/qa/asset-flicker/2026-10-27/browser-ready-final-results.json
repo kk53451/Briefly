@@ -1,0 +1,1136 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\Github\\Briefly\\client\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "home-category-slide.spec.ts",
+      "motion-coverage.spec.ts",
+      "system-insets.spec.ts",
+      "motion.spec.ts",
+      "podcasts.spec.ts",
+      "article-design.spec.ts",
+      "--reporter=json",
+      "--output=verification/image-ready-regression-results"
+    ],
+    "configFile": "D:\\Github\\Briefly\\client\\playwright.config.ts",
+    "rootDir": "D:/Github/Briefly/client/test/browser",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Github/Briefly/client/verification/image-ready-regression-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/Github/Briefly/client/test/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\Github\\Briefly\\client\\verification\\image-ready-regression-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "D:\\Github\\Briefly\\client\\test\\browser",
+        "snapshotDir": "D:\\Github\\Briefly\\client\\test\\browser",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8780",
+          "viewport": {
+            "width": 375,
+            "height": 812
+          },
+          "colorScheme": "light",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": {
+      "command": "node tools/serve.cjs",
+      "url": "http://127.0.0.1:8780",
+      "reuseExistingServer": true
+    }
+  },
+  "suites": [
+    {
+      "title": "article-design.spec.ts",
+      "file": "article-design.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "기사 저장은 새로고침 후 유지되고 같은 기사 댓글로 이동한다",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1196,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:23.159Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e7cbbd5604328c102981-eccabaab193428f5ed75",
+          "file": "article-design.spec.ts",
+          "line": 3,
+          "column": 5
+        },
+        {
+          "title": "기사 오디오는 해당 기사 문맥을 유지하고 없는 음원을 재생하지 않는다",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 960,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:24.467Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e7cbbd5604328c102981-3466585f0c83f5444565",
+          "file": "article-design.spec.ts",
+          "line": 14,
+          "column": 5
+        },
+        {
+          "title": "선택한 팟캐스트의 제목·시간·저장·댓글이 같은 에피소드를 가리킨다",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 698,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:25.440Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e7cbbd5604328c102981-5a9583ee069663e0dec4",
+          "file": "article-design.spec.ts",
+          "line": 30,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "home-category-slide.spec.ts",
+      "file": "home-category-slide.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "category hot to recent slides opaque pages in order while the header stays fixed",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1308,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:26.162Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "hot-to-recent-frames",
+                      "contentType": "application/json",
+                      "body": "W3sib2xkWCI6MCwibmV3WCI6bnVsbCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOjAsIm5ld1giOjM3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MCwibmV3WCI6Mzc1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjowLCJuZXdYIjozNzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0wLjAyNzM5MDk5OTcxOTUwMDU0LCJuZXdYIjozNzQuOTcyNTk1MjE0ODQzNzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0wLjgyNzA1MTg3Nzk3NTQ2MzksIm5ld1giOjM3NC4xNzI5NDMxMTUyMzQ0LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMy45MTM2MTA5MzUyMTExODE2LCJuZXdYIjozNzEuMDg2Mzk1MjYzNjcxOSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTEwLjc4MzU4NTU0ODQwMDg3OSwibmV3WCI6MzY0LjIxNjQwMDE0NjQ4NDQsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0yMy4wNjQ0OTY5OTQwMTg1NTUsIm5ld1giOjM1MS45MzU1MTYzNTc0MjE5LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotNDIuMTQxNjk2OTI5OTMxNjQsIm5ld1giOjMzMi44NTgzMDY4ODQ3NjU2LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotNjkuNzg5Nzc5NjYzMDg1OTQsIm5ld1giOjMwNS4yMTAyMDUwNzgxMjUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0xMDcuMjEwMDYwMTE5NjI4OSwibmV3WCI6MjY3Ljc4OTk0NzUwOTc2NTYsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0xNTYuMzk4MTQ3NTgzMDA3OCwibmV3WCI6MjE4LjYwMTg1MjQxNjk5MjIsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0yMTUuNTkyMTQ3ODI3MTQ4NDQsIm5ld1giOjE1OS40MDc4NTIxNzI4NTE1Niwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTI2NS40NDgwNTkwODIwMzEyNSwibmV3WCI6MTA5LjU1MTk0ODU0NzM2MzI4LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzAzLjY0NjM2MjMwNDY4NzUsIm5ld1giOjcxLjM1MzYzNzY5NTMxMjUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0zMzEuNTk4MzI3NjM2NzE4NzUsIm5ld1giOjQzLjQwMTY2NDczMzg4NjcyLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzUxLjE4NTQ4NTgzOTg0Mzc1LCJuZXdYIjoyMy44MTQ1MDI3MTYwNjQ0NTMsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0zNjMuNzA1Njg4NDc2NTYyNSwibmV3WCI6MTEuMjk0MzAzODk0MDQyOTY5LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzcwLjg1NDUyMjcwNTA3ODEsIm5ld1giOjQuMTQ1NDcwMTQyMzY0NTAyLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzc0LjA3ODgyNjkwNDI5NjksIm5ld1giOjAuOTIxMTg3NTIwMDI3MTYwNiwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTM3NC45NjIxMjc2ODU1NDY5LCJuZXdYIjowLjAzNzg1OTQ5OTQ1NDQ5ODI5LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9XQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-5f352b59988ca2c6f32a",
+          "file": "home-category-slide.spec.ts",
+          "line": 34,
+          "column": 7
+        },
+        {
+          "title": "category recent to hot slides opaque pages in order while the header stays fixed",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1321,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:27.481Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "recent-to-hot-frames",
+                      "contentType": "application/json",
+                      "body": "W3sib2xkWCI6MCwibmV3WCI6bnVsbCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOjAsIm5ld1giOi0zNzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjAsIm5ld1giOi0zNzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjAsIm5ld1giOi0zNzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjAsIm5ld1giOi0zNzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjAuMDAwMjI3NTAwMDAwNjE5MzI5NSwibmV3WCI6LTM3NC45OTk3ODYzNzY5NTMxLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjowLjM0MDQ3MTM4NjkwOTQ4NDg2LCJuZXdYIjotMzc0LjY1OTUxNTM4MDg1OTQsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjIuMzgxOTQ0NDE3OTUzNDkxLCJuZXdYIjotMzcyLjYxODA0MTk5MjE4NzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjcuNjMyNjcxODMzMDM4MzMsIm5ld1giOi0zNjcuMzY3MzQwMDg3ODkwNiwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MTcuNzAwNjY2NDI3NjEyMzA1LCJuZXdYIjotMzU3LjI5OTM0NjkyMzgyODEsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjMzLjk5Nzc3OTg0NjE5MTQwNiwibmV3WCI6LTM0MS4wMDIyMjc3ODMyMDMxLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjo1OC4yNjUxMTc2NDUyNjM2NywibmV3WCI6LTMxNi43MzQ4OTM3OTg4MjgxLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjo5MS45Nzc1MjM4MDM3MTA5NCwibmV3WCI6LTI4My4wMjI0NjA5Mzc1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjoxMzYuNjg3NSwibmV3WCI6LTIzOC4zMTI1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjoxOTMuNDM2MjMzNTIwNTA3OCwibmV3WCI6LTE4MS41NjM3NjY0Nzk0OTIyLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjoyNDguMDkzMjE1OTQyMzgyOCwibmV3WCI6LTEyNi45MDY3NzY0MjgyMjI2Niwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MjkwLjI4NjM0NjQzNTU0NjksIm5ld1giOi04NC43MTM2NjExOTM4NDc2Niwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MzIxLjkwNzEzNTAwOTc2NTYsIm5ld1giOi01My4wOTI4Njg4MDQ5MzE2NCwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MzQ0LjcwMzQzMDE3NTc4MTI1LCJuZXdYIjotMzAuMjk2NTgzMTc1NjU5MTgsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjM1OS43NDMwNDE5OTIxODc1LCJuZXdYIjotMTUuMjU2OTQ0NjU2MzcyMDcsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjM2OC43MDExMTA4Mzk4NDM3NSwibmV3WCI6LTYuMjk4ODgzNDM4MTEwMzUyLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjozNzMuMjMwMjg1NjQ0NTMxMjUsIm5ld1giOi0xLjc2OTcyMjkzODUzNzU5NzcsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjM3NC44MDg3MTU4MjAzMTI1LCJuZXdYIjotMC4xOTEyNzUwMDA1NzIyMDQ2LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX1d"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-f8df0f117335997c4fe9",
+          "file": "home-category-slide.spec.ts",
+          "line": 34,
+          "column": 7
+        },
+        {
+          "title": "category hot to world slides opaque pages in order while the header stays fixed",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1350,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:28.812Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "hot-to-world-frames",
+                      "contentType": "application/json",
+                      "body": "W3sib2xkWCI6MCwibmV3WCI6bnVsbCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOjAsIm5ld1giOjM3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6MCwibmV3WCI6Mzc1LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjowLCJuZXdYIjozNzUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOjAsIm5ld1giOjM3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTAuMDk1OTk5ODk2NTI2MzM2NjcsIm5ld1giOjM3NC45MDM5OTE2OTkyMTg3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTEuMjk5NjQ3NDUwNDQ3MDgyNSwibmV3WCI6MzczLjcwMDM0NzkwMDM5MDYsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi01LjE2NDQyNjMyNjc1MTcwOSwibmV3WCI6MzY5LjgzNTU3MTI4OTA2MjUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0xMy4xNzY0ODEyNDY5NDgyNDIsIm5ld1giOjM2MS44MjM1MTY4NDU3MDMxLCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMjYuOTc3MDkyNzQyOTE5OTIyLCJuZXdYIjozNDguMDIyOTE4NzAxMTcxOSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTQ4LjA4NDYyMTQyOTQ0MzM2LCJuZXdYIjozMjYuOTE1Mzc0NzU1ODU5NCwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTc4LjA1MTU1MTgxODg0NzY2LCJuZXdYIjoyOTYuOTQ4NDU1ODEwNTQ2OSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTExNy44NzkxMTk4NzMwNDY4OCwibmV3WCI6MjU3LjEyMDg4MDEyNjk1MzEsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0xNzAuMDY5ODU0NzM2MzI4MTIsIm5ld1giOjIwNC45MzAxNDUyNjM2NzE4OCwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTIyOC45OTYwMDIxOTcyNjU2MiwibmV3WCI6MTQ2LjAwMzk5NzgwMjczNDM4LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMjc1LjYwMDY0Njk3MjY1NjI1LCJuZXdYIjo5OS4zOTkzNTMwMjczNDM3NSwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTMxMS4wNTQyOTA3NzE0ODQ0LCJuZXdYIjo2My45NDU2OTc3ODQ0MjM4Mywib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTMzNy4wMTEyMzA0Njg3NSwibmV3WCI6MzcuOTg4NzY5NTMxMjUsIm9wYWNpdGllcyI6WzEsMSwxLDFdLCJoaWRkZW4iOlt0cnVlLHRydWVdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoyfSx7Im9sZFgiOi0zNTQuNzc4MTA2Njg5NDUzMSwibmV3WCI6MjAuMjIxOTA4NTY5MzM1OTM4LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzY1Ljg1NzQyMTg3NSwibmV3WCI6OS4xNDI1ODg2MTU0MTc0OCwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTM3MS45Mjc0MjkxOTkyMTg3NSwibmV3WCI6My4wNzI1NzQ2MTU0Nzg1MTU2LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjotMzc0LjQ0Nzg3NTk3NjU2MjUsIm5ld1giOjAuNTUyMTMxODkxMjUwNjEwNCwib3BhY2l0aWVzIjpbMSwxLDEsMV0sImhpZGRlbiI6W3RydWUsdHJ1ZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjJ9LHsib2xkWCI6LTM3NC45OTQyMzIxNzc3MzQ0LCJuZXdYIjowLjAwNTc2NzkwMDAzMTA1OTk4LCJvcGFjaXRpZXMiOlsxLDEsMSwxXSwiaGlkZGVuIjpbdHJ1ZSx0cnVlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6Mn0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX1d"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-d1df7f877136a1c47366",
+          "file": "home-category-slide.spec.ts",
+          "line": 34,
+          "column": 7
+        },
+        {
+          "title": "rapid category choices settle on the latest request with one interactive page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1612,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:30.177Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-00ea918961057dc6a3ca",
+          "file": "home-category-slide.spec.ts",
+          "line": 59,
+          "column": 5
+        },
+        {
+          "title": "reduced motion changes categories immediately without off-center frames",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1265,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:31.800Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "reduced-category-frames",
+                      "contentType": "application/json",
+                      "body": "W3sib2xkWCI6MCwibmV3WCI6bnVsbCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX0seyJvbGRYIjpudWxsLCJuZXdYIjowLCJvcGFjaXRpZXMiOlsxLDFdLCJoaWRkZW4iOltmYWxzZV0sInNjcmVlblgiOjAsInNjcmVlblkiOjAsImhlYWRlclkiOjEwNCwiY291bnQiOjF9LHsib2xkWCI6bnVsbCwibmV3WCI6MCwib3BhY2l0aWVzIjpbMSwxXSwiaGlkZGVuIjpbZmFsc2VdLCJzY3JlZW5YIjowLCJzY3JlZW5ZIjowLCJoZWFkZXJZIjoxMDQsImNvdW50IjoxfSx7Im9sZFgiOm51bGwsIm5ld1giOjAsIm9wYWNpdGllcyI6WzEsMV0sImhpZGRlbiI6W2ZhbHNlXSwic2NyZWVuWCI6MCwic2NyZWVuWSI6MCwiaGVhZGVyWSI6MTA0LCJjb3VudCI6MX1d"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-48b1cacf7127a7f4d546",
+          "file": "home-category-slide.spec.ts",
+          "line": 78,
+          "column": 5
+        },
+        {
+          "title": "category pages preserve vertical scrolling and their horizontal news strip",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1199,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:33.074Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-916e9bca3d83fab392dd",
+          "file": "home-category-slide.spec.ts",
+          "line": 87,
+          "column": 5
+        },
+        {
+          "title": "an active category slide settles safely after resize",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2028,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:34.287Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-725317ad4b2da98f7730",
+          "file": "home-category-slide.spec.ts",
+          "line": 110,
+          "column": 7
+        },
+        {
+          "title": "an active category slide settles safely after live reduced motion",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 967,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:36.328Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3e7b85a9e45ebc3bfc39-4b579a398f2aa0ef8846",
+          "file": "home-category-slide.spec.ts",
+          "line": 110,
+          "column": 7
+        }
+      ]
+    },
+    {
+      "title": "motion-coverage.spec.ts",
+      "file": "motion-coverage.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "same-route home content animates without moving or remounting the route",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1645,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:37.314Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e2485c7670d6ccf9465b-5a77942392737991b449",
+          "file": "motion-coverage.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "search keeps its input and focus across result modes and query edits",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2858,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:38.972Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e2485c7670d6ccf9465b-e9df1f6eac306a431580",
+          "file": "motion-coverage.spec.ts",
+          "line": 46,
+          "column": 5
+        },
+        {
+          "title": "switch thumb has intermediate frames, settles after rapid toggles and obeys live reduced motion",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2415,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:41.843Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e2485c7670d6ccf9465b-5ed540f772835911fbef",
+          "file": "motion-coverage.spec.ts",
+          "line": 66,
+          "column": 5
+        },
+        {
+          "title": "reading sheet reopens and closed font choices cannot receive focus (no-preference)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2727,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:44.285Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e2485c7670d6ccf9465b-17c6ba79a5ff2e3f1c59",
+          "file": "motion-coverage.spec.ts",
+          "line": 91,
+          "column": 7
+        },
+        {
+          "title": "reading sheet reopens and closed font choices cannot receive focus (reduce)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1609,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:47.025Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e2485c7670d6ccf9465b-c1bab2589403accfe892",
+          "file": "motion-coverage.spec.ts",
+          "line": 91,
+          "column": 7
+        },
+        {
+          "title": "playlist reorder paints intermediate positions and deletion persists",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2652,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:48.646Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e2485c7670d6ccf9465b-cb0ea476d2b98273d244",
+          "file": "motion-coverage.spec.ts",
+          "line": 110,
+          "column": 5
+        },
+        {
+          "title": "live reduced motion settles same-route content and keeps subsequent changes immediate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1562,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:51.312Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e2485c7670d6ccf9465b-95c5ca228ae204baace5",
+          "file": "motion-coverage.spec.ts",
+          "line": 131,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "motion.spec.ts",
+      "file": "motion.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "press feedback releases cleanly and route motion settles after rapid navigation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2415,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:52.895Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-8b0e7a81cc70e4eaa0b8",
+          "file": "motion.spec.ts",
+          "line": 3,
+          "column": 5
+        },
+        {
+          "title": "reduced motion changes live and disclosure remains operable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1657,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:55.321Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-e9bf6e99e10117ddf13b",
+          "file": "motion.spec.ts",
+          "line": 32,
+          "column": 5
+        },
+        {
+          "title": "motion never hides the article in JavaScript-free HTML",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 984,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:56.989Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "472f259022e25a651642-4da2539dfa9e06106822",
+          "file": "motion.spec.ts",
+          "line": 57,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "podcasts.spec.ts",
+      "file": "podcasts.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "podcast discovery preserves program identity and reports unavailable audio",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1230,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:57.992Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2bcc2608b217f4f8529c-10d368b1aa4806c91a49",
+          "file": "podcasts.spec.ts",
+          "line": 5,
+          "column": 5
+        },
+        {
+          "title": "playlist handle reorders and removal persists without playing unrelated audio",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2547,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:03:59.237Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2bcc2608b217f4f8529c-b7b60d1709e694ce5c8c",
+          "file": "podcasts.spec.ts",
+          "line": 27,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "system-insets.spec.ts",
+      "file": "system-insets.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "feed imagery keeps its source aspect ratio as available height changes at width 375",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2659,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:04:01.803Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "23551c8d0d727480ab52-1bf124fcf3c767f3395e",
+          "file": "system-insets.spec.ts",
+          "line": 6,
+          "column": 7
+        },
+        {
+          "title": "feed imagery keeps its source aspect ratio as available height changes at width 414",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1420,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:04:04.476Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "23551c8d0d727480ab52-4524d51ba31bf8f00cff",
+          "file": "system-insets.spec.ts",
+          "line": 6,
+          "column": 7
+        },
+        {
+          "title": "feed arrows remain below the card and above navigation and the bottom safe area",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4306,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:04:05.909Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "23551c8d0d727480ab52-63c9220d469418b84653",
+          "file": "system-insets.spec.ts",
+          "line": 26,
+          "column": 5
+        },
+        {
+          "title": "short portrait and landscape cards scroll to Read without shrinking their images",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2817,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:04:10.226Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "23551c8d0d727480ab52-20ab1d30ed729ec0ea42",
+          "file": "system-insets.spec.ts",
+          "line": 57,
+          "column": 5
+        },
+        {
+          "title": "home photos and podcast covers retain their dimensions when vertical space decreases",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5430,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T11:04:13.056Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "23551c8d0d727480ab52-d636bcbbe35a397d65bb",
+          "file": "system-insets.spec.ts",
+          "line": 83,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-27T11:03:22.610Z",
+    "duration": 56168.878,
+    "expected": 28,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

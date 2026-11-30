@@ -1,0 +1,7 @@
+
+Mimikyu Structural Verify — 22 text nodes, 22 matched, 1 mismatches, 0 unmatched
+
+  ❌ Title ("Trending Searches")
+      color: expected #808080 / actual #ffffff
+
+  nodes: 21/22 passed · checks: 131/132 passed · overlaps: 0

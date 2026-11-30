@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "checks": {
+    "source_and_installed_apk_dm_match": true,
+    "settings_fingerprints_preserved": true,
+    "four_screens_present": true,
+    "two_recordings_present": true,
+    "firstInstallTime_preserved": true,
+    "userId_preserved": true,
+    "dataDir_preserved": true,
+    "home_stable_and_pixel_identical": true,
+    "feed_stable_and_pixel_identical": true,
+    "podcasts_stable_and_pixel_identical": true,
+    "profile_stable_and_pixel_identical": true,
+    "2_tab_destinations": true,
+    "4_tab_destinations": true,
+    "probe_removed": true,
+    "final_device_pair_rechecked": true,
+    "original_home_article_and_viewport_restored": true
+  },
+  "apk_sha256": "a73bc80449ee6a7fc28b2560e3dc9558d62c30959a965886c7e5d707c3b95b2a",
+  "dm_sha256": "fca03e4d1893e3268b2748b2dd005531e810d1cba2a18eaa640fa64887f06bf4",
+  "recordings": {
+    "2": {
+      "measured_taps": 11,
+      "video_frames": 46,
+      "unclassified_frames": 0
+    },
+    "4": {
+      "measured_taps": 26,
+      "video_frames": 102,
+      "unclassified_frames": 0
+    }
+  },
+  "trace_counts": {
+    "delivered_inputs": 26,
+    "main_drawn": 42,
+    "render_frames": 42,
+    "decode_bitmap_events": 0
+  },
+  "functional_tests": {
+    "passed": 35,
+    "jvm": {
+      "tests": 5,
+      "failures": 0,
+      "errors": 0
+    },
+    "lint": {
+      "Warning": 32,
+      "Error": 0,
+      "Fatal": 0
+    },
+    "device": "API 36 emulator"
+  },
+  "clean_rebuild": {
+    "same_uncompressed_apk_entries": 339,
+    "same_uncompressed_dm_entries": 2
+  },
+  "first_app_buffer_after_up_ms": {
+    "baseline": {
+      "p50": 58.104,
+      "p95": 66.117
+    },
+    "candidate": {
+      "p50": 50.982,
+      "p95": 77.766
+    }
+  }
+}

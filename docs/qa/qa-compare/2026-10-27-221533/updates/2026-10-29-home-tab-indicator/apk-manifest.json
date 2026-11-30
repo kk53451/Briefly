@@ -1,0 +1,21 @@
+{
+  "builtAt": "2026-10-28T15:12:08.355Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\home-tab-indicator-20261029/briefly-home-tab-indicator-release.apk",
+  "sha256": "4b27ea4a1b658f9b668c33e21ba35b1a409f537df4410c7622f286ec3cb7c74e",
+  "bytes": 53372698,
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 58s",
+  "sourceFingerprint": "13d34f73e876b52c8cd0b07d24fa3267ae9151fd3761d510f834df61ca8e5ef6",
+  "changed": [
+    "src/app/index.tsx"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "filesVerified": 227,
+  "installed": {
+    "verifiedAt": "2026-10-28T15:12:16.409Z",
+    "sha256": "4b27ea4a1b658f9b668c33e21ba35b1a409f537df4410c7622f286ec3cb7c74e",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

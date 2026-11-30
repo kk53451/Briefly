@@ -1,0 +1,24 @@
+{
+  "screen": "feed-for-you",
+  "route": "/feed?tab=for-you",
+  "actual": "feed-for-you.png",
+  "capturedAt": "2026-10-30T20:30:20.586Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "90c600c33723e8a52e832ee9b4e2d0d67d7e276634a2efc43a54ef61b3fe5c4d",
+  "raw": true,
+  "notes": [
+    "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+  ]
+}

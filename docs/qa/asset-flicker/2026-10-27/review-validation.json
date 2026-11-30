@@ -1,0 +1,34 @@
+[
+  {
+    "width": 1280,
+    "overflow": false,
+    "media": [
+      {
+        "width": 1080,
+        "height": 2220,
+        "duration": 17.625478
+      },
+      {
+        "width": 1080,
+        "height": 2220,
+        "duration": 17.986356
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "overflow": false,
+    "media": [
+      {
+        "width": 1080,
+        "height": 2220,
+        "duration": 17.625478
+      },
+      {
+        "width": 1080,
+        "height": 2220,
+        "duration": 17.986356
+      }
+    ]
+  }
+]

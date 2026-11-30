@@ -1,0 +1,12 @@
+const fs = require('node:fs'), path = require('node:path'), crypto = require('node:crypto'), assert = require('node:assert/strict');
+const source = JSON.parse(fs.readFileSync(__dirname + '/source-manifest.json'));
+const hash = data => crypto.createHash('sha256').update(data).digest('hex');
+for (const file of source.files) for (const dir of [source.source, source.target]) assert.equal(hash(fs.readFileSync(path.join(dir, file.file))), file.sha256, 'Source changed: ' + file.file);
+const buildResult = fs.readFileSync(source.evidence + '/build.log', 'utf8').match(/BUILD SUCCESSFUL in [^\r\n]+/)?.[0];
+assert(buildResult, 'Build unsuccessful');
+const apk = source.evidence + '/briefly-qa-findings-fixes-release.apk';
+fs.copyFileSync(source.target + '/android/app/build/outputs/apk/release/app-release.apk', apk);
+const result = { builtAt: new Date().toISOString(), apk, sha256: hash(fs.readFileSync(apk)), bytes: fs.statSync(apk).size, buildCommand: ':app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain', buildResult, sourceFingerprint: source.sourceFingerprint, changed: source.changed, sourceCopyVerifiedAfterBuild: true, filesVerified: source.files.length };
+fs.writeFileSync(__dirname + '/apk-manifest.json', JSON.stringify(result, null, 2));
+fs.writeFileSync(source.evidence + '/apk-manifest.json', JSON.stringify(result, null, 2));
+console.log(result);

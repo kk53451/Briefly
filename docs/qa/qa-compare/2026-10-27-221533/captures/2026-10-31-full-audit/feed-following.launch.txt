@@ -1,0 +1,7 @@
+Starting: Intent { act=android.intent.action.VIEW dat=briefly-preview:///feed?tab=following pkg=com.briefly.preview }
+Status: ok
+LaunchState: COLD
+Activity: com.briefly.preview/.MainActivity
+TotalTime: 255
+WaitTime: 256
+Complete

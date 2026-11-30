@@ -1,0 +1,24 @@
+{
+  "screen": "home-hot-grid",
+  "route": "/?view=grid",
+  "actual": "home-hot-grid.png",
+  "capturedAt": "2026-10-30T20:30:27.542Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "811a0af32a6c407c46a27169d0a60d82f9935d6b3ac83cbfa164f44f00aea4b3",
+  "raw": true,
+  "notes": [
+    "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+  ]
+}

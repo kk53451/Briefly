@@ -1,0 +1,25 @@
+{
+  "builtAt": "2026-10-27T12:33:24.257Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\navigation-latency-20261027\\final\\briefly-navigation-latency-release.apk",
+  "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+  "bytes": 53351866,
+  "sourceFingerprint": "8457fb7833d2b537f4df7c0b3ea66cf38676816e9bb32160a31d33b7a5889680",
+  "changed": [
+    "src/ui/ScreenSwap.tsx"
+  ],
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 40s",
+  "sourceCopyVerifiedAfterBuild": true,
+  "installed": {
+    "verifiedAt": "2026-10-27T12:33:31.659Z",
+    "packagePath": "/data/app/com.briefly.preview-i1lugD6N_CS7hEvv-mSBiQ==/base.apk",
+    "sha256": "9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0"
+  }
+}

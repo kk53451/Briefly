@@ -1,0 +1,14 @@
+
+Mimikyu Structural Verify — 9 text nodes, 9 matched, 5 mismatches, 0 unmatched
+
+  ❌ Published Aug. 10, 2024 ("Published Aug. 10, 2024")
+      color: expected #808080 / actual #ffffff
+  ❌ OpenAI announced the latest version of its primary large language model, GPT-4, on Tuesday, that it says exhibits “human-level performance” on many professional tests. ("OpenAI announced the lat")
+      lineHeight: expected 96.0 (figma 24.0) / actual 24.0
+  ❌ A line of cars heading away from Lahaina on Thursday, after wildfires burned across most of the town. Marco Garcia/Reuters ("A line of cars heading a")
+      color: expected #808080 / actual #ffffff
+      lineHeight: expected 48.0 (figma 16.0) / actual 16.0
+  ❌ ChatGPT-4 is “larger” than previous versions, which means it has been trained on more data and has more weights in its model file, making it more expensive to run as well. ("ChatGPT-4 is “larger” th")
+      lineHeight: expected 72.0 (figma 24.0) / actual 24.0
+
+  nodes: 5/9 passed · checks: 47/52 passed · overlaps: 0

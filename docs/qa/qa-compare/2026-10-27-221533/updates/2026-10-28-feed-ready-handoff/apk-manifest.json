@@ -1,0 +1,20 @@
+{
+  "builtAt": "2026-10-28T09:52:01.968Z",
+  "apk": "C:/BrieflyReleaseEvidence/feed-ready-handoff-20261028/briefly-feed-ready-handoff-final-release.apk",
+  "sha256": "7bfbdae900579527d133b04146bc5abeae485d39ddfaa342ab16fe33d50178ad",
+  "bytes": 53362330,
+  "sourceFingerprint": "0ff3ff6b2fab1d7b6074acac092a1b2e81eeacb18f3d4c6255b5be627aba92db",
+  "changed": [
+    "src/ui/FeedBuildingScreen.tsx"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "buildResult": "BUILD SUCCESSFUL in 1m 28s",
+  "installed": {
+    "verifiedAt": "2026-10-28T09:52:26.646Z",
+    "sha256": "7bfbdae900579527d133b04146bc5abeae485d39ddfaa342ab16fe33d50178ad",
+    "packagePath": "/data/app/com.briefly.preview-H0nZbk0TPu1tW1Tcjrjdag==/base.apk",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

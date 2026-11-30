@@ -1,0 +1,27 @@
+{
+  "overall_match": 90.3,
+  "design_size": [
+    375,
+    812
+  ],
+  "screenshot_size": [
+    375,
+    812
+  ],
+  "threshold": 30,
+  "heatmap": "D:\\Github\\Briefly\\docs\\qa\\feed-carousel\\2026-10-27\\feed-for-you\\v3_diff_heatmap.png",
+  "overlay": "D:\\Github\\Briefly\\docs\\qa\\feed-carousel\\2026-10-27\\feed-for-you\\v3_diff_overlay.png",
+  "iteration": 3,
+  "regions": {
+    "top-left": 95.2,
+    "top-center": 93.0,
+    "top-right": 87.0,
+    "mid-left": 93.3,
+    "mid-center": 84.9,
+    "mid-right": 82.0,
+    "bot-left": 96.4,
+    "bot-center": 92.6,
+    "bot-right": 88.4
+  },
+  "report": "D:\\Github\\Briefly\\docs\\qa\\feed-carousel\\2026-10-27\\feed-for-you\\compare.json"
+}

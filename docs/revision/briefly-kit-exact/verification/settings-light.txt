@@ -1,0 +1,5 @@
+
+Mimikyu Structural Verify — 22 text nodes, 22 matched, 0 mismatches, 0 unmatched
+
+
+  nodes: 22/22 passed · checks: 132/132 passed · overlaps: 0

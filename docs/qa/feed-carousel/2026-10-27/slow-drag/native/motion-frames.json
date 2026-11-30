@@ -1,0 +1,22 @@
+[
+  {
+    "file": "slow-next-mid.png",
+    "source": "feed-slow-drag-native.mp4",
+    "videoTimeSeconds": 11.2,
+    "width": 1080,
+    "height": 2220,
+    "sha256": "43b47b341cbf42c043ddfae93b0ec709ca9623c3a4007be35df00a46181e0e18",
+    "resized": false,
+    "cropped": false
+  },
+  {
+    "file": "slow-previous-mid.png",
+    "source": "feed-slow-drag-native.mp4",
+    "videoTimeSeconds": 30.8,
+    "width": 1080,
+    "height": 2220,
+    "sha256": "fdc7db2b49d9e73ee07ead9aa89749b08a1d56191f7bf07167d7d9f0cdfc22b5",
+    "resized": false,
+    "cropped": false
+  }
+]

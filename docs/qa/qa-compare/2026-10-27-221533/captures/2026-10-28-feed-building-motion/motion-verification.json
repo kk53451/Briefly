@@ -1,0 +1,100 @@
+{
+  "verifiedAt": "2026-10-28T08:45:31.679Z",
+  "nativeVideoSamples": {
+    "fps": 5,
+    "count": 60,
+    "region": {
+      "left": 310,
+      "top": 628,
+      "width": 150,
+      "height": 10
+    },
+    "minRedMean": 37,
+    "maxRedMean": 55,
+    "redMeans": [
+      55,
+      52,
+      45,
+      39,
+      37,
+      38,
+      44,
+      51,
+      55,
+      55,
+      52,
+      46,
+      39,
+      37,
+      38,
+      44,
+      51,
+      55,
+      55,
+      52,
+      46,
+      39,
+      37,
+      38,
+      44,
+      51,
+      55,
+      55,
+      52,
+      46,
+      39,
+      37,
+      38,
+      44,
+      51,
+      55,
+      55,
+      53,
+      46,
+      39,
+      37,
+      38,
+      44,
+      51,
+      55,
+      55,
+      53,
+      46,
+      39,
+      37,
+      38,
+      44,
+      51,
+      55,
+      55,
+      53,
+      46,
+      39,
+      37,
+      38
+    ]
+  },
+  "staticCaptureRegions": [
+    {
+      "name": "header-title",
+      "rect": {
+        "left": 0,
+        "top": 63,
+        "width": 1080,
+        "height": 837
+      },
+      "changedChannels": 0
+    },
+    {
+      "name": "bottom-safe-area",
+      "rect": {
+        "left": 0,
+        "top": 1450,
+        "width": 1080,
+        "height": 770
+      },
+      "changedChannels": 0
+    }
+  ],
+  "scope": "Native screenrecord confirms brightness change, not frame performance. OS status bar excluded."
+}

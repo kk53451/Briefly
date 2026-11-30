@@ -1,0 +1,19 @@
+{
+  "index": "10",
+  "text": "",
+  "resource-id": "sign-in-button",
+  "class": "android.widget.Button",
+  "package": "com.briefly.preview",
+  "content-desc": "로그인",
+  "checkable": "false",
+  "checked": "false",
+  "clickable": "true",
+  "enabled": "true",
+  "focusable": "true",
+  "focused": "false",
+  "scrollable": "false",
+  "long-clickable": "false",
+  "password": "false",
+  "selected": "false",
+  "bounds": "[53,1520][1028,1646]"
+}

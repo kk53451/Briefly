@@ -1,0 +1,26 @@
+{
+  "overall_match": 92.7,
+  "design_size": [
+    375,
+    812
+  ],
+  "screenshot_size": [
+    375,
+    812
+  ],
+  "threshold": 30,
+  "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-welcome\\diff_heatmap.png",
+  "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-welcome\\diff_overlay.png",
+  "regions": {
+    "top-left": 94.5,
+    "top-center": 91.7,
+    "top-right": 93.1,
+    "mid-left": 94.4,
+    "mid-center": 90.2,
+    "mid-right": 93.6,
+    "bot-left": 96.0,
+    "bot-center": 85.0,
+    "bot-right": 96.0
+  },
+  "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-welcome\\compare.json"
+}

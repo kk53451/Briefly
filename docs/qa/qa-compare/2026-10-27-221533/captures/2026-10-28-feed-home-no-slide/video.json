@@ -1,0 +1,13 @@
+{
+  "actual": "captures/2026-10-28-feed-home-no-slide/note9-no-slide.mp4",
+  "recordedAt": "2026-10-28T10:10:20.009Z",
+  "route": "/onboarding?step=building",
+  "durationSeconds": 6.2,
+  "width": 720,
+  "height": 1480,
+  "bytes": 540255,
+  "sha256": "980e2eb13996dbbf701103641f3e2df2e94152254e893cc2c898de3ae5965417",
+  "apkSha256": "ab9ce35a44b84ef243d5f60bf4747bbb4e9e85b78badd6df4c309f905bceafdb",
+  "localRaw": "C:/BrieflyReleaseEvidence/feed-home-no-slide-20261028/note9-no-slide-raw.mp4",
+  "note": "Removed generic8dp horizontal slide only from onboarding-to-home; preserved image-ready600ms crossfade and vertical18dp entrance."
+}

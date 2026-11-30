@@ -1,0 +1,62 @@
+{
+  "screen": "onboarding-interests",
+  "before": [
+    {
+      "label": "비즈니스",
+      "checked": true
+    },
+    {
+      "label": "엔터테인먼트",
+      "checked": true
+    },
+    {
+      "label": "스포츠",
+      "checked": false
+    },
+    {
+      "label": "과학",
+      "checked": false
+    },
+    {
+      "label": "건강",
+      "checked": false
+    },
+    {
+      "label": "요리",
+      "checked": false
+    },
+    {
+      "label": "패션",
+      "checked": false
+    },
+    {
+      "label": "과학 두 번째",
+      "checked": false
+    },
+    {
+      "label": "법률",
+      "checked": false
+    },
+    {
+      "label": "라이프",
+      "checked": false
+    }
+  ],
+  "desired": [
+    "비즈니스",
+    "엔터테인먼트",
+    "스포츠",
+    "건강",
+    "요리",
+    "패션",
+    "과학 두 번째"
+  ],
+  "changes": [
+    "스포츠",
+    "건강",
+    "요리",
+    "패션",
+    "과학 두 번째"
+  ],
+  "restored": true
+}

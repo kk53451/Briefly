@@ -1,0 +1,25 @@
+{
+  "builtAt": "2026-10-27T06:11:03.383Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\app-motion-r4-20261027\\briefly-app-motion-release.apk",
+  "sha256": "b25761099fc4520ed733fc71d2529b94f442e260f94a986c804136f65068b16f",
+  "bytes": 83864287,
+  "sourceFingerprint": "5067fa89a25a14383c77259b421a3fc062dccd6f495ca8ebd3339561c06b8e46",
+  "changed": [
+    "src/ui/CommunityParts.tsx"
+  ],
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 37s",
+  "sourceCopyVerifiedAfterBuild": true,
+  "installed": {
+    "verifiedAt": "2026-10-27T06:11:09.777Z",
+    "packagePath": "/data/app/com.briefly.preview-EEtESisShUhk6nDM4z00bw==/base.apk",
+    "sha256": "b25761099fc4520ed733fc71d2529b94f442e260f94a986c804136f65068b16f",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0"
+  }
+}

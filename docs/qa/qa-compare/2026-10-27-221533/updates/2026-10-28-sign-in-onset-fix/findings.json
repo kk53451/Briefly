@@ -1,0 +1,401 @@
+{
+  "checkedAt": "2026-10-28T13:29:15.438Z",
+  "apkSha256": "e56928fc8e13684f343633f578ab2f577bf8ac071057c46e7d20ca1f743218c4",
+  "cause": [
+    "Screen-owned phase rerendered the entire sign-in form.",
+    "Loading state mounted a new SVG and changed label/row layout on tap.",
+    "Setting native disabled reset the common press shared value and cancelled the press-out spring."
+  ],
+  "fix": [
+    "SignInAction owns request phase locally; button and keyboard share a guarded submit handle.",
+    "Fixed-layout idle/loading content and spinner are mounted before the tap, with a120ms opacity handoff.",
+    "Native busy input uses pointerEvents, disabled accessibility state and a phase guard while the release spring continues; web keeps its disabled prop."
+  ],
+  "trace": {
+    "method": "One before/after atrace sample. First400ms after processInputEventForCompatibility. DrawFrame is app RenderThread work, not final display/input latency. These isolated traces do not establish a distribution.",
+    "before": {
+      "name": "before.atrace",
+      "pid": "21138",
+      "firstInput": 619196.296978,
+      "metrics": [
+        {
+          "label": "Choreographer#doFrame",
+          "count": 24,
+          "maxMs": 21.412000060081482,
+          "first": [
+            {
+              "atMs": 22.668000077828765,
+              "ms": 2.4419999681413174
+            },
+            {
+              "atMs": 30.482999980449677,
+              "ms": 0.42500009294599295
+            },
+            {
+              "atMs": 47.17899998649955,
+              "ms": 0.39599998854100704
+            },
+            {
+              "atMs": 64.24400000832975,
+              "ms": 7.120999973267317
+            },
+            {
+              "atMs": 81.10900002066046,
+              "ms": 0.6140000186860561
+            }
+          ]
+        },
+        {
+          "label": "DrawFrame",
+          "count": 18,
+          "maxMs": 19.718999974429607,
+          "first": [
+            {
+              "atMs": 113.8440000358969,
+              "ms": 19.718999974429607
+            },
+            {
+              "atMs": 133.59900005161762,
+              "ms": 8.793000015430152
+            },
+            {
+              "atMs": 142.44600001256913,
+              "ms": 12.026999960653484
+            },
+            {
+              "atMs": 154.5390000101179,
+              "ms": 9.38900001347065
+            },
+            {
+              "atMs": 166.4779999991879,
+              "ms": 8.159000077284873
+            }
+          ]
+        },
+        {
+          "label": "Record View#draw()",
+          "count": 18,
+          "maxMs": 6.308999960310757,
+          "first": [
+            {
+              "atMs": 107.36300004646182,
+              "ms": 6.308999960310757
+            },
+            {
+              "atMs": 124.00299997534603,
+              "ms": 0.10699999984353781
+            },
+            {
+              "atMs": 138.08599999174476,
+              "ms": 0.0790000194683671
+            },
+            {
+              "atMs": 150.01600002869964,
+              "ms": 0.09300000965595245
+            },
+            {
+              "atMs": 166.08700004871935,
+              "ms": 0.06799993570894003
+            }
+          ]
+        },
+        {
+          "label": "traversal",
+          "count": 18,
+          "maxMs": 12.426000088453293,
+          "first": [
+            {
+              "atMs": 106.57499998342246,
+              "ms": 12.426000088453293
+            },
+            {
+              "atMs": 123.55200003366917,
+              "ms": 12.174000032246113
+            },
+            {
+              "atMs": 137.77500006835908,
+              "ms": 6.03299995418638
+            },
+            {
+              "atMs": 149.61399999447167,
+              "ms": 5.9590000892058015
+            },
+            {
+              "atMs": 165.81400006543845,
+              "ms": 1.5689999563619494
+            }
+          ]
+        }
+      ]
+    },
+    "after": {
+      "name": "after.atrace",
+      "pid": "22687",
+      "firstInput": 620073.918716,
+      "metrics": [
+        {
+          "label": "Choreographer#doFrame",
+          "count": 24,
+          "maxMs": 17.584000015631318,
+          "first": [
+            {
+              "atMs": 21.167999948374927,
+              "ms": 9.994999971240759
+            },
+            {
+              "atMs": 31.37899993453175,
+              "ms": 0.534999999217689
+            },
+            {
+              "atMs": 48.728999914601445,
+              "ms": 0.4920000210404396
+            },
+            {
+              "atMs": 63.962999964132905,
+              "ms": 17.584000015631318
+            },
+            {
+              "atMs": 82.68499991390854,
+              "ms": 16.37299999129027
+            }
+          ]
+        },
+        {
+          "label": "DrawFrame",
+          "count": 20,
+          "maxMs": 20.939999958500266,
+          "first": [
+            {
+              "atMs": 76.41099998727441,
+              "ms": 20.939999958500266
+            },
+            {
+              "atMs": 97.41399995982647,
+              "ms": 10.895999963395298
+            },
+            {
+              "atMs": 108.37399994488806,
+              "ms": 9.399999980814755
+            },
+            {
+              "atMs": 117.81799991149455,
+              "ms": 10.251000057905912
+            },
+            {
+              "atMs": 136.83999993372709,
+              "ms": 15.367000014521182
+            }
+          ]
+        },
+        {
+          "label": "Record View#draw()",
+          "count": 21,
+          "maxMs": 0.960000092163682,
+          "first": [
+            {
+              "atMs": 75.23799990303814,
+              "ms": 0.960000092163682
+            },
+            {
+              "atMs": 87.05299999564886,
+              "ms": 0.1729999203234911
+            },
+            {
+              "atMs": 102.05999994650483,
+              "ms": 0.09700004011392593
+            },
+            {
+              "atMs": 117.28999996557832,
+              "ms": 0.13800000306218863
+            },
+            {
+              "atMs": 134.7149999346584,
+              "ms": 0.22000004537403584
+            }
+          ]
+        },
+        {
+          "label": "traversal",
+          "count": 21,
+          "maxMs": 12.678000028245151,
+          "first": [
+            {
+              "atMs": 74.53099999111146,
+              "ms": 6.957000005058944
+            },
+            {
+              "atMs": 86.34599996730685,
+              "ms": 12.678000028245151
+            },
+            {
+              "atMs": 101.69599996879697,
+              "ms": 7.959999958984554
+            },
+            {
+              "atMs": 116.74399999901652,
+              "ms": 1.8189999973401427
+            },
+            {
+              "atMs": 134.28100000601262,
+              "ms": 3.9819999365136027
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "native": {
+    "runs": [
+      {
+        "index": 1,
+        "recording": false,
+        "button": {
+          "bounds": "[53,1520][1028,1646]",
+          "x": 541,
+          "y": 1583
+        },
+        "hostBefore": 1793193817493,
+        "hostAfter": 1793193817931,
+        "uptime": "619973.95 3118249.01\n619974.30 3118250.62\n",
+        "frames": 2,
+        "validFrames": 2,
+        "validOver16_7Ms": 2,
+        "first400Frames": 2,
+        "first400Over16_7Ms": 2,
+        "first400MaxMs": 104.97109,
+        "first400": [
+          {
+            "atMs": 0,
+            "frameMs": 104.97109,
+            "schedulingDelayMs": 66.666664,
+            "uiUntilSyncMs": 5.628885
+          },
+          {
+            "atMs": 83.511845,
+            "frameMs": 35.972514,
+            "schedulingDelayMs": 0,
+            "uiUntilSyncMs": 1.584654
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "recording": false,
+        "button": {
+          "bounds": "[53,1520][1028,1646]",
+          "x": 541,
+          "y": 1583
+        },
+        "hostBefore": 1793193828759,
+        "hostAfter": 1793193829210,
+        "uptime": "619985.20 3118321.11\n619985.58 3118323.01\n",
+        "frames": 2,
+        "validFrames": 2,
+        "validOver16_7Ms": 2,
+        "first400Frames": 2,
+        "first400Over16_7Ms": 2,
+        "first400MaxMs": 28.15586,
+        "first400": [
+          {
+            "atMs": 0,
+            "frameMs": 28.15586,
+            "schedulingDelayMs": 0,
+            "uiUntilSyncMs": 10.014308
+          },
+          {
+            "atMs": 16.703487,
+            "frameMs": 26.35895,
+            "schedulingDelayMs": 0,
+            "uiUntilSyncMs": 3.947077
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "recording": false,
+        "button": {
+          "bounds": "[53,1520][1028,1646]",
+          "x": 541,
+          "y": 1583
+        },
+        "hostBefore": 1793193840016,
+        "hostAfter": 1793193840474,
+        "uptime": "619996.47 3118397.75\n619996.84 3118399.26\n",
+        "frames": 2,
+        "validFrames": 2,
+        "validOver16_7Ms": 1,
+        "first400Frames": 2,
+        "first400Over16_7Ms": 1,
+        "first400MaxMs": 21.11043,
+        "first400": [
+          {
+            "atMs": 0,
+            "frameMs": 14.48839,
+            "schedulingDelayMs": 0,
+            "uiUntilSyncMs": 2.413462
+          },
+          {
+            "atMs": 16.705691,
+            "frameMs": 21.11043,
+            "schedulingDelayMs": 0,
+            "uiUntilSyncMs": 2.078961
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "recording": true,
+        "button": {
+          "bounds": "[53,1520][1028,1646]",
+          "x": 541,
+          "y": 1583
+        },
+        "uptime": "620008.34 3118478.80\n620008.71 3118480.50\n",
+        "frames": 2,
+        "validFrames": 2,
+        "validOver16_7Ms": 1,
+        "first400Frames": 2,
+        "first400Over16_7Ms": 1,
+        "first400MaxMs": 20.945861,
+        "first400": [
+          {
+            "atMs": 0,
+            "frameMs": 20.945861,
+            "schedulingDelayMs": 0,
+            "uiUntilSyncMs": 6.09077
+          },
+          {
+            "atMs": 16.701111,
+            "frameMs": 16.426904,
+            "schedulingDelayMs": 0,
+            "uiUntilSyncMs": 3.458038
+          }
+        ]
+      }
+    ],
+    "limitation": "Only2managed PROFILEDATA rows per run on this Android10 device; aggregate rendering is broader. Final3unrecorded samples contain a104.97ms outlier with66.67ms scheduling delay. Persistent60fps and elimination of all delay are not established."
+  },
+  "video": {
+    "originalFrameCount": 150,
+    "everyTimestampRetained": true,
+    "activeWindowSeconds": [
+      0.6,
+      1.1
+    ],
+    "samples": 11,
+    "medianIntervalMs": 17.93299999999998,
+    "maxIntervalMs": 34.48899999999999
+  },
+  "verification": {
+    "lint": "passed",
+    "typecheck": "passed",
+    "webExportRoutes": 45,
+    "browserScenarios": 18,
+    "sourceFilesMatched": 227,
+    "layoutEvidence": "captures/2026-10-28-sign-in-onset-fix/layout-verification.json"
+  },
+  "references": [
+    "https://docs.swmansion.com/react-native-reanimated/docs/guides/performance/",
+    "https://developer.android.com/tools/dumpsys#gfxinfo"
+  ]
+}

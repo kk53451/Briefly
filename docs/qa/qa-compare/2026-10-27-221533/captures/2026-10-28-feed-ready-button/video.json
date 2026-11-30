@@ -1,0 +1,13 @@
+{
+  "actual": "captures/2026-10-28-feed-ready-button/note9-ready-button.mp4",
+  "recordedAt": "2026-10-28T09:33:56.773Z",
+  "route": "/onboarding?step=building",
+  "durationSeconds": 13.166667,
+  "width": 720,
+  "height": 1480,
+  "bytes": 223673,
+  "sha256": "b526840a6d9350c66f1fbb3f15bcf7ccb403579ca4e4f0f3bd325719d49cd787",
+  "apkSha256": "b41f9dfdc946f7a968f92706d87ade641491b46daadf426fdff062d838d573e6",
+  "localRaw": "C:/BrieflyReleaseEvidence/feed-ready-button-20261028/note9-ready-button-raw.mp4",
+  "note": "Normal loading to held ready screen, then explicit button tap opens home; no automatic navigation."
+}

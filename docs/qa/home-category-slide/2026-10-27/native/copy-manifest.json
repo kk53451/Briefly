@@ -1,0 +1,42 @@
+[
+  {
+    "file": "category-slide-native.mp4",
+    "sha256": "acb7303c25039cb5a4c30064ccfca4674ce0fb6e28f323f5be2995780668a5f1",
+    "verified": true
+  },
+  {
+    "file": "home.png",
+    "sha256": "0192eedc49a102143f4aea2f7cd7db1a77becc31a8758cdc229ae0438cc1a57a",
+    "verified": true
+  },
+  {
+    "file": "world.png",
+    "sha256": "4de718798a34710bfa81bf2bfea04f55001a4c7a9a6f83475de99ec3efac071c",
+    "verified": true
+  },
+  {
+    "file": "final-home.png",
+    "sha256": "50649d989a7fc7ea19e93999a084af7d5368e1b08fbb66a69e7935ad8395d8df",
+    "verified": true
+  },
+  {
+    "file": "interaction-audit.json",
+    "sha256": "1246d9d91487e08429c0a540ed82840c3dd8d5f3cdc8e0c169a2fb3cd9942a24",
+    "verified": true
+  },
+  {
+    "file": "apk-manifest.json",
+    "sha256": "8cd3cb12c80c56ee586987e92c706ec32f0ebc040701154eccb2a7dc705e88e4",
+    "verified": true
+  },
+  {
+    "file": "source-manifest.json",
+    "sha256": "e50ad09f2937bc21fdb14f6f6841604dd0ad0d21c02f67fffa03c67ffeaa830d",
+    "verified": true
+  },
+  {
+    "file": "runtime-errors.txt",
+    "sha256": "7eac3f15731263e7cb1e1baf9ba133c9f946d0b9fb34c1d0e9871fc95fa20444",
+    "verified": true
+  }
+]

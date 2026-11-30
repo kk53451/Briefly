@@ -1,0 +1,26 @@
+[
+  {
+    "width": 1360,
+    "overflow": false,
+    "errors": [],
+    "media": {
+      "duration": 20.32,
+      "width": 1080,
+      "height": 2220
+    },
+    "iframeCategoryInteraction": "passed",
+    "localLinks": "passed"
+  },
+  {
+    "width": 390,
+    "overflow": false,
+    "errors": [],
+    "media": {
+      "duration": 20.32,
+      "width": 1080,
+      "height": 2220
+    },
+    "iframeCategoryInteraction": "passed",
+    "localLinks": "passed"
+  }
+]

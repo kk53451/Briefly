@@ -1,0 +1,26 @@
+{
+  "edition": "024",
+  "date": "2026-10-24",
+  "title": "오늘을 다시 읽다",
+  "issues": [
+    "자리 하나를 바꾸는 일",
+    "음악과 공간",
+    "도시의 빈 공간"
+  ],
+  "duration": "05:12",
+  "svg": "cover.svg",
+  "png": "cover.png",
+  "logo": "../../brand/briefly-wordmark-white.svg",
+  "logoPolicy": "selected A paths unchanged; white only",
+  "artSource": "docs/design/assets/news-podcast-ui-kit/illustrations/people.png",
+  "type": {
+    "title": "Noto Serif KR Variable 500, outlined",
+    "metadata": "Pretendard Variable 400, outlined"
+  },
+  "color": {
+    "coverGround": "#17363D",
+    "foreground": "#FFFFFF",
+    "policy": "edition artwork colors, not brand UI tokens"
+  },
+  "player": "same cover artwork for thumbnail and reflected blur background"
+}

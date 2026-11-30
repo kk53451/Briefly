@@ -1,0 +1,13 @@
+{
+  "actual": "captures/2026-10-28-feed-completion/note9-feed-completion.mp4",
+  "recordedAt": "2026-10-28T09:27:30.605Z",
+  "route": "/onboarding?step=building",
+  "durationSeconds": 4.75475,
+  "width": 720,
+  "height": 1480,
+  "bytes": 194041,
+  "sha256": "370e9fd858f64e63241c8e43721fa5874de0e5cc34b620e741dd03a2cb62a18e",
+  "apkSha256": "36a8922a83309664356e13c4d6d8d0a64f27bd3dfc017a941a21dd74d39270ee",
+  "localRaw": "C:/BrieflyReleaseEvidence/feed-completion-20261028/note9-feed-completion-raw.mp4",
+  "note": "Normal flow recorded: loading, ready mark/text, home. Android screenrecord time-limit 10s; encoded duration from ffprobe is4.75475s."
+}

@@ -1,0 +1,19 @@
+
+Mimikyu Structural Verify — 14 text nodes, 0 matched, 0 mismatches, 14 unmatched
+
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Home"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Feed"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Podcast"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Profile"
+  ⚠️  'Groundhog Day' in Crypto as Bitcoin Again Plunges Following New Record — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "'Groundhog Day' in Crypto as B"
+  ⚠️  East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate...The winds that caused deadly wildfires on the island earlier in the week, killing at least 55 people, were easing. But Maui was still in crisis mode. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "East of Los Angeles in Califor"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Read"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Listen"
+  ⚠️  How Khruangbin's Sound Became the New Mood Music — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "How Khruangbin's Sound Became "
+  ⚠️  I worry that the word “vibes” is overused, but in what follows it is unavoidable: The band Khruangbin, a trio from Houston, has become so popular that there now exists an entire subgenre of music broadly known as “Khruangbin vibes.” If you have walked into a relatively hip coffee shop in a major or even minor city lately, you have probably encountered Khruangbin vibes. They’re marked by low-key, reverb-heavy, often guitar-forward instrumentals — music that’s groovy and pleasant, bewitchingly exotic yet comfortingly familiar, inoffensive and instantly graspable as existing within a particular sonic space. A vibe, as it were. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "I worry that the word “vibes” "
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Read"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Following"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "For You"
+
+  nodes: 14/14 passed · checks: 0/0 passed · overlaps: 0

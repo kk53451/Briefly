@@ -1,0 +1,1627 @@
+{
+  "viewport": {
+    "width": 375,
+    "height": 812,
+    "clientWidth": 375,
+    "scrollWidth": 375,
+    "dpr": 4
+  },
+  "nodes": [
+    {
+      "id": "8201:29925",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 812
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29926",
+      "rect": {
+        "x": 0,
+        "y": 140,
+        "width": 375,
+        "height": 600
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29927",
+      "rect": {
+        "x": 0,
+        "y": 140,
+        "width": 374,
+        "height": 88
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29928",
+      "rect": {
+        "x": 16,
+        "y": 152,
+        "width": 64,
+        "height": 64
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29928;1467:9796",
+      "rect": {
+        "x": 48,
+        "y": 184,
+        "width": 0,
+        "height": 0
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29929",
+      "rect": {
+        "x": 88,
+        "y": 156,
+        "width": 239,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29930",
+      "rect": {
+        "x": 88,
+        "y": 156,
+        "width": 54,
+        "height": 32
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "32px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "Trung"
+    },
+    {
+      "id": "8201:29931",
+      "rect": {
+        "x": 88,
+        "y": 192,
+        "width": 192,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29932",
+      "rect": {
+        "x": 88,
+        "y": 194,
+        "width": 16,
+        "height": 16
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29933",
+      "rect": {
+        "x": 112,
+        "y": 192,
+        "width": 168,
+        "height": 20
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "info.trungluu@gmail.com"
+    },
+    {
+      "id": "8201:29934",
+      "rect": {
+        "x": 0,
+        "y": 240,
+        "width": 375,
+        "height": 276
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29935",
+      "rect": {
+        "x": 0,
+        "y": 240,
+        "width": 375,
+        "height": 28
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29935;1897:11181",
+      "rect": {
+        "x": 16,
+        "y": 244,
+        "width": 343,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29935;1897:11182",
+      "rect": {
+        "x": 16,
+        "y": 244,
+        "width": 343,
+        "height": 20
+      },
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "color": "rgba(0, 0, 0, 0.5)",
+      "text": "GENERAL"
+    },
+    {
+      "id": "8201:29936",
+      "rect": {
+        "x": 0,
+        "y": 268,
+        "width": 375,
+        "height": 248
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29937",
+      "rect": {
+        "x": 16,
+        "y": 276,
+        "width": 343,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29937;1857:3094",
+      "rect": {
+        "x": 32,
+        "y": 292,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29937;1856:13265",
+      "rect": {
+        "x": 64,
+        "y": 292,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29937;1856:13272",
+      "rect": {
+        "x": 64,
+        "y": 292,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29937;1856:13275",
+      "rect": {
+        "x": 64,
+        "y": 292,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "Bookmarked Sessions"
+    },
+    {
+      "id": "I8201:29937;1857:3136",
+      "rect": {
+        "x": 319,
+        "y": 292,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29938",
+      "rect": {
+        "x": 16,
+        "y": 340,
+        "width": 343,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29938;1857:3094",
+      "rect": {
+        "x": 32,
+        "y": 356,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29938;1856:13265",
+      "rect": {
+        "x": 64,
+        "y": 356,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29938;1856:13272",
+      "rect": {
+        "x": 64,
+        "y": 356,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29938;1856:13275",
+      "rect": {
+        "x": 64,
+        "y": 356,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "Activity"
+    },
+    {
+      "id": "I8201:29938;1857:3136",
+      "rect": {
+        "x": 319,
+        "y": 356,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29939",
+      "rect": {
+        "x": 16,
+        "y": 404,
+        "width": 343,
+        "height": 104
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29940",
+      "rect": {
+        "x": 32,
+        "y": 420,
+        "width": 311,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29941",
+      "rect": {
+        "x": 32,
+        "y": 420,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29942",
+      "rect": {
+        "x": 64,
+        "y": 420,
+        "width": 279,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29943",
+      "rect": {
+        "x": 64,
+        "y": 420,
+        "width": 279,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29944",
+      "rect": {
+        "x": 64,
+        "y": 420,
+        "width": 279,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "Apperance"
+    },
+    {
+      "id": "8201:29949",
+      "rect": {
+        "x": 32,
+        "y": 456,
+        "width": 311,
+        "height": 36
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29949;1868:2380",
+      "rect": {
+        "x": 32,
+        "y": 456,
+        "width": 311,
+        "height": 36
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29949;1346:15246",
+      "rect": {
+        "x": 36,
+        "y": 460,
+        "width": 101,
+        "height": 28
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29949;1346:15246;1303:20485",
+      "rect": {
+        "x": 69,
+        "y": 464,
+        "width": 35,
+        "height": 20
+      },
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "color": "rgba(0, 0, 0, 0.5)",
+      "text": "Light"
+    },
+    {
+      "id": "I8201:29949;1346:15247",
+      "rect": {
+        "x": 137,
+        "y": 460,
+        "width": 101,
+        "height": 28
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29949;1346:15247;1303:20485",
+      "rect": {
+        "x": 171.5,
+        "y": 464,
+        "width": 32,
+        "height": 20
+      },
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "color": "rgba(0, 0, 0, 0.5)",
+      "text": "Dark"
+    },
+    {
+      "id": "I8201:29949;1346:15248",
+      "rect": {
+        "x": 238,
+        "y": 460,
+        "width": 101,
+        "height": 28
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29949;1346:15248;1303:20482",
+      "rect": {
+        "x": 262.5,
+        "y": 464,
+        "width": 52,
+        "height": 20
+      },
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "System"
+    },
+    {
+      "id": "8201:29950",
+      "rect": {
+        "x": 0,
+        "y": 528,
+        "width": 375,
+        "height": 212
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29951",
+      "rect": {
+        "x": 0,
+        "y": 528,
+        "width": 375,
+        "height": 28
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29951;1897:11181",
+      "rect": {
+        "x": 16,
+        "y": 532,
+        "width": 343,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29951;1897:11182",
+      "rect": {
+        "x": 16,
+        "y": 532,
+        "width": 343,
+        "height": 20
+      },
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "color": "rgba(0, 0, 0, 0.5)",
+      "text": "SETTINGS"
+    },
+    {
+      "id": "8201:29952",
+      "rect": {
+        "x": 0,
+        "y": 556,
+        "width": 375,
+        "height": 184
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29953",
+      "rect": {
+        "x": 16,
+        "y": 564,
+        "width": 343,
+        "height": 168
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29954",
+      "rect": {
+        "x": 16,
+        "y": 564,
+        "width": 343,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29954;1857:3094",
+      "rect": {
+        "x": 32,
+        "y": 580,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29954;1856:13265",
+      "rect": {
+        "x": 64,
+        "y": 580,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29954;1856:13272",
+      "rect": {
+        "x": 64,
+        "y": 580,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29954;1856:13275",
+      "rect": {
+        "x": 64,
+        "y": 580,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "How to use"
+    },
+    {
+      "id": "I8201:29954;1857:3136",
+      "rect": {
+        "x": 319,
+        "y": 580,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29955",
+      "rect": {
+        "x": 16,
+        "y": 620,
+        "width": 343,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29955;1857:3094",
+      "rect": {
+        "x": 32,
+        "y": 636,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29955;1856:13265",
+      "rect": {
+        "x": 64,
+        "y": 636,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29955;1856:13272",
+      "rect": {
+        "x": 64,
+        "y": 636,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29955;1856:13275",
+      "rect": {
+        "x": 64,
+        "y": 636,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "Contact us"
+    },
+    {
+      "id": "I8201:29955;1857:3136",
+      "rect": {
+        "x": 319,
+        "y": 636,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29956",
+      "rect": {
+        "x": 16,
+        "y": 676,
+        "width": 343,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29956;1857:3094",
+      "rect": {
+        "x": 32,
+        "y": 692,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29956;1856:13265",
+      "rect": {
+        "x": 64,
+        "y": 692,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29956;1856:13272",
+      "rect": {
+        "x": 64,
+        "y": 692,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29956;1856:13275",
+      "rect": {
+        "x": 64,
+        "y": 692,
+        "width": 247,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "Privacy & Safety"
+    },
+    {
+      "id": "I8201:29956;1857:3136",
+      "rect": {
+        "x": 319,
+        "y": 692,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29967",
+      "rect": {
+        "x": 0,
+        "y": 670,
+        "width": 375,
+        "height": 142
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;6203:48866",
+      "rect": {
+        "x": 0,
+        "y": 670,
+        "width": 375,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;1877:12202",
+      "rect": {
+        "x": 0,
+        "y": 722,
+        "width": 375,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;1346:15473",
+      "rect": {
+        "x": 8,
+        "y": 734,
+        "width": 89,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;1346:15473;1303:18822",
+      "rect": {
+        "x": 40.5,
+        "y": 735,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;1346:15473;1303:17873",
+      "rect": {
+        "x": 37.5,
+        "y": 761,
+        "width": 30,
+        "height": 16
+      },
+      "fontSize": "10px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "text": "Home"
+    },
+    {
+      "id": "I8201:29967;2136:15904",
+      "rect": {
+        "x": 98,
+        "y": 734,
+        "width": 89,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;2136:15904;1303:18822",
+      "rect": {
+        "x": 130.5,
+        "y": 735,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;2136:15904;1303:17873",
+      "rect": {
+        "x": 130,
+        "y": 761,
+        "width": 25,
+        "height": 16
+      },
+      "fontSize": "10px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "text": "Feed"
+    },
+    {
+      "id": "I8201:29967;2140:25537",
+      "rect": {
+        "x": 188,
+        "y": 734,
+        "width": 89,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;2140:25537;1303:18822",
+      "rect": {
+        "x": 220.5,
+        "y": 735,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;2140:25537;1303:17873",
+      "rect": {
+        "x": 212,
+        "y": 761,
+        "width": 41,
+        "height": 16
+      },
+      "fontSize": "10px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "text": "Podcast"
+    },
+    {
+      "id": "I8201:29967;1346:15474",
+      "rect": {
+        "x": 278,
+        "y": 734,
+        "width": 89,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;1346:15474;1303:18413",
+      "rect": {
+        "x": 310.5,
+        "y": 735,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;1346:15474;1303:18413;1467:9771",
+      "rect": {
+        "x": 322.5,
+        "y": 747,
+        "width": 0,
+        "height": 0
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;1346:15474;1303:17876",
+      "rect": {
+        "x": 306.5,
+        "y": 761,
+        "width": 32,
+        "height": 16
+      },
+      "fontSize": "10px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "text": "Profile"
+    },
+    {
+      "id": "I8201:29967;1599:26321",
+      "rect": {
+        "x": 0,
+        "y": 778,
+        "width": 375,
+        "height": 34
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29967;1599:26321;1303:17243",
+      "rect": {
+        "x": 121,
+        "y": 798,
+        "width": 133,
+        "height": 6
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29957",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 124
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29958",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 116
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29959",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29959;1871:13436",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29959;1871:13436;1582:3372",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29959;1871:13436;1582:3373",
+      "rect": {
+        "x": 26,
+        "y": 15,
+        "width": 54,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29959;1871:13436;1582:3374",
+      "rect": {
+        "x": 26,
+        "y": 15,
+        "width": 54,
+        "height": 22
+      },
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "fontFamily": "\"SF Pro Text\", Arial, sans-serif",
+      "lineHeight": "22px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "13:07"
+    },
+    {
+      "id": "I8201:29959;1871:13436;1582:3375",
+      "rect": {
+        "x": 321.33203125,
+        "y": 19.333251953125,
+        "width": 27.3125,
+        "height": 13
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29959;1871:13436;1582:3379",
+      "rect": {
+        "x": 297,
+        "y": 20,
+        "width": 17,
+        "height": 12
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29959;1871:13436;1582:3383",
+      "rect": {
+        "x": 270.400390625,
+        "y": 20,
+        "width": 19.1875,
+        "height": 12
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29960",
+      "rect": {
+        "x": 0,
+        "y": 52,
+        "width": 375,
+        "height": 64
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29961",
+      "rect": {
+        "x": 16,
+        "y": 56,
+        "width": 142,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29962",
+      "rect": {
+        "x": 16,
+        "y": 56,
+        "width": 141,
+        "height": 32
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "32px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "Good morning"
+    },
+    {
+      "id": "8201:29963",
+      "rect": {
+        "x": 16,
+        "y": 88,
+        "width": 142,
+        "height": 20
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "20px",
+      "letterSpacing": "normal",
+      "color": "rgba(0, 0, 0, 0.5)",
+      "text": "Tuesday, 28 February"
+    },
+    {
+      "id": "8201:29964",
+      "rect": {
+        "x": 250,
+        "y": 60,
+        "width": 109,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "8201:29965",
+      "rect": {
+        "x": 266,
+        "y": 70,
+        "width": 41,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "fontFamily": "\"Plus Jakarta Sans\", Arial, sans-serif",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "36°C"
+    },
+    {
+      "id": "8201:29966",
+      "rect": {
+        "x": 315,
+        "y": 68,
+        "width": 28,
+        "height": 28
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "fontFamily": "\"Times New Roman\"",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": null
+    },
+    {
+      "id": "I8201:29966;1612:16410",
+      "rect": {
+        "x": 315,
+        "y": 68,
+        "width": 28,
+        "height": 28
+      },
+      "fontSize": "24px",
+      "fontWeight": "600",
+      "fontFamily": "\"SF Pro Text\", Arial, sans-serif",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "text": "⛅️"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+
+Mimikyu Structural Verify — 13 text nodes, 3 matched, 5 mismatches, 10 unmatched
+
+  ❌ 125 ("125")
+      x: expected 192.0 / actual 196.3
+      y: expected 746.0 / actual 740.0
+      fontWeight: expected 500 / actual 400
+  ❌ Title ("Aa")
+      y: expected 743.5 / actual 738.0
+  ⚠️  00:25 — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "00:25"
+  ❌ 10:25 ("10:25")
+      fontWeight: expected 700 / actual 400
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Playlist"
+  ⚠️  From Where There's a Will: Finding Shakespeare — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "From Where There's a Will: Fin"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "You Might Also Like: McCartney"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Katherine May's walk with auti"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Ladyhawke is afraid of puke"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Chelsea Wolfe, your everyday t"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The almost-lost art of Susan T"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "9 - 1 Love You. Sweetheart"
+
+  nodes: 10/13 passed · checks: 12/17 passed · overlaps: 0

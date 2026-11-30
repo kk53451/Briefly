@@ -1,0 +1,4 @@
+const fs=require('node:fs'),path=require('node:path');
+const h=require('C:/BrieflyReleaseEvidence/slow-drag-r2-20261027/capture-native.cjs');
+const out=__dirname;
+(async()=>{h.verify();for(const [name,route] of [['home','/'],['feed','/feed?tab=for-you'],['article-player','/article-player'],['podcast-player','/podcast-player']]){await h.open(route);const xml=h.xml('insets-'+name);fs.writeFileSync(path.join(out,name+'.xml'),xml);fs.writeFileSync(path.join(out,name+'.png'),h.call(['exec-out','screencap','-p'],true));fs.writeFileSync(path.join(out,name+'.window.txt'),h.call(['shell','dumpsys','window']));fs.writeFileSync(path.join(out,name+'.nodes.json'),JSON.stringify(h.nodes(xml),null,2));console.log(name, h.nodes(xml).filter(n=>n['resource-id']||n['content-desc']).map(n=>({id:n['resource-id'],label:n['content-desc'],bounds:n.bounds})));}await h.open('/feed?tab=for-you');})();

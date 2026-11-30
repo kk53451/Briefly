@@ -1,0 +1,19 @@
+{
+  "actual": "captures/2026-10-28-sign-in-slide-press/note9-sign-in-slide-press.mp4",
+  "recordedAt": "2026-10-28T14:25:28.607Z",
+  "route": "/sign-in?preview=motion",
+  "apkSha256": "5ca0963594d212d2d77c6fab975dfb8386890fae4d9bec9ddde51bece3981837",
+  "previewOnly": true,
+  "noCredentialsEntered": true,
+  "homeReached": true,
+  "buttonBounds": "[53,1520][1028,1646]",
+  "width": 1080,
+  "height": 2220,
+  "nb_frames": "186",
+  "durationSeconds": 10.267022,
+  "bytes": 1193219,
+  "sha256": "e0d7454772fddf295f0208a8f393ab6e8c4324a610f010f3d515011418dddb23",
+  "allSourceFramesAndTimestampsRetained": true,
+  "localRaw": "C:\\BrieflyReleaseEvidence\\sign-in-slide-press-20261028/note9-slide-press-raw.mp4",
+  "note": "Login-only center-to-left spinner slide360ms, label slides right, completion circle compresses to82%height then springs back. Visual preview only, no authentication."
+}

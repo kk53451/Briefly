@@ -1,0 +1,234 @@
+{
+  "build": {
+    "package": "com.twitter.android",
+    "version_name": "12.31.0-prod.01",
+    "version_code": 312310001,
+    "base_apk_sha256": "10a9cc7df96f6838fe7f767117fd9c969a0a2c6b103fd5e487e46a3d48fb7140",
+    "v3_certificate_sha256": "0fd9a0cfb07b65950997b4eaebdc53931392391aa406538a3b04073bc2ce2fe9",
+    "rea_signature_evidence_id": "ev_ade756f76d5c7a8a7011b7d7a1af95341517144fbcac271cc5f9818c3cce2d4e",
+    "rea_signer_projection_id": "ev_8342aa95495d75bc1e42e9ffc34ffc89e7bd5dd1c8fb2300c4a1a144fac03466",
+    "apksigner_build_tools": "36.0.0",
+    "apksigner_v3_verified": true
+  },
+  "profile": {
+    "path": "assets/dexopt/baseline.prof",
+    "format": "010",
+    "bytes": 60041,
+    "sha256": "b73e6dc7ae25f5f56464a437f41b084cab80d55cdccc383e8d9420fb293f7284",
+    "metadata_path": "assets/dexopt/baseline.profm",
+    "metadata_bytes": 1425,
+    "metadata_sha256": "3983e55b1122225c19ec00f9795f43bee8d244e4a9b73925c5d5ea8ef2a2082a",
+    "root_dex_count": 12,
+    "dex_headers_checked": [
+      {
+        "name": "classes.dex",
+        "zip_crc32": "cefcc3ee",
+        "dex_method_id_count": 65536,
+        "profile_class_id_count": 8901
+      },
+      {
+        "name": "classes10.dex",
+        "zip_crc32": "40b40b13",
+        "dex_method_id_count": 65536,
+        "profile_class_id_count": 10
+      },
+      {
+        "name": "classes11.dex",
+        "zip_crc32": "b9f81b92",
+        "dex_method_id_count": 65306,
+        "profile_class_id_count": 6
+      },
+      {
+        "name": "classes12.dex",
+        "zip_crc32": "a97859f3",
+        "dex_method_id_count": 65388,
+        "profile_class_id_count": 22
+      },
+      {
+        "name": "classes3.dex",
+        "zip_crc32": "bec0926d",
+        "dex_method_id_count": 64402,
+        "profile_class_id_count": 14
+      },
+      {
+        "name": "classes5.dex",
+        "zip_crc32": "9a6368db",
+        "dex_method_id_count": 65528,
+        "profile_class_id_count": 10243
+      },
+      {
+        "name": "classes6.dex",
+        "zip_crc32": "5eb4de41",
+        "dex_method_id_count": 65531,
+        "profile_class_id_count": 2887
+      },
+      {
+        "name": "classes7.dex",
+        "zip_crc32": "c869c9ac",
+        "dex_method_id_count": 65318,
+        "profile_class_id_count": 132
+      },
+      {
+        "name": "classes8.dex",
+        "zip_crc32": "514faecd",
+        "dex_method_id_count": 65503,
+        "profile_class_id_count": 11
+      },
+      {
+        "name": "classes9.dex",
+        "zip_crc32": "dca0c803",
+        "dex_method_id_count": 65450,
+        "profile_class_id_count": 6
+      }
+    ],
+    "root_dex_without_profile_header": [
+      "classes2.dex",
+      "classes4.dex"
+    ]
+  },
+  "method": "Android SDK Command-line Tools 20.0 profgen dumpProfile; count method rules containing ->, group exact flag combinations by declaring-type prefix. These are shipping hints, not observed executions or time saved. Prefix groups overlap.",
+  "total_methods": 54476,
+  "flag_combinations": {
+    "HP": 175,
+    "HSP": 50572,
+    "P": 3616,
+    "S": 4,
+    "SP": 109
+  },
+  "by_owner_prefix": {
+    "com/x/": {
+      "methods": 18398,
+      "flag_combinations": {
+        "HP": 26,
+        "HSP": 16568,
+        "P": 1804
+      }
+    },
+    "com/twitter/": {
+      "methods": 250,
+      "flag_combinations": {
+        "HSP": 164,
+        "P": 86
+      }
+    },
+    "com/x/home/tabbed/": {
+      "methods": 81,
+      "flag_combinations": {
+        "HSP": 70,
+        "P": 11
+      }
+    },
+    "com/x/home/following/": {
+      "methods": 63,
+      "flag_combinations": {
+        "HSP": 61,
+        "P": 2
+      }
+    },
+    "com/x/ui/common/tabs/": {
+      "methods": 79,
+      "flag_combinations": {
+        "HSP": 74,
+        "P": 5
+      }
+    },
+    "com/x/ui/common/gestures/": {
+      "methods": 18,
+      "flag_combinations": {
+        "HSP": 18
+      }
+    },
+    "com/x/ui/common/pulltorefresh/": {
+      "methods": 6,
+      "flag_combinations": {
+        "HSP": 6
+      }
+    },
+    "com/x/navigation/": {
+      "methods": 329,
+      "flag_combinations": {
+        "HSP": 310,
+        "P": 19
+      }
+    },
+    "com/x/urt/scroll/": {
+      "methods": 16,
+      "flag_combinations": {
+        "HSP": 16
+      }
+    },
+    "com/x/perftown/": {
+      "methods": 67,
+      "flag_combinations": {
+        "HSP": 62,
+        "P": 5
+      }
+    },
+    "com/x/media/imageloader/prefetch/": {
+      "methods": 8,
+      "flag_combinations": {
+        "HSP": 8
+      }
+    },
+    "com/x/media/playback/preloadmanager/": {
+      "methods": 30,
+      "flag_combinations": {
+        "HSP": 30
+      }
+    },
+    "com/x/repositories/home/": {
+      "methods": 58,
+      "flag_combinations": {
+        "HSP": 50,
+        "P": 8
+      }
+    },
+    "androidx/compose/": {
+      "methods": 11152,
+      "flag_combinations": {
+        "HP": 45,
+        "HSP": 10416,
+        "P": 608,
+        "SP": 83
+      }
+    },
+    "androidx/media3/": {
+      "methods": 1990,
+      "flag_combinations": {
+        "HSP": 1862,
+        "P": 128
+      }
+    },
+    "coil3/": {
+      "methods": 410,
+      "flag_combinations": {
+        "HP": 1,
+        "HSP": 350,
+        "P": 40,
+        "SP": 19
+      }
+    },
+    "com/arkivanov/decompose/": {
+      "methods": 295,
+      "flag_combinations": {
+        "HP": 1,
+        "HSP": 258,
+        "P": 36
+      }
+    }
+  },
+  "selected_method_rules": [
+    "HSPLcom/x/android/main/MainActivity;->onCreate(Landroid/os/Bundle;)V",
+    "HSPLcom/x/android/main/MainActivity;->onStart()V",
+    "HSPLcom/x/home/following/a;->emit(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+    "HSPLcom/x/home/tabbed/a;->b(Lcom/arkivanov/decompose/router/pages/a;Lkotlin/jvm/functions/Function1;Landroidx/compose/foundation/layout/v2;Landroidx/compose/material3/jf;ZLandroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;I)V",
+    "HSPLcom/x/home/tabbed/a;->g(Lcom/x/urt/s0;ZLandroidx/compose/foundation/layout/v2;Lcom/x/ui/common/i;Landroidx/compose/runtime/Composer;I)V",
+    "HSPLcom/x/media/imageloader/prefetch/a;->a(Ljava/util/List;)V",
+    "HSPLcom/x/media/playback/preloadmanager/w;->a(Ljava/lang/Integer;)Landroidx/media3/exoplayer/source/preload/h;",
+    "HSPLcom/x/perftown/k;->doFrame(J)V",
+    "HSPLcom/x/ui/common/pulltorefresh/b;->emit(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+    "HSPLcom/x/ui/common/tabs/a;->f(Ljava/util/List;Landroidx/compose/runtime/l1;Landroidx/compose/foundation/pager/j0;JLandroidx/compose/runtime/Composer;I)V",
+    "HSPLcom/x/ui/common/tabs/a;->i(Landroidx/compose/foundation/pager/j0;II)Lcom/x/ui/common/tabs/k0;",
+    "HSPLcom/x/urt/scroll/b;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;"
+  ]
+}

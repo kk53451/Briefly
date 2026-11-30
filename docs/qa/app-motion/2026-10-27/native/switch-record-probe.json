@@ -1,0 +1,20 @@
+{
+  "samples": [
+    {
+      "label": "first600ms",
+      "checked": "false",
+      "bounds": "[891,1089][1007,1204]"
+    },
+    {
+      "label": "secondSettled",
+      "checked": "true",
+      "bounds": "[891,1089][1007,1204]"
+    },
+    {
+      "label": "thirdSettled",
+      "checked": "false",
+      "bounds": "[891,1089][1007,1204]"
+    }
+  ],
+  "restored": true
+}

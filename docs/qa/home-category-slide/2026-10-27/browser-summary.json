@@ -1,0 +1,61 @@
+{
+  "scope": "Home category directional horizontal transitions",
+  "runs": [
+    {
+      "includes": "category 6 + motion coverage 7 + system insets 5",
+      "passed": 18,
+      "file": "browser-results.json",
+      "failed": 0,
+      "durationSeconds": 38.0
+    },
+    {
+      "includes": "mid-slide resize and live reduced-motion changes",
+      "passed": 2,
+      "file": "browser-interruption-results.json",
+      "failed": 0,
+      "durationSeconds": 3.0
+    }
+  ],
+  "distinctPassed": 20,
+  "checks": {
+    "eslint": "passed",
+    "typecheck": "passed"
+  },
+  "frameEvidence": "browser-results.json attachments contain hot-to-recent, recent-to-hot and hot-to-world rAF coordinates",
+  "verified": [
+    "Opposite incoming/outgoing directions with one viewport width between pages",
+    "No pane or content opacity fade; fixed header and route transform",
+    "Only two transient panes, inert during movement; one interactive pane at rest",
+    "Rapid choices settle to latest request",
+    "Reduced motion immediate categories",
+    "Vertical reading and nested horizontal news scrolling",
+    "Grid mode fade and existing motion behavior retained",
+    "Existing image aspect ratio and safe-area controls retained",
+    "Resize/live reduced motion safely settle an active slide"
+  ],
+  "limits": [
+    "Expo web browser evidence; Android verification belongs to the device verification lane",
+    "Full unrelated browser suite was not repeated"
+  ],
+  "finalCategoryRun": {
+    "durationSeconds": 12.5,
+    "failed": 0,
+    "change": "Absolute animation step plus reduced-motion direct page reconciliation",
+    "file": "browser-final-category-results.json",
+    "passed": 8
+  },
+  "finalReducedRepeatRun": {
+    "durationSeconds": 6.3,
+    "failed": 0,
+    "note": "Same reduced-motion scenario repeated three times; not three additional distinct scenarios",
+    "file": "browser-final-reduced-repeat-results.json",
+    "passed": 3
+  },
+  "resolvedRegression": {
+    "fix": "Reduced-motion request mounts one stationary page directly instead of entering moving state",
+    "initialFile": "browser-absolute-step-initial-results.json",
+    "repeatedFailureFile": "browser-reduced-step-red-results.json",
+    "assertionsWeakened": false,
+    "observed": "After absolute-step change, reduced motion had one frame with new page x=375 and no old page, reproduced 3/3"
+  }
+}

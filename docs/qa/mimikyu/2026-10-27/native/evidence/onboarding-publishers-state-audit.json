@@ -1,0 +1,57 @@
+{
+  "screen": "onboarding-publishers",
+  "before": [
+    {
+      "label": "CBS 뉴스",
+      "checked": false
+    },
+    {
+      "label": "뉴욕타임스",
+      "checked": true
+    },
+    {
+      "label": "가디언",
+      "checked": true
+    },
+    {
+      "label": "CNN",
+      "checked": false
+    },
+    {
+      "label": "CNBC",
+      "checked": false
+    },
+    {
+      "label": "워싱턴포스트",
+      "checked": false
+    },
+    {
+      "label": "월스트리트저널",
+      "checked": false
+    },
+    {
+      "label": "폭스 뉴스",
+      "checked": false
+    },
+    {
+      "label": "BBC 뉴스",
+      "checked": true
+    }
+  ],
+  "desired": [
+    "CBS 뉴스",
+    "뉴욕타임스",
+    "가디언",
+    "CNN",
+    "CNBC",
+    "월스트리트저널",
+    "BBC 뉴스"
+  ],
+  "changes": [
+    "CBS 뉴스",
+    "CNN",
+    "CNBC",
+    "월스트리트저널"
+  ],
+  "restored": true
+}

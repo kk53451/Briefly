@@ -1,0 +1,7 @@
+
+Mimikyu Structural Verify — 2 text nodes, 0 matched, 0 mismatches, 2 unmatched
+
+  ⚠️  Building your feed... — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Building your feed..."
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+
+  nodes: 2/2 passed · checks: 0/0 passed · overlaps: 0

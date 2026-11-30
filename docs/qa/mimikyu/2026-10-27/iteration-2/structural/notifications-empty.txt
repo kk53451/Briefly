@@ -1,0 +1,10 @@
+
+Mimikyu Structural Verify — 5 text nodes, 0 matched, 0 mismatches, 5 unmatched
+
+  ⚠️  You do not have any notifications — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "You do not have any notificati"
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Manage notifications"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Activity"
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Read All"
+
+  nodes: 5/5 passed · checks: 0/0 passed · overlaps: 0

@@ -1,0 +1,22 @@
+[
+  {
+    "width": 1400,
+    "images": 3,
+    "broken": 0,
+    "overflow": false,
+    "videoDuration": 15.490889,
+    "videoWidth": 1080,
+    "videoHeight": 2220,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "images": 3,
+    "broken": 0,
+    "overflow": false,
+    "videoDuration": 15.490889,
+    "videoWidth": 1080,
+    "videoHeight": 2220,
+    "errors": []
+  }
+]

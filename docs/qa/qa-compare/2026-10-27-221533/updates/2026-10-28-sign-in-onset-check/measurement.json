@@ -1,0 +1,135 @@
+{
+  "measuredAt": "2026-10-28T11:11:25.700Z",
+  "route": "/sign-in?preview=motion",
+  "previewOnly": true,
+  "apkSha256": "9363c23068f9078ed01119bb5217f50473701bb34c40d9f5f65be0270c7e66f9",
+  "methodology": "Reset per-package gfxinfo on settled sign-in screen. Inject one tap; dump after650ms. No recording in3runs;1recordedcontrol. First400ms refers to first collected rendered frame, not absolute input dispatch. Flags0 counted; all raw rows retained. /proc/uptime is context only, not directly mapped to frame clock.",
+  "runs": [
+    {
+      "index": 1,
+      "recording": false,
+      "button": {
+        "bounds": "[53,1520][1028,1646]",
+        "x": 541,
+        "y": 1583
+      },
+      "hostBefore": 1793185845071,
+      "hostAfter": 1793185845542,
+      "uptime": "612001.26 3057930.05\n612001.65 3057931.88\n",
+      "frames": 2,
+      "validFrames": 2,
+      "validOver16_7Ms": 0,
+      "first400Frames": 2,
+      "first400Over16_7Ms": 0,
+      "first400MaxMs": 16.378488,
+      "first400": [
+        {
+          "atMs": 0,
+          "frameMs": 11.747369,
+          "schedulingDelayMs": 0,
+          "uiUntilSyncMs": 2.044308
+        },
+        {
+          "atMs": 16.695728,
+          "frameMs": 16.378488,
+          "schedulingDelayMs": 0,
+          "uiUntilSyncMs": 2.973115
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "recording": false,
+      "button": {
+        "bounds": "[53,1520][1028,1646]",
+        "x": 541,
+        "y": 1583
+      },
+      "hostBefore": 1793185856324,
+      "hostAfter": 1793185856757,
+      "uptime": "612012.51 3058007.61\n612012.86 3058009.22\n",
+      "frames": 2,
+      "validFrames": 2,
+      "validOver16_7Ms": 2,
+      "first400Frames": 2,
+      "first400Over16_7Ms": 2,
+      "first400MaxMs": 39.565985,
+      "first400": [
+        {
+          "atMs": 0,
+          "frameMs": 36.12935,
+          "schedulingDelayMs": 0,
+          "uiUntilSyncMs": 12.834769
+        },
+        {
+          "atMs": 16.70448,
+          "frameMs": 39.565985,
+          "schedulingDelayMs": 0,
+          "uiUntilSyncMs": 4.793423
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "recording": false,
+      "button": {
+        "bounds": "[53,1520][1028,1646]",
+        "x": 541,
+        "y": 1583
+      },
+      "hostBefore": 1793185867641,
+      "hostAfter": 1793185868104,
+      "uptime": "612023.83 3058086.58\n612024.21 3058088.27\n",
+      "frames": 2,
+      "validFrames": 2,
+      "validOver16_7Ms": 0,
+      "first400Frames": 2,
+      "first400Over16_7Ms": 0,
+      "first400MaxMs": 16.188548,
+      "first400": [
+        {
+          "atMs": 0,
+          "frameMs": 16.188548,
+          "schedulingDelayMs": 0,
+          "uiUntilSyncMs": 2.868153
+        },
+        {
+          "atMs": 16.706308,
+          "frameMs": 14.36824,
+          "schedulingDelayMs": 0,
+          "uiUntilSyncMs": 2.067923
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "recording": true,
+      "button": {
+        "bounds": "[53,1520][1028,1646]",
+        "x": 541,
+        "y": 1583
+      },
+      "uptime": "612035.75 3058168.49\n612036.15 3058170.28\n",
+      "frames": 2,
+      "validFrames": 2,
+      "validOver16_7Ms": 1,
+      "first400Frames": 2,
+      "first400Over16_7Ms": 1,
+      "first400MaxMs": 19.052692,
+      "first400": [
+        {
+          "atMs": 0,
+          "frameMs": 12.627996,
+          "schedulingDelayMs": 0,
+          "uiUntilSyncMs": 1.638192
+        },
+        {
+          "atMs": 16.707112,
+          "frameMs": 19.052692,
+          "schedulingDelayMs": 0,
+          "uiUntilSyncMs": 6.535616
+        }
+      ]
+    }
+  ]
+}

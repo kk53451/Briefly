@@ -1,0 +1,14 @@
+**
+!api/
+!api/package.json
+!api/package-lock.json
+!api/tsconfig.json
+!api/tsconfig.build.json
+!api/src/
+!api/src/**
+!api/migrations/
+!api/migrations/**
+!infra/
+!infra/oracle/
+!infra/oracle/Dockerfile
+!infra/oracle/metrics.mjs

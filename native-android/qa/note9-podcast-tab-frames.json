@@ -1,0 +1,362 @@
+{
+  "device": {
+    "model": "Galaxy Note9 SM-N960N",
+    "os": "Android 10 (API 29)",
+    "resolution": [
+      1440,
+      2960
+    ],
+    "density_dpi": 560,
+    "nominal_period_ms": 16.666666
+  },
+  "verified_installation": {
+    "package": "com.briefly.preview",
+    "version_name": "0.2.5",
+    "version_code": 7,
+    "same_signer": true,
+    "same_uid_data_directory_and_first_install_time": true,
+    "same_reading_settings_and_topics": true,
+    "art": "[status=speed-profile] [reason=install-dm]",
+    "installed_apk_sha256": "349d9ae050a436f14a1ceaf1cdaac4881139a9587fc4d7167eedf36c9d47ad8b",
+    "installed_baseline_profile_sha256": "5e548b5421da9d9f5b23f042e94feb7a03b772a8df97faab86703e942b26e7cd"
+  },
+  "method": {
+    "bursts": "8 bursts per condition, 120 ms between touch starts. 4 routes: Feed, Podcasts, Profile, Home. 2 routes: Feed, Home. Final content validated for each burst.",
+    "first_visit": "New Activity starting on Feed within a warm process. Wait at least 1.2 s, verify Feed semantics, then tap Podcasts. Three trials.",
+    "isolated": "One warm-up cycle, three measured transitions per path. Platform HWUI histograms include only rendered frames.",
+    "trace": "Three warm Feed to Podcasts transitions. Frame peaks from main and render threads in complete atrace buffers. decodeBitmap counts include worker threads.",
+    "pixels": "Two stable captures per tab and build. Compare all RGB pixels from y=84 to the bottom."
+  },
+  "before": {
+    "apk_sha256": "b55c094dedc761a2be1f8e8c2587ce4f2f4b606284ffdd0614476b0c3b2e96b0",
+    "four_tabs": {
+      "trials": 8,
+      "correct": 8,
+      "taps": 52,
+      "frames": 157,
+      "janky": 110,
+      "deadline_missed": 62,
+      "p95_ms": 129,
+      "p99_ms": 150,
+      "tap_interval_median_ms": 120.0,
+      "interval_min_ms": 119,
+      "interval_max_ms": 121,
+      "p95_by_burst_ms": [
+        105,
+        150,
+        113,
+        125,
+        129,
+        117,
+        121,
+        113
+      ]
+    },
+    "home_feed": {
+      "trials": 8,
+      "correct": 8,
+      "taps": 44,
+      "frames": 132,
+      "janky": 98,
+      "deadline_missed": 68,
+      "p95_ms": 32,
+      "p99_ms": 32,
+      "tap_interval_median_ms": 120.0,
+      "interval_min_ms": 119,
+      "interval_max_ms": 121,
+      "p95_by_burst_ms": [
+        30,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        36
+      ]
+    },
+    "settled_feed_first_visit": {
+      "frames": 21,
+      "p95_ms": 125,
+      "per_trial_p95": [
+        125,
+        101,
+        129
+      ]
+    },
+    "isolated": {
+      "feed-to-podcasts": {
+        "trials": 3,
+        "correct_final_screens": 3,
+        "frames": 21,
+        "janky": 16,
+        "frame_p95_bucket_ms": 113
+      },
+      "podcasts-to-profile": {
+        "trials": 3,
+        "correct_final_screens": 3,
+        "frames": 9,
+        "janky": 8,
+        "frame_p95_bucket_ms": 69
+      },
+      "profile-to-home": {
+        "trials": 3,
+        "correct_final_screens": 3,
+        "frames": 6,
+        "janky": 6,
+        "frame_p95_bucket_ms": 40
+      },
+      "home-to-feed": {
+        "trials": 3,
+        "correct_final_screens": 3,
+        "frames": 6,
+        "janky": 5,
+        "frame_p95_bucket_ms": 31
+      }
+    },
+    "other_gestures": {
+      "home-scroll": {
+        "platform_rendered_frames": 586,
+        "platform_janky_frames": 72,
+        "platform_frame_time_p95_bucket_ms": 18,
+        "present_gap_p95_ms": 16.95
+      },
+      "feed-swipe": {
+        "platform_rendered_frames": 276,
+        "platform_janky_frames": 17,
+        "platform_frame_time_p95_bucket_ms": 17,
+        "present_gap_p95_ms": 17.29
+      },
+      "home-category": {
+        "platform_rendered_frames": 219,
+        "platform_janky_frames": 90,
+        "platform_frame_time_p95_bucket_ms": 69,
+        "present_gap_p95_ms": 33.48
+      },
+      "tab-switch": {
+        "platform_rendered_frames": 20,
+        "platform_janky_frames": 18,
+        "platform_frame_time_p95_bucket_ms": 32,
+        "present_gap_p95_ms": 33.91
+      }
+    },
+    "post_burst_process_pss_kib": 273049
+  },
+  "after": {
+    "apk_sha256": "349d9ae050a436f14a1ceaf1cdaac4881139a9587fc4d7167eedf36c9d47ad8b",
+    "four_tabs": {
+      "trials": 8,
+      "correct": 8,
+      "taps": 52,
+      "frames": 141,
+      "janky": 118,
+      "deadline_missed": 81,
+      "p95_ms": 34,
+      "p99_ms": 36,
+      "tap_interval_median_ms": 120.0,
+      "interval_min_ms": 119,
+      "interval_max_ms": 121,
+      "p95_by_burst_ms": [
+        31,
+        32,
+        34,
+        36,
+        34,
+        32,
+        36,
+        34
+      ]
+    },
+    "home_feed": {
+      "trials": 8,
+      "correct": 8,
+      "taps": 44,
+      "frames": 131,
+      "janky": 107,
+      "deadline_missed": 71,
+      "p95_ms": 36,
+      "p99_ms": 40,
+      "tap_interval_median_ms": 120.0,
+      "interval_min_ms": 118,
+      "interval_max_ms": 122,
+      "p95_by_burst_ms": [
+        30,
+        38,
+        40,
+        38,
+        40,
+        36,
+        36,
+        36
+      ]
+    },
+    "settled_feed_first_visit": {
+      "frames": 6,
+      "p95_ms": 57,
+      "per_trial_p95": [
+        57,
+        53,
+        57
+      ]
+    },
+    "isolated": {
+      "feed-to-podcasts": {
+        "trials": 3,
+        "correct_final_screens": 3,
+        "frames": 3,
+        "janky": 3,
+        "frame_p95_bucket_ms": 34
+      },
+      "podcasts-to-profile": {
+        "trials": 3,
+        "correct_final_screens": 3,
+        "frames": 6,
+        "janky": 5,
+        "frame_p95_bucket_ms": 30
+      },
+      "profile-to-home": {
+        "trials": 3,
+        "correct_final_screens": 3,
+        "frames": 7,
+        "janky": 6,
+        "frame_p95_bucket_ms": 38
+      },
+      "home-to-feed": {
+        "trials": 3,
+        "correct_final_screens": 3,
+        "frames": 6,
+        "janky": 6,
+        "frame_p95_bucket_ms": 31
+      }
+    },
+    "other_gestures": {
+      "home-scroll": {
+        "platform_rendered_frames": 628,
+        "platform_janky_frames": 126,
+        "platform_frame_time_p95_bucket_ms": 20,
+        "present_gap_p95_ms": 16.95
+      },
+      "feed-swipe": {
+        "platform_rendered_frames": 275,
+        "platform_janky_frames": 45,
+        "platform_frame_time_p95_bucket_ms": 20,
+        "present_gap_p95_ms": 17.02
+      },
+      "home-category": {
+        "platform_rendered_frames": 222,
+        "platform_janky_frames": 99,
+        "platform_frame_time_p95_bucket_ms": 65,
+        "present_gap_p95_ms": 33.51
+      },
+      "tab-switch": {
+        "platform_rendered_frames": 20,
+        "platform_janky_frames": 15,
+        "platform_frame_time_p95_bucket_ms": 31,
+        "present_gap_p95_ms": 33.48
+      }
+    },
+    "post_burst_process_pss_kib": 287384
+  },
+  "trace": {
+    "before": [
+      {
+        "main_peak": 59.87,
+        "animation_in_main_peak": 23.32,
+        "record_in_main_peak": 29.98,
+        "rt_peak": 27.71,
+        "flush_peak": 5.88,
+        "decode_count": 3,
+        "prepare_count": 6,
+        "main_frames": 11,
+        "rt_frames": 9
+      },
+      {
+        "main_peak": 105.71,
+        "animation_in_main_peak": 35.73,
+        "record_in_main_peak": 55.14,
+        "rt_peak": 42.49,
+        "flush_peak": 14.68,
+        "decode_count": 6,
+        "prepare_count": 6,
+        "main_frames": 9,
+        "rt_frames": 8
+      },
+      {
+        "main_peak": 107.48,
+        "animation_in_main_peak": 51.67,
+        "record_in_main_peak": 46.81,
+        "rt_peak": 33.9,
+        "flush_peak": 5.57,
+        "decode_count": 3,
+        "prepare_count": 6,
+        "main_frames": 9,
+        "rt_frames": 7
+      }
+    ],
+    "after": [
+      {
+        "main_peak": 12.9,
+        "animation_in_main_peak": 7.8,
+        "record_in_main_peak": 1.53,
+        "rt_peak": 14.37,
+        "flush_peak": 1.94,
+        "decode_count": 0,
+        "prepare_count": 0,
+        "main_frames": 3,
+        "rt_frames": 1
+      },
+      {
+        "main_peak": 16.95,
+        "animation_in_main_peak": 11.29,
+        "record_in_main_peak": 1.62,
+        "rt_peak": 22.2,
+        "flush_peak": 4.05,
+        "decode_count": 0,
+        "prepare_count": 0,
+        "main_frames": 3,
+        "rt_frames": 1
+      },
+      {
+        "main_peak": 17.71,
+        "animation_in_main_peak": 11.85,
+        "record_in_main_peak": 2.19,
+        "rt_peak": 20.3,
+        "flush_peak": 4.0,
+        "decode_count": 0,
+        "prepare_count": 0,
+        "main_frames": 3,
+        "rt_frames": 1
+      }
+    ],
+    "summary": {
+      "before": {
+        "main_peak_median_ms": 105.71,
+        "animation_in_main_peak_median_ms": 35.73,
+        "record_in_main_peak_median_ms": 46.81,
+        "rt_peak_median_ms": 33.9,
+        "flush_peak_median_ms": 5.88,
+        "decode_count_total": 12,
+        "prepare_count_total": 18,
+        "main_frames_total": 29,
+        "rt_frames_total": 24
+      },
+      "after": {
+        "main_peak_median_ms": 16.95,
+        "animation_in_main_peak_median_ms": 11.29,
+        "record_in_main_peak_median_ms": 1.62,
+        "rt_peak_median_ms": 20.3,
+        "flush_peak_median_ms": 4.0,
+        "decode_count_total": 0,
+        "prepare_count_total": 0,
+        "main_frames_total": 9,
+        "rt_frames_total": 3
+      }
+    }
+  },
+  "changed_app_pixels": {
+    "home": 0,
+    "feed": 0,
+    "podcasts": 0,
+    "profile": 0
+  }
+}

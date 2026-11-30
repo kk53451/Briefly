@@ -1,0 +1,19 @@
+
+Mimikyu Structural Verify — 28 text nodes, 28 matched, 7 mismatches, 0 unmatched
+
+  ❌ You Might Also Like: McCartney: A Life in Lyrics ("You Might Also Like: McC")
+      lineHeight: expected 48.0 (figma 24.0) / actual 24.0
+  ❌ In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... ("In this guest post, Lior")
+      lineHeight: expected 64.0 (figma 20.0) / actual 20.0
+  ❌ You Might Also Like: McCartney: A Life in Lyrics ("The almost-lost art of S")
+      lineHeight: expected 48.0 (figma 24.0) / actual 24.0
+  ❌ In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... ("In this guest post, Lior")
+      lineHeight: expected 64.0 (figma 20.0) / actual 20.0
+  ❌ You Might Also Like: McCartney: A Life in Lyrics ("From Where There's a Wil")
+      lineHeight: expected 48.0 (figma 24.0) / actual 24.0
+  ❌ In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... ("In this guest post, Lior")
+      lineHeight: expected 64.0 (figma 20.0) / actual 20.0
+  ❌ If you've ever wanted to know about champagne, satanism, the Stonewall Uprising, chaos theory ("If you've ever wanted to")
+      lineHeight: expected 40.0 (figma 20.0) / actual 20.0
+
+  nodes: 21/28 passed · checks: 161/168 passed · overlaps: 0

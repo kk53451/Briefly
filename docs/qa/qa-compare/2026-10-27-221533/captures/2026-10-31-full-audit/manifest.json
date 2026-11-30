@@ -1,0 +1,757 @@
+{
+  "startedAt": "2026-10-30T20:29:53.416Z",
+  "results": [
+    {
+      "screen": "article-detail",
+      "route": "/article",
+      "actual": "article-detail.png",
+      "capturedAt": "2026-10-30T20:30:00.157Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "92dc5889f6941d826ef85cf6ecd48e568b379600ecc81007d6b1a558e188833c",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "article-related-stories",
+      "route": "/article?related=1",
+      "actual": "article-related-stories-bottom.png",
+      "capturedAt": "2026-10-30T20:30:13.786Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "215376d49b000050e2b664dfc542d418f59bc42ef9212e71f88721fd832da8a6",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action.",
+        "Three upward swipes within observed article scroll viewport to match reference bottom state."
+      ],
+      "initialCapture": {
+        "screen": "article-related-stories",
+        "route": "/article?related=1",
+        "actual": "article-related-stories.png",
+        "capturedAt": "2026-10-30T20:30:07.149Z",
+        "device": {
+          "model": "SM-N960N",
+          "serial": "280858a469217ece",
+          "endpoint": "192.168.219.102:5556",
+          "adbPort": 5038,
+          "pixelWidth": 1080,
+          "pixelHeight": 2220,
+          "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+          "density": "Physical density: 420",
+          "fontScale": "1.0",
+          "sdk": "29"
+        },
+        "keyboardVisible": false,
+        "pngSha256": "b8459a452b0eb41fb7652e27ad3d55e890473400c0ef4fbfd05b3a20824d8a3f",
+        "raw": true,
+        "notes": [
+          "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action.",
+          "Three upward swipes within observed article scroll viewport to match reference bottom state."
+        ]
+      }
+    },
+    {
+      "screen": "feed-for-you",
+      "route": "/feed?tab=for-you",
+      "actual": "feed-for-you.png",
+      "capturedAt": "2026-10-30T20:30:20.586Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "90c600c33723e8a52e832ee9b4e2d0d67d7e276634a2efc43a54ef61b3fe5c4d",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "home-hot-grid",
+      "route": "/?view=grid",
+      "actual": "home-hot-grid.png",
+      "capturedAt": "2026-10-30T20:30:27.542Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "811a0af32a6c407c46a27169d0a60d82f9935d6b3ac83cbfa164f44f00aea4b3",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "home-hot-featured",
+      "route": "/",
+      "actual": "home-hot-featured.png",
+      "capturedAt": "2026-10-30T20:30:34.562Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "34de11399aaf4b3bafa119b54ccc5c77f04e541457d5463d58f59f3710644726",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "home-recent-timeline",
+      "route": "/?view=recent",
+      "actual": "home-recent-timeline.png",
+      "capturedAt": "2026-10-30T20:30:41.610Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "718dff2aadad5cac6a32c0cd68c268ac93cfdd442119489d4ad11a8f6fbb1fcc",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "onboarding-welcome",
+      "route": "/welcome",
+      "actual": "onboarding-welcome.png",
+      "capturedAt": "2026-10-30T20:30:56.855Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "e531ae4b4531a1f2b12df7ccea66bf887e902306e20b20581a4de5b41f84ee99",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ],
+      "xmlError": ""
+    },
+    {
+      "screen": "home-world",
+      "route": "/?view=world",
+      "actual": "home-world.png",
+      "capturedAt": "2026-10-30T20:31:04.587Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "57d948c8b7bac78535557a878a92eba9be8cca6dcc0211b443c299036e3f14b4",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "onboarding-interests",
+      "route": "/onboarding?step=interests",
+      "actual": "onboarding-interests.png",
+      "capturedAt": "2026-10-30T20:31:11.591Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "b8740c57ec4090068a0b65a493deec45b9d4402fdaeb7945e47674de70ab4fa3",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "onboarding-publishers",
+      "route": "/onboarding?step=publishers",
+      "actual": "onboarding-publishers.png",
+      "capturedAt": "2026-10-30T20:31:18.538Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "57ea34ad0cb070934c656868df0e56444f16c5e168bdb4b7f6d8731cebd77e95",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "feed-following",
+      "route": "/feed?tab=following",
+      "actual": "feed-following.png",
+      "capturedAt": "2026-10-30T20:31:25.530Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "a559dbba35152d94a9157e941e02d7e5bbf310cb96f9785b9229e442a6ba8947",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "onboarding-building-feed",
+      "route": "/onboarding?step=building&preview=true",
+      "actual": "onboarding-building-feed.png",
+      "capturedAt": "2026-10-30T20:31:40.763Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "988627c5ea783a92b77d6c5118a287371078d37966a5bde3cac8b00794052101",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ],
+      "xmlError": ""
+    },
+    {
+      "screen": "reading-preferences-sheet",
+      "route": "/reading-settings",
+      "actual": "reading-preferences-sheet.png",
+      "capturedAt": "2026-10-30T20:31:47.622Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "9ec63a8a97992d98b1fe979086de9fd6f6621a17aa9c7e00281f62e9ae2d8aca",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "sign-in",
+      "route": "/sign-in",
+      "actual": "sign-in.png",
+      "capturedAt": "2026-10-30T20:31:54.225Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "a44b7a61de47e6674f9f3b0bb9edccbc4c70720d8840bb53014f388824060240",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "topics-edit",
+      "route": "/topics",
+      "actual": "topics-edit.png",
+      "capturedAt": "2026-10-30T20:32:01.159Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "7c8693e264ce5cf5bf9a6f0be534b5e9bfe02fa1d4878c191fffaff958ddf7e7",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "search-trending",
+      "route": "/search",
+      "actual": "search-trending.png",
+      "capturedAt": "2026-10-30T20:32:07.852Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "05b0d04ec2f02a0c8b0c8aa719848e354fb50a8f27a24d31ca9b6e8d7ebdfcd8",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "home-sports",
+      "route": "/?view=sports",
+      "actual": "home-sports.png",
+      "capturedAt": "2026-10-30T20:32:14.841Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "3a171e910170eb62bef5b5b7efdfc40e7bacbb783eda2ea8fff3addd26af13b7",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "notifications-empty",
+      "route": "/notifications",
+      "actual": "notifications-empty.png",
+      "capturedAt": "2026-10-30T20:32:21.323Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "ea0fe2b36583e6601bade70fa45fef0e5552f0185b7825d84e65de07d76b5471",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "notification-preferences",
+      "route": "/notification-settings",
+      "actual": "notification-preferences.png",
+      "capturedAt": "2026-10-30T20:32:28.027Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "f6bba89e4471f358ffeddd4274585cfeeb4fcd706e536a333d164797bf6e8556",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "article-audio-player",
+      "route": "/article-player",
+      "actual": "article-audio-player.png",
+      "capturedAt": "2026-10-30T20:32:35.065Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "82be19a64f9be6aff1b86947bbf2add3235fb141069c778a3cbf721742c588fd",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "comments-reply-keyboard",
+      "route": "/comments?issue=chatgpt&reply=sample-1",
+      "actual": "comments-reply-keyboard.png",
+      "capturedAt": "2026-10-30T20:32:47.988Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": true,
+      "pngSha256": "3a8732c62a51134970d04029bf8f848c99b1f8921bce09cda56c023bf55219ce",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "comments-thread",
+      "route": "/comments?issue=chatgpt",
+      "actual": "comments-thread.png",
+      "capturedAt": "2026-10-30T20:32:55.846Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "a9720272dbf515902433030ec4b234f6f3f522bb4af94335356bc2cd1000298e",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "podcast-episodes",
+      "route": "/episodes?show=curiosity",
+      "actual": "podcast-episodes.png",
+      "capturedAt": "2026-10-30T20:33:02.668Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "30dc99f700b24bad9c69d0ca52f776c68b594e7b7acb9d93f4c2cca6e653fde2",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "podcast-home",
+      "route": "/podcasts",
+      "actual": "podcast-home.png",
+      "capturedAt": "2026-10-30T20:33:09.790Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "9c43602d2e6295db813e418b82c7f00b3081b58dc53f046a197526ea0f0b37cd",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "podcast-player",
+      "route": "/podcast-player",
+      "actual": "podcast-player.png",
+      "capturedAt": "2026-10-30T20:33:16.538Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "fcf1b8443b494b2bd4f60971a337c5f74c30cda10513d84334f69ee5649e2240",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "podcast-home-mini-player-bottom",
+      "route": "/podcasts?mini=1",
+      "actual": "podcast-home-mini-player-bottom.png",
+      "capturedAt": "2026-10-30T20:33:23.637Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "31220102f2e05092a5c3efe3ac403ae7730c2c085ffc513ef8f65879b49eb4f4",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "playlist-player",
+      "route": "/playlist",
+      "actual": "playlist-player.png",
+      "capturedAt": "2026-10-30T20:33:30.781Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "9d6d9861171c430dda829d5bcd37c4a68bb53ead01098b9256614159a80b68b8",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "podcast-discover",
+      "route": "/shows",
+      "actual": "podcast-discover.png",
+      "capturedAt": "2026-10-30T20:33:38.377Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "a94a8a3003cf61b3d345259b8312170e8e90141beff3fdd67730e9689dba42f5",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "profile-settings",
+      "route": "/settings",
+      "actual": "profile-settings.png",
+      "capturedAt": "2026-10-30T20:33:45.418Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "abb2a3070b2a5a5b7360eaa6c5578271043ee55d0ad38bc1b39f1e446d49f4bb",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    },
+    {
+      "screen": "podcast-show-detail",
+      "route": "/show?id=loudest",
+      "actual": "podcast-show-detail.png",
+      "capturedAt": "2026-10-30T20:33:52.349Z",
+      "device": {
+        "model": "SM-N960N",
+        "serial": "280858a469217ece",
+        "endpoint": "192.168.219.102:5556",
+        "adbPort": 5038,
+        "pixelWidth": 1080,
+        "pixelHeight": 2220,
+        "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+        "density": "Physical density: 420",
+        "fontScale": "1.0",
+        "sdk": "29"
+      },
+      "keyboardVisible": false,
+      "pngSha256": "ce209559b2b88628d9ae5317d5501462cff0a273646870f3cda148d09890eddc",
+      "raw": true,
+      "notes": [
+        "Fresh full audit; local fixtures; existing preferences retained; cold route entry; no real server action."
+      ]
+    }
+  ],
+  "failures": [],
+  "apkSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+  "commit": "7d2165363ece306d852464d5a564f4b0f453a5b7",
+  "finishedAt": "2026-10-30T20:33:52.501Z"
+}

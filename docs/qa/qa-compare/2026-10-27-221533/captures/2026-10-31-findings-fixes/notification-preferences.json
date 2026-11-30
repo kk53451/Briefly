@@ -1,0 +1,24 @@
+{
+  "screen": "notification-preferences",
+  "route": "/notification-settings",
+  "actual": "notification-preferences.png",
+  "capturedAt": "2026-10-30T20:57:02.945Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "c78d0722bab8ba27238bf17805799407b8b365f96141c76813b4da9a2e5c91ef",
+  "raw": true,
+  "notes": [
+    "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
+  ]
+}

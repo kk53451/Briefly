@@ -1,0 +1,27 @@
+{
+  "overall_match": 63.7,
+  "design_size": [
+    375,
+    812
+  ],
+  "screenshot_size": [
+    375,
+    812
+  ],
+  "threshold": 30,
+  "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\playlist-player\\v1_diff_heatmap.png",
+  "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\playlist-player\\v1_diff_overlay.png",
+  "iteration": 1,
+  "regions": {
+    "top-left": 42.6,
+    "top-center": 58.1,
+    "top-right": 38.7,
+    "mid-left": 71.9,
+    "mid-center": 83.6,
+    "mid-right": 68.3,
+    "bot-left": 68.0,
+    "bot-center": 80.4,
+    "bot-right": 61.2
+  },
+  "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\playlist-player\\compare.json"
+}

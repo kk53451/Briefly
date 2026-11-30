@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-10-30T20:36:58.277Z",
+  "summary": {
+    "referenceStates": 30,
+    "captured": 30,
+    "reviewed": 30,
+    "differences": 10,
+    "noMajorIssue": 20,
+    "unverified": 0,
+    "findings": 10
+  },
+  "priorities": {
+    "P1": 0,
+    "P2": 1,
+    "P3": 9
+  },
+  "apkSha256": "c5913d1f74d34fdc552ee8edf1e1208d6e62a9ff2538b7f8ba4545434cbf926f",
+  "sourceFingerprint": "3656fbf41b4a6e0af09465a6d5e86f3ba4766e22d36abaebb474af5fb750c533",
+  "sourceFilesVerified": 227,
+  "referenceHashesVerified": 30,
+  "captureHashesVerified": 30,
+  "sameBuildScreens": 30,
+  "nativeCaptureFailures": [],
+  "xmlUnavailable": [],
+  "productCodeChanges": false,
+  "reportIssuesCorrected": [
+    {
+      "region": "캡처·빌드 일관성",
+      "observed": "이전 보고서는 1/30개만 현 설치본 근거였고 나머지는 이전 촬영본이었다. 전역 설치본 표기도 9d825226415b2c15a15f3d8ee266b7a3a9ab6adbb8586d81bc9678ace6e2efc8였다.",
+      "resolution": "전용 Note9에서 동일 APK로30개를 새로 촬영하고 전역/화면별 빌드를 통일했다."
+    },
+    {
+      "region": "피드 생성 비교 상태",
+      "observed": "이전 주 비교는 Figma 로딩 상태와 승인된 완료 상태를 나란히 표시했다.",
+      "resolution": "주 비교를 preview=true 로딩 상태로 맞췄다. 이전 완료 캡처·모션 영상은 이력으로 보존했다."
+    },
+    {
+      "region": "최신 판정과 수정 이력 혼합",
+      "observed": "과거 수정 설명·검증 수치·영상과 현재 캡처가 한 화면에 혼재했다.",
+      "resolution": "현재 전수 재검 결과를 먼저 표시하고 이전 검토·승인 변경 및 영상은 보존 이력으로 구분했다. 이번 정지 검토를 모션/성능 통과로 전용하지 않는다."
+    }
+  ],
+  "previousExactBuildScreens": 1,
+  "unverified": [
+    "light",
+    "iOS",
+    "server authentication",
+    "push delivery",
+    "comment posting",
+    "new audio playback",
+    "motion quality",
+    "frame-time performance"
+  ],
+  "reviews": [
+    "review-home-account.json",
+    "review-feed-reading.json",
+    "review-media-notifications.json"
+  ]
+}

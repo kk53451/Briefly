@@ -1,0 +1,260 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\Github\\Briefly\\client\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "test/browser/system-insets.spec.ts",
+      "--grep",
+      "source aspect ratio"
+    ],
+    "configFile": "D:\\Github\\Briefly\\client\\playwright.config.ts",
+    "rootDir": "D:/Github/Briefly/client/test/browser",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Github/Briefly/client/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/Github/Briefly/client/test/browser",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\Github\\Briefly\\client\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "D:\\Github\\Briefly\\client\\test\\browser",
+        "snapshotDir": "D:\\Github\\Briefly\\client\\test\\browser",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8780",
+          "viewport": {
+            "width": 375,
+            "height": 812
+          },
+          "colorScheme": "light",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "verification/browser-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": {
+      "command": "node tools/serve.cjs",
+      "url": "http://127.0.0.1:8780",
+      "reuseExistingServer": true
+    }
+  },
+  "suites": [
+    {
+      "title": "system-insets.spec.ts",
+      "file": "system-insets.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "feed imagery keeps its source aspect ratio as available height changes at width 375",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1503,
+                  "error": {
+                    "message": "Error: 375×812 source aspect ratio\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1.6358974358974359\u001b[39m\nReceived: \u001b[31m1.7108852879245628\u001b[39m\n\nExpected precision:    2\nExpected difference: < \u001b[32m0.005\u001b[39m\nReceived difference:   \u001b[31m0.07498785202712699\u001b[39m",
+                    "stack": "Error: 375×812 source aspect ratio\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1.6358974358974359\u001b[39m\nReceived: \u001b[31m1.7108852879245628\u001b[39m\n\nExpected precision:    2\nExpected difference: < \u001b[32m0.005\u001b[39m\nReceived difference:   \u001b[31m0.07498785202712699\u001b[39m\n    at D:\\Github\\Briefly\\client\\test\\browser\\system-insets.spec.ts:16:86",
+                    "location": {
+                      "file": "D:\\Github\\Briefly\\client\\test\\browser\\system-insets.spec.ts",
+                      "column": 86,
+                      "line": 16
+                    },
+                    "snippet": "  14 |       const bounds = await image.boundingBox();\n  15 |       if (!bounds) throw new Error(\"Feed image is missing\");\n> 16 |       expect(bounds.width / bounds.height, `${width}×${height} source aspect ratio`).toBeCloseTo(319 / 195, 2);\n     |                                                                                      ^\n  17 |       if (original) {\n  18 |         expect(bounds.width).toBeCloseTo(original.width, 1);\n  19 |         expect(bounds.height).toBeCloseTo(original.height, 1);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Github\\Briefly\\client\\test\\browser\\system-insets.spec.ts",
+                        "column": 86,
+                        "line": 16
+                      },
+                      "message": "Error: 375×812 source aspect ratio\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1.6358974358974359\u001b[39m\nReceived: \u001b[31m1.7108852879245628\u001b[39m\n\nExpected precision:    2\nExpected difference: < \u001b[32m0.005\u001b[39m\nReceived difference:   \u001b[31m0.07498785202712699\u001b[39m\n\n  14 |       const bounds = await image.boundingBox();\n  15 |       if (!bounds) throw new Error(\"Feed image is missing\");\n> 16 |       expect(bounds.width / bounds.height, `${width}×${height} source aspect ratio`).toBeCloseTo(319 / 195, 2);\n     |                                                                                      ^\n  17 |       if (original) {\n  18 |         expect(bounds.width).toBeCloseTo(original.width, 1);\n  19 |         expect(bounds.height).toBeCloseTo(original.height, 1);\n    at D:\\Github\\Briefly\\client\\test\\browser\\system-insets.spec.ts:16:86"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T05:23:40.393Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Github\\Briefly\\client\\test-results\\system-insets-feed-imagery-3b726-height-changes-at-width-375\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\Github\\Briefly\\client\\test-results\\system-insets-feed-imagery-3b726-height-changes-at-width-375\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Github\\Briefly\\client\\test\\browser\\system-insets.spec.ts",
+                    "column": 86,
+                    "line": 16
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "23551c8d0d727480ab52-1bf124fcf3c767f3395e",
+          "file": "system-insets.spec.ts",
+          "line": 6,
+          "column": 7
+        },
+        {
+          "title": "feed imagery keeps its source aspect ratio as available height changes at width 414",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1230,
+                  "error": {
+                    "message": "Error: 414×896 source aspect ratio\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1.6358974358974359\u001b[39m\nReceived: \u001b[31m1.7137219435994409\u001b[39m\n\nExpected precision:    2\nExpected difference: < \u001b[32m0.005\u001b[39m\nReceived difference:   \u001b[31m0.077824507702005\u001b[39m",
+                    "stack": "Error: 414×896 source aspect ratio\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1.6358974358974359\u001b[39m\nReceived: \u001b[31m1.7137219435994409\u001b[39m\n\nExpected precision:    2\nExpected difference: < \u001b[32m0.005\u001b[39m\nReceived difference:   \u001b[31m0.077824507702005\u001b[39m\n    at D:\\Github\\Briefly\\client\\test\\browser\\system-insets.spec.ts:16:86",
+                    "location": {
+                      "file": "D:\\Github\\Briefly\\client\\test\\browser\\system-insets.spec.ts",
+                      "column": 86,
+                      "line": 16
+                    },
+                    "snippet": "  14 |       const bounds = await image.boundingBox();\n  15 |       if (!bounds) throw new Error(\"Feed image is missing\");\n> 16 |       expect(bounds.width / bounds.height, `${width}×${height} source aspect ratio`).toBeCloseTo(319 / 195, 2);\n     |                                                                                      ^\n  17 |       if (original) {\n  18 |         expect(bounds.width).toBeCloseTo(original.width, 1);\n  19 |         expect(bounds.height).toBeCloseTo(original.height, 1);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Github\\Briefly\\client\\test\\browser\\system-insets.spec.ts",
+                        "column": 86,
+                        "line": 16
+                      },
+                      "message": "Error: 414×896 source aspect ratio\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1.6358974358974359\u001b[39m\nReceived: \u001b[31m1.7137219435994409\u001b[39m\n\nExpected precision:    2\nExpected difference: < \u001b[32m0.005\u001b[39m\nReceived difference:   \u001b[31m0.077824507702005\u001b[39m\n\n  14 |       const bounds = await image.boundingBox();\n  15 |       if (!bounds) throw new Error(\"Feed image is missing\");\n> 16 |       expect(bounds.width / bounds.height, `${width}×${height} source aspect ratio`).toBeCloseTo(319 / 195, 2);\n     |                                                                                      ^\n  17 |       if (original) {\n  18 |         expect(bounds.width).toBeCloseTo(original.width, 1);\n  19 |         expect(bounds.height).toBeCloseTo(original.height, 1);\n    at D:\\Github\\Briefly\\client\\test\\browser\\system-insets.spec.ts:16:86"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-10-27T05:23:43.345Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Github\\Briefly\\client\\test-results\\system-insets-feed-imagery-4a170-height-changes-at-width-414\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\Github\\Briefly\\client\\test-results\\system-insets-feed-imagery-4a170-height-changes-at-width-414\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Github\\Briefly\\client\\test\\browser\\system-insets.spec.ts",
+                    "column": 86,
+                    "line": 16
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "23551c8d0d727480ab52-4524d51ba31bf8f00cff",
+          "file": "system-insets.spec.ts",
+          "line": 6,
+          "column": 7
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-10-27T05:23:39.903Z",
+    "duration": 5540.561000000001,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

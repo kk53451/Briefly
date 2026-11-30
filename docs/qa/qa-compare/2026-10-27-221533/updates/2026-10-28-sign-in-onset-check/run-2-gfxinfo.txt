@@ -1,0 +1,78 @@
+Applications Graphics Acceleration Info:
+Uptime: 413365881 Realtime: 612013666
+
+** Graphics info for pid 21138 [com.briefly.preview] **
+
+Stats since: 413364653344877ns
+Total frames rendered: 46
+Janky frames: 44 (95.65%)
+50th percentile: 23ms
+90th percentile: 34ms
+95th percentile: 34ms
+99th percentile: 44ms
+Number Missed Vsync: 0
+Number High input latency: 43
+Number Slow UI thread: 2
+Number Slow bitmap uploads: 1
+Number Slow issue draw commands: 3
+Number Frame deadline missed: 3
+HISTOGRAM: 5ms=0 6ms=0 7ms=0 8ms=0 9ms=0 10ms=0 11ms=0 12ms=0 13ms=0 14ms=1 15ms=0 16ms=1 17ms=1 18ms=3 19ms=5 20ms=1 21ms=5 22ms=6 23ms=2 24ms=3 25ms=3 26ms=1 27ms=2 28ms=1 29ms=0 30ms=1 31ms=0 32ms=5 34ms=3 36ms=1 38ms=0 40ms=0 42ms=0 44ms=1 46ms=0 48ms=0 53ms=0 57ms=0 61ms=0 65ms=0 69ms=0 73ms=0 77ms=0 81ms=0 85ms=0 89ms=0 93ms=0 97ms=0 101ms=0 105ms=0 109ms=0 113ms=0 117ms=0 121ms=0 125ms=0 129ms=0 133ms=0 150ms=0 200ms=0 250ms=0 300ms=0 350ms=0 400ms=0 450ms=0 500ms=0 550ms=0 600ms=0 650ms=0 700ms=0 750ms=0 800ms=0 850ms=0 900ms=0 950ms=0 1000ms=0 1050ms=0 1100ms=0 1150ms=0 1200ms=0 1250ms=0 1300ms=0 1350ms=0 1400ms=0 1450ms=0 1500ms=0 1550ms=0 1600ms=0 1650ms=0 1700ms=0 1750ms=0 1800ms=0 1850ms=0 1900ms=0 1950ms=0 2000ms=0 2050ms=0 2100ms=0 2150ms=0 2200ms=0 2250ms=0 2300ms=0 2350ms=0 2400ms=0 2450ms=0 2500ms=0 2550ms=0 2600ms=0 2650ms=0 2700ms=0 2750ms=0 2800ms=0 2850ms=0 2900ms=0 2950ms=0 3000ms=0 3050ms=0 3100ms=0 3150ms=0 3200ms=0 3250ms=0 3300ms=0 3350ms=0 3400ms=0 3450ms=0 3500ms=0 3550ms=0 3600ms=0 3650ms=0 3700ms=0 3750ms=0 3800ms=0 3850ms=0 3900ms=0 3950ms=0 4000ms=0 4050ms=0 4100ms=0 4150ms=0 4200ms=0 4250ms=0 4300ms=0 4350ms=0 4400ms=0 4450ms=0 4500ms=0 4550ms=0 4600ms=0 4650ms=0 4700ms=0 4750ms=0 4800ms=0 4850ms=0 4900ms=0 4950ms=0
+Font Cache (CPU):
+  Size: 641.35 kB 
+  Glyph Count: 31 
+CPU Caches:
+GPU Caches:
+  Other:
+    Other: 15.61 KB (1 entry)
+    Buffer Object: 32.05 KB (3 entries)
+    Texture: 13.40 MB (66 entries)
+         Texture( 1):     4194304 Byte (count:1)
+         Texture( 2):     2956800 Byte (count:1)
+         Texture( 3):     1048576 Byte (count:2)
+         Texture( 4):      877072 Byte (count:2)
+         Texture( 5):      640000 Byte (count:1)
+         Texture( 6):      331776 Byte (count:1)
+         Texture( 7):      262144 Byte (count:1)
+         Texture( 8):       74528 Byte (count:1)
+         Texture( 9):       73984 Byte (count:1)
+         Texture(10):       40000 Byte (count:34)
+         .......   
+  Scratch:
+    Texture: 12.00 MB (2 entries)
+         Texture( 1):     8388608 Byte (count:1)
+    Buffer Object: 48.00 KB (1 entry)
+Other Caches:
+                         Current / Maximum
+  VectorDrawableAtlas    0.00 kB /   0.00 KB (entries = 0)
+  Layers Total           0.00 KB (numLayers = 0)
+Total GPU memory usage (Max: 195 MB):
+  26729252 bytes, 25.49 MB (9.08 MB is purgeable)
+
+
+Pipeline=Skia (OpenGL)
+
+Layout Cache Info:
+  Usage: 247/5000 entries
+  Hit ratio: 5087/5334 (0.953693)
+Profile data in ms:
+
+	com.briefly.preview/com.briefly.preview.MainActivity/android.view.ViewRootImpl@8b5e478 (visibility=0)
+
+---PROFILEDATA---
+Flags,IntendedVsync,Vsync,OldestInputEvent,NewestInputEvent,HandleInputStart,AnimationStart,PerformTraversalsStart,DrawStart,SyncQueued,SyncStart,IssueDrawCommandsStart,SwapBuffers,FrameCompleted,DequeueBufferDuration,QueueBufferDuration,
+0,413365092199373,413365092199373,9223372036854775807,0,413365095778415,413365095783877,413365102595953,413365103163184,413365108613184,413365109537069,413365113472415,413365125244107,413365128328723,2661000,924000,
+0,413365108903853,413365108903853,9223372036854775807,0,413365118114723,413365118194300,413365122363300,413365122780415,413365122908146,413365129055953,413365135388569,413365143161069,413365148469838,338000,1247000,
+---PROFILEDATA---
+
+
+View hierarchy:
+
+  com.briefly.preview/com.briefly.preview.MainActivity/android.view.ViewRootImpl@8b5e478
+  133 views, 201.64 kB of display lists
+
+
+Total ViewRootImpl: 1
+Total Views:        133
+Total DisplayList:  201.64 kB
+
+ProcessConfig(#0): {1.0 ?mcc?mnc [ko_KR] ldltr sw411dp w411dp h773dp 420dpi nrml long hdr port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2220) mAppBounds=Rect(0, 0 - 1080, 2094) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.111 desktop/d ?dc bts=0 ff=0 bf=0 themeSeq=0}

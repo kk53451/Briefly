@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "version": "0.3",
+  "assetsVerified": 14,
+  "logoPathsUnchanged": true,
+  "svgPngIdentical": true,
+  "frames": [
+    {
+      "screen": "home",
+      "theme": "light",
+      "coverBindings": 0,
+      "originalColorPhotos": 3,
+      "materialCanvases": 0
+    },
+    {
+      "screen": "home",
+      "theme": "dark",
+      "coverBindings": 0,
+      "originalColorPhotos": 3,
+      "materialCanvases": 0
+    },
+    {
+      "screen": "feed",
+      "theme": "light",
+      "coverBindings": 0,
+      "originalColorPhotos": 2,
+      "materialCanvases": 0
+    },
+    {
+      "screen": "feed",
+      "theme": "dark",
+      "coverBindings": 0,
+      "originalColorPhotos": 2,
+      "materialCanvases": 0
+    },
+    {
+      "screen": "read",
+      "theme": "light",
+      "coverBindings": 0,
+      "originalColorPhotos": 2,
+      "materialCanvases": 0
+    },
+    {
+      "screen": "read",
+      "theme": "dark",
+      "coverBindings": 0,
+      "originalColorPhotos": 2,
+      "materialCanvases": 0
+    },
+    {
+      "screen": "edition",
+      "theme": "light",
+      "coverBindings": 5,
+      "originalColorPhotos": 0,
+      "materialCanvases": 1
+    },
+    {
+      "screen": "edition",
+      "theme": "dark",
+      "coverBindings": 5,
+      "originalColorPhotos": 0,
+      "materialCanvases": 1
+    },
+    {
+      "screen": "player",
+      "theme": "light",
+      "coverBindings": 3,
+      "originalColorPhotos": 0,
+      "materialCanvases": 1
+    },
+    {
+      "screen": "player",
+      "theme": "dark",
+      "coverBindings": 3,
+      "originalColorPhotos": 0,
+      "materialCanvases": 1
+    },
+    {
+      "screen": "mini",
+      "theme": "light",
+      "coverBindings": 11,
+      "originalColorPhotos": 0,
+      "materialCanvases": 2
+    },
+    {
+      "screen": "mini",
+      "theme": "dark",
+      "coverBindings": 12,
+      "originalColorPhotos": 0,
+      "materialCanvases": 2
+    },
+    {
+      "screen": "search",
+      "theme": "light",
+      "coverBindings": 0,
+      "originalColorPhotos": 0,
+      "materialCanvases": 0
+    },
+    {
+      "screen": "search",
+      "theme": "dark",
+      "coverBindings": 0,
+      "originalColorPhotos": 0,
+      "materialCanvases": 0
+    },
+    {
+      "screen": "settings",
+      "theme": "light",
+      "coverBindings": 0,
+      "originalColorPhotos": 0,
+      "materialCanvases": 0
+    },
+    {
+      "screen": "settings",
+      "theme": "dark",
+      "coverBindings": 0,
+      "originalColorPhotos": 0,
+      "materialCanvases": 0
+    }
+  ],
+  "issueTransitions": [
+    {
+      "theme": "light",
+      "issue": 0,
+      "passed": true
+    },
+    {
+      "theme": "light",
+      "issue": 1,
+      "passed": true
+    },
+    {
+      "theme": "light",
+      "issue": 2,
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "issue": 0,
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "issue": 1,
+      "passed": true
+    },
+    {
+      "theme": "dark",
+      "issue": 2,
+      "passed": true
+    }
+  ],
+  "errors": []
+}

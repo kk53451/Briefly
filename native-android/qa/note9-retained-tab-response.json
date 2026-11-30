@@ -1,0 +1,965 @@
+{
+  "unit": "ms",
+  "method": [
+    "Search > Home uses the bottom Home button. Article > Home opens the first featured story and presses its back arrow.",
+    "Uninterrupted returns measure the fully selected Home menu at its settled position and representative central Home content independently by comparison with settled reference pixels. Search also calibrates initial pressed feedback via a stationary DOWN and CANCEL.",
+    "Window PixelCopy downsamples a common app-window buffer. The first matching copy receipt is an upper bound including sampling and copy time; it does not identify physical panel scanout.",
+    "In separate interrupted trials, an independent worker injects Feed DOWN at a target of 96 ms after return UP, then Feed UP 32 ms later. These inputs are scheduled without waiting for a copy or for Home to be visible. Actual injection offsets are recorded.",
+    "The Window.Callback observer timestamps entry to app touch dispatch for that exact follow-up DOWN/UP. The Feed-content metric runs from that follow-up UP to a matching copy of the visible Feed content.",
+    "A null sample denotes no observed match in its window, including a Home buffer superseded by Feed. Summaries show how many contributed. Each process calibrates its own screen references."
+  ],
+  "before": {
+    "summary": {
+      "search_return": {
+        "trials": 7,
+        "return_hold_ms": {
+          "observed": 7,
+          "median": 120,
+          "min": 120,
+          "max": 121
+        },
+        "up_to_selected_home_menu_ms": {
+          "observed": 7,
+          "median": 212,
+          "min": 114,
+          "max": 260
+        },
+        "up_to_home_content_ms": {
+          "observed": 7,
+          "median": 254,
+          "min": 147,
+          "max": 303
+        },
+        "down_to_home_menu_pressed_ms": {
+          "observed": 7,
+          "median": 49,
+          "min": 41,
+          "max": 61
+        }
+      },
+      "search_interrupted": {
+        "trials": 7,
+        "return_hold_ms": {
+          "observed": 7,
+          "median": 120,
+          "min": 120,
+          "max": 122
+        },
+        "up_to_selected_home_menu_ms": {
+          "observed": 7,
+          "median": 194,
+          "min": 141,
+          "max": 299
+        },
+        "up_to_home_content_ms": {
+          "observed": 2,
+          "median": 212.0,
+          "min": 201,
+          "max": 223
+        },
+        "down_to_home_menu_pressed_ms": {
+          "observed": 7,
+          "median": 55,
+          "min": 42,
+          "max": 62
+        },
+        "return_up_to_next_down_ms": {
+          "observed": 7,
+          "median": 96,
+          "min": 96,
+          "max": 97
+        },
+        "next_down_to_app_dispatch_ms": {
+          "observed": 7,
+          "median": 78,
+          "min": 23,
+          "max": 140
+        },
+        "next_up_to_app_dispatch_ms": {
+          "observed": 7,
+          "median": 49,
+          "min": 11,
+          "max": 108
+        },
+        "next_up_to_feed_content_ms": {
+          "observed": 7,
+          "median": 120,
+          "min": 93,
+          "max": 241
+        }
+      },
+      "article_return": {
+        "trials": 7,
+        "return_hold_ms": {
+          "observed": 7,
+          "median": 120,
+          "min": 120,
+          "max": 121
+        },
+        "up_to_selected_home_menu_ms": {
+          "observed": 7,
+          "median": 150,
+          "min": 102,
+          "max": 184
+        },
+        "up_to_home_content_ms": {
+          "observed": 7,
+          "median": 150,
+          "min": 102,
+          "max": 184
+        }
+      },
+      "article_interrupted": {
+        "trials": 7,
+        "return_hold_ms": {
+          "observed": 7,
+          "median": 120,
+          "min": 120,
+          "max": 121
+        },
+        "up_to_selected_home_menu_ms": {
+          "observed": 6,
+          "median": 145.0,
+          "min": 133,
+          "max": 168
+        },
+        "up_to_home_content_ms": {
+          "observed": 6,
+          "median": 145.0,
+          "min": 133,
+          "max": 168
+        },
+        "return_up_to_next_down_ms": {
+          "observed": 7,
+          "median": 97,
+          "min": 96,
+          "max": 98
+        },
+        "next_down_to_app_dispatch_ms": {
+          "observed": 7,
+          "median": 31,
+          "min": 17,
+          "max": 44
+        },
+        "next_up_to_app_dispatch_ms": {
+          "observed": 7,
+          "median": 6,
+          "min": 3,
+          "max": 23
+        },
+        "next_up_to_feed_content_ms": {
+          "observed": 7,
+          "median": 69,
+          "min": 61,
+          "max": 110
+        }
+      }
+    },
+    "runs": [
+      {
+        "log": "before-pixels.log",
+        "calibration": {
+          "scaled_window_width": 160,
+          "scaled_window_height": 329,
+          "content_px": "[16,82][128,213]",
+          "menu_px": "[15,283][29,308]",
+          "feed_home_error": 55.81386314067612,
+          "press_error": 6.331428571428572
+        },
+        "samples": [
+          {
+            "trial": 1,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 51,
+            "up_to_selected_home_menu_ms": 114,
+            "up_to_home_content_ms": 147
+          },
+          {
+            "trial": 1,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 102,
+            "up_to_home_content_ms": 102
+          },
+          {
+            "trial": 1,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 47,
+            "up_to_selected_home_menu_ms": 141,
+            "up_to_home_content_ms": null,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 23,
+            "next_up_to_app_dispatch_ms": 11,
+            "next_up_to_feed_content_ms": 217
+          },
+          {
+            "trial": 1,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 154,
+            "up_to_home_content_ms": 154,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 31,
+            "next_up_to_app_dispatch_ms": 23,
+            "next_up_to_feed_content_ms": 94
+          },
+          {
+            "trial": 2,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 161,
+            "up_to_home_content_ms": 161
+          },
+          {
+            "trial": 2,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": 62,
+            "up_to_selected_home_menu_ms": 194,
+            "up_to_home_content_ms": null,
+            "return_up_to_next_down_ms": 97,
+            "next_down_to_app_dispatch_ms": 81,
+            "next_up_to_app_dispatch_ms": 49,
+            "next_up_to_feed_content_ms": 93
+          },
+          {
+            "trial": 2,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": null,
+            "up_to_home_content_ms": null,
+            "return_up_to_next_down_ms": 97,
+            "next_down_to_app_dispatch_ms": 37,
+            "next_up_to_app_dispatch_ms": 6,
+            "next_up_to_feed_content_ms": 104
+          },
+          {
+            "trial": 2,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 41,
+            "up_to_selected_home_menu_ms": 219,
+            "up_to_home_content_ms": 275
+          },
+          {
+            "trial": 3,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 58,
+            "up_to_selected_home_menu_ms": 223,
+            "up_to_home_content_ms": 223,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 88,
+            "next_up_to_app_dispatch_ms": 57,
+            "next_up_to_feed_content_ms": 136
+          },
+          {
+            "trial": 3,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 133,
+            "up_to_home_content_ms": 133,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 17,
+            "next_up_to_app_dispatch_ms": 3,
+            "next_up_to_feed_content_ms": 61
+          },
+          {
+            "trial": 3,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 61,
+            "up_to_selected_home_menu_ms": 240,
+            "up_to_home_content_ms": 296
+          },
+          {
+            "trial": 3,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 150,
+            "up_to_home_content_ms": 150
+          },
+          {
+            "trial": 4,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 135,
+            "up_to_home_content_ms": 135,
+            "return_up_to_next_down_ms": 98,
+            "next_down_to_app_dispatch_ms": 17,
+            "next_up_to_app_dispatch_ms": 10,
+            "next_up_to_feed_content_ms": 69
+          },
+          {
+            "trial": 4,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 48,
+            "up_to_selected_home_menu_ms": 260,
+            "up_to_home_content_ms": 303
+          },
+          {
+            "trial": 4,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 127,
+            "up_to_home_content_ms": 127
+          },
+          {
+            "trial": 4,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 42,
+            "up_to_selected_home_menu_ms": 182,
+            "up_to_home_content_ms": null,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 57,
+            "next_up_to_app_dispatch_ms": 26,
+            "next_up_to_feed_content_ms": 108
+          },
+          {
+            "trial": 5,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 53,
+            "up_to_selected_home_menu_ms": 212,
+            "up_to_home_content_ms": 212
+          },
+          {
+            "trial": 5,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 184,
+            "up_to_home_content_ms": 184
+          },
+          {
+            "trial": 5,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 55,
+            "up_to_selected_home_menu_ms": 299,
+            "up_to_home_content_ms": null,
+            "return_up_to_next_down_ms": 97,
+            "next_down_to_app_dispatch_ms": 140,
+            "next_up_to_app_dispatch_ms": 108,
+            "next_up_to_feed_content_ms": 241
+          },
+          {
+            "trial": 5,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 168,
+            "up_to_home_content_ms": 168,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 36,
+            "next_up_to_app_dispatch_ms": 3,
+            "next_up_to_feed_content_ms": 68
+          },
+          {
+            "trial": 6,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 184,
+            "up_to_home_content_ms": 184
+          },
+          {
+            "trial": 6,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 122,
+            "down_to_home_menu_pressed_ms": 52,
+            "up_to_selected_home_menu_ms": 192,
+            "up_to_home_content_ms": null,
+            "return_up_to_next_down_ms": 97,
+            "next_down_to_app_dispatch_ms": 68,
+            "next_up_to_app_dispatch_ms": 36,
+            "next_up_to_feed_content_ms": 111
+          },
+          {
+            "trial": 6,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 136,
+            "up_to_home_content_ms": 136,
+            "return_up_to_next_down_ms": 98,
+            "next_down_to_app_dispatch_ms": 18,
+            "next_up_to_app_dispatch_ms": 5,
+            "next_up_to_feed_content_ms": 67
+          },
+          {
+            "trial": 6,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": 49,
+            "up_to_selected_home_menu_ms": 190,
+            "up_to_home_content_ms": 225
+          },
+          {
+            "trial": 7,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 61,
+            "up_to_selected_home_menu_ms": 201,
+            "up_to_home_content_ms": 201,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 78,
+            "next_up_to_app_dispatch_ms": 49,
+            "next_up_to_feed_content_ms": 120
+          },
+          {
+            "trial": 7,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 167,
+            "up_to_home_content_ms": 167,
+            "return_up_to_next_down_ms": 97,
+            "next_down_to_app_dispatch_ms": 44,
+            "next_up_to_app_dispatch_ms": 12,
+            "next_up_to_feed_content_ms": 110
+          },
+          {
+            "trial": 7,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 43,
+            "up_to_selected_home_menu_ms": 194,
+            "up_to_home_content_ms": 254
+          },
+          {
+            "trial": 7,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 116,
+            "up_to_home_content_ms": 116
+          }
+        ]
+      }
+    ]
+  },
+  "after": {
+    "summary": {
+      "search_return": {
+        "trials": 7,
+        "return_hold_ms": {
+          "observed": 7,
+          "median": 121,
+          "min": 120,
+          "max": 122
+        },
+        "up_to_selected_home_menu_ms": {
+          "observed": 7,
+          "median": 71,
+          "min": 60,
+          "max": 94
+        },
+        "up_to_home_content_ms": {
+          "observed": 7,
+          "median": 71,
+          "min": 60,
+          "max": 94
+        },
+        "down_to_home_menu_pressed_ms": {
+          "observed": 7,
+          "median": 56,
+          "min": 42,
+          "max": 63
+        }
+      },
+      "search_interrupted": {
+        "trials": 7,
+        "return_hold_ms": {
+          "observed": 7,
+          "median": 121,
+          "min": 120,
+          "max": 122
+        },
+        "up_to_selected_home_menu_ms": {
+          "observed": 7,
+          "median": 69,
+          "min": 60,
+          "max": 97
+        },
+        "up_to_home_content_ms": {
+          "observed": 7,
+          "median": 69,
+          "min": 60,
+          "max": 97
+        },
+        "down_to_home_menu_pressed_ms": {
+          "observed": 7,
+          "median": 55,
+          "min": 45,
+          "max": 59
+        },
+        "return_up_to_next_down_ms": {
+          "observed": 7,
+          "median": 97,
+          "min": 96,
+          "max": 99
+        },
+        "next_down_to_app_dispatch_ms": {
+          "observed": 7,
+          "median": 14,
+          "min": 7,
+          "max": 24
+        },
+        "next_up_to_app_dispatch_ms": {
+          "observed": 7,
+          "median": 4,
+          "min": 3,
+          "max": 9
+        },
+        "next_up_to_feed_content_ms": {
+          "observed": 7,
+          "median": 60,
+          "min": 43,
+          "max": 76
+        }
+      },
+      "article_return": {
+        "trials": 7,
+        "return_hold_ms": {
+          "observed": 7,
+          "median": 121,
+          "min": 120,
+          "max": 121
+        },
+        "up_to_selected_home_menu_ms": {
+          "observed": 7,
+          "median": 84,
+          "min": 43,
+          "max": 104
+        },
+        "up_to_home_content_ms": {
+          "observed": 7,
+          "median": 84,
+          "min": 43,
+          "max": 104
+        }
+      },
+      "article_interrupted": {
+        "trials": 7,
+        "return_hold_ms": {
+          "observed": 7,
+          "median": 120,
+          "min": 120,
+          "max": 121
+        },
+        "up_to_selected_home_menu_ms": {
+          "observed": 7,
+          "median": 76,
+          "min": 50,
+          "max": 103
+        },
+        "up_to_home_content_ms": {
+          "observed": 7,
+          "median": 76,
+          "min": 50,
+          "max": 103
+        },
+        "return_up_to_next_down_ms": {
+          "observed": 7,
+          "median": 96,
+          "min": 96,
+          "max": 99
+        },
+        "next_down_to_app_dispatch_ms": {
+          "observed": 7,
+          "median": 17,
+          "min": 11,
+          "max": 22
+        },
+        "next_up_to_app_dispatch_ms": {
+          "observed": 7,
+          "median": 3,
+          "min": 3,
+          "max": 4
+        },
+        "next_up_to_feed_content_ms": {
+          "observed": 7,
+          "median": 48,
+          "min": 33,
+          "max": 57
+        }
+      }
+    },
+    "runs": [
+      {
+        "log": "after-pixels.log",
+        "calibration": {
+          "scaled_window_width": 160,
+          "scaled_window_height": 329,
+          "content_px": "[16,82][128,213]",
+          "menu_px": "[15,288][29,308]",
+          "feed_home_error": 55.81386314067612,
+          "press_error": 7.914285714285715
+        },
+        "samples": [
+          {
+            "trial": 1,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 122,
+            "down_to_home_menu_pressed_ms": 44,
+            "up_to_selected_home_menu_ms": 68,
+            "up_to_home_content_ms": 68
+          },
+          {
+            "trial": 1,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 96,
+            "up_to_home_content_ms": 96
+          },
+          {
+            "trial": 1,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 122,
+            "down_to_home_menu_pressed_ms": 58,
+            "up_to_selected_home_menu_ms": 97,
+            "up_to_home_content_ms": 97,
+            "return_up_to_next_down_ms": 97,
+            "next_down_to_app_dispatch_ms": 17,
+            "next_up_to_app_dispatch_ms": 4,
+            "next_up_to_feed_content_ms": 60
+          },
+          {
+            "trial": 1,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 61,
+            "up_to_home_content_ms": 61,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 21,
+            "next_up_to_app_dispatch_ms": 4,
+            "next_up_to_feed_content_ms": 44
+          },
+          {
+            "trial": 2,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 43,
+            "up_to_home_content_ms": 43
+          },
+          {
+            "trial": 2,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": 46,
+            "up_to_selected_home_menu_ms": 68,
+            "up_to_home_content_ms": 68,
+            "return_up_to_next_down_ms": 99,
+            "next_down_to_app_dispatch_ms": 11,
+            "next_up_to_app_dispatch_ms": 4,
+            "next_up_to_feed_content_ms": 43
+          },
+          {
+            "trial": 2,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 50,
+            "up_to_home_content_ms": 50,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 11,
+            "next_up_to_app_dispatch_ms": 3,
+            "next_up_to_feed_content_ms": 33
+          },
+          {
+            "trial": 2,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": 63,
+            "up_to_selected_home_menu_ms": 71,
+            "up_to_home_content_ms": 71
+          },
+          {
+            "trial": 3,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": 45,
+            "up_to_selected_home_menu_ms": 67,
+            "up_to_home_content_ms": 67,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 14,
+            "next_up_to_app_dispatch_ms": 5,
+            "next_up_to_feed_content_ms": 57
+          },
+          {
+            "trial": 3,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 97,
+            "up_to_home_content_ms": 97,
+            "return_up_to_next_down_ms": 98,
+            "next_down_to_app_dispatch_ms": 17,
+            "next_up_to_app_dispatch_ms": 3,
+            "next_up_to_feed_content_ms": 57
+          },
+          {
+            "trial": 3,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 58,
+            "up_to_selected_home_menu_ms": 80,
+            "up_to_home_content_ms": 80
+          },
+          {
+            "trial": 3,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 77,
+            "up_to_home_content_ms": 77
+          },
+          {
+            "trial": 4,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 76,
+            "up_to_home_content_ms": 76,
+            "return_up_to_next_down_ms": 99,
+            "next_down_to_app_dispatch_ms": 20,
+            "next_up_to_app_dispatch_ms": 3,
+            "next_up_to_feed_content_ms": 45
+          },
+          {
+            "trial": 4,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 56,
+            "up_to_selected_home_menu_ms": 60,
+            "up_to_home_content_ms": 60
+          },
+          {
+            "trial": 4,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 71,
+            "up_to_home_content_ms": 71
+          },
+          {
+            "trial": 4,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": 59,
+            "up_to_selected_home_menu_ms": 69,
+            "up_to_home_content_ms": 69,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 24,
+            "next_up_to_app_dispatch_ms": 9,
+            "next_up_to_feed_content_ms": 76
+          },
+          {
+            "trial": 5,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": 42,
+            "up_to_selected_home_menu_ms": 67,
+            "up_to_home_content_ms": 67
+          },
+          {
+            "trial": 5,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 84,
+            "up_to_home_content_ms": 84
+          },
+          {
+            "trial": 5,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 55,
+            "up_to_selected_home_menu_ms": 60,
+            "up_to_home_content_ms": 60,
+            "return_up_to_next_down_ms": 97,
+            "next_down_to_app_dispatch_ms": 19,
+            "next_up_to_app_dispatch_ms": 4,
+            "next_up_to_feed_content_ms": 60
+          },
+          {
+            "trial": 5,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 74,
+            "up_to_home_content_ms": 74,
+            "return_up_to_next_down_ms": 99,
+            "next_down_to_app_dispatch_ms": 22,
+            "next_up_to_app_dispatch_ms": 3,
+            "next_up_to_feed_content_ms": 51
+          },
+          {
+            "trial": 6,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 91,
+            "up_to_home_content_ms": 91
+          },
+          {
+            "trial": 6,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 56,
+            "up_to_selected_home_menu_ms": 78,
+            "up_to_home_content_ms": 78,
+            "return_up_to_next_down_ms": 98,
+            "next_down_to_app_dispatch_ms": 7,
+            "next_up_to_app_dispatch_ms": 3,
+            "next_up_to_feed_content_ms": 72
+          },
+          {
+            "trial": 6,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 103,
+            "up_to_home_content_ms": 103,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 17,
+            "next_up_to_app_dispatch_ms": 3,
+            "next_up_to_feed_content_ms": 48
+          },
+          {
+            "trial": 6,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": 44,
+            "up_to_selected_home_menu_ms": 71,
+            "up_to_home_content_ms": 71
+          },
+          {
+            "trial": 7,
+            "from": "search",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 55,
+            "up_to_selected_home_menu_ms": 75,
+            "up_to_home_content_ms": 75,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 8,
+            "next_up_to_app_dispatch_ms": 3,
+            "next_up_to_feed_content_ms": 73
+          },
+          {
+            "trial": 7,
+            "from": "article",
+            "early_next_tap": true,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 79,
+            "up_to_home_content_ms": 79,
+            "return_up_to_next_down_ms": 96,
+            "next_down_to_app_dispatch_ms": 14,
+            "next_up_to_app_dispatch_ms": 3,
+            "next_up_to_feed_content_ms": 55
+          },
+          {
+            "trial": 7,
+            "from": "search",
+            "early_next_tap": false,
+            "return_hold_ms": 120,
+            "down_to_home_menu_pressed_ms": 59,
+            "up_to_selected_home_menu_ms": 94,
+            "up_to_home_content_ms": 94
+          },
+          {
+            "trial": 7,
+            "from": "article",
+            "early_next_tap": false,
+            "return_hold_ms": 121,
+            "down_to_home_menu_pressed_ms": null,
+            "up_to_selected_home_menu_ms": 104,
+            "up_to_home_content_ms": 104
+          }
+        ]
+      }
+    ]
+  },
+  "before_apk": {
+    "name": "app-preview.apk",
+    "sha256": "2290a78711ed3d327eaaf7bcf977d98c780d6ae795d9d457595711ff3ce0880a"
+  },
+  "after_apk": {
+    "name": "app-preview.apk",
+    "sha256": "2b23c65aea0544a4a9a2873c9863466d89be39beaeb6f3721fd369c007988110"
+  },
+  "probe_apk": {
+    "name": "route-probe.apk",
+    "sha256": "53cc464dfa4af2ad84e51a1405356cfe82aded36db3f790bc1e29d5512bb4866"
+  }
+}

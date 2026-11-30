@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Briefly · 중앙 카드와 아래쪽 화살표</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#171717;color:#fafafa}*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:32px 20px 64px}h1{font-size:clamp(26px,5vw,40px);margin:12px 0 16px}h2{font-size:21px;margin-top:38px}p,li{line-height:1.7;color:#c6c6c6}a{color:#ddd;text-underline-offset:4px}small{color:#aaa}video{display:block;max-width:100%;width:360px;max-height:740px;margin:20px auto;background:#080808;border-radius:16px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid #363636;border-radius:14px}figcaption{padding:12px 0;line-height:1.5}details{margin-top:32px;border-top:1px solid #444;padding-top:20px}summary{cursor:pointer}code{overflow-wrap:anywhere}nav{display:flex;gap:20px;flex-wrap:wrap}@media(max-width:600px){.grid{grid-template-columns:1fr}figure{max-width:360px;margin:auto}body{padding:24px 16px}}
+</style>
+<style>.live{display:block;width:375px;max-width:100%;height:812px;border:0;margin:20px auto;background:#171717}.live-link{display:block;text-align:center;margin:12px 0}</style>
+<nav><a href="../../mimikyu/2026-10-27/index.html">전체 화면 비교</a><a href="REPORT.md">검증 기록</a></nav>
+<main>
+<small>2026년 10월 27일 · RN / Expo · Note9 설치본</small>
+<h1>한 장은 중앙에, 화살표는 아래에</h1>
+<p>처음에는 카드 한 장이 똑바로 보입니다. 손가락으로 밀면 앞 카드가 옆으로 빠져 사라지고, 다음 카드가 중앙에 드러납니다. 중복 카드 배경과 바깥쪽 둥근 틀은 제거했습니다.</p>
+<h2>수정된 실기기 영상</h2>
+<video controls playsinline preload="metadata" poster="corrected/native/card-01.png" aria-label="Note9에서 촬영한 수정된 카드 슬라이드 동작 영상"><source src="corrected/native/feed-single-card-native.mp4" type="video/mp4">브라우저에서 영상을 재생할 수 없습니다. <a href="corrected/native/feed-single-card-native.mp4">원본 영상 열기</a></video>
+<p>실제 Note9에 설치한 RN·Expo 앱입니다. 카드 아래 화살표 클릭, 손가락 슬라이드, 중앙으로 복귀하는 동작을 녹화했습니다.</p>
+<h2>직접 눌러보기</h2>
+<p>아래는 같은 Expo 코드의 웹 실행 화면입니다. 카드 아래 화살표를 누르거나 카드를 좌우로 끌 수 있습니다.</p>
+<iframe class="live" title="카드 동작 직접 확인" src="http://127.0.0.1:8780/feed?tab=for-you" loading="lazy"></iframe>
+<a class="live-link" href="http://127.0.0.1:8780/feed?tab=for-you" target="_blank" rel="noopener">실행 화면 크게 보기</a>
+<h2>실기기 캡처</h2>
+<div class="grid">
+<figure><a href="corrected/native/card-01.png"><img src="corrected/native/card-01.png" alt="중앙에 똑바로 놓인 첫 번째 비트코인 카드와 아래쪽 화살표" width="1080" height="2220"></a><figcaption>1 / 10 · 비트코인<br><small>처음부터 온전히 보이는 중앙 카드</small></figcaption></figure>
+<figure><a href="corrected/native/card-05.png"><img src="corrected/native/card-05.png" alt="단일 표면으로 표시된 다섯 번째 치매 예방 카드" width="1080" height="2220"></a><figcaption>5 / 10 · 치매 예방<br><small>복제된 배경 카드 없이 한 장만 표시</small></figcaption></figure>
+<figure><a href="corrected/native/card-10.png"><img src="corrected/native/card-10.png" alt="마지막 로보택시 카드 아래의 비활성화된 다음 버튼" width="1080" height="2220"></a><figcaption>10 / 10 · 로보택시<br><small>마지막 카드에서 다음 버튼 비활성화</small></figcaption></figure>
+</div>
+<h2>동작 기준</h2>
+<ul><li>대기 중에는 첫 카드를 포함해 모든 카드가 중앙에 똑바로 표시됨.</li><li>왼쪽으로 밀면 다음 카드, 오른쪽으로 밀면 이전 카드. 앞 카드가 화면 밖으로 빠져나감.</li><li>화살표는 카드 아래, 하단 메뉴 위에 별도로 배치. 버튼 크기는 52×52.</li><li>짧게 끌면 제자리로 복귀. 첫 장과 마지막 장에서는 더 넘어가지 않음.</li><li>높이가 매우 작은 화면에서는 카드 내부를 세로로 스크롤해 읽기 버튼에 접근.</li><li>전환 중 연속 입력과 기사 열기를 막음. 동작 줄이기 설정에서는 애니메이션 생략.</li></ul>
+<details><summary>검증 자료와 기존 시안 비교</summary>
+<p>중앙 배치, 버튼 위치·클릭, 10장 순회, 짧은 드래그 복귀, 전환 중 기사 열기 차단을 검사했습니다. 실기기 동작 결과와 설치 APK 정보는 아래 기록에 있습니다.</p>
+<p><a href="corrected/native/interaction-audit.json">실기기 동작 기록</a> · <a href="corrected/native/apk-manifest.json">설치본 정보</a> · <a href="corrected/browser-results.json">브라우저 검사 결과</a> · <a href="corrected/web/layout.json">화면 크기별 버튼 위치</a></p>
+<p>기존 Figma PNG의 전환 중 자세를 첫 화면으로 고정했던 오류를 수정했습니다. 이번 요청으로 초기 배치와 화살표 위치를 변경했으므로 이전 정지 이미지 비교 점수는 현재 화면의 점수로 표시하지 않습니다.</p>
+</details>
+</main>
+</html>

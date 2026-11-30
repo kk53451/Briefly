@@ -1,0 +1,8 @@
+Starting: Intent { act=android.intent.action.VIEW dat=briefly-preview:///podcasts pkg=com.briefly.preview }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: com.briefly.preview/.MainActivity
+TotalTime: 0
+WaitTime: 7
+Complete

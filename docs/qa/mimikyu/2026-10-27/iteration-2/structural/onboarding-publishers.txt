@@ -1,0 +1,22 @@
+
+Mimikyu Structural Verify — 13 text nodes, 2 matched, 4 mismatches, 11 unmatched
+
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Button"
+  ⚠️  CBS News — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "CBS News"
+  ⚠️  CBS News — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The New York Times"
+  ⚠️  CBS News — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The Guardian"
+  ❌ CBS News ("CNN")
+      x: expected 52.0 / actual 16.0
+      fontWeight: expected 500 / actual 400
+  ❌ CBS News ("CNBC")
+      x: expected 166.5 / actual 135.5
+      fontWeight: expected 500 / actual 400
+  ⚠️  CBS News — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The Washington Post"
+  ⚠️  CBS News — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The Wall Street Journal"
+  ⚠️  CBS News — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "FOX NEWS"
+  ⚠️  CBS News — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "BBC"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Spend — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Follow Your Favorites"
+  ⚠️  Placeholder Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Search"
+
+  nodes: 11/13 passed · checks: 8/12 passed · overlaps: 0

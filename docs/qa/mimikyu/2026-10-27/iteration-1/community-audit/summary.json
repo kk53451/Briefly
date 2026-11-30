@@ -1,0 +1,326 @@
+[
+  {
+    "screen": "onboarding-welcome",
+    "overall_match": 92.7,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-welcome\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-welcome\\diff_overlay.png",
+    "regions": {
+      "top-left": 94.5,
+      "top-center": 91.7,
+      "top-right": 93.1,
+      "mid-left": 94.4,
+      "mid-center": 90.2,
+      "mid-right": 93.6,
+      "bot-left": 96.0,
+      "bot-center": 85.0,
+      "bot-right": 96.0
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-welcome\\compare.json"
+  },
+  {
+    "screen": "onboarding-interests",
+    "overall_match": 95.4,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-interests\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-interests\\diff_overlay.png",
+    "regions": {
+      "top-left": 89.1,
+      "top-center": 92.1,
+      "top-right": 97.4,
+      "mid-left": 92.3,
+      "mid-center": 99.0,
+      "mid-right": 99.2,
+      "bot-left": 94.6,
+      "bot-center": 96.6,
+      "bot-right": 98.2
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-interests\\compare.json"
+  },
+  {
+    "screen": "onboarding-publishers",
+    "overall_match": 93.6,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-publishers\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-publishers\\diff_overlay.png",
+    "regions": {
+      "top-left": 88.2,
+      "top-center": 91.0,
+      "top-right": 96.4,
+      "mid-left": 96.5,
+      "mid-center": 92.1,
+      "mid-right": 96.2,
+      "bot-left": 96.1,
+      "bot-center": 88.7,
+      "bot-right": 96.7
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-publishers\\compare.json"
+  },
+  {
+    "screen": "onboarding-building-feed",
+    "overall_match": 97.5,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-building-feed\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-building-feed\\diff_overlay.png",
+    "regions": {
+      "top-left": 93.9,
+      "top-center": 94.6,
+      "top-right": 94.1,
+      "mid-left": 99.4,
+      "mid-center": 100.0,
+      "mid-right": 100.0,
+      "bot-left": 98.8,
+      "bot-center": 97.8,
+      "bot-right": 98.8
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\onboarding-building-feed\\compare.json"
+  },
+  {
+    "screen": "reading-preferences-sheet",
+    "overall_match": 95.4,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\reading-preferences-sheet\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\reading-preferences-sheet\\diff_overlay.png",
+    "regions": {
+      "top-left": 92.3,
+      "top-center": 96.2,
+      "top-right": 93.8,
+      "mid-left": 93.1,
+      "mid-center": 98.4,
+      "mid-right": 97.3,
+      "bot-left": 93.4,
+      "bot-center": 95.2,
+      "bot-right": 98.7
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\reading-preferences-sheet\\compare.json"
+  },
+  {
+    "screen": "sign-in",
+    "overall_match": 94.6,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\sign-in\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\sign-in\\diff_overlay.png",
+    "regions": {
+      "top-left": 89.6,
+      "top-center": 93.9,
+      "top-right": 96.9,
+      "mid-left": 96.1,
+      "mid-center": 91.2,
+      "mid-right": 98.1,
+      "bot-left": 96.5,
+      "bot-center": 91.6,
+      "bot-right": 97.6
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\sign-in\\compare.json"
+  },
+  {
+    "screen": "topics-edit",
+    "overall_match": 96.0,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\topics-edit\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\topics-edit\\diff_overlay.png",
+    "regions": {
+      "top-left": 93.1,
+      "top-center": 98.0,
+      "top-right": 95.4,
+      "mid-left": 94.1,
+      "mid-center": 100.0,
+      "mid-right": 97.0,
+      "bot-left": 94.6,
+      "bot-center": 96.1,
+      "bot-right": 95.6
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\topics-edit\\compare.json"
+  },
+  {
+    "screen": "notifications-empty",
+    "overall_match": 97.8,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\notifications-empty\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\notifications-empty\\diff_overlay.png",
+    "regions": {
+      "top-left": 98.2,
+      "top-center": 98.4,
+      "top-right": 96.5,
+      "mid-left": 99.0,
+      "mid-center": 93.7,
+      "mid-right": 99.1,
+      "bot-left": 98.8,
+      "bot-center": 97.8,
+      "bot-right": 98.8
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\notifications-empty\\compare.json"
+  },
+  {
+    "screen": "notification-preferences",
+    "overall_match": 95.6,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\notification-preferences\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\notification-preferences\\diff_overlay.png",
+    "regions": {
+      "top-left": 92.4,
+      "top-center": 97.4,
+      "top-right": 97.4,
+      "mid-left": 93.2,
+      "mid-center": 97.5,
+      "mid-right": 99.8,
+      "bot-left": 91.1,
+      "bot-center": 92.5,
+      "bot-right": 98.8
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\notification-preferences\\compare.json"
+  },
+  {
+    "screen": "comments-reply-keyboard",
+    "overall_match": 73.3,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\comments-reply-keyboard\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\comments-reply-keyboard\\diff_overlay.png",
+    "regions": {
+      "top-left": 85.6,
+      "top-center": 89.0,
+      "top-right": 91.7,
+      "mid-left": 81.2,
+      "mid-center": 85.5,
+      "mid-right": 87.2,
+      "bot-left": 46.4,
+      "bot-center": 45.5,
+      "bot-right": 48.0
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\comments-reply-keyboard\\compare.json"
+  },
+  {
+    "screen": "comments-thread",
+    "overall_match": 89.4,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\comments-thread\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\comments-thread\\diff_overlay.png",
+    "regions": {
+      "top-left": 85.6,
+      "top-center": 89.0,
+      "top-right": 91.7,
+      "mid-left": 86.7,
+      "mid-center": 86.1,
+      "mid-right": 91.2,
+      "bot-left": 90.8,
+      "bot-center": 88.6,
+      "bot-right": 94.8
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\comments-thread\\compare.json"
+  },
+  {
+    "screen": "profile-settings",
+    "overall_match": 94.8,
+    "design_size": [
+      375,
+      812
+    ],
+    "screenshot_size": [
+      375,
+      812
+    ],
+    "threshold": 30,
+    "heatmap": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\profile-settings\\diff_heatmap.png",
+    "overlay": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\profile-settings\\diff_overlay.png",
+    "regions": {
+      "top-left": 90.2,
+      "top-center": 95.6,
+      "top-right": 94.6,
+      "mid-left": 93.7,
+      "mid-center": 96.8,
+      "mid-right": 98.9,
+      "bot-left": 92.3,
+      "bot-center": 93.7,
+      "bot-right": 97.4
+    },
+    "report": "docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\community-audit\\profile-settings\\compare.json"
+  }
+]

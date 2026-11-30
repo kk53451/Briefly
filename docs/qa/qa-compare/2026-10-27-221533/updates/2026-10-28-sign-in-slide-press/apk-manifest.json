@@ -1,0 +1,21 @@
+{
+  "builtAt": "2026-10-28T14:14:00.228Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\sign-in-slide-press-20261028\\briefly-sign-in-slide-press-release.apk",
+  "sha256": "5ca0963594d212d2d77c6fab975dfb8386890fae4d9bec9ddde51bece3981837",
+  "bytes": 53371482,
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 1m 6s",
+  "sourceFingerprint": "6dc4d0da140f10cda5100f2304d614ddcfcf09dc4981d39a653e93945d55e5c5",
+  "changed": [
+    "src/ui/SignInButton.tsx"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "filesVerified": 227,
+  "installed": {
+    "verifiedAt": "2026-10-28T14:24:54.751Z",
+    "sha256": "5ca0963594d212d2d77c6fab975dfb8386890fae4d9bec9ddde51bece3981837",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

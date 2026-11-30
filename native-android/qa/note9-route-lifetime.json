@@ -1,0 +1,716 @@
+{
+  "device": "Galaxy Note9 SM-N960N, Android 10, 60 Hz",
+  "app": {
+    "package": "com.briefly.preview",
+    "version": "0.2.4 (6)",
+    "apk_sha256": "2290a78711ed3d327eaaf7bcf977d98c780d6ae795d9d457595711ff3ce0880a"
+  },
+  "measurement": [
+    "Used the existing installed preview. No process restart, data clear, install or compilation change between paths. The process ID stayed the same in every comparison trial. The news pages use bundled data.",
+    "From Home open Feed or Search, wait at least 0.8 s and verify the source in the accessibility tree. The same Home button label bounds supplied a tap at (201, 2733) in both source screens. Trace only the return. Check Home search and reading-settings controls in the accessibility tree outside the trace.",
+    "Use atrace gfx view input, 8192 KiB, app target com.briefly.preview. In each independent trace select app main-thread Choreographer#doFrame intervals; the two app deliverInputEvent async-begin markers identify the stationary tap DOWN and UP delivery starts. All 14 trace buffers retained all written entries.",
+    "In route_trials, collect complete frame durations for any observed main-thread frame overlapping the delivery window DOWN through UP+300 ms and for UP+300 through UP+950 ms. record_ms is the duration of any nested Record View#draw() slice. An empty list means no observed app main-thread doFrame in that window. No frames straddled the common 300ms boundary. Durations do not measure panel presentation or exclusive on-CPU time.",
+    "For hold trials, navigate from Home to Search as above. After tapping Home, press and hold the already-selected Home button with a stationary 850 ms input swipe. Identify actual hold delivery start and release using the next burst of app input events. The early variant sends separate taps with ADB clients staggered by 300 ms to land before preparation. Late pilot holds reached the app after the second long frame. Each trial ends on Home. Record the longest full frame overlapping each interval (until second DOWN, during hold, and for 1000 ms after release). long_frames lists all main frames starting at or after original DOWN and longer than 65 ms.",
+    "Trace files are preserved locally under native-android/build/note9-structure-audit. Archive references and relative app-input offsets avoid storing device identifiers."
+  ],
+  "route_trials": [
+    {
+      "trial": 1,
+      "origin": "feed",
+      "target": "home",
+      "home_tap_px": [
+        201,
+        2733
+      ],
+      "app_down_to_up_ms": 9.718,
+      "main_frames_ms_through_up_plus_300ms": [
+        10.603,
+        1.331,
+        0.045
+      ],
+      "main_frames_ms_300_to_950ms": [],
+      "frames": [
+        {
+          "start_after_app_up_ms": 6.404,
+          "duration_ms": 10.603,
+          "record_ms": [
+            0.202
+          ]
+        },
+        {
+          "start_after_app_up_ms": 31.065,
+          "duration_ms": 1.331,
+          "record_ms": []
+        },
+        {
+          "start_after_app_up_ms": 47.259,
+          "duration_ms": 0.045,
+          "record_ms": []
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "1-feed.atrace",
+        "sha256": "18cfef6af15b0adff9609abfb895f037b6146285ab86dccd34e1faea0065c4d3"
+      }
+    },
+    {
+      "trial": 2,
+      "origin": "search",
+      "target": "home",
+      "home_tap_px": [
+        201,
+        2733
+      ],
+      "app_down_to_up_ms": 4.939,
+      "main_frames_ms_through_up_plus_300ms": [
+        144.419,
+        34.243,
+        16.82,
+        9.245,
+        4.616
+      ],
+      "main_frames_ms_300_to_950ms": [
+        118.988,
+        27.933,
+        9.899,
+        17.841
+      ],
+      "frames": [
+        {
+          "start_after_app_up_ms": 11.036,
+          "duration_ms": 144.419,
+          "record_ms": [
+            65.193
+          ]
+        },
+        {
+          "start_after_app_up_ms": 161.482,
+          "duration_ms": 34.243,
+          "record_ms": [
+            0.019
+          ]
+        },
+        {
+          "start_after_app_up_ms": 198.753,
+          "duration_ms": 16.82,
+          "record_ms": [
+            0.768
+          ]
+        },
+        {
+          "start_after_app_up_ms": 226.133,
+          "duration_ms": 9.245,
+          "record_ms": [
+            1.545
+          ]
+        },
+        {
+          "start_after_app_up_ms": 242.566,
+          "duration_ms": 4.616,
+          "record_ms": [
+            0.228
+          ]
+        },
+        {
+          "start_after_app_up_ms": 611.639,
+          "duration_ms": 118.988,
+          "record_ms": [
+            71.313
+          ]
+        },
+        {
+          "start_after_app_up_ms": 732.711,
+          "duration_ms": 27.933,
+          "record_ms": [
+            0.235
+          ]
+        },
+        {
+          "start_after_app_up_ms": 861.178,
+          "duration_ms": 9.899,
+          "record_ms": [
+            2.525
+          ]
+        },
+        {
+          "start_after_app_up_ms": 880.824,
+          "duration_ms": 17.841,
+          "record_ms": [
+            0.523
+          ]
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "2-search.atrace",
+        "sha256": "460afd6f64f29479691332b533c1b2cd3c5dc9d4c688ce17a350c0586b5193f1"
+      }
+    },
+    {
+      "trial": 3,
+      "origin": "search",
+      "target": "home",
+      "home_tap_px": [
+        201,
+        2733
+      ],
+      "app_down_to_up_ms": 6.322,
+      "main_frames_ms_through_up_plus_300ms": [
+        128.538,
+        21.647,
+        27.491,
+        11.77
+      ],
+      "main_frames_ms_300_to_950ms": [
+        137.667,
+        31.451,
+        9.456,
+        13.148
+      ],
+      "frames": [
+        {
+          "start_after_app_up_ms": 4.322,
+          "duration_ms": 128.538,
+          "record_ms": [
+            67.522
+          ]
+        },
+        {
+          "start_after_app_up_ms": 135.279,
+          "duration_ms": 21.647,
+          "record_ms": [
+            0.017
+          ]
+        },
+        {
+          "start_after_app_up_ms": 157.937,
+          "duration_ms": 27.491,
+          "record_ms": [
+            1.023
+          ]
+        },
+        {
+          "start_after_app_up_ms": 186.057,
+          "duration_ms": 11.77,
+          "record_ms": [
+            0.221
+          ]
+        },
+        {
+          "start_after_app_up_ms": 553.84,
+          "duration_ms": 137.667,
+          "record_ms": [
+            71.0
+          ]
+        },
+        {
+          "start_after_app_up_ms": 694.415,
+          "duration_ms": 31.451,
+          "record_ms": [
+            0.144
+          ]
+        },
+        {
+          "start_after_app_up_ms": 836.503,
+          "duration_ms": 9.456,
+          "record_ms": [
+            2.019
+          ]
+        },
+        {
+          "start_after_app_up_ms": 852.51,
+          "duration_ms": 13.148,
+          "record_ms": [
+            0.242
+          ]
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "3-search.atrace",
+        "sha256": "7cb00328d60a2700ac7fdfe3e63b9de0b7a0ab19f6111afc2762e9e59119f0fd"
+      }
+    },
+    {
+      "trial": 4,
+      "origin": "feed",
+      "target": "home",
+      "home_tap_px": [
+        201,
+        2733
+      ],
+      "app_down_to_up_ms": 8.472,
+      "main_frames_ms_through_up_plus_300ms": [
+        7.76,
+        1.287,
+        0.048
+      ],
+      "main_frames_ms_300_to_950ms": [],
+      "frames": [
+        {
+          "start_after_app_up_ms": 4.549,
+          "duration_ms": 7.76,
+          "record_ms": [
+            0.148
+          ]
+        },
+        {
+          "start_after_app_up_ms": 18.1,
+          "duration_ms": 1.287,
+          "record_ms": []
+        },
+        {
+          "start_after_app_up_ms": 34.732,
+          "duration_ms": 0.048,
+          "record_ms": []
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "4-feed.atrace",
+        "sha256": "8f828c45ae667ffe28647508444f372bd15eb7f4d20ad7e124c5461d388830e2"
+      }
+    },
+    {
+      "trial": 5,
+      "origin": "search",
+      "target": "home",
+      "home_tap_px": [
+        201,
+        2733
+      ],
+      "app_down_to_up_ms": 9.312,
+      "main_frames_ms_through_up_plus_300ms": [
+        3.979,
+        104.424,
+        14.396,
+        18.123,
+        17.047,
+        7.178,
+        3.092
+      ],
+      "main_frames_ms_300_to_950ms": [
+        102.354,
+        34.848,
+        6.832,
+        7.31
+      ],
+      "frames": [
+        {
+          "start_after_app_up_ms": -4.24,
+          "duration_ms": 3.979,
+          "record_ms": [
+            0.19
+          ]
+        },
+        {
+          "start_after_app_up_ms": 6.815,
+          "duration_ms": 104.424,
+          "record_ms": [
+            50.337
+          ]
+        },
+        {
+          "start_after_app_up_ms": 113.439,
+          "duration_ms": 14.396,
+          "record_ms": [
+            0.097
+          ]
+        },
+        {
+          "start_after_app_up_ms": 128.668,
+          "duration_ms": 18.123,
+          "record_ms": [
+            0.793
+          ]
+        },
+        {
+          "start_after_app_up_ms": 147.216,
+          "duration_ms": 17.047,
+          "record_ms": [
+            0.146
+          ]
+        },
+        {
+          "start_after_app_up_ms": 240.783,
+          "duration_ms": 7.178,
+          "record_ms": [
+            2.022
+          ]
+        },
+        {
+          "start_after_app_up_ms": 257.097,
+          "duration_ms": 3.092,
+          "record_ms": [
+            0.184
+          ]
+        },
+        {
+          "start_after_app_up_ms": 626.674,
+          "duration_ms": 102.354,
+          "record_ms": [
+            73.25
+          ]
+        },
+        {
+          "start_after_app_up_ms": 730.347,
+          "duration_ms": 34.848,
+          "record_ms": [
+            0.118
+          ]
+        },
+        {
+          "start_after_app_up_ms": 809.759,
+          "duration_ms": 6.832,
+          "record_ms": [
+            1.826
+          ]
+        },
+        {
+          "start_after_app_up_ms": 826.716,
+          "duration_ms": 7.31,
+          "record_ms": [
+            0.224
+          ]
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "5-search.atrace",
+        "sha256": "6bafba4ca3cafb02ff7319df264ec84bb759606226c7ee9a600cf441c3219c4c"
+      }
+    },
+    {
+      "trial": 6,
+      "origin": "feed",
+      "target": "home",
+      "home_tap_px": [
+        201,
+        2733
+      ],
+      "app_down_to_up_ms": 4.845,
+      "main_frames_ms_through_up_plus_300ms": [
+        18.836,
+        0.621,
+        0.032
+      ],
+      "main_frames_ms_300_to_950ms": [],
+      "frames": [
+        {
+          "start_after_app_up_ms": 2.902,
+          "duration_ms": 18.836,
+          "record_ms": [
+            0.163
+          ]
+        },
+        {
+          "start_after_app_up_ms": 22.229,
+          "duration_ms": 0.621,
+          "record_ms": []
+        },
+        {
+          "start_after_app_up_ms": 36.62,
+          "duration_ms": 0.032,
+          "record_ms": []
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "6-feed.atrace",
+        "sha256": "3300f860dad552d02e38808ae5393d16aea0f38bf481031dd3f127718589a799"
+      }
+    },
+    {
+      "trial": 7,
+      "origin": "feed",
+      "target": "home",
+      "home_tap_px": [
+        201,
+        2733
+      ],
+      "app_down_to_up_ms": 6.295,
+      "main_frames_ms_through_up_plus_300ms": [
+        14.088,
+        0.866,
+        0.054
+      ],
+      "main_frames_ms_300_to_950ms": [],
+      "frames": [
+        {
+          "start_after_app_up_ms": 12.424,
+          "duration_ms": 14.088,
+          "record_ms": [
+            0.236
+          ]
+        },
+        {
+          "start_after_app_up_ms": 32.727,
+          "duration_ms": 0.866,
+          "record_ms": []
+        },
+        {
+          "start_after_app_up_ms": 45.564,
+          "duration_ms": 0.054,
+          "record_ms": []
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "7-feed.atrace",
+        "sha256": "fd8b2a43b47f306c87b55075ddc78030247832ba556b5bf4af8efbfd945c4072"
+      }
+    },
+    {
+      "trial": 8,
+      "origin": "search",
+      "target": "home",
+      "home_tap_px": [
+        201,
+        2733
+      ],
+      "app_down_to_up_ms": 9.882,
+      "main_frames_ms_through_up_plus_300ms": [
+        135.573,
+        15.024,
+        0.026,
+        7.049,
+        4.913
+      ],
+      "main_frames_ms_300_to_950ms": [
+        100.364,
+        19.13,
+        9.073,
+        10.731
+      ],
+      "frames": [
+        {
+          "start_after_app_up_ms": 3.591,
+          "duration_ms": 135.573,
+          "record_ms": [
+            79.27
+          ]
+        },
+        {
+          "start_after_app_up_ms": 142.609,
+          "duration_ms": 15.024,
+          "record_ms": [
+            0.014
+          ]
+        },
+        {
+          "start_after_app_up_ms": 158.165,
+          "duration_ms": 0.026,
+          "record_ms": []
+        },
+        {
+          "start_after_app_up_ms": 188.962,
+          "duration_ms": 7.049,
+          "record_ms": [
+            0.945
+          ]
+        },
+        {
+          "start_after_app_up_ms": 203.09,
+          "duration_ms": 4.913,
+          "record_ms": [
+            0.213
+          ]
+        },
+        {
+          "start_after_app_up_ms": 571.847,
+          "duration_ms": 100.364,
+          "record_ms": [
+            69.172
+          ]
+        },
+        {
+          "start_after_app_up_ms": 675.088,
+          "duration_ms": 19.13,
+          "record_ms": [
+            0.192
+          ]
+        },
+        {
+          "start_after_app_up_ms": 839.057,
+          "duration_ms": 9.073,
+          "record_ms": [
+            1.82
+          ]
+        },
+        {
+          "start_after_app_up_ms": 855.864,
+          "duration_ms": 10.731,
+          "record_ms": [
+            0.427
+          ]
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "8-search.atrace",
+        "sha256": "b2d20f3bfd55a44a6c24f7840448212592977b7a39f97707801884fcbf519119"
+      }
+    }
+  ],
+  "early_hold_trials": [
+    {
+      "trial": 1,
+      "hold_down_after_first_up_ms": 375.832,
+      "hold_duration_app_ms": 848.469,
+      "peak_before_during_and_after_hold_ms": [
+        74.097,
+        1.684,
+        90.103
+      ],
+      "long_frames": [
+        {
+          "start_after_first_up_ms": 2.176,
+          "start_after_hold_release_ms": -1222.125,
+          "duration_ms": 74.097
+        },
+        {
+          "start_after_first_up_ms": 1602.781,
+          "start_after_hold_release_ms": 378.48,
+          "duration_ms": 90.103
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "earlyhold-1.atrace",
+        "sha256": "a781f8c714abd0d773e5b7799d62a788a0b3d272f3167da5e9de23f48bd18d7d"
+      }
+    },
+    {
+      "trial": 2,
+      "hold_down_after_first_up_ms": 347.287,
+      "hold_duration_app_ms": 853.087,
+      "peak_before_during_and_after_hold_ms": [
+        68.463,
+        3.081,
+        107.115
+      ],
+      "long_frames": [
+        {
+          "start_after_first_up_ms": 7.092,
+          "start_after_hold_release_ms": -1193.282,
+          "duration_ms": 68.463
+        },
+        {
+          "start_after_first_up_ms": 1578.26,
+          "start_after_hold_release_ms": 377.886,
+          "duration_ms": 107.115
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "earlyhold-2.atrace",
+        "sha256": "c1ff2e9775ad893ed8ae8c582cc4d349c7c5cdd72f062b705ccf1f979e84f747"
+      }
+    },
+    {
+      "trial": 3,
+      "hold_down_after_first_up_ms": 308.114,
+      "hold_duration_app_ms": 862.797,
+      "peak_before_during_and_after_hold_ms": [
+        90.12,
+        3.528,
+        91.539
+      ],
+      "long_frames": [
+        {
+          "start_after_first_up_ms": 10.646,
+          "start_after_hold_release_ms": -1160.265,
+          "duration_ms": 90.12
+        },
+        {
+          "start_after_first_up_ms": 1548.149,
+          "start_after_hold_release_ms": 377.238,
+          "duration_ms": 91.539
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "earlyhold-3.atrace",
+        "sha256": "4272ff441e4eb9ac78630cadeebddc38fc436dd2fe4173c9cb27621ac78ec585"
+      }
+    }
+  ],
+  "late_hold_trials": [
+    {
+      "trial": 1,
+      "hold_down_after_first_up_ms": 713.583,
+      "hold_duration_app_ms": 852.071,
+      "peak_main_ms_before_hold": 98.976,
+      "peak_main_ms_while_held": 16.06,
+      "peak_main_ms_following_release_1s": 6.022,
+      "long_main_frames": [
+        {
+          "start_after_first_up_ms": 3.575,
+          "start_after_hold_release_ms": -1562.079,
+          "duration_ms": 98.976
+        },
+        {
+          "start_after_first_up_ms": 622.986,
+          "start_after_hold_release_ms": -942.668,
+          "duration_ms": 90.363
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "hold-1.atrace",
+        "sha256": "d63c8b4577e885989b5ed67fcdccd1d14f8445c25a5f21650b696ce743df38c5"
+      }
+    },
+    {
+      "trial": 2,
+      "hold_down_after_first_up_ms": 736.828,
+      "hold_duration_app_ms": 853.365,
+      "peak_main_ms_before_hold": 96.77,
+      "peak_main_ms_while_held": 3.704,
+      "peak_main_ms_following_release_1s": 3.404,
+      "long_main_frames": [
+        {
+          "start_after_first_up_ms": 13.549,
+          "start_after_hold_release_ms": -1576.644,
+          "duration_ms": 96.77
+        },
+        {
+          "start_after_first_up_ms": 547.292,
+          "start_after_hold_release_ms": -1042.901,
+          "duration_ms": 76.584
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "hold-2.atrace",
+        "sha256": "fc4a839bedf3994033b2e12ce2d272bb40742f9259a7df6fdfe480be512b9473"
+      }
+    },
+    {
+      "trial": 3,
+      "hold_down_after_first_up_ms": 729.045,
+      "hold_duration_app_ms": 838.853,
+      "peak_main_ms_before_hold": 110.003,
+      "peak_main_ms_while_held": 7.739,
+      "peak_main_ms_following_release_1s": 6.903,
+      "long_main_frames": [
+        {
+          "start_after_first_up_ms": 6.549,
+          "start_after_hold_release_ms": -1561.349,
+          "duration_ms": 110.003
+        },
+        {
+          "start_after_first_up_ms": 624.638,
+          "start_after_hold_release_ms": -943.26,
+          "duration_ms": 84.214
+        }
+      ],
+      "no_trace_events_lost": true,
+      "trace": {
+        "file": "hold-3.atrace",
+        "sha256": "03a19803ba1f853dde102631d1f45ffd54a8f39f1dc5d8d15047d33d14912619"
+      }
+    }
+  ]
+}

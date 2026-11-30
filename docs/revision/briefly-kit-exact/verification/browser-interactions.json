@@ -1,0 +1,15 @@
+{
+  "miniDarkToPlayer": true,
+  "comparisonReferenceSynchronizes": true,
+  "playPauseVisualToggle": true,
+  "settingsLightToDark": true,
+  "overlayOnOff": true,
+  "prototypeAudioConnected": false,
+  "consoleObserved": [
+    {
+      "message": "MutationObserver.observe: parameter 1 is not of type Node",
+      "sourceURL": null
+    }
+  ],
+  "note": "The console error has no source URL; no MutationObserver call exists in the prototype. Do not claim a completely clean console."
+}

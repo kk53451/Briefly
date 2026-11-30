@@ -1,0 +1,25 @@
+{
+  "screen": "onboarding-building-feed",
+  "route": "/onboarding?step=building&preview=true",
+  "actual": "onboarding-building-feed.png",
+  "capturedAt": "2026-10-28T10:02:02.859Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "3b4eca16d5fd06de4f5d0fef94766a9ac35cb41287630e4de8512a63de2e32f1",
+  "raw": true,
+  "notes": [
+    "사용자 요청: 버튼 제거, 완료 뒤 자동 홈 crossfade"
+  ],
+  "xmlError": ""
+}

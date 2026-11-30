@@ -1,0 +1,20 @@
+{
+  "builtAt": "2026-10-28T09:31:34.891Z",
+  "apk": "C:/BrieflyReleaseEvidence/feed-ready-button-20261028/briefly-feed-ready-button-release.apk",
+  "sha256": "b41f9dfdc946f7a968f92706d87ade641491b46daadf426fdff062d838d573e6",
+  "bytes": 53359514,
+  "sourceFingerprint": "7af96e3b29b7a2b7c2d1741d45303e2a7c880a142b01014ee230fce314fbdd07",
+  "changed": [
+    "src/ui/FeedBuildingScreen.tsx"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "buildResult": "BUILD SUCCESSFUL in 52s",
+  "installed": {
+    "verifiedAt": "2026-10-28T09:32:15.847Z",
+    "sha256": "b41f9dfdc946f7a968f92706d87ade641491b46daadf426fdff062d838d573e6",
+    "packagePath": "/data/app/com.briefly.preview-3Y1B2SVN2Lxb3Lv55B2-jQ==/base.apk",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

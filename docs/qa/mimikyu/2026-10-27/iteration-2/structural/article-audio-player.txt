@@ -1,0 +1,16 @@
+
+Mimikyu Structural Verify — 9 text nodes, 4 matched, 3 mismatches, 5 unmatched
+
+  ❌ 125 ("125")
+      fontWeight: expected 500 / actual 400
+  ⚠️  00:25 — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "00:25"
+  ❌ 10:25 ("10:25")
+      fontWeight: expected 700 / actual 400
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ❌ Title ("CNN")
+      fontWeight: expected 600 / actual 400
+  ⚠️  Jan 2023 • 10 min 33 sec — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Jan 2023 • 10 min 33 sec"
+  ⚠️  OpenAl announces GPT-4, claims it can beat 90% of humans on the SAT — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "OpenAl announces GPT-4, claims"
+  ⚠️  East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate market during the pandemic. Now higher interest rates, a bloated short-term rental market and the return to pre-Covid normalcy have brought the market back down to earth. East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate market during the pandemic. Now higher interest rates, a bloated short-term rental market and the return to pre-Covid normalcy have brought the market back down to earth. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "East of Los Angeles in Califor"
+
+  nodes: 6/9 passed · checks: 20/23 passed · overlaps: 0

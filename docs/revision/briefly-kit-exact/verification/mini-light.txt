@@ -1,0 +1,14 @@
+
+Mimikyu Structural Verify — 21 text nodes, 21 matched, 5 mismatches, 0 unmatched
+
+  ❌ From Where There's a Will: Finding Shakespeare ("From Where There's a Wil")
+      lineHeight: expected 40.0 (figma 20.0) / actual 20.0
+  ❌ You Might Also Like: McCartney: A Life in Lyrics ("You Might Also Like: McC")
+      lineHeight: expected 48.0 (figma 24.0) / actual 24.0
+  ❌ In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... ("In this guest post, Lior")
+      color: expected #808080 / actual #ffffff
+      lineHeight: expected 64.0 (figma 20.0) / actual 20.0
+  ❌ In this guest post, Lior Durahly, data & ML engineer @Superwise, introduces Elemeta, a brand ne... ("In this guest post, Lior")
+      lineHeight: expected 64.0 (figma 20.0) / actual 20.0
+
+  nodes: 17/21 passed · checks: 121/126 passed · overlaps: 0

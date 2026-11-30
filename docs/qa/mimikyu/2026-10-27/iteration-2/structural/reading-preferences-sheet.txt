@@ -1,0 +1,62 @@
+
+Mimikyu Structural Verify — 43 text nodes, 16 matched, 17 mismatches, 27 unmatched
+
+  ❌ COINDESK ("The Wall Street Journal")
+      fontWeight: expected 500 / actual 400
+  ❌ 5:02 ("13:24")
+      fontWeight: expected 500 / actual 400
+  ⚠️  Joshua Tree Was California’s Hottest Housing Market — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The Four Most Divisive Words o"
+  ⚠️  East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate market during the pandemic... — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Most fliers have stronger feel"
+  ❌ COINDESK ("COINDESK")
+      fontWeight: expected 500 / actual 400
+  ❌ 5:02 ("5:02")
+      x: expected 626.0 / actual 629.0
+      fontWeight: expected 500 / actual 400
+  ⚠️  Joshua Tree Was California’s Hottest Housing Market — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Joshua Tree Was California’s H"
+  ⚠️  East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate market during the pandemic... — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "East of Los Angeles in Califor"
+  ❌ COINDESK ("CNN")
+      fontWeight: expected 500 / actual 400
+  ❌ 5:02 ("13:02")
+      fontWeight: expected 500 / actual 400
+  ⚠️  Joshua Tree Was California’s Hottest Housing Market — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "What Middle-Aged People Can Do"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Home"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Feed"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Podcast"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Profile"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Placeholder Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Explore"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Hot"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Recent"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "World"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Sport"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Science"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Health"
+  ⚠️  Good morning — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Good morning"
+  ⚠️  Tuesday, 28 February — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Tuesday, 28 February"
+  ❌ 36°C ("36°C")
+      x: expected 266.0 / actual 262.6
+      fontWeight: expected 600 / actual 400
+  ❌ 😶 ("⛅️")
+      x: expected 315.0 / actual 309.0
+      fontWeight: expected 600 / actual 400
+      lineHeight: expected 24.0 (figma 24.0) / actual 28.0
+  ⚠️  Font — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Font"
+  ⚠️  San Francisco — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "San Francisco"
+  ⚠️  Use default font size — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Use default font size"
+  ⚠️  Text size — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Text size"
+  ❌ 16 ("16")
+      fontWeight: expected 600 / actual 400
+  ⚠️  Spacing — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Spacing"
+  ❌ 1.5 ("1.5")
+      fontWeight: expected 600 / actual 400
+  ⚠️  Use default font for title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Use default font for title"
+  ⚠️  Text size — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Text size"
+  ❌ 20 ("20")
+      fontWeight: expected 600 / actual 400
+  ⚠️  Title size — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Title size"
+  ❌ 1.8 ("1.8")
+      fontWeight: expected 600 / actual 400
+  ❌ B ("B")
+      fontWeight: expected 700 / actual 400
+
+  nodes: 30/43 passed · checks: 78/95 passed · overlaps: 0

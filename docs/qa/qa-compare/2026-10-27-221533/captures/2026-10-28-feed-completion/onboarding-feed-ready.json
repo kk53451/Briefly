@@ -1,0 +1,24 @@
+{
+  "screen": "onboarding-feed-ready",
+  "route": "/onboarding?step=building&preview=complete",
+  "actual": "onboarding-feed-ready.png",
+  "capturedAt": "2026-10-28T09:26:07.042Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "267ef7f7a9c0a78b8168adc178058e5231bbcb5df1b3cca05b20654d906d64e0",
+  "raw": true,
+  "notes": [
+    "Completion preview holds ready state after normal 1800ms loading; production flow leaves after 850ms ready phase."
+  ]
+}

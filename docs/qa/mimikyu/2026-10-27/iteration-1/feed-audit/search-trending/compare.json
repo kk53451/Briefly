@@ -1,0 +1,26 @@
+{
+  "overall_match": 94.7,
+  "design_size": [
+    375,
+    812
+  ],
+  "screenshot_size": [
+    375,
+    812
+  ],
+  "threshold": 30,
+  "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\search-trending\\diff_heatmap.png",
+  "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\search-trending\\diff_overlay.png",
+  "regions": {
+    "top-left": 90.7,
+    "top-center": 97.3,
+    "top-right": 97.4,
+    "mid-left": 86.9,
+    "mid-center": 99.1,
+    "mid-right": 100.0,
+    "bot-left": 88.6,
+    "bot-center": 95.2,
+    "bot-right": 97.0
+  },
+  "report": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\feed-audit\\search-trending\\compare.json"
+}

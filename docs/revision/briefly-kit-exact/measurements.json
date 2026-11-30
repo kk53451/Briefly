@@ -1,0 +1,287 @@
+[
+  {
+    "screen": "home",
+    "theme": "light",
+    "nodeId": "8201:25542",
+    "overall": 99.88702791461412,
+    "regionMin": 99.3037037037037,
+    "regions": {
+      "top-left": 99.81925925925927,
+      "top-center": 100.0,
+      "top-right": 99.3037037037037,
+      "mid-left": 99.9970479704797,
+      "mid-center": 99.96752767527676,
+      "mid-right": 99.98228782287822,
+      "bot-left": 99.94686346863469,
+      "bot-center": 99.97343173431734,
+      "bot-right": 99.99114391143912
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "home",
+    "theme": "dark",
+    "nodeId": "8201:26057",
+    "overall": 99.79343185550083,
+    "regionMin": 99.51407407407407,
+    "regions": {
+      "top-left": 99.79555555555557,
+      "top-center": 99.95555555555555,
+      "top-right": 99.51407407407407,
+      "mid-left": 99.71365313653136,
+      "mid-center": 99.68708487084871,
+      "mid-right": 99.91734317343173,
+      "bot-left": 99.81107011070111,
+      "bot-center": 99.76974169741698,
+      "bot-right": 99.97638376383765
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "feed",
+    "theme": "light",
+    "nodeId": "8203:6419",
+    "overall": 99.85812807881773,
+    "regionMin": 99.35407407407408,
+    "regions": {
+      "top-left": 99.78962962962963,
+      "top-center": 99.95851851851852,
+      "top-right": 99.35407407407408,
+      "mid-left": 99.9409594095941,
+      "mid-center": 99.90553505535055,
+      "mid-right": 99.91734317343173,
+      "bot-left": 100.0,
+      "bot-center": 99.86420664206642,
+      "bot-right": 99.99114391143912
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "feed",
+    "theme": "dark",
+    "nodeId": "8201:27041",
+    "overall": 99.67553366174056,
+    "regionMin": 99.11999999999999,
+    "regions": {
+      "top-left": 99.57925925925926,
+      "top-center": 99.11999999999999,
+      "top-right": 99.50814814814815,
+      "mid-left": 99.69298892988931,
+      "mid-center": 99.61328413284133,
+      "mid-right": 99.71660516605166,
+      "bot-left": 100.0,
+      "bot-center": 99.85535055350555,
+      "bot-right": 99.99114391143912
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "read",
+    "theme": "light",
+    "nodeId": "8201:27868",
+    "overall": 99.81346469622332,
+    "regionMin": 99.33874538745387,
+    "regions": {
+      "top-left": 99.80148148148147,
+      "top-center": 99.95851851851852,
+      "top-right": 99.35111111111111,
+      "mid-left": 99.98228782287822,
+      "mid-center": 99.96457564575645,
+      "mid-right": 99.98819188191882,
+      "bot-left": 99.98819188191882,
+      "bot-center": 99.94686346863469,
+      "bot-right": 99.33874538745387
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "read",
+    "theme": "dark",
+    "nodeId": "8201:25514",
+    "overall": 99.63743842364532,
+    "regionMin": 99.25018450184501,
+    "regions": {
+      "top-left": 99.66814814814815,
+      "top-center": 99.7362962962963,
+      "top-right": 99.41925925925926,
+      "mid-left": 99.64575645756457,
+      "mid-center": 99.67822878228783,
+      "mid-right": 99.79040590405904,
+      "bot-left": 99.85535055350555,
+      "bot-center": 99.69298892988931,
+      "bot-right": 99.25018450184501
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "edition",
+    "theme": "light",
+    "nodeId": "8201:29335",
+    "overall": 99.73333333333333,
+    "regionMin": 99.38597785977859,
+    "regions": {
+      "top-left": 99.86370370370369,
+      "top-center": 100.0,
+      "top-right": 99.56148148148148,
+      "mid-left": 99.95867158671587,
+      "mid-center": 99.69889298892988,
+      "mid-right": 99.89077490774908,
+      "bot-left": 99.38597785977859,
+      "bot-center": 99.64870848708487,
+      "bot-right": 99.59261992619926
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "edition",
+    "theme": "dark",
+    "nodeId": "8201:29605",
+    "overall": 99.63645320197044,
+    "regionMin": 99.10848708487084,
+    "regions": {
+      "top-left": 99.85777777777778,
+      "top-center": 100.0,
+      "top-right": 99.5111111111111,
+      "mid-left": 99.90258302583027,
+      "mid-center": 99.64280442804429,
+      "mid-right": 99.77859778597787,
+      "bot-left": 99.10848708487084,
+      "bot-center": 99.51881918819188,
+      "bot-right": 99.40959409594096
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "player",
+    "theme": "light",
+    "nodeId": "8201:28985",
+    "overall": 99.77372742200329,
+    "regionMin": 99.36826568265683,
+    "regions": {
+      "top-left": 99.72444444444444,
+      "top-center": 99.79555555555557,
+      "top-right": 99.51703703703704,
+      "mid-left": 99.76678966789669,
+      "mid-center": 99.81992619926199,
+      "mid-right": 100.0,
+      "bot-left": 100.0,
+      "bot-center": 99.97047970479704,
+      "bot-right": 99.36826568265683
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "player",
+    "theme": "dark",
+    "nodeId": "8201:28848",
+    "overall": 99.77372742200329,
+    "regionMin": 99.36826568265683,
+    "regions": {
+      "top-left": 99.72444444444444,
+      "top-center": 99.79555555555557,
+      "top-right": 99.51703703703704,
+      "mid-left": 99.76678966789669,
+      "mid-center": 99.81992619926199,
+      "mid-right": 100.0,
+      "bot-left": 100.0,
+      "bot-center": 99.97047970479704,
+      "bot-right": 99.36826568265683
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "mini",
+    "theme": "light",
+    "nodeId": "8201:28587",
+    "overall": 99.82266009852216,
+    "regionMin": 99.32148148148147,
+    "regions": {
+      "top-left": 99.77777777777777,
+      "top-center": 99.9762962962963,
+      "top-right": 99.32148148148147,
+      "mid-left": 99.70479704797049,
+      "mid-center": 99.84059040590407,
+      "mid-right": 99.97933579335793,
+      "bot-left": 99.96752767527676,
+      "bot-center": 99.85830258302583,
+      "bot-right": 99.97638376383765
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "mini",
+    "theme": "dark",
+    "nodeId": "8201:28928",
+    "overall": 99.65057471264367,
+    "regionMin": 99.2590405904059,
+    "regions": {
+      "top-left": 99.88148148148149,
+      "top-center": 99.96148148148148,
+      "top-right": 99.58814814814815,
+      "mid-left": 99.33579335793358,
+      "mid-center": 99.2590405904059,
+      "mid-right": 99.89077490774908,
+      "bot-left": 99.53653136531365,
+      "bot-center": 99.65756457564575,
+      "bot-right": 99.7461254612546
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "search",
+    "theme": "dark",
+    "nodeId": "8201:27736",
+    "overall": 99.78817733990148,
+    "regionMin": 99.40664206642067,
+    "regions": {
+      "top-left": 99.70666666666666,
+      "top-center": 100.0,
+      "top-right": 99.62074074074074,
+      "mid-left": 99.40664206642067,
+      "mid-center": 99.91734317343173,
+      "mid-right": 100.0,
+      "bot-left": 99.53948339483395,
+      "bot-center": 99.91143911439114,
+      "bot-right": 99.99114391143912
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "settings",
+    "theme": "light",
+    "nodeId": "8201:29925",
+    "overall": 99.75139573070607,
+    "regionMin": 99.28560885608856,
+    "regions": {
+      "top-left": 99.81925925925927,
+      "top-center": 99.99703703703705,
+      "top-right": 99.35407407407408,
+      "mid-left": 99.99114391143912,
+      "mid-center": 99.9970479704797,
+      "mid-right": 99.3210332103321,
+      "bot-left": 100.0,
+      "bot-center": 99.9970479704797,
+      "bot-right": 99.28560885608856
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  },
+  {
+    "screen": "settings",
+    "theme": "dark",
+    "nodeId": "8201:29502",
+    "overall": 99.71264367816092,
+    "regionMin": 99.28560885608856,
+    "regions": {
+      "top-left": 99.78370370370371,
+      "top-center": 99.81925925925927,
+      "top-right": 99.54962962962964,
+      "mid-left": 99.88782287822879,
+      "mid-center": 99.92324723247232,
+      "mid-right": 99.37416974169741,
+      "bot-left": 99.8789667896679,
+      "bot-center": 99.91143911439114,
+      "bot-right": 99.28560885608856
+    },
+    "capture": "375x812 CSS; DPR4; full-page PNG; BOX coverage normalization; threshold30"
+  }
+]

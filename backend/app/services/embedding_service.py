@@ -122,6 +122,7 @@ def embed_articles(
     articles: List[dict],
     max_chars: int = 500,
     cache_label: Optional[str] = None,
+    batch_size: int = 64,
 ) -> np.ndarray:
     """
     기사 리스트에서 제목+본문을 결합하여 임베딩합니다.
@@ -139,4 +140,4 @@ def embed_articles(
         text = a.get("title", "") + " " + a.get("content", "")
         texts.append(text)
 
-    return embed_texts(texts, max_chars=max_chars, cache_label=cache_label)
+    return embed_texts(texts, max_chars=max_chars, cache_label=cache_label, batch_size=batch_size)

@@ -1,0 +1,27 @@
+{
+  "overall_match": 99.7,
+  "design_size": [
+    375,
+    812
+  ],
+  "screenshot_size": [
+    375,
+    812
+  ],
+  "threshold": 30,
+  "heatmap": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\feed-dark\\hidpi\\diff_heatmap.png",
+  "overlay": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\feed-dark\\hidpi\\diff_overlay.png",
+  "regions": {
+    "top-left": 99.6,
+    "top-center": 99.1,
+    "top-right": 99.5,
+    "mid-left": 99.7,
+    "mid-center": 99.6,
+    "mid-right": 99.7,
+    "bot-left": 100.0,
+    "bot-center": 99.9,
+    "bot-right": 100.0
+  },
+  "side_by_side": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\feed-dark\\hidpi\\side_by_side.png",
+  "report": "C:\\Users\\PC\\Documents\\ChatGPT\\Brifly\\docs\\revision\\briefly-kit-exact\\diffs\\feed-dark\\hidpi\\metrics.json"
+}

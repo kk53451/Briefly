@@ -1,0 +1,22 @@
+{
+  "builtAt": "2026-10-28T13:23:19.755Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\sign-in-onset-fix-20261028\\briefly-sign-in-onset-fix-release.apk",
+  "sha256": "e56928fc8e13684f343633f578ab2f577bf8ac071057c46e7d20ca1f743218c4",
+  "bytes": 53369286,
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 40s",
+  "sourceFingerprint": "2501bd336eb183ea37f1e3f8347558c22f721e4218625288742fa045eb3acaa9",
+  "changed": [
+    "src/app/sign-in.tsx",
+    "src/ui/SignInButton.tsx"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "filesVerified": 227,
+  "installed": {
+    "verifiedAt": "2026-10-28T13:26:47.028Z",
+    "sha256": "e56928fc8e13684f343633f578ab2f577bf8ac071057c46e7d20ca1f743218c4",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

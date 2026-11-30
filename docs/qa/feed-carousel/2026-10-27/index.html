@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Briefly · 천천히 밀어도 따라오는 카드</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#171717;color:#fafafa}*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:32px 20px 64px}h1{font-size:clamp(26px,5vw,40px);margin:12px 0 16px}h2{font-size:21px;margin-top:38px}p,li{line-height:1.7;color:#c6c6c6}a{color:#ddd;text-underline-offset:4px}small{color:#aaa}video{display:block;max-width:100%;width:360px;max-height:740px;margin:20px auto;background:#080808;border-radius:16px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid #363636;border-radius:14px}figcaption{padding:12px 0;line-height:1.5}details{margin-top:32px;border-top:1px solid #444;padding-top:20px}summary{cursor:pointer}code{overflow-wrap:anywhere}nav{display:flex;gap:20px;flex-wrap:wrap}@media(max-width:600px){.grid{grid-template-columns:1fr}figure{max-width:360px;margin:auto}body{padding:24px 16px}}
+</style>
+<style>.live{display:block;width:375px;max-width:100%;height:812px;border:0;margin:20px auto;background:#171717}.live-link{display:block;text-align:center;margin:12px 0}.motion-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:780px;margin:auto}@media(max-width:600px){.motion-grid{grid-template-columns:1fr}}</style>
+<nav><a href="../../system-insets/2026-10-27/index.html">최신 · 시스템 바와 이미지 비율 수정</a><a href="../../mimikyu/2026-10-27/index.html">전체 화면 비교</a><a href="REPORT.md">검증 기록</a></nav>
+<p><a href="../../app-motion/2026-10-27/index.html">최신 전체 화면 모션 · 실기기 영상 보기</a></p>
+<main>
+<small>2026년 10월 27일 · RN / Expo · Note9 설치본</small>
+<h1>천천히 밀어도 따라오는 카드</h1>
+<p>드래그를 인식하기 전의 빈 구간을 줄였습니다. 이전 카드도 조금만 밀면 화면 가장자리에서 바로 나타나고, 현재 카드는 뒤로 물러나며 반응합니다. 카드 크기는 약 2.5%만 키웠습니다.</p>
+<h2>느린 드래그 · 실기기 영상</h2>
+<video controls playsinline preload="metadata" poster="slow-drag/native/card-01.png" aria-label="Note9에서 촬영한 느린 카드 드래그와 짧은 드래그 취소 영상"><source src="slow-drag/native/feed-slow-drag-native.mp4" type="video/mp4">브라우저에서 영상을 재생할 수 없습니다. <a href="slow-drag/native/feed-slow-drag-native.mp4">원본 영상 열기</a></video>
+<p>실제 Note9에 설치한 RN·Expo 앱입니다. 천천히 미는 동작, 짧게 밀었다 놓기, 읽기 버튼 위에서 시작한 드래그를 확인했습니다.</p>
+<h2>직접 눌러보기</h2>
+<p>아래는 같은 Expo 코드의 웹 실행 화면입니다. 카드 아래 화살표를 누르거나 카드를 좌우로 끌 수 있습니다.</p>
+<iframe class="live" title="카드 동작 직접 확인" src="http://127.0.0.1:8780/feed?tab=for-you&amp;revision=slow-drag-r2" loading="eager"></iframe>
+<a class="live-link" href="http://127.0.0.1:8780/feed?tab=for-you&amp;revision=slow-drag-r2" target="_blank" rel="noopener">실행 화면 크게 보기</a>
+<h2>다음과 이전, 카드가 움직이는 방식</h2>
+<div class="grid motion-grid">
+<figure><a href="slow-drag/native/slow-next-mid.png"><img src="slow-drag/native/slow-next-mid.png" alt="천천히 왼쪽으로 밀었을 때 손가락을 따라 움직이는 현재 카드" width="1080" height="2220"></a><figcaption>다음 · 느리게 밀어도 따라옴<br><small>현재 카드가 손가락 이동만큼 움직입니다.</small></figcaption></figure>
+<figure><a href="slow-drag/native/slow-previous-mid.png"><img src="slow-drag/native/slow-previous-mid.png" alt="짧고 느린 이전 드래그에서 현재 카드 위로 나타나는 이전 카드" width="1080" height="2220"></a><figcaption>이전 · 짧게 밀어도 반응<br><small>이전 카드가 가장자리에서 나타나고 현재 카드가 살짝 작아집니다.</small></figcaption></figure>
+</div>
+<p>실기기 원본 프레임입니다. <a href="slow-drag/native/card-01.png">조금 커진 카드의 대기 상태</a></p>
+<p>375×812 화면 기준 316×490에서 <strong>324×502</strong>로 확대했습니다. 좌우 여백은 25.5, 위아래 여백은 26으로 카드 주변 공간을 유지합니다.</p>
+<h2>동작 기준</h2>
+<ul><li>천천히 밀어도 이동 거리대로 반응. 시작할 때의 움직임도 빠뜨리지 않음.</li><li>이전 카드는 화면 가장자리부터 돌아오며 현재 카드 위를 덮음.</li><li>읽기 버튼 위에서도 드래그 가능. 그냥 누르면 기사로 이동.</li><li>짧게 끌면 복귀하고, 충분히 밀면 속도가 느려도 넘어감.</li><li>화살표, 10장 목록, 첫 장·마지막 장 제한과 방향별 모션 유지.</li><li>동작 줄이기 설정에서도 드래그 반응 유지. 회전·들림·확대는 생략.</li></ul>
+<details><summary>검증 자료와 기존 시안 비교</summary>
+<p>수정 전에는 이전으로 40px를 밀어도 현재 카드 위에 변화가 없었습니다. 수정 후에는 작은 움직임부터 복귀 카드가 보입니다. 제목·이미지·본문·읽기 버튼에서 시작하는 느린 드래그를 마우스와 터치로 검사했습니다.</p>
+<p><a href="slow-drag/native/interaction-audit.json">실기기 동작 기록</a> · <a href="slow-drag/native/apk-manifest.json">설치본 정보</a> · <a href="slow-drag/browser-results.json">브라우저 검사 결과</a> · <a href="slow-drag/baseline.json">수정 전 측정값</a> · <a href="slow-drag/after-measurements.json">수정 후 측정값</a></p>
+<p>고정 Figma 원본의 작은 카드 비율, 기울기, 그림자를 참고했습니다. 초기 중앙 배치와 아래쪽 화살표는 요청대로 유지했습니다. 정지 PNG 일치율을 실제 모션 점수로 표시하지 않습니다.</p>
+<p><a href="index-before-slow-drag.html">이전 버전 기록</a></p>
+</details>
+</main>
+</html>

@@ -1,0 +1,60 @@
+{
+  "screen": "topics-edit",
+  "before": [
+    {
+      "label": "비즈니스 표시",
+      "checked": true
+    },
+    {
+      "label": "엔터테인먼트 표시",
+      "checked": true
+    },
+    {
+      "label": "스포츠 표시",
+      "checked": false
+    },
+    {
+      "label": "과학 표시",
+      "checked": false
+    },
+    {
+      "label": "건강 표시",
+      "checked": false
+    },
+    {
+      "label": "요리 표시",
+      "checked": false
+    },
+    {
+      "label": "패션 표시",
+      "checked": false
+    },
+    {
+      "label": "과학 두 번째 표시",
+      "checked": false
+    },
+    {
+      "label": "법률 표시",
+      "checked": false
+    },
+    {
+      "label": "라이프 표시",
+      "checked": false
+    }
+  ],
+  "desired": [
+    "비즈니스 표시",
+    "엔터테인먼트 표시",
+    "스포츠 표시",
+    "과학 표시",
+    "건강 표시",
+    "과학 두 번째 표시"
+  ],
+  "changes": [
+    "스포츠 표시",
+    "과학 표시",
+    "건강 표시",
+    "과학 두 번째 표시"
+  ],
+  "restored": true
+}

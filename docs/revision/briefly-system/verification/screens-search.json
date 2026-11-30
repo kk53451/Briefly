@@ -1,0 +1,96 @@
+[
+  {
+    "screen": "search",
+    "theme": "light",
+    "errors": [],
+    "metrics": {
+      "width": 375,
+      "scrollWidth": 375,
+      "buttons": [
+        {
+          "name": "오늘",
+          "width": 89,
+          "height": 44
+        },
+        {
+          "name": "이슈",
+          "width": 89,
+          "height": 44
+        },
+        {
+          "name": "듣기",
+          "width": 89,
+          "height": 44
+        },
+        {
+          "name": "설정",
+          "width": 89,
+          "height": 44
+        },
+        {
+          "name": "자리 하나를 바꾸는 일",
+          "width": 343,
+          "height": 45
+        },
+        {
+          "name": "음악이 공간의 분위기가 될 때",
+          "width": 343,
+          "height": 45
+        },
+        {
+          "name": "도시의 빈 공간을 다시 읽기",
+          "width": 343,
+          "height": 45
+        }
+      ],
+      "text": "좌석\n여행\n부탁\n선택\n음악\n공간\n문화\n문화\n도시\n동네\n빈 공간\n읽기\n듣기\n회차\n오늘\n이번 회차에서 찾기\n13:07\n오늘\n이슈\n듣기\n설정\n이번 회차의 이슈\n자리 하나를 바꾸는 일\n음악이 공간의 분위기가 될 때\n도시의 빈 공간을 다시 읽기"
+    }
+  },
+  {
+    "screen": "search",
+    "theme": "dark",
+    "errors": [],
+    "metrics": {
+      "width": 375,
+      "scrollWidth": 375,
+      "buttons": [
+        {
+          "name": "오늘",
+          "width": 89,
+          "height": 44
+        },
+        {
+          "name": "이슈",
+          "width": 89,
+          "height": 44
+        },
+        {
+          "name": "듣기",
+          "width": 89,
+          "height": 44
+        },
+        {
+          "name": "설정",
+          "width": 89,
+          "height": 44
+        },
+        {
+          "name": "자리 하나를 바꾸는 일",
+          "width": 343,
+          "height": 45
+        },
+        {
+          "name": "음악이 공간의 분위기가 될 때",
+          "width": 343,
+          "height": 45
+        },
+        {
+          "name": "도시의 빈 공간을 다시 읽기",
+          "width": 343,
+          "height": 45
+        }
+      ],
+      "text": "좌석\n여행\n부탁\n선택\n음악\n공간\n문화\n문화\n도시\n동네\n빈 공간\n읽기\n듣기\n회차\n오늘\n이번 회차에서 찾기\n13:07\n오늘\n이슈\n듣기\n설정\n이번 회차의 이슈\n자리 하나를 바꾸는 일\n음악이 공간의 분위기가 될 때\n도시의 빈 공간을 다시 읽기"
+    }
+  }
+]

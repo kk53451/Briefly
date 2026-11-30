@@ -1,0 +1,29 @@
+{
+  "builtAt": "2026-10-30T20:55:34.849Z",
+  "apk": "C:/BrieflyReleaseEvidence/qa-findings-fixes-20261031/briefly-qa-findings-fixes-release.apk",
+  "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+  "bytes": 53382818,
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 1m 4s",
+  "sourceFingerprint": "46877cc7a797c97f44ae0480abb76906ee54f6c847423e079f5efef11eb17643",
+  "changed": [
+    "src/app/_layout.tsx",
+    "src/app/comments.tsx",
+    "src/app/index.tsx",
+    "src/app/notification-settings.tsx",
+    "src/app/onboarding.tsx",
+    "src/ui/ArticleScreen.tsx",
+    "src/ui/CommunityParts.tsx",
+    "src/ui/DesignAudioPlayer.tsx",
+    "src/ui/podcast.tsx"
+  ],
+  "sourceCopyVerifiedAfterBuild": true,
+  "filesVerified": 227,
+  "installed": {
+    "verifiedAt": "2026-10-30T20:56:14.588Z",
+    "sha256": "91eedf0630869a808d6fdb8b9480610c6865a7b1017674565ac520408cd3e73e",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "adbPort": 5038
+  }
+}

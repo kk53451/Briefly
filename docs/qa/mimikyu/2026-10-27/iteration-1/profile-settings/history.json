@@ -1,0 +1,20 @@
+[
+  {
+    "iteration": 1,
+    "overall_match": 94.8,
+    "bg_match": null,
+    "heatmap": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\profile-settings\\v1_diff_heatmap.png",
+    "overlay": "D:\\Github\\Briefly\\docs\\qa\\mimikyu\\2026-10-27\\iteration-1\\profile-settings\\v1_diff_overlay.png",
+    "regions": {
+      "top-left": 90.2,
+      "top-center": 95.6,
+      "top-right": 94.6,
+      "mid-left": 93.7,
+      "mid-center": 96.8,
+      "mid-right": 98.9,
+      "bot-left": 92.3,
+      "bot-center": 93.7,
+      "bot-right": 97.4
+    }
+  }
+]

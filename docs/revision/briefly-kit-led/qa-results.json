@@ -1,0 +1,216 @@
+{
+  "date": "2026-10-24",
+  "checks": [
+    {
+      "name": "UI semantic palette is achromatic",
+      "pass": true
+    },
+    {
+      "name": "Color source IDs exist",
+      "pass": true
+    },
+    {
+      "name": "Spacing source IDs exist",
+      "pass": true
+    },
+    {
+      "name": "Contrast pairs pass",
+      "pass": true
+    },
+    {
+      "name": "All mapped source screens exist",
+      "pass": true
+    },
+    {
+      "name": "15 actual icon references exist",
+      "pass": true
+    },
+    {
+      "name": "30 SVG assets",
+      "pass": true
+    },
+    {
+      "name": "SVG assets contain no font or remote dependency",
+      "pass": true
+    },
+    {
+      "name": "6 distinct symbol geometries",
+      "pass": true
+    },
+    {
+      "name": "No chromatic CSS literal",
+      "pass": true
+    },
+    {
+      "name": "No runtime remote URL dependencies",
+      "pass": true
+    },
+    {
+      "name": "Relative document and download links exist",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "contrast": [
+    {
+      "mode": "light",
+      "fg": "ink",
+      "bg": "canvas",
+      "ratio": 19.26,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "light",
+      "fg": "ink",
+      "bg": "surface",
+      "ratio": 21,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "light",
+      "fg": "secondary",
+      "bg": "canvas",
+      "ratio": 6.42,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "light",
+      "fg": "secondary",
+      "bg": "surface",
+      "ratio": 7,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "light",
+      "fg": "secondary",
+      "bg": "subtle",
+      "ratio": 4.96,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "light",
+      "fg": "onAction",
+      "bg": "action",
+      "ratio": 21,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "light",
+      "fg": "onChrome",
+      "bg": "chrome",
+      "ratio": 21,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "light",
+      "fg": "mutedChrome",
+      "bg": "chrome",
+      "ratio": 11.42,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "light",
+      "fg": "control",
+      "bg": "canvas",
+      "ratio": 6.42,
+      "min": 3,
+      "pass": true
+    },
+    {
+      "mode": "light",
+      "fg": "focus",
+      "bg": "surface",
+      "ratio": 21,
+      "min": 3,
+      "pass": true
+    },
+    {
+      "mode": "dark",
+      "fg": "ink",
+      "bg": "canvas",
+      "ratio": 17.93,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "dark",
+      "fg": "ink",
+      "bg": "surface",
+      "ratio": 15.13,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "dark",
+      "fg": "secondary",
+      "bg": "canvas",
+      "ratio": 9.75,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "dark",
+      "fg": "secondary",
+      "bg": "surface",
+      "ratio": 8.23,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "dark",
+      "fg": "secondary",
+      "bg": "subtle",
+      "ratio": 5.38,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "dark",
+      "fg": "onAction",
+      "bg": "action",
+      "ratio": 21,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "dark",
+      "fg": "onChrome",
+      "bg": "chrome",
+      "ratio": 21,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "dark",
+      "fg": "mutedChrome",
+      "bg": "chrome",
+      "ratio": 11.42,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "mode": "dark",
+      "fg": "control",
+      "bg": "canvas",
+      "ratio": 9.75,
+      "min": 3,
+      "pass": true
+    },
+    {
+      "mode": "dark",
+      "fg": "focus",
+      "bg": "surface",
+      "ratio": 15.13,
+      "min": 3,
+      "pass": true
+    }
+  ]
+}

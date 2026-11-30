@@ -1,0 +1,210 @@
+{
+  "measuredAt": "2026-10-27T05:25:23.258Z",
+  "note": "Browser viewport reduction simulates less available layout height; these are not native OS inset measurements.",
+  "results": [
+    {
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "card": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 502,
+        "bottom": 624
+      },
+      "image": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 178.484375,
+        "bottom": 404.484375
+      },
+      "controls": {
+        "x": 0,
+        "y": 650,
+        "width": 375,
+        "height": 64,
+        "bottom": 714
+      },
+      "nav": {
+        "x": 0,
+        "y": 722,
+        "width": 375,
+        "height": 56,
+        "bottom": 778
+      }
+    },
+    {
+      "viewport": {
+        "width": 375,
+        "height": 764
+      },
+      "card": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 454,
+        "bottom": 576
+      },
+      "image": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 178.484375,
+        "bottom": 404.484375
+      },
+      "controls": {
+        "x": 0,
+        "y": 602,
+        "width": 375,
+        "height": 64,
+        "bottom": 666
+      },
+      "nav": {
+        "x": 0,
+        "y": 674,
+        "width": 375,
+        "height": 56,
+        "bottom": 730
+      }
+    },
+    {
+      "viewport": {
+        "width": 375,
+        "height": 716
+      },
+      "card": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 406,
+        "bottom": 528
+      },
+      "image": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 178.484375,
+        "bottom": 404.484375
+      },
+      "controls": {
+        "x": 0,
+        "y": 554,
+        "width": 375,
+        "height": 64,
+        "bottom": 618
+      },
+      "nav": {
+        "x": 0,
+        "y": 626,
+        "width": 375,
+        "height": 56,
+        "bottom": 682
+      }
+    },
+    {
+      "viewport": {
+        "width": 375,
+        "height": 640
+      },
+      "card": {
+        "x": 25.5,
+        "y": 122,
+        "width": 324,
+        "height": 330,
+        "bottom": 452
+      },
+      "image": {
+        "x": 41.5,
+        "y": 226,
+        "width": 292,
+        "height": 178.484375,
+        "bottom": 404.484375
+      },
+      "controls": {
+        "x": 0,
+        "y": 478,
+        "width": 375,
+        "height": 64,
+        "bottom": 542
+      },
+      "nav": {
+        "x": 0,
+        "y": 550,
+        "width": 375,
+        "height": 56,
+        "bottom": 606
+      }
+    },
+    {
+      "viewport": {
+        "width": 414,
+        "height": 896
+      },
+      "card": {
+        "x": 28.140625,
+        "y": 135.5,
+        "width": 357.6875,
+        "height": 559,
+        "bottom": 694.5
+      },
+      "image": {
+        "x": 44.140625,
+        "y": 239.5,
+        "width": 325.6875,
+        "height": 199.078125,
+        "bottom": 438.578125
+      },
+      "controls": {
+        "x": 0,
+        "y": 734,
+        "width": 414,
+        "height": 64,
+        "bottom": 798
+      },
+      "nav": {
+        "x": 0,
+        "y": 806,
+        "width": 414,
+        "height": 56,
+        "bottom": 862
+      }
+    },
+    {
+      "viewport": {
+        "width": 414,
+        "height": 848
+      },
+      "card": {
+        "x": 28.140625,
+        "y": 122,
+        "width": 357.6875,
+        "height": 538,
+        "bottom": 660
+      },
+      "image": {
+        "x": 44.140625,
+        "y": 226,
+        "width": 325.6875,
+        "height": 199.078125,
+        "bottom": 425.078125
+      },
+      "controls": {
+        "x": 0,
+        "y": 686,
+        "width": 414,
+        "height": 64,
+        "bottom": 750
+      },
+      "nav": {
+        "x": 0,
+        "y": 758,
+        "width": 414,
+        "height": 56,
+        "bottom": 814
+      }
+    }
+  ]
+}

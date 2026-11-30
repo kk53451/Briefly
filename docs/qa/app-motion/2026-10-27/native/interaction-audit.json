@@ -1,0 +1,136 @@
+{
+  "checks": {
+    "switchChanged": true,
+    "switchRestored": true,
+    "categoryRecent": true,
+    "feedNext": true,
+    "feedPrevious": true,
+    "playlistMoved": true,
+    "playlistDeleted": true,
+    "playlistRestored": true,
+    "runtimeErrorsAbsent": true,
+    "videoTotalBelow20MB": true,
+    "fontMenuOpened": true,
+    "backdropDismissed": true,
+    "switchFivePointHitArea": true,
+    "recordedReopenSwitch": true,
+    "nativeMotionFramesInspected": true
+  },
+  "actions": [
+    {
+      "name": "reading-open",
+      "timeMs": 711
+    },
+    {
+      "name": "switch-off",
+      "timeMs": 1742
+    },
+    {
+      "name": "switch-restore",
+      "timeMs": 5271
+    },
+    {
+      "name": "reading-close",
+      "timeMs": 8535
+    },
+    {
+      "name": "category-recent",
+      "timeMs": 9540
+    },
+    {
+      "name": "category-hot",
+      "timeMs": 13855
+    },
+    {
+      "name": "feed-next",
+      "timeMs": 19339
+    },
+    {
+      "name": "feed-previous",
+      "timeMs": 24753
+    },
+    {
+      "name": "playlist-menu",
+      "timeMs": 611
+    },
+    {
+      "name": "playlist-move-down",
+      "timeMs": 4104
+    },
+    {
+      "name": "playlist-delete",
+      "timeMs": 8038
+    },
+    {
+      "name": "playlist-restore-menu",
+      "timeMs": 11593
+    },
+    {
+      "name": "playlist-restore",
+      "timeMs": 15221
+    }
+  ],
+  "videos": [
+    {
+      "file": "ui-motion-native.mp4",
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1080,
+          "height": 2220
+        }
+      ],
+      "format": {
+        "duration": "29.339756",
+        "size": "4118950"
+      },
+      "sha256": "5d353f27c0ec35a1fdc372a5ab532a55753e274e00b8a06ff11bc06ffb2d04da"
+    },
+    {
+      "file": "playlist-motion-native.mp4",
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1080,
+          "height": 2220
+        }
+      ],
+      "format": {
+        "duration": "18.788067",
+        "size": "1449675"
+      },
+      "sha256": "162053cf415e1e03269e4954006962e43dc111c9dc9ebf61eb4e42761be1ca84"
+    }
+  ],
+  "limitations": [
+    "OS reduce-motion preference not changed; live reduced-motion behavior not exercised on native."
+  ],
+  "osAnimationScales": {
+    "animator": "null",
+    "transition": "1.0"
+  },
+  "playlistBefore": [
+    "함께 들으면 좋은 이야기: 매카트니, 가사 속 인생 선택",
+    "자폐와 함께 걷는 캐서린 메이 선택",
+    "구토가 무서운 레이디호크 선택",
+    "첼시 울프, 일상의 트랜스젠더·자폐인 BMX 올림피언 선택",
+    "수전 테 카후랑기 킹의 잊힐 뻔한 예술 선택",
+    "9 – 사랑해, 자기야 선택"
+  ],
+  "finishedAt": "2026-10-27T06:15:34.282Z",
+  "restoredToFeed": true,
+  "motionEvidence": {
+    "switch": "switch-video-measurement.json shows intermediate thumb positions over multiple frames; color fades toward grey, so measured blue-only range is not full travel.",
+    "playlist": "playlist-moving.png shows rows between their original and destination positions while menu fades; settled order and delete/restore checked using XML.",
+    "frames": [
+      "switch-mid.png",
+      "playlist-moving.png",
+      "playlist-deleting.png"
+    ],
+    "frameTimingCaveat": "Raw screenrecord timestamps and local action timestamps differ by capture/input startup latency; screenshots are direct video extracts."
+  },
+  "harnessCorrection": "Earlier R2/R3 and first R4 switchChanged=false results used a generic text-or-description selector which hit the left Copy label, not the actual switch. They are harness failures, not evidence of a product switch defect. R2 thumb probe only tested x978 and stopped after success; it never independently tested x949. Final selector prioritizes exact content-desc. R1 font/backdrop/playlist modal failures were independently reproduced and real.",
+  "finalEvidenceAt": "2026-10-27T06:16:47.236Z"
+}

@@ -1,0 +1,27 @@
+
+Mimikyu Structural Verify — 21 text nodes, 3 matched, 2 mismatches, 18 unmatched
+
+  ⚠️  Title — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Top Headlines"
+  ⚠️  Older Voters Are Taking Over in the World's Wealthy Democracies — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Older Voters Are Taking Over i"
+  ⚠️  How the End of 'Curb Your Enthusiasm' Flipped the 'Seinfeld' Finale on Its Head — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "How the End of 'Curb Your Enth"
+  ⚠️  Swiss Women Win Landmark Climate Ruling at European Court of Human Rights — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Swiss Women Win Landmark Clima"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Home"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Feed"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Podcast"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Profile"
+  ❌ CNN ("CNN")
+      fontWeight: expected 500 / actual 400
+  ❌ 13:07 ("13:07")
+      fontWeight: expected 500 / actual 400
+  ⚠️  Elon Musk announces Tesla will unveil a ‘robotaxi’ on August 8 — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Elon Musk announces Tesla will"
+  ⚠️  Elon Musk has long had an affinity for self-driving vehicles, claiming they will be one of Tesla’s most important products. Despite big promise s,... — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Elon Musk has long had an affi"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+  ⚠️  Placeholder Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Explore"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Hot"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Business"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "World"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Sport"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Science"
+  ⚠️  Label — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Health"
+
+  nodes: 19/21 passed · checks: 15/17 passed · overlaps: 0

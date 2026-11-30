@@ -1,0 +1,24 @@
+{
+  "screen": "article-detail",
+  "route": "/article",
+  "actual": "article-detail.png",
+  "capturedAt": "2026-10-30T20:56:21.447Z",
+  "device": {
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.102:5556",
+    "adbPort": 5038,
+    "pixelWidth": 1080,
+    "pixelHeight": 2220,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0",
+    "sdk": "29"
+  },
+  "keyboardVisible": false,
+  "pngSha256": "4ee2673df940439acb0341f89259c8a5f86a0c483bd791ac404df63adcf724cf",
+  "raw": true,
+  "notes": [
+    "Post-fix native review; local fixtures; existing preferences retained; cold route entry; no server action."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "actual": "captures/2026-10-28-feed-auto-home-final/note9-auto-home.mp4",
+  "recordedAt": "2026-10-28T10:05:36.767Z",
+  "route": "/onboarding?step=building",
+  "durationSeconds": 5.166667,
+  "width": 720,
+  "height": 1480,
+  "bytes": 301071,
+  "sha256": "9f149de5cc926ef1c2fe9fde5c84e2a83d0ba4bdf79e79e6412d9f8f23ce23d2",
+  "apkSha256": "02ef8d7982c0e3ba120d1f1e724dfb4f6147fc4dad34d0b6f6a0e5a1f62be361",
+  "localRaw": "C:/BrieflyReleaseEvidence/feed-auto-home-20261028/note9-auto-home-final-raw.mp4",
+  "note": "Normal flow; no CTA. Loading1800ms, ready handoff720ms, ready hold900ms, then image-ready gated600ms crossfade into home."
+}

@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-10-28T10:38:58.414Z",
+  "dpr": 2.625,
+  "before": {
+    "nav": {
+      "x": 0,
+      "y": 1947,
+      "right": 1080,
+      "bottom": 2094,
+      "width": 1080,
+      "height": 147
+    },
+    "card": {
+      "x": 42,
+      "y": 1471,
+      "right": 1038,
+      "bottom": 1807,
+      "width": 996,
+      "height": 336
+    },
+    "cardToNavGapPx": 140,
+    "bottomSystemAreaPx": 126
+  },
+  "after": {
+    "nav": {
+      "x": 0,
+      "y": 1905,
+      "right": 1080,
+      "bottom": 2094,
+      "width": 1080,
+      "height": 189
+    },
+    "card": {
+      "x": 42,
+      "y": 1471,
+      "right": 1038,
+      "bottom": 1807,
+      "width": 996,
+      "height": 336
+    },
+    "cardToNavGapPx": 98,
+    "bottomSystemAreaPx": 126
+  },
+  "navHeightDp": {
+    "before": 56,
+    "after": 72
+  },
+  "gapDp": {
+    "before": 53.333333333333336,
+    "after": 37.333333333333336
+  },
+  "safeAreaUnchanged": true,
+  "cardGeometryUnchanged": true,
+  "notes": "Initial home position; fixed-height cards remain unchanged. On short screens scroll ends with8dp container padding."
+}

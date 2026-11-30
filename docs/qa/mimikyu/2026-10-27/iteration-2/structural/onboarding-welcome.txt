@@ -1,0 +1,10 @@
+
+Mimikyu Structural Verify — 5 text nodes, 0 matched, 0 mismatches, 5 unmatched
+
+  ⚠️  Button — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Get Started"
+  ⚠️  The world of information is at your fingertips. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The world of information is at"
+  ⚠️  Hundreds of magazines and leading newspapers. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Hundreds of magazines and lead"
+  ⚠️  Good morning! — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Good morning!"
+  ⚠️  Time — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "13:07"
+
+  nodes: 5/5 passed · checks: 0/0 passed · overlaps: 0

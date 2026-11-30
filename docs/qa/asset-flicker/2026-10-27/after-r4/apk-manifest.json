@@ -1,0 +1,28 @@
+{
+  "builtAt": "2026-10-27T11:03:52.427Z",
+  "apk": "C:\\BrieflyReleaseEvidence\\asset-flicker-20261027\\build-r4\\briefly-category-slide-release.apk",
+  "sha256": "25a96663cb1120fadafd3199f4978e3225f745a6538b50f6857dd4a8ec2d7d6e",
+  "bytes": 83872091,
+  "sourceFingerprint": "5d6fe7b0e660a0c33f66d7959a2f5d75cb38fb08f81c101d864149f3f8113a78",
+  "changed": [
+    "src/ui/Image.tsx",
+    "src/ui/ImageReady.tsx",
+    "src/ui/ScreenSwap.tsx",
+    "app.json"
+  ],
+  "buildCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a --max-workers=2 --console=plain",
+  "buildResult": "BUILD SUCCESSFUL in 1m 31s",
+  "sourceCopyVerifiedAfterBuild": true,
+  "installed": {
+    "verifiedAt": "2026-10-27T11:04:00.412Z",
+    "packagePath": "/data/app/com.briefly.preview-diesfWobuAwsTnV4TmuQUQ==/base.apk",
+    "sha256": "25a96663cb1120fadafd3199f4978e3225f745a6538b50f6857dd4a8ec2d7d6e",
+    "model": "SM-N960N",
+    "serial": "280858a469217ece",
+    "endpoint": "192.168.219.101:5556",
+    "adbPort": 5038,
+    "wmSize": "Physical size: 1440x2960\nOverride size: 1080x2220",
+    "density": "Physical density: 420",
+    "fontScale": "1.0"
+  }
+}

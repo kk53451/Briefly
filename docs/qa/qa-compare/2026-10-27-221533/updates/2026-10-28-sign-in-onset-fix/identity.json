@@ -1,0 +1,9 @@
+{
+  "at": "2026-10-28T13:23:29.153Z",
+  "model": "SM-N960N",
+  "serial": "280858a469217ece",
+  "endpoint": "192.168.219.101:5556",
+  "adbPort": 5038,
+  "sourceFilesMatched": 227,
+  "apkSha256": "e56928fc8e13684f343633f578ab2f577bf8ac071057c46e7d20ca1f743218c4"
+}

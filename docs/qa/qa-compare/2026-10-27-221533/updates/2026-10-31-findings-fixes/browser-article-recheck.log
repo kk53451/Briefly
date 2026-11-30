@@ -1,0 +1,14 @@
+
+> briefly-client@0.1.0 test:web
+> playwright test test/browser/article-design.spec.ts
+
+
+Running 3 tests using 1 worker
+
+(node:42504) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 test\browser\article-design.spec.ts:3:5 › 기사 저장은 새로고침 후 유지되고 같은 기사 댓글로 이동한다 (2.1s)
+  ok 2 test\browser\article-design.spec.ts:14:5 › 기사 오디오는 해당 기사 문맥을 유지하고 없는 음원을 재생하지 않는다 (1.3s)
+  ok 3 test\browser\article-design.spec.ts:31:5 › 선택한 팟캐스트의 제목·시간·저장·댓글이 같은 에피소드를 가리킨다 (1.2s)
+
+  3 passed (5.7s)

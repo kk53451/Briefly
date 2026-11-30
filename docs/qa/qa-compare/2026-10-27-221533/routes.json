@@ -1,0 +1,122 @@
+[
+  {
+    "screen": "article-detail",
+    "route": "/article"
+  },
+  {
+    "screen": "article-related-stories",
+    "route": "/article?related=1"
+  },
+  {
+    "screen": "feed-for-you",
+    "route": "/feed?tab=for-you"
+  },
+  {
+    "screen": "home-hot-grid",
+    "route": "/?view=grid"
+  },
+  {
+    "screen": "home-hot-featured",
+    "route": "/"
+  },
+  {
+    "screen": "home-recent-timeline",
+    "route": "/?view=recent"
+  },
+  {
+    "screen": "onboarding-welcome",
+    "route": "/welcome"
+  },
+  {
+    "screen": "home-world",
+    "route": "/?view=world"
+  },
+  {
+    "screen": "onboarding-interests",
+    "route": "/onboarding?step=interests"
+  },
+  {
+    "screen": "onboarding-publishers",
+    "route": "/onboarding?step=publishers"
+  },
+  {
+    "screen": "feed-following",
+    "route": "/feed?tab=following"
+  },
+  {
+    "screen": "onboarding-building-feed",
+    "route": "/onboarding?step=building&preview=true"
+  },
+  {
+    "screen": "reading-preferences-sheet",
+    "route": "/reading-settings"
+  },
+  {
+    "screen": "sign-in",
+    "route": "/sign-in"
+  },
+  {
+    "screen": "topics-edit",
+    "route": "/topics"
+  },
+  {
+    "screen": "search-trending",
+    "route": "/search"
+  },
+  {
+    "screen": "home-sports",
+    "route": "/?view=sports"
+  },
+  {
+    "screen": "notifications-empty",
+    "route": "/notifications"
+  },
+  {
+    "screen": "notification-preferences",
+    "route": "/notification-settings"
+  },
+  {
+    "screen": "article-audio-player",
+    "route": "/article-player"
+  },
+  {
+    "screen": "comments-reply-keyboard",
+    "route": "/comments?issue=chatgpt&reply=sample-1"
+  },
+  {
+    "screen": "comments-thread",
+    "route": "/comments?issue=chatgpt"
+  },
+  {
+    "screen": "podcast-episodes",
+    "route": "/episodes?show=curiosity"
+  },
+  {
+    "screen": "podcast-home",
+    "route": "/podcasts"
+  },
+  {
+    "screen": "podcast-player",
+    "route": "/podcast-player"
+  },
+  {
+    "screen": "podcast-home-mini-player-bottom",
+    "route": "/podcasts?mini=1"
+  },
+  {
+    "screen": "playlist-player",
+    "route": "/playlist"
+  },
+  {
+    "screen": "podcast-discover",
+    "route": "/shows"
+  },
+  {
+    "screen": "profile-settings",
+    "route": "/settings"
+  },
+  {
+    "screen": "podcast-show-detail",
+    "route": "/show?id=loudest"
+  }
+]

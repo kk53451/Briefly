@@ -1,0 +1,578 @@
+
+WINDOW MANAGER LAST ANR (dumpsys window lastanr)
+  <no ANR has occurred since boot>
+
+WINDOW MANAGER POLICY STATE (dumpsys window policy)
+    mSafeMode=false mSystemReady=true mSystemBooted=true
+    mCameraLensCoverState=CAMERA_LENS_COVER_ABSENT
+    mWakeGestureEnabledSetting=true
+    mUiMode=UI_MODE_TYPE_NORMALmEnableCarDockHomeCapture=true
+    mLidKeyboardAccessibility=0 mLidNavigationAccessibility=0 getLidBehavior=LID_BEHAVIOR_NONE
+    mLongPressOnBackBehavior=LONG_PRESS_BACK_NOTHING
+    mLongPressOnHomeBehavior=LONG_PRESS_HOME_ASSIST
+    mDoubleTapOnHomeBehavior=DOUBLE_TAP_HOME_NOTHING
+    mShortPressOnPowerBehavior=SHORT_PRESS_POWER_GO_TO_SLEEP
+    mLongPressOnPowerBehavior=LONG_PRESS_POWER_GLOBAL_ACTIONS
+    mVeryLongPressOnPowerBehavior=VERY_LONG_PRESS_POWER_NOTHING
+    mDoublePressOnPowerBehavior=103
+    mTriplePressOnPowerBehavior=102
+    mShortPressOnSleepBehavior=SHORT_PRESS_SLEEP_GO_TO_SLEEP
+    mShortPressOnWindowBehavior=SHORT_PRESS_WINDOW_PICTURE_IN_PICTURE
+    mAllowStartActivityForLongPressOnPowerDuringSetup=false
+    mHasSoftInput=true mHapticTextHandleEnabled=true
+    mDismissImeOnBackKeyPressed=false mIncallPowerBehavior=sleep
+    mIncallBackBehavior=<nothing> mEndcallBehavior=sleep
+    mDisplayHomeButtonHandlers=mDisplayId = -1, mHomePressed = false
+mDisplayId = 0, mHomePressed = false
+    mKeyguardOccluded=false mKeyguardOccludedChanged=false mPendingKeyguardOccluded=false
+    mAllowLockscreenWhenOnDisplays=false mLockScreenTimeout=600000 mLockScreenTimerActive=false
+    mAodShowing=false
+    mKeyMapping.size=0
+    WakeGestureListener
+      mTriggerRequested=false
+      mSensor=null
+    KeyguardServiceDelegate
+      showing=false
+      showingAndNotOccluded=true
+      inputRestricted=false
+      occluded=false
+      secure=false
+      dreaming=false
+      systemIsReady=true
+      deviceHasKeyguard=true
+      enabled=true
+      offReason=OFF_BECAUSE_OF_USER
+      currentUser=0
+      bootCompleted=true
+      screenState=SCREEN_STATE_ON
+      interactiveState=INTERACTIVE_STATE_AWAKE
+      KeyguardStateMonitor
+        mIsShowing=false
+        mSimSecure=false
+        mInputRestricted=false
+        mTrusted=false
+        mCurrentUserId=0
+    Looper state:
+      Looper (android.ui, tid 24) {a1f8383}
+        (Total messages: 0, polling=true, quitting=false)
+
+    --- PhoneWindowPolicyExtension ---
+    mTopActivityWindow=Window{a2c7895 u0 com.briefly.preview/com.briefly.preview.MainActivity}
+    PowerKeyTriggered=false PowerKeyConsumed=false
+    VolumeDownKeyTriggered=false VolumeDownKeyConsumed=false
+    VolumeUpKeyTriggered=false VolumeUpKeyConsumed=false
+    HomeKeyTriggered=false HomeKeyConsumed=false
+    BackKeyTriggered=false BackKeyConsumed=false
+    RecentKeyTriggered=false RecentKeyConsumed=false
+    mBaseDisplayHeight=2220 mBaseDisplayWidth=1080
+    mInitialDisplayHeight=2960 mInitialDisplayWidth=1440
+    mBixbyComponent=ComponentInfo{com.samsung.android.bixby.agent/com.samsung.android.bixby.WinkService}
+    mIsDirectAccessEnabled=false
+    mIsInteractionControlTurnedOn=false mIsInteractionControlEnabled=false mIsPowerKeyBlocked=true mIsVolumeKeyBlocked=true
+    mDoubleTapLaunchBehavior=3
+    mIsSafetyAssuranceEnabled=false
+    mSafetyAssurancePowerNumber=-1    mLcdCurtainEnabled=false
+     mIsAvailableOneTouchReport=false
+    mSafeModeReason=null
+    mIsHapticsDisabled=false mIsAssistHapticDisabled=false
+    mIsSupportDoubleTapToWakeUp=false mIsDoubleTapToWakeUp=true
+    mPenState=1 mPenType=0
+    isOneHandOpEnabled=false mOneHandOpTriggeredType=0 mEnableDoubleTapHomeOneHandOp=true
+    mOneHandOpController=null mOneHandOpHandler=null
+    mWakingUpReason=6
+    mCarModeEnabled=false mCarModeBarHorizontalPosition=0 mCarModeBlockingSystemKey=false
+    mEmergencyModeEnabled=false
+
+    mVrImmersiveMode=false
+
+WINDOW MANAGER ANIMATOR STATE (dumpsys window animator)
+    DisplayContentsAnimator #0:
+      Window #0: WindowStateAnimator{818fea0 com.android.systemui.infinity.InfinityWallpaperPurple}
+      Window #1: WindowStateAnimator{7e40607 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity}
+      Window #2: WindowStateAnimator{f330f20 }
+      Window #3: WindowStateAnimator{f07540f com.briefly.preview/com.briefly.preview.MainActivity}
+      Window #4: WindowStateAnimator{812256e DockedStackDivider}
+      Window #5: WindowStateAnimator{47a64e9 AssistPreviewPanel}
+      Window #6: WindowStateAnimator{2f8bfb3 StatusBar}
+      Window #7: WindowStateAnimator{c2346ed com.samsung.android.app.cocktailbarservice/com.samsung.android.app.cocktailbarservice.CocktailBarService}
+      Window #8: WindowStateAnimator{fc33104 Bouncer}
+      Window #9: WindowStateAnimator{65ca917 NavigationBar0}
+      Window #10: WindowStateAnimator{1dd7996 InputMethod}
+
+
+    mBulkUpdateParams=0x4 ORIENTATION_CHANGE_COMPLETE
+
+WINDOW MANAGER SESSIONS (dumpsys window sessions)
+  Session Session{a94067 1745:u0a10150}:
+    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@94f7dd6
+    mPackageName=com.sec.android.app.launcher
+  Session Session{ed579a 1384:u0a10054}:
+    mNumWindow=5 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@8b3f857
+    mPackageName=com.android.systemui
+  Session Session{100ebe9 1775:u0a10054}:
+    mNumWindow=1 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@4956f44
+    mPackageName=com.android.systemui
+  Session Session{2c4bbe0 5678:u0a10063}:
+    mNumWindow=1 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@b1da162
+    mPackageName=com.samsung.android.app.cocktailbarservice
+  Session Session{551d002 3341:u0a10198}:
+    mNumWindow=1 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@a1c3bb0
+    mPackageName=com.samsung.android.honeyboard
+  Session Session{b154283 24492:u0a10213}:
+    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@7d9597f
+    mPackageName=com.samsung.android.app.spage
+  Session Session{f436d50 1041:1000}:
+    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@b1dfaba
+    mPackageName=com.briefly.preview
+  Session Session{fa7159e 12810:u0a10260}:
+    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces=[] mAlertWindowSurfaces=[] mClientDead=false mSurfaceSession=android.view.SurfaceSession@4558c9c
+    mPackageName=com.briefly.preview
+
+WINDOW MANAGER DISPLAY CONTENTS (dumpsys window displays)
+  Display: mDisplayId=0
+    init=1440x2960 560dpi base=1080x2220 420dpi cur=1080x2220 app=1080x2094 rng=1080x1017-2094x2031
+    deferred=false mLayoutNeeded=false mTouchExcludeRegion=SkRegion((0,0,1080,2220))
+
+    initCutout=null
+    baseCutout=null
+
+  mLayoutSeq=17834
+  mDeferredRotationPauseCount=0
+  mCurrentFocus=Window{a2c7895 u0 com.briefly.preview/com.briefly.preview.MainActivity}
+  mFocusedApp=AppWindowToken{b3e68ed token=Token{fad9b04 ActivityRecord{7267b17 u0 com.briefly.preview/.MainActivity t901}}}
+  mLastStatusBarVisibility=0x9718
+
+  displayId=0
+  mWallpaperTarget=null
+  mLastWallpaperX=-1.0 mLastWallpaperY=-1.0
+
+mSystemGestureExclusion=<no lstnrs>
+
+  Application tokens in top down Z order:
+    mStackId=251
+    mDeferRemoval=false
+    mBounds=[0,0][1080,2220]
+      taskId=901
+        mBounds=[0,0][1080,2220]
+        mdr=false
+        appTokens=[AppWindowToken{b3e68ed token=Token{fad9b04 ActivityRecord{7267b17 u0 com.briefly.preview/.MainActivity t901}}}]
+        mDisplayedBounds=[0,0][0,0]
+          Activity #0 AppWindowToken{b3e68ed token=Token{fad9b04 ActivityRecord{7267b17 u0 com.briefly.preview/.MainActivity t901}}}
+            windows=[Window{a2c7895 u0 com.briefly.preview/com.briefly.preview.MainActivity}]
+            windowType=2 hidden=false hasVisible=true
+            app=true mVoiceInteraction=false
+            component=com.briefly.preview/.MainActivity
+            task={taskId=901 appTokens=[AppWindowToken{b3e68ed token=Token{fad9b04 ActivityRecord{7267b17 u0 com.briefly.preview/.MainActivity t901}}}] mdr=false}
+             mFillsParent=true mOrientation=-1
+            hiddenRequested=false mClientHidden=false reportedDrawn=true reportedVisible=true
+            mNumInterestingWindows=1 mNumDrawnWindows=1 inPendingTransaction=false allDrawn=true lastAllDrawn=true)
+            startingData=null removed=false firstWindowDrawn=true mIsExiting=false
+    mStackId=0
+    mDeferRemoval=false
+    mBounds=[0,0][1080,2220]
+      taskId=650
+        mBounds=[0,0][1080,2220]
+        mdr=false
+        appTokens=[AppWindowToken{24bf0da token=Token{40fca85 ActivityRecord{5b7a3fc u0 com.sec.android.app.launcher/.activities.LauncherActivity t650}}}]
+        mDisplayedBounds=[0,0][0,0]
+          Activity #0 AppWindowToken{24bf0da token=Token{40fca85 ActivityRecord{5b7a3fc u0 com.sec.android.app.launcher/.activities.LauncherActivity t650}}}
+            windows=[Window{de2e780 u0 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity}]
+            windowType=2 hidden=true hasVisible=true
+            app=true mVoiceInteraction=false
+            component=com.sec.android.app.launcher/com.android.launcher3.Launcher
+            task={taskId=650 appTokens=[AppWindowToken{24bf0da token=Token{40fca85 ActivityRecord{5b7a3fc u0 com.sec.android.app.launcher/.activities.LauncherActivity t650}}}] mdr=false}
+             mFillsParent=true mOrientation=5
+            hiddenRequested=true mClientHidden=true reportedDrawn=false reportedVisible=false
+            mAppStopped=true
+            mNumInterestingWindows=1 mNumDrawnWindows=1 inPendingTransaction=false allDrawn=true lastAllDrawn=true)
+            startingData=null removed=false firstWindowDrawn=true mIsExiting=false
+
+
+  homeStack=Stack=0
+
+  DockedStackDividerController
+    mLastVisibility=false
+    mMinimizedDock=false
+    mAdjustedForIme=false
+    mAdjustedForDivider=false
+
+  PinnedStackController
+    defaultBounds=[533,1768][1038,2052]
+    mDefaultMinSize=284
+    mDefaultStackGravity=85
+    mDefaultAspectRatio=1.777778
+    movementBounds=[42,105][1038,2052]
+    mIsImeShowing=false
+    mImeHeight=0
+    mIsShelfShowing=false
+    mShelfHeight=240
+    mReentrySnapFraction=-1.0
+    mIsMinimized=false
+    mAspectRatio=1.777778
+    mMinAspectRatio=0.41841003
+    mMaxAspectRatio=2.39
+    mActions=[]
+    mDisplayInfo=DisplayInfo{"기본으로 제공되는 화면, displayId 0", uniqueId "local:0", app 1080 x 2094, real 1080 x 2220, largest app 2094 x 2031, smallest app 1080 x 1017, mode 1, defaultMode 1, modes [{id=1, width=1440, height=2960, fps=60.000004}, {id=2, width=1080, height=2220, fps=60.000004}, {id=3, width=720, height=1480, fps=60.000004}], colorMode 0, supportedColorModes [0], hdrCapabilities android.view.Display$HdrCapabilities@78444ca8, rotation 0, density 420 (391.8855 x 388.8825) dpi, layerStack 0, appVsyncOff 0, presDeadline 17666666, type BUILT_IN, address {port=0}, state ON, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, removeMode 0}
+
+  DisplayFrames w=1080 h=2220 r=0
+    mStable=[0,63][1080,2094]
+    mStableFullscreen=[0,0][1080,2094]
+    mDock=[0,63][1080,2094]
+    mCurrent=[0,63][1080,2094]
+    mSystem=[0,0][1080,2220]
+    mContent=[0,63][1080,2094]
+    mVoiceContent=[0,63][1080,2094]
+    mOverscan=[0,0][1080,2220]
+    mRestrictedOverscan=[0,0][1080,2094]
+    mRestricted=[0,0][1080,2094]
+    mUnrestricted=[0,0][1080,2220]
+    mDisplayInfoOverscan=[0,0][0,0]
+    mRotatedDisplayInfoOverscan=[0,0][0,0]
+    mDisplayCutout=WmDisplayCutout{DisplayCutout{insets=Rect(0, 0 - 0, 0) boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}, mFrameSize=null}
+
+  DisplayPolicy    mCarDockEnablesAccelerometer=true mDeskDockEnablesAccelerometer=true
+    mDockMode=EXTRA_DOCK_STATE_UNDOCKED mLidState=LID_ABSENT
+    mAwake=true mScreenOnEarly=true mScreenOnFully=true
+    mKeyguardDrawComplete=true mWindowManagerDrawComplete=true
+    mHdmiPlugged=false
+    mLastSystemUiFlags=0x9718 mResettingSystemUiFlags=0x0 mForceClearedSystemUiFlags=0x0
+    mShowingDream=false mDreamingLockscreen=false mDreamingSleepToken=null
+    mStatusBar=Window{f2514f u0 StatusBar} isStatusBarKeyguard=false
+    mNavigationBar=Window{2c2cc6d u0 NavigationBar0}
+    mNavBarOpacityMode=99
+    mNavigationBarCanMove=true
+    mNavigationBarPosition=4
+    mCarModeSize=189
+    mNavigationBarHeightForRotationDefault=[126, 126, 126, 126]
+    mCurrentUserResources
+     .mUserId=0
+     .getAssets().getApkPaths()=[/system/framework/framework-res.apk, /vendor/overlay/GmsConfigOverlay.apk, /vendor/overlay/GmsGsaConfigOverlay.apk, /vendor/overlay/GoogleExtServicesConfigOverlay.apk, /vendor/overlay/GooglePermissionControllerFrameworkOverlay.apk, /vendor/overlay/framework-res__auto_generated_rro_vendor.apk, /system/framework/framework-res.apk, /vendor/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk]
+     .getDimensionPixelSize(R.dimen.navigation_bar_height)=126
+    mFocusedWindow=Window{a2c7895 u0 com.briefly.preview/com.briefly.preview.MainActivity}
+    mFocusedApp=Token{fad9b04 ActivityRecord{7267b17 u0 com.briefly.preview/.MainActivity t901}}
+    mTspInputMethod=Window{41b1c7c u0 InputMethod}
+    mTopFullscreenOpaqueWindowState=Window{a2c7895 u0 com.briefly.preview/com.briefly.preview.MainActivity}
+    mTopFullscreenOpaqueOrDimmingWindowState=Window{a2c7895 u0 com.briefly.preview/com.briefly.preview.MainActivity}
+    mTopIsFullscreen=false    mForceStatusBar=false mForceStatusBarFromKeyguard=false
+ mForceShowSystemBarsFromExternal=false
+    mAllowLockscreenWhenOn=false
+    BarController.StatusBar
+      mState=WINDOW_STATE_SHOWING
+      mTransientBar=TRANSIENT_BAR_NONE
+      mContentFrame=Rect(0, 0 - 1080, 63)
+    BarController.NavigationBar
+      mState=WINDOW_STATE_SHOWING
+      mTransientBar=TRANSIENT_BAR_NONE
+      mContentFrame=Rect(0, 2094 - 1080, 2220)
+
+    DisplayPolicyExtension
+      CoverPolicyController
+        mIsSupportCover=true
+        mLastCoverAppCovered=false
+
+    Looper state:
+      Looper (android.ui, tid 24) {a1f8383}
+        (Total messages: 0, polling=true, quitting=false)
+
+  DisplayRotation
+    mCurrentAppOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+    mLandscapeRotation=ROTATION_90 mSeascapeRotation=ROTATION_270
+    mPortraitRotation=ROTATION_0 mUpsideDownRotation=ROTATION_180
+    mSupportAutoRotation=true
+    WindowOrientationListener
+      mEnabled=true
+      mCurrentRotation=ROTATION_0
+      mSemContextManager=android.hardware.scontext.SContextManager@4049d6b
+      OrientationSensorJudge
+        mDesiredRotation=-1
+        mProposedRotation=-1
+        mTouching=false
+        mTouchEndedTimestampNanos=605178795300025
+
+    mCarDockRotation=-1 mDeskDockRotation=-1
+    mUserRotationMode=USER_ROTATION_FREE mUserRotation=ROTATION_0 mAllowAllRotations=false
+    mDemoHdmiRotation=ROTATION_90 mDemoHdmiRotationLock=false mUndockedHdmiRotation=-1
+    mLidOpenRotation=-1
+    mFixedToUserRotation=false
+
+  InputConsumers:
+    name=recents_animation_input_consumer pid=1745 user=UserHandle{0}
+    name=pip_input_consumer pid=1384 user=UserHandle{0}
+
+  WindowInsetsStateController
+    InsetsState
+      InsetsSource type=TYPE_UNKNOWN_10 frame=[0,0][0,0] visible=false
+      InsetsSource type=TYPE_BOTTOM_TAPPABLE_ELEMENT frame=[0,2094][1080,2220] visible=true
+      InsetsSource type=TYPE_TOP_TAPPABLE_ELEMENT frame=[0,0][1080,63] visible=true
+      InsetsSource type=TYPE_RIGHT_GESTURES frame=[1080,0][1080,2220] visible=true
+      InsetsSource type=TYPE_LEFT_GESTURES frame=[0,0][0,2220] visible=true
+      InsetsSource type=TYPE_BOTTOM_GESTURES frame=[0,2094][1080,2220] visible=true
+      InsetsSource type=TYPE_TOP_GESTURES frame=[0,0][1080,63] visible=true
+      InsetsSource type=TYPE_SIDE_BAR_1 frame=[0,2094][1080,2220] visible=true
+      InsetsSource type=TYPE_TOP_BAR frame=[0,0][1080,63] visible=true
+    Control map:
+
+  mTouchExcludeRegion=SkRegion((0,0,1080,2220))
+
+
+WINDOW MANAGER TOKENS (dumpsys window tokens)
+  All tokens:
+  Display #0
+  WindowToken{fc806e4 android.os.BinderProxy@f22476}
+  WindowToken{3425b55 android.os.BinderProxy@5e9b60c}
+  WindowToken{facd668 android.os.BinderProxy@25ddf5a}
+  WindowToken{d4f9a4c android.os.Binder@268dc20}
+  AppWindowToken{b3e68ed token=Token{fad9b04 ActivityRecord{7267b17 u0 com.briefly.preview/.MainActivity t901}}}
+  AppWindowToken{24bf0da token=Token{40fca85 ActivityRecord{5b7a3fc u0 com.sec.android.app.launcher/.activities.LauncherActivity t650}}}
+  WallpaperWindowToken{b220ec3 token=android.os.Binder@95f7a72}
+  WindowToken{e485297 android.os.BinderProxy@b457e31}
+  WindowToken{6acb36b android.os.BinderProxy@9a0a8ba}
+  WindowToken{cc3fae android.os.BinderProxy@fcbd9b0}
+
+WINDOW MANAGER WINDOWS (dumpsys window windows)
+  Window #0 Window{41b1c7c u0 InputMethod}:
+    mDisplayId=0 stackId=0 mSession=Session{551d002 3341:u0a10198} mClient=android.os.BinderProxy@bebb76f
+    mOwnerUid=10198 mShowToOwnerOnly=true package=com.samsung.android.honeyboard appop=SYSTEM_INTERNAL_WINDOW
+    mAttrs={(0,0)(fillxwrap) gr=BOTTOM CENTER_VERTICAL sim={adjust=pan} ty=INPUT_METHOD fmt=TRANSPARENT wanim=0x7f13012f
+      fl=81800108
+      vsysui=10 dimDuration=150 naviIconColor=0}
+    Requested w=1080 h=2157 mLayoutSeq=17596
+    mIsImWindow=true mIsWallpaper=false mIsFloatingLayer=true mWallpaperVisible=false
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    WindowStateAnimator{1dd7996 InputMethod}:
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mIsPortraitSystemWindow=false
+    mIsHiddenByAodPolicy=false
+    mPendingPolicyVisibility=false
+    mIsTspNoteMode=false
+    mHiddenWhileProfileLockedState=false
+  Window #1 Window{2c2cc6d u0 NavigationBar0}:
+    mDisplayId=0 stackId=0 mSession=Session{ed579a 1384:u0a10054} mClient=android.os.BinderProxy@3efd916
+    mOwnerUid=10054 mShowToOwnerOnly=false package=com.android.systemui appop=SYSTEM_INTERNAL_WINDOW
+    mAttrs={(0,0)(fillxfill) sim={adjust=pan} ty=NAVIGATION_BAR fmt=TRANSLUCENT
+      fl=21840068
+      pfl=1000000 naviIconColor=0}
+    Requested w=1080 h=126 mLayoutSeq=17834
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    WindowStateAnimator{65ca917 NavigationBar0}:
+       mAnimationIsEntrance=true      Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0) 1080 x 126 transform=(1.0, 0.0, 1.0, 0.0)
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=true
+    isVisible=true
+    mIsPortraitSystemWindow=false
+    mIsHiddenByAodPolicy=false
+    mPendingPolicyVisibility=false
+    mIsTspNoteMode=false
+    mHiddenWhileProfileLockedState=false
+  Window #2 Window{5f52ec8 u0 Bouncer}:
+    mDisplayId=0 stackId=0 mSession=Session{ed579a 1384:u0a10054} mClient=android.os.BinderProxy@9a0a8ba
+    mOwnerUid=10054 mShowToOwnerOnly=false package=com.android.systemui appop=SYSTEM_INTERNAL_WINDOW
+    mAttrs={(0,0)(fillx0) gr=TOP CENTER_VERTICAL sim={adjust=resize} layoutInDisplayCutoutMode=always ty=KEYGUARD_DIALOG fmt=TRANSLUCENT if=DISABLE_USER_ACTIVITY
+      fl=85000548
+      vsysui=500 dimAmount=0.0 naviIconColor=0
+      sfl=40000}
+    Requested w=1080 h=0 mLayoutSeq=17834
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    WindowStateAnimator{fc33104 Bouncer}:
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mOrientationChanging=false configOrientationChanging=true mAppFreezing=false mReportOrientationChanged=true
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mIsPortraitSystemWindow=false
+    mIsHiddenByAodPolicy=false
+    mPendingPolicyVisibility=false
+    mIsTspNoteMode=false
+    mHiddenWhileProfileLockedState=false
+  Window #3 Window{31a57d1 u0 com.samsung.android.app.cocktailbarservice/com.samsung.android.app.cocktailbarservice.CocktailBarService}:
+    mDisplayId=0 stackId=0 mSession=Session{2c4bbe0 5678:u0a10063} mClient=android.os.BinderProxy@5e9b60c
+    mOwnerUid=10063 mShowToOwnerOnly=false package=com.samsung.android.app.cocktailbarservice appop=SYSTEM_INTERNAL_WINDOW
+    mAttrs={(0,398)(67x342) gr=TOP RIGHT CENTER sim={adjust=nothing} layoutInDisplayCutoutMode=always ty=EDGE_OVERLAY fmt=TRANSPARENT sysuil=true
+      fl=81800548
+      pfl=50
+      vsysui=600 dimAmount=0.0 dimDuration=0 naviIconColor=0}
+    Requested w=67 h=342 mLayoutSeq=17834
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    WindowStateAnimator{c2346ed com.samsung.android.app.cocktailbarservice/com.samsung.android.app.cocktailbarservice.CocktailBarService}:
+       mAnimationIsEntrance=true      Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0) 67 x 342 transform=(1.0, 0.0, 1.0, 0.0)
+    mLastFreezeDuration=+115ms
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=true
+    isVisible=true
+    mIsPortraitSystemWindow=false
+    mIsHiddenByAodPolicy=false
+    mPendingPolicyVisibility=false
+    mIsTspNoteMode=false
+    mHiddenWhileProfileLockedState=false
+  Window #4 Window{f2514f u0 StatusBar}:
+    mDisplayId=0 stackId=0 mSession=Session{ed579a 1384:u0a10054} mClient=android.os.BinderProxy@43f8029
+    mOwnerUid=10054 mShowToOwnerOnly=false package=com.android.systemui appop=SYSTEM_INTERNAL_WINDOW
+    mAttrs={(0,0)(fillx63) gr=TOP CENTER_VERTICAL sim={adjust=resize} layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
+      fl=81840048
+      pfl=1000000 naviIconColor=0
+      sfl=40000}
+    Requested w=1080 h=63 mLayoutSeq=17834
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    WindowStateAnimator{2f8bfb3 StatusBar}:
+      Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0) 1080 x 63 transform=(1.0, 0.0, 1.0, 0.0)
+    mLastFreezeDuration=+1h17m12s582ms
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    mDrawLock=WakeLock{5c45970 held=false, refCount=65}
+    isOnScreen=true
+    isVisible=true
+    mIsPortraitSystemWindow=false
+    mIsHiddenByAodPolicy=false
+    mPendingPolicyVisibility=false
+    mIsTspNoteMode=false
+    mHiddenWhileProfileLockedState=false
+  Window #5 Window{29c974d u0 AssistPreviewPanel}:
+    mDisplayId=0 stackId=0 mSession=Session{ed579a 1384:u0a10054} mClient=android.os.BinderProxy@779aa77
+    mOwnerUid=10054 mShowToOwnerOnly=true package=com.android.systemui appop=SYSTEM_INTERNAL_WINDOW
+    mAttrs={(0,0)(fillx656) gr=BOTTOM START CENTER sim={state=unchanged adjust=nothing} ty=VOICE_INTERACTION_STARTING fmt=TRANSLUCENT
+      fl=1000118
+      vsysui=700 naviIconColor=0}
+    Requested w=0 h=0 mLayoutSeq=11612
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    WindowStateAnimator{47a64e9 AssistPreviewPanel}:
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mIsPortraitSystemWindow=false
+    mIsHiddenByAodPolicy=false
+    mPendingPolicyVisibility=false
+    mIsTspNoteMode=false
+    mHiddenWhileProfileLockedState=false
+  Window #6 Window{25b2a81 u0 DockedStackDivider}:
+    mDisplayId=0 stackId=0 mSession=Session{ed579a 1384:u0a10054} mClient=android.os.BinderProxy@5a1b58b
+    mOwnerUid=10054 mShowToOwnerOnly=false package=com.android.systemui appop=SYSTEM_INTERNAL_WINDOW
+    mAttrs={(0,0)(fillx131) sim={adjust=pan} layoutInDisplayCutoutMode=always ty=DOCK_DIVIDER fmt=TRANSLUCENT
+      fl=21840028
+      pfl=40
+      vsysui=700 naviIconColor=0}
+    Requested w=1080 h=131 mLayoutSeq=17834
+    mPolicyVisibility=false mLegacyPolicyVisibilityAfterAnim=false mAppOpVisibility=true parentHidden=false mPermanentlyHidden=false mHiddenWhileSuspended=false mForceHideNonSystemOverlayWindow=false
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    WindowStateAnimator{812256e DockedStackDivider}:
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mIsPortraitSystemWindow=false
+    mIsHiddenByAodPolicy=false
+    mPendingPolicyVisibility=false
+    mIsTspNoteMode=false
+    mHiddenWhileProfileLockedState=false
+  Window #7 Window{a2c7895 u0 com.briefly.preview/com.briefly.preview.MainActivity}:
+    mDisplayId=0 stackId=251 mSession=Session{fa7159e 12810:u0a10260} mClient=android.os.BinderProxy@c61004c
+    mOwnerUid=10260 mShowToOwnerOnly=true package=com.briefly.preview appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={adjust=resize forwardNavigation} layoutInDisplayCutoutMode=always ty=BASE_APPLICATION wanim=0x1030305
+      fl=81810100
+      pfl=20000
+      vsysui=1710 naviIconColor=0}
+    Requested w=1080 h=2220 mLayoutSeq=17834
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    WindowStateAnimator{f07540f com.briefly.preview/com.briefly.preview.MainActivity}:
+      Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0) 1080 x 2220 transform=(1.0, 0.0, 1.0, 0.0)
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=true
+    isVisible=true
+    mIsPortraitSystemWindow=false
+    mIsHiddenByAodPolicy=false
+    mPendingPolicyVisibility=false
+    mIsTspNoteMode=false
+    mHiddenWhileProfileLockedState=false
+  Window #8 Window{3db627e u0 com.samsung.android.app.spage}:
+    mDisplayId=0 stackId=0 mSession=Session{b154283 24492:u0a10213} mClient=android.os.BinderProxy@67d2c39
+    mOwnerUid=10213 mShowToOwnerOnly=true package=com.samsung.android.app.spage appop=NONE
+    mAttrs={(0,0)(0xfill) sim={adjust=pan} ty=APPLICATION_PANEL fmt=RGBA_8888
+      fl=1000018
+      pfl=40 naviIconColor=0}
+    Requested w=0 h=0 mLayoutSeq=16362
+    mParentWindow=Window{de2e780 u0 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity} mLayoutAttached=true
+    mPolicyVisibility=true mLegacyPolicyVisibilityAfterAnim=true mAppOpVisibility=true parentHidden=true mPermanentlyHidden=false mHiddenWhileSuspended=false mForceHideNonSystemOverlayWindow=false
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    WindowStateAnimator{f330f20 }:
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mIsPortraitSystemWindow=false
+    mIsHiddenByAodPolicy=false
+    mPendingPolicyVisibility=false
+    mIsTspNoteMode=false
+    mHiddenWhileProfileLockedState=false
+  Window #9 Window{de2e780 u0 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity}:
+    mDisplayId=0 stackId=0 mSession=Session{a94067 1745:u0a10150} mClient=android.os.BinderProxy@cff7c03
+    mOwnerUid=10150 mShowToOwnerOnly=true package=com.sec.android.app.launcher appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={adjust=nothing} layoutInDisplayCutoutMode=always ty=BASE_APPLICATION fmt=TRANSPARENT wanim=0x10302f1
+      fl=81910102
+      pfl=20000
+      vsysui=700 dimAmount=0.15 dimDuration=377 naviIconColor=0
+      sfl=40}
+    Requested w=1080 h=2220 mLayoutSeq=17812
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    WindowStateAnimator{7e40607 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity}:
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mIsPortraitSystemWindow=false
+    mIsHiddenByAodPolicy=false
+    mPendingPolicyVisibility=false
+    mIsTspNoteMode=false
+    mHiddenWhileProfileLockedState=false
+  Window #10 Window{bf39b82 u0 com.android.systemui.infinity.InfinityWallpaperPurple}:
+    mDisplayId=0 stackId=0 mSession=Session{100ebe9 1775:u0a10054} mClient=android.os.BinderProxy@4656cd
+    mOwnerUid=10054 mShowToOwnerOnly=true package=com.android.systemui appop=SYSTEM_INTERNAL_WINDOW
+    mAttrs={(0,0)(fillxfill) gr=TOP START CENTER layoutInDisplayCutoutMode=always ty=WALLPAPER fmt=RGBA_8888 wanim=0x1030316
+      fl=10318
+      pfl=4 naviIconColor=0
+      sfl=8}
+    Requested w=-1 h=-1 mLayoutSeq=17822
+    mIsImWindow=false mIsWallpaper=true mIsFloatingLayer=true mWallpaperVisible=false
+    mHasSurface=true isReadyForDisplay()=false mWindowRemovalAllowed=false
+    WindowStateAnimator{818fea0 com.android.systemui.infinity.InfinityWallpaperPurple}:
+      Surface: shown=false layer=0 alpha=1.0 rect=(0.0,0.0) 1080 x 2220 transform=(1.0, 0.0, 1.0, 0.0)
+      mGlobalScale=1.0 mDsDx=1.0 mDtDx=0.0 mDtDy=0.0 mDsDy=1.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    mWallpaperX=0.0 mWallpaperY=0.5
+    isOnScreen=true
+    isVisible=false
+    mIsPortraitSystemWindow=true
+    mIsHiddenByAodPolicy=false
+    mPendingPolicyVisibility=false
+    mIsTspNoteMode=false
+    mHiddenWhileProfileLockedState=false
+
+  mGlobalConfiguration={1.0 ?mcc?mnc [ko_KR] ldltr sw411dp w411dp h773dp 420dpi nrml long hdr port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2220) mAppBounds=Rect(0, 0 - 1080, 2094) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.111 desktop/d ?dc bts=0 ff=0 bf=0 themeSeq=0}
+  mHasPermanentDpad=false
+  mTopFocusedDisplayId=0
+  mInTouchMode=true
+  mLastDisplayFreezeDuration=+292ms due to Window{f2514f u0 StatusBar}
+  mLastWakeLockHoldingWindow=null mLastWakeLockObscuringWindow=null
+  mFullSnapshotScale=1.0
+  SnapshotCache
+  MaxSnapshotCache=6
+
+WINDOW MANAGER EXTENSION (dumpsys window extension)
+  mHasOneHandOpSpec=false
+
+  CustomAspectRatioController
+    mCustomAspectRatioModeEnabled=true
+    mCurrentDisplayAspectRatio=2.0556
+    mUseMinAspectRatioMode=false
+    mIsNightMode=false
+
+  HideNotch
+    mSupportDisplayCutout=false
+    mIsHideNotchEnabled=false
+
+  mHideCutoutForGearVr=false
+WINDOW MANAGER TRACE (dumpsys window trace)
+Status: Disabled
+Log level: 1
+Buffer size: 2097152 bytes
+Buffer usage: 0 bytes
+Elements in the buffer: 0

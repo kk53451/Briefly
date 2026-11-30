@@ -1,0 +1,5 @@
+<resources><style name="BrieflyTheme" parent="android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">#171717</item>
+    <item name="android:colorAccent">#BFBFBF</item>
+    <item name="android:windowLightStatusBar">false</item>
+</style></resources>

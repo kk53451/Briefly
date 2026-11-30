@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Briefly · 시스템 바와 이미지 비율</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#171717;color:#fafafa}*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:32px 20px 64px}h1{font-size:clamp(26px,5vw,40px);margin:12px 0 16px}h2{font-size:21px;margin-top:38px}p,li{line-height:1.7;color:#c6c6c6}a{color:#ddd;text-underline-offset:4px}small{color:#aaa}nav{display:flex;gap:20px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:780px;margin:auto}figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid #363636;border-radius:14px}figcaption{padding:12px 0;line-height:1.5}video{display:block;width:360px;max-width:100%;max-height:740px;margin:20px auto;background:#080808;border-radius:16px}.live{display:block;width:375px;max-width:100%;height:812px;border:0;margin:20px auto;background:#171717}.choices{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.choices button{font:inherit;padding:10px 14px;border:1px solid #555;background:#242424;color:#fff;border-radius:8px;cursor:pointer}.choices button[aria-pressed=true]{background:#ddd;color:#171717}.live-link{display:block;text-align:center}details{margin-top:32px;border-top:1px solid #444;padding-top:20px}summary{cursor:pointer}code{overflow-wrap:anywhere}@media(max-width:600px){.grid{grid-template-columns:1fr}figure{max-width:360px;margin:auto}body{padding:24px 16px}}
+</style>
+<nav><a href="../../feed-carousel/2026-10-27/index-before-system-insets.html">이전 카드 동작 기록</a><a href="REPORT.md">검증 기록</a></nav>
+<p><a href="../../app-motion/2026-10-27/index.html">최신 전체 화면 모션 · 실기기 영상 보기</a></p>
+<main>
+<small>2026년 10월 27일 · RN / Expo · Note9 설치본</small>
+<h1>하단 공간이 줄어도, 이미지 비율은 그대로</h1>
+<p>스마트폰 시스템 바가 차지하는 공간은 확보했습니다. 피드 이미지가 남은 높이에 따라 납작해지던 계산을 수정해, 원본 비율을 유지합니다. 공간이 부족하면 본문 영역이 줄고 카드 안에서 스크롤할 수 있습니다.</p>
+<h2>실기기에서 전후 비교</h2>
+<div class="grid">
+<figure><a href="baseline-native/feed.png"><img src="baseline-native/feed.png" width="1080" height="2220" alt="수정 전 Note9 피드: 가용 높이에 따라 세로가 더 잘린 이미지"></a><figcaption>수정 전 · 가용 높이에 따라 이미지도 낮아짐</figcaption></figure>
+<figure><a href="native/feed.png"><img src="native/feed.png" width="1080" height="2220" alt="수정 후 Note9 피드: 같은 카드 안에서 원본 가로세로 비율을 유지하는 이미지"></a><figcaption>수정 후 · 이미지 원본 비율 유지<br><small>카드 외곽과 아래 화살표 위치는 동일합니다.</small></figcaption></figure>
+</div>
+<h2>직접 높이를 바꿔보기</h2>
+<p>같은 Expo 코드의 웹 화면입니다. 가용 높이를 바꿔도 사진 비율이 유지됩니다. 작은 화면에서는 카드 안을 위로 밀어 읽기 버튼을 확인할 수 있습니다.</p>
+<div class="choices" role="group" aria-label="가용 화면 높이 선택">
+<button type="button" data-height="812" aria-pressed="true">기본 높이</button>
+<button type="button" data-height="764" aria-pressed="false">48px 적은 화면</button>
+<button type="button" data-height="640" aria-pressed="false">작은 화면</button>
+</div>
+<iframe id="live" class="live" title="높이별 이미지 비율 직접 확인" src="http://127.0.0.1:8780/feed?tab=for-you&amp;revision=system-insets" loading="eager"></iframe>
+<a class="live-link" href="http://127.0.0.1:8780/feed?tab=for-you&amp;revision=system-insets" target="_blank" rel="noopener">실행 화면 크게 보기</a>
+<h2>새 실기기 동작 영상</h2>
+<video controls playsinline preload="metadata" poster="native/feed.png" aria-label="이미지 비율 수정 후 Note9 실제 카드 동작"><source src="native/feed-system-insets-native.mp4" type="video/mp4"><a href="native/feed-system-insets-native.mp4">원본 영상 열기</a></video>
+<p>실제 Note9에 설치한 Android 앱입니다. 다음·이전 모션과 느린 드래그 동작을 유지했습니다.</p>
+<details><summary>확인한 내용과 측정 자료</summary>
+<ul><li>Note9 시스템 바는 상단 24dp, 하단 48dp. 하단 안전 여백의 중복 차감은 없었습니다.</li><li>시안에는 iPhone 기준 상단 44px·하단 34px가 포함돼 있습니다. 실제 기기의 시스템 영역은 앱과 구분해 확인했습니다.</li><li>이미지 비율은 시안 원본 319:195 기준. 화면 높이에 연동하던 이미지 높이 계산을 없앴습니다.</li><li>375px 너비에서 가용 높이가 812·764·716·640으로 달라도 이미지 크기는 292×178.48px로 같습니다.</li><li>홈 사진·팟캐스트 커버와 플레이어의 기존 크기도 함께 확인했습니다.</li></ul>
+<p><a href="baseline.json">수정 전 웹 측정</a> · <a href="after.json">수정 후 웹 측정</a> · <a href="summary.json">브라우저 검사</a> · <a href="baseline-native/geometry-audit.json">시스템 바 실측</a> · <a href="native/interaction-audit.json">최종 실기기 검사</a> · <a href="native/apk-manifest.json">설치본 정보</a></p>
+</details>
+</main>
+<script>
+const live=document.getElementById('live');
+document.querySelectorAll('[data-height]').forEach(button=>button.addEventListener('click',()=>{
+  live.style.height=button.dataset.height+'px';
+  document.querySelectorAll('[data-height]').forEach(choice=>choice.setAttribute('aria-pressed',String(choice===button)));
+}));
+</script>
+</html>

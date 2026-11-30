@@ -1,0 +1,2738 @@
+{
+  "passed": true,
+  "frames": 16,
+  "mappedTextRuns": 233,
+  "results": [
+    {
+      "screen": "home",
+      "theme": "light",
+      "mapped": [
+        {
+          "id": "I8201:25545;6203:48619",
+          "text": "자리 하나를 바꾸는 일, 여행의 예절은 누가 정할까",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25545;6203:48620",
+          "text": "좌석을 바꿔 달라는 작은 부탁. 누군가의 편의와 다른 사람의 선택은 어디에서 만날 수 있을",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25546;6203:48619",
+          "text": "도시의 빈 공간을 다시 읽기",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25546;6203:48620",
+          "text": "비어 있는 공간은 끝이 아니라 다음 질문의 시작일 수 있습니다. 무엇을 남기고, 무엇을 바",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25548;6203:48551",
+          "text": "음악이 공간의 분위기가 될 때",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25549;1346:15473;1303:17876",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25549;2136:15904;1303:17873",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25549;2140:25537;1303:17873",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25549;1346:15474;1303:17873",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25551;1878:4577;1878:4555;1858:2802;1515:8542",
+          "text": "회차·이슈 검색",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25554;1346:14915;1336:15143",
+          "text": "전체",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25554;1346:14916;1336:15146",
+          "text": "사회",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25554;1346:14917;1336:15146",
+          "text": "세계",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25554;1346:14918;1336:15146",
+          "text": "문화",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25554;1346:14919;1336:15146",
+          "text": "과학",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:25554;2193:11401;1336:15146",
+          "text": "생활",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:25557",
+          "text": "오늘의 회차",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:25558",
+          "text": "10월 24일 토요일",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:25560",
+          "text": "5분 12초",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "home",
+      "theme": "dark",
+      "mapped": [
+        {
+          "id": "I8201:26060;6203:48619",
+          "text": "자리 하나를 바꾸는 일, 여행의 예절은 누가 정할까",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26060;6203:48620",
+          "text": "좌석을 바꿔 달라는 작은 부탁. 누군가의 편의와 다른 사람의 선택은 어디에서 만날 수 있을",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26061;6203:48619",
+          "text": "도시의 빈 공간을 다시 읽기",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26061;6203:48620",
+          "text": "비어 있는 공간은 끝이 아니라 다음 질문의 시작일 수 있습니다. 무엇을 남기고, 무엇을 바",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26063;6203:48551",
+          "text": "음악이 공간의 분위기가 될 때",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26064;1346:15473;1303:17876",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26064;2136:15904;1303:17873",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26064;2140:25537;1303:17873",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26064;1346:15474;1303:17873",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26066;1878:4577;1878:4555;1858:2802;1515:8542",
+          "text": "회차·이슈 검색",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26069;1346:14915;1336:15143",
+          "text": "전체",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26069;1346:14916;1336:15146",
+          "text": "사회",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26069;1346:14917;1336:15146",
+          "text": "세계",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26069;1346:14918;1336:15146",
+          "text": "문화",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26069;1346:14919;1336:15146",
+          "text": "과학",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:26069;2193:11401;1336:15146",
+          "text": "생활",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:26072",
+          "text": "오늘의 회차",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:26073",
+          "text": "10월 24일 토요일",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:26075",
+          "text": "5분 12초",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "feed",
+      "theme": "light",
+      "mapped": [
+        {
+          "id": "I8203:6420;1346:15473;1303:17873",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8203:6420;2136:15904;1303:17876",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8203:6420;2140:25537;1303:17873",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8203:6420;1346:15474;1303:17873",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8203:6425",
+          "text": "자리 하나를 바꾸는 일,\n여행의 예절은 누가 정할까",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "\"Briefly Serif KR\", Arial, sans-serif"
+        },
+        {
+          "id": "8203:6428",
+          "text": "비행기에서 좌석을 바꿔 달라는 부탁을 받으면 잠깐 망설이게 됩니다. 함께 앉고 싶은 마음도",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8203:6430;1877:11911",
+          "text": "읽기",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8203:6431;1877:11911",
+          "text": "듣기",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8203:6435",
+          "text": "자리 하나를 바꾸는 일,\n여행의 예절은 누가 정할까",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "\"Briefly Serif KR\", Arial, sans-serif"
+        },
+        {
+          "id": "8203:6438",
+          "text": "비행기에서 좌석을 바꿔 달라는 부탁을 받으면 잠깐 망설이게 됩니다. 함께 앉고 싶은 마음도",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8203:6438",
+          "text": "\n\n같은 상황을 서로 다른 자리에서 보면 질문이 달라집니다. 부탁하는 사람에게 필요한 것은",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8203:6440;1877:11911",
+          "text": "읽기",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8203:6441;1878:4577;1878:4555;1346:14915;1336:15143",
+          "text": "오늘 이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8203:6441;1878:4577;1878:4555;1346:14916;1336:15146",
+          "text": "저장 이슈",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "feed",
+      "theme": "dark",
+      "mapped": [
+        {
+          "id": "I8201:27042;1346:15473;1303:17873",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27042;2136:15904;1303:17876",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27042;2140:25537;1303:17873",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27042;1346:15474;1303:17873",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27047",
+          "text": "자리 하나를 바꾸는 일,\n여행의 예절은 누가 정할까",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "\"Briefly Serif KR\", Arial, sans-serif"
+        },
+        {
+          "id": "8201:27050",
+          "text": "비행기에서 좌석을 바꿔 달라는 부탁을 받으면 잠깐 망설이게 됩니다. 함께 앉고 싶은 마음도",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27052;1877:11911",
+          "text": "읽기",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27053;1877:11911",
+          "text": "듣기",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27057",
+          "text": "자리 하나를 바꾸는 일,\n여행의 예절은 누가 정할까",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "\"Briefly Serif KR\", Arial, sans-serif"
+        },
+        {
+          "id": "8201:27060",
+          "text": "비행기에서 좌석을 바꿔 달라는 부탁을 받으면 잠깐 망설이게 됩니다. 함께 앉고 싶은 마음도",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27060",
+          "text": "\n\n같은 상황을 서로 다른 자리에서 보면 질문이 달라집니다. 부탁하는 사람에게 필요한 것은",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27062;1877:11911",
+          "text": "읽기",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27063;1878:4577;1878:4555;1346:14915;1336:15143",
+          "text": "오늘 이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27063;1878:4577;1878:4555;1346:14916;1336:15146",
+          "text": "저장 이슈",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "read",
+      "theme": "light",
+      "mapped": [],
+      "components": [
+        {
+          "selector": ".article-scroll h1",
+          "expected": 500,
+          "actual": 500,
+          "overflow": false
+        },
+        {
+          "selector": ".article-scroll p",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".article-scroll p",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".article-scroll p",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".article-scroll p",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".article-scroll h2",
+          "expected": 500,
+          "actual": 500,
+          "overflow": false
+        },
+        {
+          "selector": ".product-button",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".product-button",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": [
+        {
+          "familyName": "Noto Serif KR ExtraLight",
+          "postScriptName": "NotoSerifKR-Medium",
+          "isCustomFont": true,
+          "glyphCount": 27
+        }
+      ]
+    },
+    {
+      "screen": "read",
+      "theme": "dark",
+      "mapped": [],
+      "components": [
+        {
+          "selector": ".article-scroll h1",
+          "expected": 500,
+          "actual": 500,
+          "overflow": false
+        },
+        {
+          "selector": ".article-scroll p",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".article-scroll p",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".article-scroll p",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".article-scroll p",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".article-scroll h2",
+          "expected": 500,
+          "actual": 500,
+          "overflow": false
+        },
+        {
+          "selector": ".product-button",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".product-button",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": [
+        {
+          "familyName": "Noto Serif KR ExtraLight",
+          "postScriptName": "NotoSerifKR-Medium",
+          "isCustomFont": true,
+          "glyphCount": 27
+        }
+      ]
+    },
+    {
+      "screen": "edition",
+      "theme": "light",
+      "mapped": [
+        {
+          "id": "I8201:29337;1897:11182",
+          "text": "이번 회차의 이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29339;6244:13205",
+          "text": "10월 24일 · 회차 024",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29339;6244:13215",
+          "text": "자리 하나를 바꾸는 일",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29339;6293:21517",
+          "text": "좌석을 바꿔 달라는 작은 부탁. 누군가의 편의와 다른 사람의 선택은 어디에서 만날 수 있을",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29339;6293:23269",
+          "text": "출처 2",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29340;6244:13205",
+          "text": "10월 24일 · 회차 024",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29340;6244:13215",
+          "text": "음악이 공간의 분위기가 될 때",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29340;6293:21517",
+          "text": "기억에 남는 멜로디보다 오래 머무는 분위기. 우리는 음악의 무엇을 듣고 있을까요?",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29340;6293:23269",
+          "text": "출처 2",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29341;6244:13205",
+          "text": "10월 24일 · 회차 024",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29341;6244:13215",
+          "text": "자리 하나를 바꾸는 일",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29341;6293:21517",
+          "text": "좌석을 바꿔 달라는 작은 부탁. 누군가의 편의와 다른 사람의 선택은 어디에서 만날 수 있을",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29341;6293:23269",
+          "text": "출처 2",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29352;1346:15473;1303:17873",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29352;2136:15904;1303:17873",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29352;2140:25537;1303:17876",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29352;1346:15474;1303:17873",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29348",
+          "text": "2026년 10월 24일",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29349",
+          "text": "오늘을 다시 읽다",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29350;1313:14589",
+          "text": "전체 듣기",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29351",
+          "text": "세 가지 이슈를 한 회차로.\n읽던 문장에서 같은 이야기를 들어 보세요.",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "edition",
+      "theme": "dark",
+      "mapped": [
+        {
+          "id": "I8201:29607;1897:11182",
+          "text": "이번 회차의 이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29609;6244:13205",
+          "text": "10월 24일 · 회차 024",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29609;6244:13215",
+          "text": "자리 하나를 바꾸는 일",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29609;6293:21517",
+          "text": "좌석을 바꿔 달라는 작은 부탁. 누군가의 편의와 다른 사람의 선택은 어디에서 만날 수 있을",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29609;6293:23269",
+          "text": "출처 2",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29610;6244:13205",
+          "text": "10월 24일 · 회차 024",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29610;6244:13215",
+          "text": "음악이 공간의 분위기가 될 때",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29610;6293:21517",
+          "text": "기억에 남는 멜로디보다 오래 머무는 분위기. 우리는 음악의 무엇을 듣고 있을까요?",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29610;6293:23269",
+          "text": "출처 2",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29611;6244:13205",
+          "text": "10월 24일 · 회차 024",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29611;6244:13215",
+          "text": "자리 하나를 바꾸는 일",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29611;6293:21517",
+          "text": "좌석을 바꿔 달라는 작은 부탁. 누군가의 편의와 다른 사람의 선택은 어디에서 만날 수 있을",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29611;6293:23269",
+          "text": "출처 2",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29622;1346:15473;1303:17873",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29622;2136:15904;1303:17873",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29622;2140:25537;1303:17876",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29622;1346:15474;1303:17873",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29618",
+          "text": "2026년 10월 24일",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29619",
+          "text": "오늘을 다시 읽다",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29620;1313:14589",
+          "text": "전체 듣기",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29621",
+          "text": "세 가지 이슈를 한 회차로.\n읽던 문장에서 같은 이야기를 들어 보세요.",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "player",
+      "theme": "light",
+      "mapped": [
+        {
+          "id": "I8201:28991;1878:4577;1878:4555;1871:1641",
+          "text": "오늘을 다시 읽다",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:28995",
+          "text": "10월 24일 · 이슈 1 / 3",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:28996",
+          "text": "자리 하나를 바꾸는 일",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:28999",
+          "text": "비행기에서 좌석을 바꿔 달라는 부탁을 받으면 잠깐 망설이게 됩니다. 함께 앉고 싶은 마음도",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:28999",
+          "text": "\n\n같은 상황을 서로 다른 자리에서 보면 질문이 달라집니다. 부탁하는 사람에게 필요한 것은",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "player",
+      "theme": "dark",
+      "mapped": [
+        {
+          "id": "I8201:28854;1878:4577;1878:4555;1871:1641",
+          "text": "오늘을 다시 읽다",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:28858",
+          "text": "10월 24일 · 이슈 1 / 3",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:28859",
+          "text": "자리 하나를 바꾸는 일",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:28862",
+          "text": "비행기에서 좌석을 바꿔 달라는 부탁을 받으면 잠깐 망설이게 됩니다. 함께 앉고 싶은 마음도",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:28862",
+          "text": "\n\n같은 상황을 서로 다른 자리에서 보면 질문이 달라집니다. 부탁하는 사람에게 필요한 것은",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "mini",
+      "theme": "light",
+      "mapped": [
+        {
+          "id": "I8201:28588;1346:15473;1303:17873",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28588;2136:15904;1303:17873",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28588;2140:25537;1303:17876",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28588;1346:15474;1303:17873",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:28823",
+          "text": "자리 하나를 바꾸는 일",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28592;1897:11182",
+          "text": "오늘의 회차",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28600;1897:11182",
+          "text": "이어서 듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28606;6244:13205",
+          "text": "10월 24일 · 회차 024",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28606;6244:13215",
+          "text": "자리 하나를 바꾸는 일",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28606;6293:21517",
+          "text": "좌석을 바꿔 달라는 작은 부탁. 누군가의 편의와 다른 사람의 선택은 어디에서 만날 수 있을",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28606;6293:23269",
+          "text": "출처 2",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28608;1897:11182",
+          "text": "회차의 다른 이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28609;6244:13205",
+          "text": "10월 24일 · 회차 024",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28609;6244:13215",
+          "text": "도시의 빈 공간을 다시 읽기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28609;6293:21517",
+          "text": "비어 있는 공간은 끝이 아니라 다음 질문의 시작일 수 있습니다. 무엇을 남기고, 무엇을 바",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28609;6293:23269",
+          "text": "출처 2",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "mini",
+      "theme": "dark",
+      "mapped": [
+        {
+          "id": "8201:28960",
+          "text": "자리 하나를 바꾸는 일",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28930;1878:4577;1878:4555;1858:2802;1515:8542",
+          "text": "회차·이슈 검색",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28932;1897:11182",
+          "text": "오늘의 회차",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28940;1897:11182",
+          "text": "이어서 듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28946;6244:13205",
+          "text": "10월 24일 · 회차 024",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28946;6244:13215",
+          "text": "자리 하나를 바꾸는 일",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28946;6293:21517",
+          "text": "좌석을 바꿔 달라는 작은 부탁. 누군가의 편의와 다른 사람의 선택은 어디에서 만날 수 있을",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28946;6293:23269",
+          "text": "출처 2",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28948;1897:11182",
+          "text": "회차의 다른 이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28949;6244:13205",
+          "text": "10월 24일 · 회차 024",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28949;6244:13215",
+          "text": "도시의 빈 공간을 다시 읽기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28949;6293:21517",
+          "text": "비어 있는 공간은 끝이 아니라 다음 질문의 시작일 수 있습니다. 무엇을 남기고, 무엇을 바",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28949;6293:23269",
+          "text": "출처 2",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28950;1346:15473;1303:17873",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28950;2136:15904;1303:17873",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28950;2140:25537;1303:17876",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:28950;1346:15474;1303:17873",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "search",
+      "theme": "light",
+      "mapped": [
+        {
+          "id": "I8201:27737;1346:15473;1303:17876",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27737;2136:15904;1303:17873",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27737;2140:25537;1303:17873",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27737;1346:15474;1303:17873",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27743",
+          "text": "좌석",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27745",
+          "text": "여행",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27747",
+          "text": "부탁",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27749",
+          "text": "선택",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27751",
+          "text": "음악",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27753",
+          "text": "공간",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27755",
+          "text": "문화",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27757",
+          "text": "문화",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27759",
+          "text": "도시",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27761",
+          "text": "동네",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27763",
+          "text": "빈 공간",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27765",
+          "text": "읽기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27767",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27769",
+          "text": "회차",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27771",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27740;1897:11182",
+          "text": "이번 회차에서 찾기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27739;1878:4577;1878:4555;1858:2802;1515:8542",
+          "text": "회차·이슈 검색",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".search-results h2",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".result",
+          "expected": 500,
+          "actual": 500,
+          "overflow": false
+        },
+        {
+          "selector": ".result",
+          "expected": 500,
+          "actual": 500,
+          "overflow": false
+        },
+        {
+          "selector": ".result",
+          "expected": 500,
+          "actual": 500,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "search",
+      "theme": "dark",
+      "mapped": [
+        {
+          "id": "I8201:27737;1346:15473;1303:17876",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27737;2136:15904;1303:17873",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27737;2140:25537;1303:17873",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27737;1346:15474;1303:17873",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27743",
+          "text": "좌석",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27745",
+          "text": "여행",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27747",
+          "text": "부탁",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27749",
+          "text": "선택",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27751",
+          "text": "음악",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27753",
+          "text": "공간",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27755",
+          "text": "문화",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27757",
+          "text": "문화",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27759",
+          "text": "도시",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27761",
+          "text": "동네",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27763",
+          "text": "빈 공간",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27765",
+          "text": "읽기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27767",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27769",
+          "text": "회차",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:27771",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27740;1897:11182",
+          "text": "이번 회차에서 찾기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:27739;1878:4577;1878:4555;1858:2802;1515:8542",
+          "text": "회차·이슈 검색",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".search-results h2",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".result",
+          "expected": 500,
+          "actual": 500,
+          "overflow": false
+        },
+        {
+          "selector": ".result",
+          "expected": 500,
+          "actual": 500,
+          "overflow": false
+        },
+        {
+          "selector": ".result",
+          "expected": 500,
+          "actual": 500,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "settings",
+      "theme": "light",
+      "mapped": [
+        {
+          "id": "8201:29930",
+          "text": "나의 Briefly",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29933",
+          "text": "짧게 읽고, 같이 듣는 오늘",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29935;1897:11182",
+          "text": "보관함",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29937;1856:13275",
+          "text": "저장한 이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29938;1856:13275",
+          "text": "이어서 듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29944",
+          "text": "화면 모드",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29949;1346:15246;1303:20485",
+          "text": "라이트",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29949;1346:15247;1303:20485",
+          "text": "다크",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29949;1346:15248;1303:20482",
+          "text": "시스템",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29951;1897:11182",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29954;1856:13275",
+          "text": "Briefly 사용법",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29955;1856:13275",
+          "text": "의견 보내기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29956;1856:13275",
+          "text": "개인정보 안내",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29967;1346:15473;1303:17873",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29967;2136:15904;1303:17873",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29967;2140:25537;1303:17873",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29967;1346:15474;1303:17876",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29962",
+          "text": "오늘의 회차",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29963",
+          "text": "10월 24일 토요일",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29965",
+          "text": "5분 12초",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    },
+    {
+      "screen": "settings",
+      "theme": "dark",
+      "mapped": [
+        {
+          "id": "8201:29507",
+          "text": "나의 Briefly",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29510",
+          "text": "짧게 읽고, 같이 듣는 오늘",
+          "source": 400,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29512;1897:11182",
+          "text": "보관함",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29514;1856:13275",
+          "text": "저장한 이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29515;1856:13275",
+          "text": "이어서 듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29521",
+          "text": "화면 모드",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29526;1346:15246;1303:20485",
+          "text": "라이트",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29526;1346:15247;1303:20485",
+          "text": "다크",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29526;1346:15248;1303:20482",
+          "text": "시스템",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29528;1897:11182",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29531;1856:13275",
+          "text": "Briefly 사용법",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29532;1856:13275",
+          "text": "의견 보내기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29533;1856:13275",
+          "text": "개인정보 안내",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29544;1346:15473;1303:17873",
+          "text": "오늘",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29544;2136:15904;1303:17873",
+          "text": "이슈",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29544;2140:25537;1303:17873",
+          "text": "듣기",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "I8201:29544;1346:15474;1303:17876",
+          "text": "설정",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29539",
+          "text": "오늘의 회차",
+          "source": 700,
+          "expected": 600,
+          "actual": 600,
+          "axis": "\"wght\" 600",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29540",
+          "text": "10월 24일 토요일",
+          "source": 500,
+          "expected": 400,
+          "actual": 400,
+          "axis": "\"wght\" 400",
+          "family": "Pretendard, Arial, sans-serif"
+        },
+        {
+          "id": "8201:29542",
+          "text": "5분 12초",
+          "source": 600,
+          "expected": 500,
+          "actual": 500,
+          "axis": "\"wght\" 500",
+          "family": "Pretendard, Arial, sans-serif"
+        }
+      ],
+      "components": [
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        },
+        {
+          "selector": ".navigation-item",
+          "expected": 400,
+          "actual": 400,
+          "overflow": false
+        }
+      ],
+      "serifReady": true,
+      "uiReady": true,
+      "synthesis": "none",
+      "platformFonts": []
+    }
+  ]
+}

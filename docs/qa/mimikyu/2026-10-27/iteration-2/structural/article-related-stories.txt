@@ -1,0 +1,15 @@
+
+Mimikyu Structural Verify — 10 text nodes, 2 matched, 1 mismatches, 8 unmatched
+
+  ⚠️  'Groundhog Day' in Crypto as Bitcoin Again Plunges Following New Record — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "'Groundhog Day' in Crypto as B"
+  ⚠️  East of Los Angeles in California’s secluded desert, the Joshua Tree area was the state’s hottest real-estate... — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "East of Los Angeles in Califor"
+  ⚠️  A line of cars heading away from Lahaina on Thursday, after wildfires burned across most of the town. Marco Garcia/Reuters — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "A line of cars heading away fr"
+  ⚠️  The winds that caused deadly wildfires on the island earlier in the week, killing at least 55 people, were easing. But Maui was still in crisis mode.The winds that caused deadly wildfires on the island earlier in the week, killing at least 55 people, were easing. But Maui was still in crisis mode. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "The winds that caused deadly w"
+  ⚠️  s still in crisis mode. — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "s still in crisis mode."
+  ⚠️  India's market cap can 'easily' jump ten-fold in the next two decades, economist says — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "India's market cap can 'easily"
+  ⚠️  Singapore tech salaries mostly fell in 2023, but these jobs saw wages jump — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "Singapore tech salaries mostly"
+  ⚠️  'Groundhog Day' in Crypto as Bitcoin Again Plunges Following New Record — DOM에서 텍스트를 찾지 못함 (미구현 변형/라이브러리 프레임일 수 있음): "'Groundhog Day' in Crypto as B"
+  ❌ 125 ("125")
+      fontWeight: expected 500 / actual 400
+
+  nodes: 9/10 passed · checks: 10/11 passed · overlaps: 0
