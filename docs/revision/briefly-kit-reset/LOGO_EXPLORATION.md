@@ -31,7 +31,7 @@
 
 ## 폰트 출처
 
-- UI와 A/E: 저장소 `flutter/assets/fonts/PretendardVariable.ttf`.
+- UI와 A/E: 저장소 `docs/revision/briefly-system/assets/fonts/PretendardVariable.ttf`.
 - B/C/F: 기존에 보관된 폰트 파일 `briefly-v2/logo-exploration/round-04/fonts/spacegrotesk/SpaceGrotesk[wght].ttf`, [OFL](../briefly-v2/logo-exploration/round-04/fonts/spacegrotesk/OFL.txt).
 - D: `…/fonts/archivoblack/ArchivoBlack-Regular.ttf`, [OFL](../briefly-v2/logo-exploration/round-04/fonts/archivoblack/OFL.txt).
 - 폰트 파일 재사용은 기존 로고 재사용과 다르다. 생성기는 기존 logo SVG를 읽지 않는다. 본 작업은 폰트 자체를 새 패키지로 복제하지 않고 저장소 자산을 참조했다.

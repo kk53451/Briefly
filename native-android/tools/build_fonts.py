@@ -1,14 +1,14 @@
-"""Pin approved variable font weights for consistent native and web rendering."""
+"""Pin approved variable font weights for consistent Android rendering."""
 from pathlib import Path
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
 root = Path(__file__).resolve().parents[1]
 repo = root.parent
-out = root / 'assets/fonts'
+out = root / 'app/src/main/res/font'
 out.mkdir(parents=True, exist_ok=True)
 sources = [
-    (repo / 'flutter/assets/fonts/PretendardVariable.ttf', 'Pretendard', [400, 500, 600]),
+    (repo / 'docs/revision/briefly-system/assets/fonts/PretendardVariable.ttf', 'Pretendard', [400, 500, 600]),
     (repo / 'docs/revision/briefly-system/assets/fonts/NotoSerifKR-Variable.ttf', 'Editorial', [500]),
 ]
 for source, family, weights in sources:
@@ -22,5 +22,6 @@ for source, family, weights in sources:
         for record in list(font['name'].names):
             if record.nameID in names:
                 font['name'].setName(names[record.nameID], record.nameID, record.platformID, record.platEncID, record.langID)
-        font.save(out / f'{family}-{weight}.ttf')
+        filename = f'pretendard_{style.lower()}.ttf' if family == 'Pretendard' else 'editorial.ttf'
+        font.save(out / filename)
 print('Approved Korean font weights exported.')

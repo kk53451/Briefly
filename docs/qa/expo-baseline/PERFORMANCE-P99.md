@@ -56,7 +56,7 @@
 
 기준 trace의 긴 프레임에는 UI `animation` 최대 31.50ms, RenderThread `DrawFrame` 최대 42.36ms와 전환별 `flush layers`가 관찰됐다. 색 갱신까지 줄인 후보에서는 각각 21.84ms / 25.90ms였다. CPU 측 작업과 큰 레이어 합성 모두 조사할 근거가 됐다. 이 최대값은 녹화하지 않은 별도 진단 실행의 slice이며, 표의 p99와 같은 측정은 아니다. 중첩 slice 시간도 더하지 않는다.
 
-원본은 `verification/perfetto/baseline.atrace`, `verification/p99-color-trace/motion.atrace`에 있다. 파서의 `mismatched_sched_switch_tids:18` 경고가 있어 스케줄러 CPU 점유율을 정확한 개선율로 인용하지 않는다. [trace 수집 도구](tools/note-motion-trace.py)와 [slice 조회 SQL](tools/android/player-frame-cost.sql)을 추가했다.
+원본은 `verification/perfetto/baseline.atrace`, `verification/p99-color-trace/motion.atrace`에 있다. 파서의 `mismatched_sched_switch_tids:18` 경고가 있어 스케줄러 CPU 점유율을 정확한 개선율로 인용하지 않는다. [trace 수집 도구](https://github.com/kk53451/Briefly/blob/cfd6f4e323dc8adbede9c5237c585a6dcc15f024/client/tools/note-motion-trace.py)와 [slice 조회 SQL](https://github.com/kk53451/Briefly/blob/cfd6f4e323dc8adbede9c5237c585a6dcc15f024/client/tools/android/player-frame-cost.sql)을 추가했다.
 
 ## 환경·재현
 

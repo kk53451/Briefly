@@ -10,7 +10,7 @@ REPO = ROOT.parents[2]
 OUT = ROOT / 'covers' / 'edition-024'
 OUT.mkdir(parents=True, exist_ok=True)
 fonts = {}
-for name, file in [('serif', ROOT/'assets/fonts/NotoSerifKR-Variable.ttf'), ('ui', REPO/'flutter/assets/fonts/PretendardVariable.ttf')]:
+for name, file in [('serif', ROOT/'assets/fonts/NotoSerifKR-Variable.ttf'), ('ui', REPO/'docs/revision/briefly-system/assets/fonts/PretendardVariable.ttf')]:
     font = TTFont(file)
     fonts[name] = (font, font.getGlyphSet(location={'wght':500 if name=='serif' else 400}))
 

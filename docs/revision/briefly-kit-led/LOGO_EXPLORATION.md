@@ -22,7 +22,7 @@
 - ‘화면에 적용해 보기’는 비교 화면의 후보를 바꾸며 승인·확정 상태를 저장하지 않는다.
 - A가 처음 보이는 것은 목록의 첫 항목이기 때문이다. 확정 로고가 아니다.
 - 생성: `tools/build-logos.py`. 후보 이름·이유·검토점: `logos/catalog.json`.
-- 폰트 출처: 저장소 `briefly-v2/logo-exploration/round-04/fonts/` 및 `flutter/assets/fonts/`. 포함된 OFL 파일 4종은 `logos/licenses/`에 복사했다. 한글/UI 폰트의 원본 경로도 생성 스크립트에 기록했다.
+- 폰트 출처: 저장소 `briefly-v2/logo-exploration/round-04/fonts/` 및 `docs/revision/briefly-system/assets/fonts/`. 포함된 OFL 파일 4종은 `logos/licenses/`에 복사했다. 한글/UI 폰트의 원본 경로도 생성 스크립트에 기록했다.
 
 ## 자체 비평
 

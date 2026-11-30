@@ -5,14 +5,14 @@ from urllib.parse import unquote, urlsplit
 import argparse
 
 ROOT = Path(__file__).resolve().parent
-FONTS = ROOT.parents[2] / "flutter" / "assets" / "fonts"
+FONTS = ROOT.parents[2] / "docs/revision/briefly-system/assets/fonts"
 
 class Handler(SimpleHTTPRequestHandler):
     def translate_path(self, path):
         requested = unquote(urlsplit(path).path)
-        if requested.startswith("/flutter/assets/fonts/"):
+        if requested.startswith("/docs/revision/briefly-system/assets/fonts/"):
             base = FONTS
-            relative = requested.removeprefix("/flutter/assets/fonts/")
+            relative = requested.removeprefix("/docs/revision/briefly-system/assets/fonts/")
         else:
             base = ROOT
             relative = requested.lstrip("/") or "index.html"

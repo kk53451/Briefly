@@ -42,7 +42,7 @@ CONCEPTS = [
 @lru_cache(maxsize=None)
 def get_font(slug):
     c = next(c for c in CONCEPTS if c['slug'] == slug)
-    path = ROOT.parents[4] / 'flutter/assets/fonts/PretendardVariable.ttf' if c['font']=='pretendard' else ROOT/'fonts'/c['font']
+    path = ROOT.parents[4] / 'docs/revision/briefly-system/assets/fonts/PretendardVariable.ttf' if c['font']=='pretendard' else ROOT/'fonts'/c['font']
     font=TTFont(path)
     if 'fvar' in font:
         font=instantiateVariableFont(font,c.get('axes',{}),inplace=False)

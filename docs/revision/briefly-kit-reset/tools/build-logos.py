@@ -26,7 +26,7 @@ def svg(body,box,title):
  return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{box}" role="img"><title>{title}</title><g fill="currentColor">{body}</g></svg>'
 
 def word(v):
- p={'pretendard':REPO/'flutter/assets/fonts/PretendardVariable.ttf','space':FONTS/'spacegrotesk/SpaceGrotesk[wght].ttf','archivo':FONTS/'archivoblack/ArchivoBlack-Regular.ttf'}[v['font']]
+ p={'pretendard':REPO/'docs/revision/briefly-system/assets/fonts/PretendardVariable.ttf','space':FONTS/'spacegrotesk/SpaceGrotesk[wght].ttf','archivo':FONTS/'archivoblack/ArchivoBlack-Regular.ttf'}[v['font']]
  font=TTFont(p)
  if 'fvar' in font: font=instantiateVariableFont(font,{'wght':v['weight']})
  glyphs=font.getGlyphSet(); cmap=font.getBestCmap(); x=0; parts=[]; bounds=BoundsPen(glyphs)

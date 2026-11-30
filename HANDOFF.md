@@ -1,8 +1,7 @@
 # Briefly 작업 인계 — Note9 UI QA · 2026-10-31
 
-> **현재 작업을 이어갈 때는 [2026-10-31 최신 HANDOFF](docs/handoff/2026-10-31-ui-qa.md)를 먼저 읽으세요.** 이번 사용자 요청으로 `D:/Github/Briefly/client/`의 React Native / Expo 앱 작업을 계속했습니다. 아래의 별도 저장소 이전 계획·옛 설치본·디자인 시스템 기록은 과거 이력이며 현재 설치본 정보가 아닙니다.
+> 이 문서는 2026년 10월 Expo 앱의 검증 기록입니다. 현재 Kotlin 앱 빌드와 노트9 설치 절차는 [프로젝트 README](README.md)를 참고하세요.
 
-새 채팅을 시작할 때는 [복사용 시작 프롬프트](docs/handoff/2026-10-31-ui-qa.md#새-채팅용-시작-프롬프트)를 그대로 붙여 넣으면 됩니다.
 
 - 브랜치: `codex/briefly-brand-mobile-revision`, 원격: `origin` (`kk53451/Briefly`). 다른 작업을 포함한 모든 커밋 가능한 변경을 목적별로 정리했습니다. 기존 이력·원본 캡처·승인 변경은 보존했습니다.
 - [기존 비교 HTML](http://127.0.0.1:8780/qa/qa-compare/2026-10-27-221533/index.html#notification-preferences), [보고서](docs/qa/qa-compare/2026-10-27-221533/REPORT.md), [수정 재검 근거](docs/qa/qa-compare/2026-10-27-221533/updates/2026-10-31-findings-fixes/audit.json).
@@ -18,27 +17,27 @@
 
 > **2026-10-29 원본 보존:** 기존 작업 브랜치의 미커밋 코드·UI·디자인 자료를 목적별 커밋으로 보존하는 Git 정리를 진행했습니다. 후속 마이그레이션 작업은 별도 저장소에서 이어갑니다. 현재 폴더의 환경 파일·가상환경·실험 원문·로컬 출력물은 유지하며 공개 커밋에서 제외합니다. [정리 기록](docs/maintenance/original-repository-cleanup-2026-10-29.md)과 [노트북 서버 계획](docs/plans/briefly-home-laptop-server-2026-10-28.md)을 기준으로 저장소 역할과 남은 구현을 구분하세요. 아래 내용은 기존 작업의 인계·검증 기록입니다.
 
-> **2026-10-27 UIUX 성능 후속 · 최신 설치:** 재생 시간 Context/작은 컨트롤 구독을 분리하고 전체 화면 전환의 opacity·캐시 토글을 제거했다. Note release의 하단 네 탭 순환 p99 **113→97ms**, 플레이어 접기·펼치기 **44→53ms**로 전체 개선은 미확인이다. 워밍업·기능 확인까지 **26회 제한 소진, 추가 반복 중지**. 이슈/뉴닉 디자인은 사용자가 다른 세션에 맡겨 이번 UI 변경은 복원했다. 설치 APK는 `C:/BrieflyReleaseEvidence/briefly-ux-performance-20261027-release.apk`. [최신 수치·한계·검증](client/PERFORMANCE-UIUX-20261027.md)을 먼저 읽는다. 웹 8780·공유 ADB 5037·S9+는 유지했다.
+> **2026-10-27 UIUX 성능 후속 · 최신 설치:** 재생 시간 Context/작은 컨트롤 구독을 분리하고 전체 화면 전환의 opacity·캐시 토글을 제거했다. Note release의 하단 네 탭 순환 p99 **113→97ms**, 플레이어 접기·펼치기 **44→53ms**로 전체 개선은 미확인이다. 워밍업·기능 확인까지 **26회 제한 소진, 추가 반복 중지**. 이슈/뉴닉 디자인은 사용자가 다른 세션에 맡겨 이번 UI 변경은 복원했다. 설치 APK는 `C:/BrieflyReleaseEvidence/briefly-ux-performance-20261027-release.apk`. [최신 수치·한계·검증](docs/qa/expo-baseline/PERFORMANCE-UIUX-20261027.md)을 먼저 읽는다. 웹 8780·공유 ADB 5037·S9+는 유지했다.
 
-> **2026-10-26 재생 아이콘 정렬 · 최신 설치:** 문자 기호를 `PlaybackIcon` SVG로 교체해 전체·미니·시안의 재생/일시정지를 중앙에 맞췄다. Note release의 네 상태를 캡처해 픽셀 중심과 버튼 동작을 확인했다. 현재 APK는 `C:/BrieflyReleaseEvidence/briefly-play-alignment-release.apk`. [검증 기록](client/VALIDATION.md) 첫 절 참고. 아래 p99는 아이콘 보정 직전 APK의 측정값이다.
+> **2026-10-26 재생 아이콘 정렬 · 최신 설치:** 문자 기호를 `PlaybackIcon` SVG로 교체해 전체·미니·시안의 재생/일시정지를 중앙에 맞췄다. Note release의 네 상태를 캡처해 픽셀 중심과 버튼 동작을 확인했다. 현재 APK는 `C:/BrieflyReleaseEvidence/briefly-play-alignment-release.apk`. [검증 기록](docs/qa/expo-baseline/VALIDATION.md) 첫 절 참고. 아래 p99는 아이콘 보정 직전 APK의 측정값이다.
 
-> **2026-10-26 p99 후속 개선 · 최신:** Note release 두 배치 합산 탭 p99 **61 → 48ms**, 50ms 초과 49/2,203 → 16/2,137. 글자색의 매 프레임 Fabric 갱신과 큰 배경 합성을 줄이고 Android 동기 속성 갱신 + Android 전용 Gesture Handler Pressable을 적용했다. 중간 드래그의 가로 띠도 수정했다. 캐시는 시트가 보이는 동안 유지한다. 대본 페이드 제거·UI 비동기 묶기 실험은 제외했다. **16.7ms 목표는 미달**이다. [최종 구성·APK·측정 기록](client/PERFORMANCE-P99.md)을 우선한다. S9+·공유 ADB·기존 서버는 유지했다.
+> **2026-10-26 p99 후속 개선 · 최신:** Note release 두 배치 합산 탭 p99 **61 → 48ms**, 50ms 초과 49/2,203 → 16/2,137. 글자색의 매 프레임 Fabric 갱신과 큰 배경 합성을 줄이고 Android 동기 속성 갱신 + Android 전용 Gesture Handler Pressable을 적용했다. 중간 드래그의 가로 띠도 수정했다. 캐시는 시트가 보이는 동안 유지한다. 대본 페이드 제거·UI 비동기 묶기 실험은 제외했다. **16.7ms 목표는 미달**이다. [최종 구성·APK·측정 기록](docs/qa/expo-baseline/PERFORMANCE-P99.md)을 우선한다. S9+·공유 ADB·기존 서버는 유지했다.
 
-> **2026-10-26 Note 릴리스 성능 검증:** Note에는 현재 로컬 release APK가 설치돼 있어 PC Metro 없이 실행된다. 드래그 중 표지·제목/진행선 겹침을 수정하고 제목 transform·전환 중 텍스처 캐시를 적용했다. 느린 드래그 p90 26ms → 20~21ms, 탭 p90 30~36ms 잔여 지연. 60fps 보장으로 설명하지 않는다. 드래그 취소·재잡기·재생 유지도 검증했다. C: 전용 복사본에서 빌드했으며 원본 작업 폴더는 D: 그대로다. [측정·빌드·설치 기록](client/PERFORMANCE.md)을 먼저 읽는다. S9+·공유 ADB 5037은 유지했다.
+> **2026-10-26 Note 릴리스 성능 검증:** Note에는 현재 로컬 release APK가 설치돼 있어 PC Metro 없이 실행된다. 드래그 중 표지·제목/진행선 겹침을 수정하고 제목 transform·전환 중 텍스처 캐시를 적용했다. 느린 드래그 p90 26ms → 20~21ms, 탭 p90 30~36ms 잔여 지연. 60fps 보장으로 설명하지 않는다. 드래그 취소·재잡기·재생 유지도 검증했다. C: 전용 복사본에서 빌드했으며 원본 작업 폴더는 D: 그대로다. [측정·빌드·설치 기록](docs/qa/expo-baseline/PERFORMANCE.md)을 먼저 읽는다. S9+·공유 ADB 5037은 유지했다.
 
-> **2026-10-26 기존 플레이어 통합 완료:** `PlayerNavigator` + `PlayerFrame`을 루트에 배치해 미니/전체 플레이어를 하나의 지속되는 시트로 통합했다. 기존 읽기→듣기·`/player`·뒤로가기·현재 이슈 읽기에 적용됐고, 아래 시안 기록보다 이 상태를 우선한다. 읽기 화면의 스크롤/출처 상태와 오디오 엔진을 유지한다. 브라우저 21개·계약 7개, 최종 보정 후 핵심 6개, Note의 기본 전환·재생 유지·탐색을 검증했다. [적용 문서 10절](docs/design/briefly-motion-application-2026-10-26.md#10-기존-플레이어-통합--2026-10-26), [VALIDATION](client/VALIDATION.md)을 읽는다. iOS 실기기·release 성능 완료로 표현하지 않는다.
+> **2026-10-26 기존 플레이어 통합 완료:** `PlayerNavigator` + `PlayerFrame`을 루트에 배치해 미니/전체 플레이어를 하나의 지속되는 시트로 통합했다. 기존 읽기→듣기·`/player`·뒤로가기·현재 이슈 읽기에 적용됐고, 아래 시안 기록보다 이 상태를 우선한다. 읽기 화면의 스크롤/출처 상태와 오디오 엔진을 유지한다. 브라우저 21개·계약 7개, 최종 보정 후 핵심 6개, Note의 기본 전환·재생 유지·탐색을 검증했다. [적용 문서 10절](docs/design/briefly-motion-application-2026-10-26.md#10-기존-플레이어-통합--2026-10-26), [VALIDATION](docs/qa/expo-baseline/VALIDATION.md)을 읽는다. iOS 실기기·release 성능 완료로 표현하지 않는다.
 
-> **2026-10-26 직접 조작 시안:** 모션 연구·적용 문서를 검토해 설정 → **플레이어 모션 시안** (`/motion-preview`)을 추가했다. 같은 표지·제목의 확장/축소, 손잡이 드래그·경계 저항·재잡기, 기존 오디오 유지가 구현됐다. Gesture Handler는 SDK 58 권장 **~3.3.0** 직접 의존성으로 맞추고 Note APK를 재빌드했다. 기존 `/player`를 전역 전환 호스트로 통합한 상태는 아니다. [적용 제안 9절](docs/design/briefly-motion-application-2026-10-26.md#9-구현한-시안--2026-10-26)과 [검증 기록](client/VALIDATION.md)을 읽고 이어간다.
+> **2026-10-26 직접 조작 시안:** 모션 연구·적용 문서를 검토해 설정 → **플레이어 모션 시안** (`/motion-preview`)을 추가했다. 같은 표지·제목의 확장/축소, 손잡이 드래그·경계 저항·재잡기, 기존 오디오 유지가 구현됐다. Gesture Handler는 SDK 58 권장 **~3.3.0** 직접 의존성으로 맞추고 Note APK를 재빌드했다. 기존 `/player`를 전역 전환 호스트로 통합한 상태는 아니다. [적용 제안 9절](docs/design/briefly-motion-application-2026-10-26.md#9-구현한-시안--2026-10-26)과 [검증 기록](docs/qa/expo-baseline/VALIDATION.md)을 읽고 이어간다.
 
 > **후속 작업 · 2026-10-25:** 사용자가 Expo로 모바일·웹 기술 검증을 선택해 `client/`에서 샘플 1회차의 읽기·실제 음성 구간 재생을 구현했다. [클라이언트 실행·범위·다음 작업](client/README.md)을 먼저 함께 읽는다. 아래는 이전 디자인 세션의 보존 기록이며 현행 디자인 0.3은 유지한다. 새 작업 위치는 `D:\Github\Briefly`다. 실제 Flutter/백엔드/DB 전환이나 배포는 수행하지 않았다.
 
 > **실기기 지정 및 세션 격리:** Note9 `280858a469217ece`만 사용한다. S9+는 다른 세션에서 테스트 중이다. Note는 Wi-Fi ADB **5038**, Metro **8781**, 정적 웹 **8780**을 사용하며 `client/tools/note-device.cjs`가 모델·serial을 검증한다. 공유 ADB **5037** 재시작이나 전체 adb/node 종료는 금지한다. `npm run start:note`, `npm run device:note -- status|connect|install|open`을 사용한다. 연결 설정·재부팅 후 복구는 [클라이언트 README](client/README.md)를 따른다.
 
-> **2026-10-26 의존성 점검:** SDK 58 호환 범위를 유지하고 Reanimated **4.7.1** / Worklets **0.13.0**을 직접 의존성으로 설치했다. 재빌드 APK를 격리된 Note 연결로 설치·실행했다. 주요 업그레이드 보류 사유, 검사 결과와 CLI 보안 감사 잔여 항목은 [VALIDATION](client/VALIDATION.md)을 따른다.
+> **2026-10-26 의존성 점검:** SDK 58 호환 범위를 유지하고 Reanimated **4.7.1** / Worklets **0.13.0**을 직접 의존성으로 설치했다. 재빌드 APK를 격리된 Note 연결로 설치·실행했다. 주요 업그레이드 보류 사유, 검사 결과와 CLI 보안 감사 잔여 항목은 [VALIDATION](docs/qa/expo-baseline/VALIDATION.md)을 따른다.
 
 > **2026-10-26 모션 적용:** `client/src/ui/motion.tsx`에 공통 눌림·화면 진입·선택 이동·출처 펼침·미니 플레이어·진행선 모션을 구현했다. reduced motion 동적 반영, 오디오 유지와 정적 HTML 가시성을 검증했다. 웹 검사 14개와 Note의 핵심 조작을 통과했다. Note debug의 프레임 지연과 웹 번들 증가가 남아 있으므로 배포 빌드 성능 검증 완료로 설명하지 않는다. 상세는 위 VALIDATION의 모션 절을 따른다.
 
-> **2026-10-26 확인:** 사용자 승인 후 Note9(SM-N960N, Android 10)에 APK 설치와 핵심 실기기 검증을 마쳤다. 읽기→구간 듣기, 미니 플레이어, 탐색, 백그라운드·화면 꺼짐, 미디어 키, 딥링크·위치 복원이 통과했다. 정지 중 구간 변경 시 시스템 제목·위치가 남던 문제도 수정했다. 남은 중단 시나리오와 iOS 범위는 [검증 기록](client/VALIDATION.md)을 따른다. 이전 설치 정책 거절은 현재 차단 요인이 아니다.
+> **2026-10-26 확인:** 사용자 승인 후 Note9(SM-N960N, Android 10)에 APK 설치와 핵심 실기기 검증을 마쳤다. 읽기→구간 듣기, 미니 플레이어, 탐색, 백그라운드·화면 꺼짐, 미디어 키, 딥링크·위치 복원이 통과했다. 정지 중 구간 변경 시 시스템 제목·위치가 남던 문제도 수정했다. 남은 중단 시나리오와 iOS 범위는 [검증 기록](docs/qa/expo-baseline/VALIDATION.md)을 따른다. 이전 설치 정책 거절은 현재 차단 요인이 아니다.
 
 작성일: **2026-10-25, Asia/Seoul**. 이 문서는 다음 세션이 대화 전체를 다시 읽지 않고 현재 결정을 유지하며 작업을 이어가기 위한 인계 문서다.
 

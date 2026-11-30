@@ -19,9 +19,9 @@
 
 `index.html`에서 이름·스타일·주제로 검색하고 에셋을 누르면 원본 파일, 다운로드, Figma 위치를 확인할 수 있습니다. 흰색 아이콘은 어두운 배경에서 확인하세요. 원본 아이콘은 24×24 viewBox를 사용하며, 임의로 색상을 변경하지 않았습니다.
 
-Flutter 프로젝트에는 이미 `flutter_svg`가 있습니다. 사용할 SVG/PNG만 `flutter/assets/` 아래로 복사하고 `pubspec.yaml`의 `assets` 항목에 해당 경로를 등록하면 됩니다. SVG는 `SvgPicture.asset(...)`, PNG는 `Image.asset(...)`로 사용합니다. SVG 일부는 마스크·필터 등을 포함할 수 있으므로 실제 앱에서 렌더링을 확인하세요.
+Kotlin 앱에서 사용할 PNG는 필요한 파일만 Android 리소스에 추가합니다. SVG를 Vector Drawable로 변환할 때는 마스크와 필터가 기기에서 원본처럼 보이는지 확인합니다.
 
-컴포넌트 PNG는 시각 자료입니다. 버튼 동작, Auto Layout, 반응형 배치가 포함된 Flutter 위젯은 아닙니다. `metadata/components.json`에 원본 컴포넌트 키와 변형 정보가 있으며, 편집 가능한 컴포넌트는 카탈로그의 Figma 링크에서 확인할 수 있습니다. 폰트 파일은 포함하지 않았습니다.
+컴포넌트 PNG는 시각 자료입니다. 버튼 동작과 반응형 배치는 Compose에서 구현합니다. `metadata/components.json`에 원본 컴포넌트 키와 변형 정보가 있으며, 편집 가능한 컴포넌트는 카탈로그의 Figma 링크에서 확인할 수 있습니다. 폰트 파일은 포함하지 않았습니다.
 
 ## 원본 추적과 제한
 

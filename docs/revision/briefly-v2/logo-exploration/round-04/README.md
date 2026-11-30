@@ -47,7 +47,7 @@ Google Fonts 공식 저장소에서 폰트와 각 SIL Open Font License를 함�
 - [Instrument Serif](https://github.com/google/fonts/tree/main/ofl/instrumentserif)
 - [Space Grotesk](https://github.com/google/fonts/tree/main/ofl/spacegrotesk)
 - [Archivo Black](https://github.com/google/fonts/tree/main/ofl/archivoblack)
-- Pretendard는 기존 프로젝트의 `flutter/assets/fonts/PretendardVariable.ttf` 사용.
+- Pretendard는 기존 프로젝트의 `docs/revision/briefly-system/assets/fonts/PretendardVariable.ttf` 사용.
 
 ## 재생성
 

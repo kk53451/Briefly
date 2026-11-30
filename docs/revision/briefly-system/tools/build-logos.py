@@ -10,7 +10,7 @@ ROOT=Path(__file__).resolve().parent.parent
 REPO=ROOT.parents[2]
 FONTS=ROOT.parent/'briefly-v2/logo-exploration/round-04/fonts'
 OUT=ROOT/'logos'; OUT.mkdir(exist_ok=True)
-paths={'serif':ROOT.parent/'briefly-kit-exact/assets/fonts/PlayfairDisplay.ttf','italic':FONTS/'instrumentserif/InstrumentSerif-Italic.ttf','dm':FONTS/'dmserifdisplay/DMSerifDisplay-Regular.ttf','space':FONTS/'spacegrotesk/SpaceGrotesk[wght].ttf','black':FONTS/'archivoblack/ArchivoBlack-Regular.ttf','sans':ROOT.parent/'briefly-kit-exact/assets/fonts/PlusJakartaSans.ttf','kr':REPO/'flutter/assets/fonts/NotoSerifKR-Bold.otf'}
+paths={'serif':ROOT.parent/'briefly-kit-exact/assets/fonts/PlayfairDisplay.ttf','italic':FONTS/'instrumentserif/InstrumentSerif-Italic.ttf','dm':FONTS/'dmserifdisplay/DMSerifDisplay-Regular.ttf','space':FONTS/'spacegrotesk/SpaceGrotesk[wght].ttf','black':FONTS/'archivoblack/ArchivoBlack-Regular.ttf','sans':ROOT.parent/'briefly-kit-exact/assets/fonts/PlusJakartaSans.ttf','kr':REPO/'docs/revision/briefly-system/assets/fonts/NotoSerifKR-Bold.otf'}
 cache={}
 selected=json.loads((ROOT/'tokens.json').read_text(encoding='utf-8'))['logo']['selected']
 def outline(text,family='serif',weight=500,height=60,tracking=0):
