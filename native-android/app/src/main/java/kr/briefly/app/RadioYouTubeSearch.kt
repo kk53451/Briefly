@@ -78,7 +78,6 @@ internal fun RadioVideoRow(
     video: RadioYouTubeVideo, inShelf: Boolean, saved: Boolean, track: RadioTrack?, canRequest: Boolean,
     onRequest: (RadioTrack) -> Unit, onSave: () -> Unit, onRemove: () -> Unit,
 ) {
-    val links = LocalUriHandler.current
     val preview by produceState<ImageBitmap?>(null, video.thumbnailUrl) {
         value = null
         val address = Uri.parse(video.thumbnailUrl)
@@ -114,13 +113,9 @@ internal fun RadioVideoRow(
                 Text(video.channelTitle, style = type.bodySmall, color = secondary)
             }
         }
-        Text(if (track == null) "Briefly 재생 권리 미확인" else "Briefly · ${track.version}",
-            style = type.bodySmall, color = secondary)
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            TextButton(onClick = { links.openUri("https://www.youtube.com/watch?v=" + Uri.encode(video.videoId)) }) {
-                Text("YouTube에서 보기", style = type.labelMedium)
-            }
-            Spacer(Modifier.weight(1f))
+            Text(if (track == null) "Briefly 재생 권리 미확인" else "Briefly · ${track.version}",
+                Modifier.weight(1f), style = type.bodySmall, color = secondary)
             if (track != null) TextButton(onClick = { onRequest(track) }, enabled = canRequest) { Text("라디오 신청") }
             if (inShelf) TextButton(onClick = onRemove) { Text("삭제") }
             else if (track == null) TextButton(onClick = onSave, enabled = !saved) { Text(if (saved) "보관됨" else "보관") }

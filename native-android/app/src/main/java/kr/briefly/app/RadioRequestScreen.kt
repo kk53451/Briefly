@@ -27,6 +27,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.testTag
@@ -247,7 +248,7 @@ internal fun RadioRequestScreen(
                         }
                     }
                     if (term == submitted) {
-                        item { YouTubeHeading("YouTube 검색 결과") }
+                        item { YouTubeHeading(stringResource(R.string.radio_search_results)) }
                         when {
                             errorText != null -> item {
                                 Text(errorText.orEmpty(), Modifier.padding(top = 12.dp), style = type.bodyMedium)
