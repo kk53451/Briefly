@@ -1,0 +1,414 @@
+{
+  "hardware": {
+    "model": "SM-N960N",
+    "android_api": 29,
+    "pixels": [
+      1440,
+      2960
+    ],
+    "dpi": 560,
+    "display_hz": 60
+  },
+  "input": {
+    "routes": [
+      "home",
+      "feed"
+    ],
+    "target_down_interval_ms": 120,
+    "hold_target_ms": 35,
+    "trials_taps": [
+      5,
+      6
+    ],
+    "setup_taps_excluded": 2
+  },
+  "release_trace": {
+    "baseline_first": {
+      "apk_sha256": "788e9f97419cfc11965ee8f46972482488ff659f817ac59a6265f4e0e48cf528",
+      "dex_metadata_sha256": "6b5ed21fb42588b89a251779292e3ac662fd9e5c1419f8b031bc55725ac6de33",
+      "atrace_gz_sha256": "18b00e0095ea06c56074562b34fcbba144982d85c6b04886065c19d8e9603f85",
+      "atrace_events_retained_and_written": [
+        81535,
+        81535
+      ],
+      "ui_draw_and_rt_frames": [
+        41,
+        41
+      ],
+      "bitmap_decode_slices": 0,
+      "first_frames": {
+        "down_ui": {
+          "n": 10,
+          "elapsed_ms_p50": 5.134,
+          "cpu_ms_p50": 1.008,
+          "core4_7_pct_of_running_ms": 0,
+          "mhz_weighted_by_known_running_ms": 710.9,
+          "unknown_frequency_pct": 0.0
+        },
+        "down_rt": {
+          "n": 10,
+          "elapsed_ms_p50": 15.557,
+          "cpu_ms_p50": 10.652,
+          "core4_7_pct_of_running_ms": 0,
+          "mhz_weighted_by_known_running_ms": 737.4,
+          "unknown_frequency_pct": 0.0
+        },
+        "down_ui_record": {
+          "n": 10,
+          "elapsed_ms_p50": 0.074,
+          "cpu_ms_p50": 0.074,
+          "core4_7_pct_of_running_ms": 0,
+          "mhz_weighted_by_known_running_ms": 895.3,
+          "unknown_frequency_pct": 0.0
+        },
+        "up_ui": {
+          "n": 11,
+          "elapsed_ms_p50": 14.378,
+          "cpu_ms_p50": 10.791,
+          "core4_7_pct_of_running_ms": 0.21,
+          "mhz_weighted_by_known_running_ms": 731.7,
+          "unknown_frequency_pct": 0.0
+        },
+        "up_rt": {
+          "n": 11,
+          "elapsed_ms_p50": 13.398,
+          "cpu_ms_p50": 9.205,
+          "core4_7_pct_of_running_ms": 3.65,
+          "mhz_weighted_by_known_running_ms": 717.6,
+          "unknown_frequency_pct": 0.0
+        },
+        "up_ui_record": {
+          "n": 11,
+          "elapsed_ms_p50": 4.137,
+          "cpu_ms_p50": 4.137,
+          "core4_7_pct_of_running_ms": 0,
+          "mhz_weighted_by_known_running_ms": 744.2,
+          "unknown_frequency_pct": 0.0
+        }
+      }
+    },
+    "same_baseline_repeat": {
+      "apk_sha256": "788e9f97419cfc11965ee8f46972482488ff659f817ac59a6265f4e0e48cf528",
+      "dex_metadata_sha256": "6b5ed21fb42588b89a251779292e3ac662fd9e5c1419f8b031bc55725ac6de33",
+      "atrace_gz_sha256": "a743a01e81c0ef10a8b9d28a00a757982a53ef21739ab055ce2471c3b5eb808e",
+      "atrace_events_retained_and_written": [
+        143091,
+        143091
+      ],
+      "ui_draw_and_rt_frames": [
+        42,
+        42
+      ],
+      "bitmap_decode_slices": 0,
+      "first_frames": {
+        "down_ui": {
+          "n": 11,
+          "elapsed_ms_p50": 1.573,
+          "cpu_ms_p50": 0.402,
+          "core4_7_pct_of_running_ms": 91.69,
+          "mhz_weighted_by_known_running_ms": 1098.8,
+          "unknown_frequency_pct": 0.0
+        },
+        "down_rt": {
+          "n": 11,
+          "elapsed_ms_p50": 7.769,
+          "cpu_ms_p50": 4.637,
+          "core4_7_pct_of_running_ms": 65.71,
+          "mhz_weighted_by_known_running_ms": 1193.3,
+          "unknown_frequency_pct": 0.0
+        },
+        "down_ui_record": {
+          "n": 11,
+          "elapsed_ms_p50": 0.025,
+          "cpu_ms_p50": 0.025,
+          "core4_7_pct_of_running_ms": 97.1,
+          "mhz_weighted_by_known_running_ms": 1257.7,
+          "unknown_frequency_pct": 0.0
+        },
+        "up_ui": {
+          "n": 11,
+          "elapsed_ms_p50": 5.157,
+          "cpu_ms_p50": 3.821,
+          "core4_7_pct_of_running_ms": 74.53,
+          "mhz_weighted_by_known_running_ms": 1079.2,
+          "unknown_frequency_pct": 0.0
+        },
+        "up_rt": {
+          "n": 11,
+          "elapsed_ms_p50": 6.36,
+          "cpu_ms_p50": 4.383,
+          "core4_7_pct_of_running_ms": 73.4,
+          "mhz_weighted_by_known_running_ms": 1201.2,
+          "unknown_frequency_pct": 0.0
+        },
+        "up_ui_record": {
+          "n": 11,
+          "elapsed_ms_p50": 1.352,
+          "cpu_ms_p50": 1.352,
+          "core4_7_pct_of_running_ms": 84.75,
+          "mhz_weighted_by_known_running_ms": 1074.7,
+          "unknown_frequency_pct": 0.0
+        }
+      }
+    },
+    "v8_candidate": {
+      "apk_sha256": "3b610679357e7c24ef7383fb809b5e254fd1f5edd607ca9f49d76baa64d44351",
+      "dex_metadata_sha256": "4ab9cc69bc0d50ee5b89d3a76a9124b5a229e35563d5c4ff5864f6ea29b65fcf",
+      "atrace_gz_sha256": "cc197af08994b785f6ddf9f96812c874a91ef569b5b9f3bab1a82b7be36e13b4",
+      "atrace_events_retained_and_written": [
+        82902,
+        82902
+      ],
+      "ui_draw_and_rt_frames": [
+        41,
+        41
+      ],
+      "bitmap_decode_slices": 0,
+      "first_frames": {
+        "down_ui": {
+          "n": 10,
+          "elapsed_ms_p50": 4.731,
+          "cpu_ms_p50": 0.828,
+          "core4_7_pct_of_running_ms": 0,
+          "mhz_weighted_by_known_running_ms": 754.3,
+          "unknown_frequency_pct": 0.0
+        },
+        "down_rt": {
+          "n": 10,
+          "elapsed_ms_p50": 19.3,
+          "cpu_ms_p50": 9.279,
+          "core4_7_pct_of_running_ms": 0,
+          "mhz_weighted_by_known_running_ms": 735.7,
+          "unknown_frequency_pct": 0.0
+        },
+        "down_ui_record": {
+          "n": 10,
+          "elapsed_ms_p50": 0.064,
+          "cpu_ms_p50": 0.064,
+          "core4_7_pct_of_running_ms": 0,
+          "mhz_weighted_by_known_running_ms": 761.6,
+          "unknown_frequency_pct": 0.0
+        },
+        "up_ui": {
+          "n": 11,
+          "elapsed_ms_p50": 15.755,
+          "cpu_ms_p50": 11.533,
+          "core4_7_pct_of_running_ms": 0,
+          "mhz_weighted_by_known_running_ms": 734.8,
+          "unknown_frequency_pct": 0.0
+        },
+        "up_rt": {
+          "n": 11,
+          "elapsed_ms_p50": 13.805,
+          "cpu_ms_p50": 8.891,
+          "core4_7_pct_of_running_ms": 0,
+          "mhz_weighted_by_known_running_ms": 774.6,
+          "unknown_frequency_pct": 0.0
+        },
+        "up_ui_record": {
+          "n": 11,
+          "elapsed_ms_p50": 5.053,
+          "cpu_ms_p50": 4.837,
+          "core4_7_pct_of_running_ms": 0,
+          "mhz_weighted_by_known_running_ms": 722.5,
+          "unknown_frequency_pct": 0.0
+        }
+      }
+    }
+  },
+  "diagnostic_trace": {
+    "apk_sha256": "906da2ff6379e16f4aa70301d8105097e2912b279326ae34df1ce5367681434c",
+    "dex_metadata_sha256": "9fde21e8ad68b73d7732125e058c24c9a000f847eb463a237dc2e7d403d86452",
+    "atrace_gz_sha256": "0b22464636aabe78e35ac203711e19aa2e2ff08c128ef4d57ccf3cb42d8c8a5e",
+    "atrace_events_retained_and_written": [
+      95845,
+      95845
+    ],
+    "ui_draw_and_rt_frames": [
+      42,
+      42
+    ],
+    "bitmap_decode_slices": 0,
+    "first_frames": {
+      "down_ui": {
+        "n": 11,
+        "elapsed_ms_p50": 2.763,
+        "cpu_ms_p50": 0.58,
+        "core4_7_pct_of_running_ms": 28.24,
+        "mhz_weighted_by_known_running_ms": 1204.3,
+        "unknown_frequency_pct": 0.0
+      },
+      "down_rt": {
+        "n": 11,
+        "elapsed_ms_p50": 10.863,
+        "cpu_ms_p50": 7.221,
+        "core4_7_pct_of_running_ms": 2.37,
+        "mhz_weighted_by_known_running_ms": 1406.6,
+        "unknown_frequency_pct": 0.0
+      },
+      "down_ui_record": {
+        "n": 11,
+        "elapsed_ms_p50": 0.03,
+        "cpu_ms_p50": 0.03,
+        "core4_7_pct_of_running_ms": 5.17,
+        "mhz_weighted_by_known_running_ms": 1515.2,
+        "unknown_frequency_pct": 0.0
+      },
+      "up_ui": {
+        "n": 11,
+        "elapsed_ms_p50": 10.472,
+        "cpu_ms_p50": 8.382,
+        "core4_7_pct_of_running_ms": 19.8,
+        "mhz_weighted_by_known_running_ms": 1312.9,
+        "unknown_frequency_pct": 0.0
+      },
+      "up_rt": {
+        "n": 11,
+        "elapsed_ms_p50": 11.177,
+        "cpu_ms_p50": 7.173,
+        "core4_7_pct_of_running_ms": 6.89,
+        "mhz_weighted_by_known_running_ms": 1444.1,
+        "unknown_frequency_pct": 0.0
+      },
+      "up_ui_record": {
+        "n": 11,
+        "elapsed_ms_p50": 2.881,
+        "cpu_ms_p50": 2.693,
+        "core4_7_pct_of_running_ms": 18.61,
+        "mhz_weighted_by_known_running_ms": 1362.5,
+        "unknown_frequency_pct": 0.0
+      }
+    },
+    "simpleperf": {
+      "event": "cpu-clock",
+      "frequency_hz": 500,
+      "timebase": "boottime",
+      "callgraph": "frame pointers",
+      "sample_file_sha256": "e498859d8a705eec587e3224b85e149c88583d22fe82a779668958a7209409e8",
+      "window": "after delivered input through next input or 120 ms; mutually exclusive windows. Inclusive stack counts can overlap.",
+      "groups": {
+        "main down": {
+          "samples": 25,
+          "inclusive": {
+            "app_oat_dso": 3,
+            "any_compose": 2,
+            "art_interpreter": 3
+          },
+          "leaf_images": {
+            "boot.oat": 2,
+            "[kernel.kallsyms]": 5,
+            "libandroid_runtime.so": 1,
+            "base.vdex": 3,
+            "base.odex": 3,
+            "libutils.so": 1,
+            "libart.so": 5,
+            "libhwui.so": 1,
+            "boot-framework.oat": 3,
+            "libc.so": 1
+          }
+        },
+        "RT down": {
+          "samples": 36,
+          "inclusive": {
+            "egl_begin": 5,
+            "hwui_canvas_draw": 20,
+            "skia_draw": 11,
+            "mali_dso": 11,
+            "surface_query": 9,
+            "binder_transaction": 6,
+            "rendernode_prepare": 2
+          },
+          "leaf_images": {
+            "libEGL.so": 1,
+            "libhwui.so": 10,
+            "libGLES_mali.so": 4,
+            "[kernel.kallsyms]": 14,
+            "libc.so": 3,
+            "libbinder.so": 1,
+            "libgui.so": 1,
+            "libutils.so": 1,
+            "libbinderthreadstate.so": 1
+          }
+        },
+        "main up": {
+          "samples": 75,
+          "inclusive": {
+            "compose_runtime": 11,
+            "snapshot_observer": 4,
+            "app_oat_dso": 25,
+            "any_compose": 23,
+            "art_interpreter": 8,
+            "binder_transaction": 2,
+            "compose_layout": 6,
+            "app": 1,
+            "accessibility": 1
+          },
+          "leaf_images": {
+            "base.odex": 24,
+            "boot-framework.oat": 6,
+            "libart.so": 13,
+            "libc.so": 6,
+            "[kernel.kallsyms]": 14,
+            "libandroid_runtime.so": 2,
+            "boot.oat": 4,
+            "framework.jar": 1,
+            "TemporaryFile-WOi0ZR": 3,
+            "[vdso]": 1,
+            "libhwui.so": 1
+          }
+        },
+        "RT up": {
+          "samples": 86,
+          "inclusive": {
+            "egl_begin": 14,
+            "mali_dso": 39,
+            "binder_transaction": 11,
+            "hwui_canvas_draw": 37,
+            "skia_draw": 16,
+            "rendernode_prepare": 7,
+            "egl_swap": 2,
+            "surface_query": 9
+          },
+          "leaf_images": {
+            "[kernel.kallsyms]": 35,
+            "libc.so": 4,
+            "libhwui.so": 22,
+            "libEGL.so": 3,
+            "libGLES_mali.so": 15,
+            "libgui.so": 3,
+            "libutils.so": 1,
+            "libbinder.so": 2,
+            "libui.so": 1
+          }
+        }
+      }
+    },
+    "compose": {
+      "input_releases": 11,
+      "frame_metrics_reports": 42,
+      "matched_reports": 42,
+      "max_reported_drop_in_measured_up_frames": 0,
+      "exclusive_app_group_total_cpu_ms_p50": 1.61,
+      "exclusive_app_group_cpu_ms_p50": {
+        "RetainedTab": 0.661,
+        "TabMenu": 0.108,
+        "BottomTabs": 0.282,
+        "BottomTab": 0.517
+      },
+      "framework_inclusive_wall_ms_p50": {
+        "Compose:recompose": 2.893,
+        "Compose:applyChanges": 1.279,
+        "Recomposer:recompose": 4.613,
+        "TextStringSimpleNode::measure": 0.111,
+        "AndroidOwner:measureAndLayout": 2.007,
+        "Record View#draw()": 2.881
+      },
+      "frame_metrics_us_p50": {
+        "layout+measure us": 176,
+        "UI draw us": 2909,
+        "animation us": 5106,
+        "command issue us": 5165
+      }
+    }
+  }
+}
