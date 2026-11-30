@@ -793,6 +793,9 @@ private fun RowScope.BottomTab(
                     )
                 }
             }
+            .padding(top = 10.dp)
+            // The glyph layer keeps its measured height when the touch target changes height.
+            .wrapContentHeight(Alignment.Top)
             .graphicsLayer {
                 compositingStrategy = CompositingStrategy.ModulateAlpha
                 alpha = when {
@@ -800,8 +803,7 @@ private fun RowScope.BottomTab(
                     selected -> 1f
                     else -> .56f
                 }
-            }
-            .padding(top = 10.dp),
+            },
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Image(
