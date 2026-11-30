@@ -22,7 +22,7 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     // Existing Expo preview installations can be upgraded with their original preview key.
-    val previewKey = rootProject.file("../client/android/app/debug.keystore")
+    val previewKey = rootProject.file(".local/signing/preview.keystore")
     if (previewKey.isFile) signingConfigs.getByName("debug").storeFile = previewKey
     buildFeatures { compose = true }
     buildTypes {

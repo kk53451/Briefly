@@ -17,7 +17,7 @@ Galaxy Note9(SM-N960N, Android 10, Mali-G72, 60Hz)에서 피드로 시작해 홈
 
 기존과 최종 설정의 첫 홈 명령 제출 중앙값은 각각 57.239ms와 23.436ms였다. 최종 표본 중 가장 긴 34.157ms에서 렌더링 스레드는 33.332ms 동안 CPU에서 실행됐다. 두 셰이더 생성을 없앤 뒤에도 첫 그리기가 60Hz의 16.67ms 예산을 넘는 경우가 있었다.
 
-검색 버튼 테두리를 유지한 상태에서 두 번째 셰이더가 사라졌다. 0.2.4는 하단 장식의 기존 베지어 곡선을 208×208 투명 이미지 하나로 그려 오른쪽에서 좌우 반전한다. 날씨 문구는 원래 `Text`의 글꼴·레이아웃·색상으로 기기가 그린 결과만 작은 비트맵에 보관한다. 크기나 관찰하는 레이아웃 상태가 달라지면 캐시를 다시 만든다. Note9의 실제 홈 화면을 비교했을 때 날씨 문구의 접근성 레이블·화면 좌표와 해당 영역 18,900픽셀이 모두 일치했다. 양쪽 곡선은 작은 안티앨리어싱 차이가 있었다. [원본 곡선](../../client/src/ui/NavigationCap.tsx) · [새 설치별 실제 시간과 캐시 이벤트](note9-first-home-cold.json) · [Compose의 그리기 캐시](https://developer.android.com/develop/ui/compose/graphics/draw/modifiers)
+검색 버튼 테두리를 유지한 상태에서 두 번째 셰이더가 사라졌다. 0.2.4는 하단 장식의 기존 베지어 곡선을 208×208 투명 이미지 하나로 그려 오른쪽에서 좌우 반전한다. 날씨 문구는 원래 `Text`의 글꼴·레이아웃·색상으로 기기가 그린 결과만 작은 비트맵에 보관한다. 크기나 관찰하는 레이아웃 상태가 달라지면 캐시를 다시 만든다. Note9의 실제 홈 화면을 비교했을 때 날씨 문구의 접근성 레이블·화면 좌표와 해당 영역 18,900픽셀이 모두 일치했다. 양쪽 곡선은 작은 안티앨리어싱 차이가 있었다. [원본 곡선](https://github.com/kk53451/Briefly/blob/cfd6f4e323dc8adbede9c5237c585a6dcc15f024/client/src/ui/NavigationCap.tsx) · [새 설치별 실제 시간과 캐시 이벤트](note9-first-home-cold.json) · [Compose의 그리기 캐시](https://developer.android.com/develop/ui/compose/graphics/draw/modifiers)
 
 ## 피드가 보이자마자 홈을 누르는 경우
 

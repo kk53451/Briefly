@@ -33,7 +33,7 @@
 
 ## 재현
 
-`native-android`에서 다음 명령으로 앱과 탭 측정용 APK를 만든다. Note9의 전용 서버와 장치 식별자는 [실기기 운영 지침](../../client/AGENTS.md)에 따라 확인한다.
+`native-android`에서 다음 명령으로 앱과 탭 측정용 APK를 만든다. Note9의 전용 서버와 장치 식별자는 [실기기 운영 지침](../README.md#노트9-연결)에 따라 확인한다.
 
 ```powershell
 .\gradlew.bat :app:assemblePreview

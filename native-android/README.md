@@ -1,6 +1,6 @@
 # Briefly Android
 
-브리플리 디자인 0.3의 Kotlin Android 클라이언트입니다. Compose가 화면과 제스처를 렌더링하고 Media3 서비스가 024회 음원과 Android 미디어 컨트롤을 관리합니다. 디자인과 기능 비교의 기준은 같은 브랜치의 `client/`와 [기존 Note9 화면 기록](../docs/handoff/2026-10-31-ui-qa.md)입니다.
+브리플리 디자인 0.3의 Kotlin Android 클라이언트입니다. Compose가 화면과 제스처를 렌더링하고 Media3 서비스가 024회 음원과 Android 미디어 컨트롤을 관리합니다. 디자인과 기능 비교의 기준은 보존한 디자인 자료와 [기존 Note9 화면 기록](../docs/handoff/2026-10-31-ui-qa.md)입니다.
 
 ## 빌드
 
@@ -18,7 +18,7 @@ JDK 17, Android SDK Platform 36, Android SDK Build Tools를 설치한 환경에�
 | benchmark | 성능 측정. R8 최적화와 로컬 서명을 적용한 `com.briefly.preview.benchmark`를 별도로 설치합니다. |
 | release | 배포 서명이 필요한 최적화 APK를 생성합니다. |
 
-기존 설치본을 업데이트하려면 원래의 서명 키가 필요합니다. 이 작업 폴더에서는 Expo 미리보기 키 `../client/android/app/debug.keystore`를 재사용합니다. 첫 시작에 기존 AsyncStorage 데이터베이스에서 화면·읽기 설정, 관심 주제, 저장 기사, 댓글, 재생목록 순서, 024회 재생 위치를 가져옵니다.
+기존 설치본을 업데이트하려면 원래의 서명 키가 필요합니다. 이 작업 폴더에서는 Expo 미리보기 키 `.local/signing/preview.keystore`를 재사용합니다. 첫 시작에 기존 AsyncStorage 데이터베이스에서 화면·읽기 설정, 관심 주제, 저장 기사, 댓글, 재생목록 순서, 024회 재생 위치를 가져옵니다.
 
 ## 화면과 데이터
 
@@ -44,9 +44,36 @@ JDK 17, Android SDK Platform 36, Android SDK Build Tools를 설치한 환경에�
 
 실제 YouTube 검색을 사용하려면 위 `brieflyRadioFeedUrl`에 해당하는 API 서버에 `YOUTUBE_DATA_API_KEY`를 설정합니다. 내장 예시에서 영상 ID `2eZVbrO6Z1M`는 Kevin MacLeod의 `Monkeys Spinning Monkeys`와 연결됩니다. 작곡가 사이트에서 제공받은 원본 MP3를 사용하며 **음원 정보**에서 저작자와 이용 조건을 확인할 수 있습니다. 화면의 YouTube 아이콘은 공식 배포 자산을 사용합니다. [API 설정](../api/README.md#channel-radio) · [원본 음원](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [YouTube 아이콘](https://brand.youtube/youtube-icon)
 
+이전 클라이언트에서 옮긴 노트9 연결 도구와 폰트 생성기의 [원본 라이선스](tools/legacy-client-LICENSE.txt)를 함께 보존합니다.
+
+## 노트9 연결
+
+`native-android`에서 아래 명령을 실행합니다. 전용 도구는 Wi-Fi ADB 포트 5038에서 등록된 Galaxy Note9의 모델과 하드웨어 일련번호를 확인합니다. 기기 주소는 Git에서 제외한 `.local/note-device.json`의 `endpoint` 값 또는 `BRIEFLY_NOTE_ENDPOINT` 환경 변수에 `IPv4:5556` 형식으로 지정합니다. 환경 변수가 우선합니다.
+
+```powershell
+node tools/note-device.cjs status
+.\gradlew.bat :app:assemblePreview
+node tools/note-device.cjs install
+node tools/note-device.cjs open
+```
+
+기존 앱을 업데이트할 때는 빌드 전에 등록된 미리보기 키가 `.local/signing/preview.keystore`에 있어야 합니다. 키가 없는 개발 환경에서는 기본 디버그 키로 빌드됩니다. 설치 도구는 `adb install -r`로 패키지를 교체합니다. 서명 불일치가 발생하면 원래 키를 복원해 다시 빌드하세요.
+
+기기 재부팅으로 Wi-Fi ADB가 꺼진 경우에만 등록된 노트9를 USB로 연결해 아래 절차를 사용합니다. 공유 서버는 재시작하지 않습니다. 이후 설치·실행은 전용 도구를 사용합니다.
+
+```powershell
+$noteUsb = '280858a469217ece'
+if ((adb -P 5037 -s $noteUsb shell getprop ro.product.model) -ne 'SM-N960N' -or
+    (adb -P 5037 -s $noteUsb shell getprop ro.serialno) -ne $noteUsb) { throw '등록된 노트9를 확인하세요.' }
+adb -P 5037 -s $noteUsb shell ip -f inet addr show wlan0
+adb -P 5037 -s $noteUsb tcpip 5556
+$env:BRIEFLY_NOTE_ENDPOINT = Read-Host '위에서 확인한 노트9 Wi-Fi IPv4:5556'
+node tools/note-device.cjs connect
+```
+
 ## 기기 검증
 
-측정에 사용할 기기의 ADB 서버 포트와 시리얼을 명시합니다. 에뮬레이터 측정에는 이 작업 전용 서버와 AVD를 사용했습니다. Note9 연결은 기존 [기기 운영 지침](../client/AGENTS.md)을 따릅니다.
+측정에 사용할 기기의 ADB 서버 포트와 시리얼을 명시합니다. 에뮬레이터 측정에는 이 작업 전용 서버와 AVD를 사용했습니다. Note9 연결은 [노트9 연결 안내](#노트9-연결)을 따릅니다.
 
 ```powershell
 adb -P 5048 -s emulator-5580 install -r app/build/outputs/apk/debug/app-debug.apk

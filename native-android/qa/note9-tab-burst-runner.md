@@ -5,7 +5,7 @@
 ## 새 체크아웃에서 실행
 
 1. PC에 JDK 17, Android SDK Platform 36, Build Tools, Platform Tools, Node.js, Python 3.9 이상을 준비한다. `ANDROID_HOME`은 설치한 SDK를 가리켜야 한다. Gradle은 저장소의 래퍼를 쓰고 Python은 표준 라이브러리만 쓴다.
-2. 등록한 Galaxy Note9(SM-N960N)의 Wi-Fi ADB 연결을 준비하고 화면 잠금을 해제한다. 기존 한국어 미리보기 앱에서 온보딩을 마치고 홈·피드·팟캐스트·프로필을 열 수 있어야 한다. 비교할 때는 같은 데이터, 세로 화면, 1440×2960, 560dpi, 60Hz, Android 10 설정을 사용하고 입력이 끝날 때까지 기기를 조작하지 않는다. 연결 복구 절차는 [노트9 운영 지침](../../client/AGENTS.md)을 따른다.
+2. 등록한 Galaxy Note9(SM-N960N)의 Wi-Fi ADB 연결을 준비하고 화면 잠금을 해제한다. 기존 한국어 미리보기 앱에서 온보딩을 마치고 홈·피드·팟캐스트·프로필을 열 수 있어야 한다. 비교할 때는 같은 데이터, 세로 화면, 1440×2960, 560dpi, 60Hz, Android 10 설정을 사용하고 입력이 끝날 때까지 기기를 조작하지 않는다. 연결 복구 절차는 [노트9 운영 지침](../README.md#노트9-연결)을 따른다.
 3. 저장소 루트에서 아래 PowerShell을 실행한다. `$expectedHardware`에는 등록 때 확인한 하드웨어 일련번호를 입력한다. Wi-Fi 주소와 별개이며, 매번 연결된 기기의 값을 복사해 넣으면 다른 기기를 걸러내는 의미가 사라진다.
 
 ```powershell
@@ -13,7 +13,7 @@ Set-Location native-android
 $env:Path = (Join-Path $env:ANDROID_HOME 'platform-tools') + ';' + $env:Path
 $env:BRIEFLY_NOTE_ENDPOINT = Read-Host '등록된 노트9의 Wi-Fi IPv4:5556'
 $expectedHardware = Read-Host '등록된 노트9의 하드웨어 일련번호'
-node ../client/tools/note-device.cjs status
+node tools/note-device.cjs status
 if ($LASTEXITCODE -ne 0) { throw '노트9 전용 연결을 확인하세요.' }
 .\gradlew.bat :tab-probe:assembleDebug
 if ($LASTEXITCODE -ne 0) { throw '계측 APK 빌드에 실패했습니다.' }
